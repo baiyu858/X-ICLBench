@@ -1,0 +1,2071 @@
+{
+  "side": "right",
+  "source": {
+    "side": "right",
+    "commit": "c9598b53fc2a01355e74837de397bd7b2b1ab602",
+    "source_mjcf": "HandsOn/handson/handson/sim/envs/xmls/rokae_wuji1_right.xml",
+    "source_sha256": "df86bf6bd1871a66fc806ade5661ae85abbab0f0cdee002e90e9444eb6e30301",
+    "canonical_names": [
+      "joint1_right",
+      "joint2_right",
+      "joint3_right",
+      "joint4_right",
+      "joint5_right",
+      "joint6_right",
+      "joint7_right",
+      "right_finger1_joint1",
+      "right_finger1_joint2",
+      "right_finger1_joint3",
+      "right_finger1_joint4",
+      "right_finger2_joint1",
+      "right_finger2_joint2",
+      "right_finger2_joint3",
+      "right_finger2_joint4",
+      "right_finger3_joint1",
+      "right_finger3_joint2",
+      "right_finger3_joint3",
+      "right_finger3_joint4",
+      "right_finger4_joint1",
+      "right_finger4_joint2",
+      "right_finger4_joint3",
+      "right_finger4_joint4",
+      "right_finger5_joint1",
+      "right_finger5_joint2",
+      "right_finger5_joint3",
+      "right_finger5_joint4"
+    ],
+    "arm_names": [
+      "joint1_right",
+      "joint2_right",
+      "joint3_right",
+      "joint4_right",
+      "joint5_right",
+      "joint6_right",
+      "joint7_right"
+    ],
+    "hand_names": [
+      "right_finger1_joint1",
+      "right_finger1_joint2",
+      "right_finger1_joint3",
+      "right_finger1_joint4",
+      "right_finger2_joint1",
+      "right_finger2_joint2",
+      "right_finger2_joint3",
+      "right_finger2_joint4",
+      "right_finger3_joint1",
+      "right_finger3_joint2",
+      "right_finger3_joint3",
+      "right_finger3_joint4",
+      "right_finger4_joint1",
+      "right_finger4_joint2",
+      "right_finger4_joint3",
+      "right_finger4_joint4",
+      "right_finger5_joint1",
+      "right_finger5_joint2",
+      "right_finger5_joint3",
+      "right_finger5_joint4"
+    ],
+    "xml_joint_attributes": {
+      "joint1_right": {
+        "name": "joint1_right",
+        "type": "hinge",
+        "axis": "0 0 1",
+        "range": "-3.1067 3.1067",
+        "damping": "1",
+        "armature": "0.01"
+      },
+      "joint2_right": {
+        "name": "joint2_right",
+        "type": "hinge",
+        "axis": "0 1 0",
+        "range": "-2.0944 2.0944",
+        "damping": "1",
+        "armature": "0.01"
+      },
+      "joint3_right": {
+        "name": "joint3_right",
+        "type": "hinge",
+        "axis": "0 0 1",
+        "range": "-3.1067 3.1067",
+        "damping": "1",
+        "armature": "0.01"
+      },
+      "joint4_right": {
+        "name": "joint4_right",
+        "type": "hinge",
+        "axis": "0 1 0",
+        "range": "-1.0472 2.5307",
+        "damping": "1",
+        "armature": "0.01"
+      },
+      "joint5_right": {
+        "name": "joint5_right",
+        "type": "hinge",
+        "axis": "0 0 1",
+        "range": "-3.1067 3.1067",
+        "damping": "1",
+        "armature": "0.01"
+      },
+      "joint6_right": {
+        "name": "joint6_right",
+        "type": "hinge",
+        "axis": "0 1 0",
+        "range": "-1.0472 1.0472",
+        "damping": "1",
+        "armature": "0.01"
+      },
+      "joint7_right": {
+        "name": "joint7_right",
+        "type": "hinge",
+        "axis": "1 0 0",
+        "range": "-1.0472 1.0472",
+        "damping": "1",
+        "armature": "0.01"
+      },
+      "right_finger1_joint1": {
+        "name": "right_finger1_joint1",
+        "pos": "0 0 0",
+        "axis": "0 1 0",
+        "range": "0.0475 1.6033",
+        "actuatorfrcrange": "-0.8904 0.8904",
+        "armature": "0.0005"
+      },
+      "right_finger1_joint2": {
+        "name": "right_finger1_joint2",
+        "pos": "0 0 0",
+        "axis": "0 1 0",
+        "range": "-0.1387 0.9324",
+        "actuatorfrcrange": "-0.8518 0.8518",
+        "armature": "0.0005"
+      },
+      "right_finger1_joint3": {
+        "name": "right_finger1_joint3",
+        "pos": "0 0 0",
+        "axis": "0 1 0",
+        "range": "-0.4642 1.5623",
+        "actuatorfrcrange": "-0.3776 0.3776"
+      },
+      "right_finger1_joint4": {
+        "name": "right_finger1_joint4",
+        "pos": "0 0 0",
+        "axis": "0 1 0",
+        "range": "-0.4699 1.5568",
+        "actuatorfrcrange": "-0.2936 0.2936"
+      },
+      "right_finger2_joint1": {
+        "name": "right_finger2_joint1",
+        "pos": "0 0 0",
+        "axis": "0 1 0",
+        "range": "-0.1585 1.5604",
+        "actuatorfrcrange": "-1.2376 1.2376",
+        "armature": "0.0005"
+      },
+      "right_finger2_joint2": {
+        "name": "right_finger2_joint2",
+        "pos": "0 0 0",
+        "axis": "0 1 0",
+        "range": "-0.37 0.37",
+        "actuatorfrcrange": "-0.3644 0.3644"
+      },
+      "right_finger2_joint3": {
+        "name": "right_finger2_joint3",
+        "pos": "0 0 0",
+        "axis": "0 1 0",
+        "range": "-0.4777 1.5485",
+        "actuatorfrcrange": "-0.4502 0.4502"
+      },
+      "right_finger2_joint4": {
+        "name": "right_finger2_joint4",
+        "pos": "0 0 0",
+        "axis": "0 1 0",
+        "range": "-0.4683 1.5753",
+        "actuatorfrcrange": "-0.4340 0.4340"
+      },
+      "right_finger3_joint1": {
+        "name": "right_finger3_joint1",
+        "pos": "0 0 0",
+        "axis": "0 1 0",
+        "range": "-0.1644 1.5516",
+        "actuatorfrcrange": "-1.2988 1.2988",
+        "armature": "0.0005"
+      },
+      "right_finger3_joint2": {
+        "name": "right_finger3_joint2",
+        "pos": "0 0 0",
+        "axis": "0 1 0",
+        "range": "-0.37 0.37",
+        "actuatorfrcrange": "-0.3654 0.3654"
+      },
+      "right_finger3_joint3": {
+        "name": "right_finger3_joint3",
+        "pos": "0 0 0",
+        "axis": "0 1 0",
+        "range": "-0.4739 1.5512",
+        "actuatorfrcrange": "-0.4156 0.4156"
+      },
+      "right_finger3_joint4": {
+        "name": "right_finger3_joint4",
+        "pos": "0 0 0",
+        "axis": "0 1 0",
+        "range": "-0.4684 1.5745",
+        "actuatorfrcrange": "-0.4036 0.4036"
+      },
+      "right_finger4_joint1": {
+        "name": "right_finger4_joint1",
+        "pos": "0 0 0",
+        "axis": "0 1 0",
+        "range": "-0.1554 1.5585",
+        "actuatorfrcrange": "-1.2778 1.2778",
+        "armature": "0.0005"
+      },
+      "right_finger4_joint2": {
+        "name": "right_finger4_joint2",
+        "pos": "0 0 0",
+        "axis": "0 1 0",
+        "range": "-0.37 0.37",
+        "actuatorfrcrange": "-0.3664 0.3664"
+      },
+      "right_finger4_joint3": {
+        "name": "right_finger4_joint3",
+        "pos": "0 0 0",
+        "axis": "0 1 0",
+        "range": "-0.4765 1.5487",
+        "actuatorfrcrange": "-0.4498 0.4498"
+      },
+      "right_finger4_joint4": {
+        "name": "right_finger4_joint4",
+        "pos": "0 0 0",
+        "axis": "0 1 0",
+        "range": "-0.4777 1.5634",
+        "actuatorfrcrange": "-0.4088 0.4088"
+      },
+      "right_finger5_joint1": {
+        "name": "right_finger5_joint1",
+        "pos": "0 0 0",
+        "axis": "0 1 0",
+        "range": "-0.1626 1.5585",
+        "actuatorfrcrange": "-1.2882 1.2882",
+        "armature": "0.0005"
+      },
+      "right_finger5_joint2": {
+        "name": "right_finger5_joint2",
+        "pos": "0 0 0",
+        "axis": "0 1 0",
+        "range": "-0.37 0.37",
+        "actuatorfrcrange": "-0.3596 0.3596"
+      },
+      "right_finger5_joint3": {
+        "name": "right_finger5_joint3",
+        "pos": "0 0 0",
+        "axis": "0 1 0",
+        "range": "-0.4768 1.549",
+        "actuatorfrcrange": "-0.4768 0.4768"
+      },
+      "right_finger5_joint4": {
+        "name": "right_finger5_joint4",
+        "pos": "0 0 0",
+        "axis": "0 1 0",
+        "range": "-0.4683 1.5735",
+        "actuatorfrcrange": "-0.3732 0.3732"
+      }
+    },
+    "root_body": "base_right",
+    "palm_body": "right_palm_link",
+    "mesh_assets": [
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_palm_link.STL",
+        "sha256": "1ba4495e3b7adc707d50150a8625a0ed3731fa42ab6d40e62ae7437da103ce5e"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger1_link1.STL",
+        "sha256": "bf75dfb099a56ab2b657cffe587ceaba96521d6f3128b692c30208a5d6aef326"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger1_link2.STL",
+        "sha256": "9d029f972a39492aeb9fe91fd49156816548402061d61bcb6a4681210a34e063"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger1_link3.STL",
+        "sha256": "da791bd67141cdf1209bfb636e5ce47e746d2261b154eb3af0e35f6f4ee46b45"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger1_link4.STL",
+        "sha256": "cdfa7e01e9c352f5a477dc203507b2d448ba9e5071a565a54744f94156c3d5f2"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger1_tip_link.STL",
+        "sha256": "e1e38aa11dc3df0f1c1848111fd0a95e88991f965dc4a9c5c4c989a0df3de716"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger2_link1.STL",
+        "sha256": "36e0471a0373a7634fc10911b33f3b30a5fe829f6526e656a911406cebf19731"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger2_link2.STL",
+        "sha256": "890d04d52e3f5b94f926dfbee28ef21fe26be95dfe665cd0656e7a25f4a29424"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger2_link3.STL",
+        "sha256": "3e9658abdea6acedd342c1866dc45ad61132538ce8de2c7f0dea3e49620d4810"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger2_link4.STL",
+        "sha256": "0e09c2fed7107c1530b726d8bd6f2282e6d02c4abe9fb52a7528a19c6f567709"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger2_tip_link.STL",
+        "sha256": "08da856de7216b963733c1b16cf87e20ba5ca8b0b649994a14d7c9b7eb5d5637"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger3_link1.STL",
+        "sha256": "558fac18be219c0e6bb6224b82c711b3efe762b547818ea074eda93dc38bad07"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger3_link2.STL",
+        "sha256": "e415003612b0630834832c59feb6c6ec73a7ccf291de133b28df22653130139f"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger3_link3.STL",
+        "sha256": "802facc87a170fc5976de6306cf0f6e2deb3d9493d56e4824b51bdccb21f1292"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger3_link4.STL",
+        "sha256": "266dfba22df8d9e35dee4947a212668e0b11cb6a5802fe47c3d791092ffe4dde"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger3_tip_link.STL",
+        "sha256": "7a99f65a6a473899913d4273e61319e3724fbf81ac8532969ed5c2ff1c1bde54"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger4_link1.STL",
+        "sha256": "508321fefaeae1ae0567f89acd2492fac27cc468a2f562d895afcff192b0d00c"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger4_link2.STL",
+        "sha256": "26ebd4e9cd59a386b80b8a7ce04b8635d4b4a32a397e6aa3c54c3b1271809daa"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger4_link3.STL",
+        "sha256": "4070aedb2114726b1f548a49425cd26cd3d4d423dcb4801601be9a3643df9327"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger4_link4.STL",
+        "sha256": "05be89250fc099f835470adb43a4bdf05c65d464c0e5920194ec5be5e7908ee0"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger4_tip_link.STL",
+        "sha256": "885b8d7c77aae7c3144271e81925bbd790a928a2da37383de2ec54c40ae83e69"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger5_link1.STL",
+        "sha256": "85ce22b8285a7d85e4c866151c972cde0736d4f618f35015b0b96fe39e367e49"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger5_link2.STL",
+        "sha256": "95eb71cc2f4c41852a6711973147d3caf10cf7f2bf6203471cef20ff63fef50c"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger5_link3.STL",
+        "sha256": "4e0826e1ef004024e13fb594ab7a16765dcd3c5972bb2693e0f9a35c5c8325c8"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger5_link4.STL",
+        "sha256": "291ac27b50d62223883fda5ff744be19d39ad7f83762c8bd5482ae244c2e1966"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger5_tip_link.STL",
+        "sha256": "d927bbf9ab91cf101e3c6b0e380a78034626cda4df8766fea88b9b5683681012"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wuji_attachment/direct_adapter/meshes/Direct-Adapter-Mount-binary.stl",
+        "sha256": "7b2fbf1c998d424bb9023ed711e50a49e47c2da1d27043bfa69a198eb2b928c8"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/wrist_fisheye/meshes/wrist_fisheye_flange_assembly.stl",
+        "sha256": "81007ca10b773904635bc1c2eccb35926330765517a73ee4161c3f8258d84a5d"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_base.stl",
+        "sha256": "4bbc32045fe84b14e460875dfd2741288e3cc7c33257f411d8e6cb7633660a5c"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link1.stl",
+        "sha256": "87def8c59f505c3c54535aef2f1c7955e8b1166de335a3435b987bc0b94d70b6"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link2.stl",
+        "sha256": "4418b25a88f15494f081a3ccd87b14ad2094e32852cf22c4db8679f75dbe9a66"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link3.stl",
+        "sha256": "63c99f8a08819e17986aed7d1a518d48b3f82abfa85f074959d07513e0883bc9"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link4.stl",
+        "sha256": "1246afa1fe4e081e30e549c7aeafecc1aa7ef819f5ea5c867b9bc93859705db1"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link5.stl",
+        "sha256": "abb885d5bb977d62443aa6a4501d5223debb42d5ec9fdec4e5aab88f2c604f70"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link6.stl",
+        "sha256": "80a70e99f5a5c40a671af3d57d93503da2b6974fb2d1bae481f82fdd44f7249c"
+      },
+      {
+        "path": "HandsOn/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link7.stl",
+        "sha256": "430c3461cd039ca4e83b5bc5dfdce6426473e6f1916f9f1c6db6416e6d77e01f"
+      }
+    ]
+  },
+  "palm": "right_palm_link",
+  "link_names": [
+    "right_palm_link",
+    "right_finger1_link1",
+    "right_finger1_link2",
+    "right_finger1_link3",
+    "right_finger1_link4",
+    "right_finger2_link1",
+    "right_finger2_link2",
+    "right_finger2_link3",
+    "right_finger2_link4",
+    "right_finger3_link1",
+    "right_finger3_link2",
+    "right_finger3_link3",
+    "right_finger3_link4",
+    "right_finger4_link1",
+    "right_finger4_link2",
+    "right_finger4_link3",
+    "right_finger4_link4",
+    "right_finger5_link1",
+    "right_finger5_link2",
+    "right_finger5_link3",
+    "right_finger5_link4"
+  ],
+  "joints": [
+    {
+      "name": "right_finger1_joint1",
+      "parent": "right_palm_link",
+      "child": "right_finger1_link1",
+      "origin_matrix": [
+        [
+          0.6938758908725607,
+          0.42293694699249695,
+          0.582804072510201,
+          0.0084399
+        ],
+        [
+          -0.6218380213008549,
+          -0.0561922492265603,
+          0.781127330459956,
+          0.020587
+        ],
+        [
+          0.3631166800498806,
+          -0.9044151535636307,
+          0.22400782726062649,
+          0.028893
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        0.0475,
+        1.6033
+      ]
+    },
+    {
+      "name": "right_finger2_joint1",
+      "parent": "right_palm_link",
+      "child": "right_finger2_link1",
+      "origin_matrix": [
+        [
+          0.9738149891608976,
+          0.22283378991340955,
+          -0.04504962772751228,
+          -0.0058701
+        ],
+        [
+          -0.21594474121233584,
+          0.9686072813970855,
+          0.1231576354404572,
+          0.029434
+        ],
+        [
+          0.07107908010306756,
+          -0.1102045212202009,
+          0.9913640743310845,
+          0.091917
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -0.1585,
+        1.5604
+      ]
+    },
+    {
+      "name": "right_finger3_joint1",
+      "parent": "right_palm_link",
+      "child": "right_finger3_link1",
+      "origin_matrix": [
+        [
+          0.9961945605224307,
+          -0.000579434413859023,
+          -0.08715538905472975,
+          -0.01046
+        ],
+        [
+          0.0005816476180005277,
+          0.99999983084301,
+          -1.4072645270296028e-09,
+          0.0074615
+        ],
+        [
+          0.0871553743126019,
+          -5.069232253032577e-05,
+          0.996194729035804,
+          0.089544
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -0.1644,
+        1.5516
+      ]
+    },
+    {
+      "name": "right_finger4_joint1",
+      "parent": "right_palm_link",
+      "child": "right_finger4_link1",
+      "origin_matrix": [
+        [
+          0.9954148272035822,
+          -0.05443043810817093,
+          -0.07865525532737963,
+          -0.0076649
+        ],
+        [
+          0.046945635128823965,
+          0.9944588940895722,
+          -0.09406176326486944,
+          -0.013712
+        ],
+        [
+          0.08333924121093278,
+          0.0899379529092006,
+          0.9924543997085652,
+          0.084429
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -0.1554,
+        1.5585
+      ]
+    },
+    {
+      "name": "right_finger5_joint1",
+      "parent": "right_palm_link",
+      "child": "right_finger5_link1",
+      "origin_matrix": [
+        [
+          0.983371744940429,
+          -0.1715743407079836,
+          -0.059516862009324545,
+          -0.00226865
+        ],
+        [
+          0.15634879121317752,
+          0.9665815710108895,
+          -0.20316279695923523,
+          -0.0340011
+        ],
+        [
+          0.09238542492728194,
+          0.19047916472082183,
+          0.9773344468851305,
+          0.0742813
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -0.1626,
+        1.5585
+      ]
+    },
+    {
+      "name": "right_finger1_joint2",
+      "parent": "right_finger1_link1",
+      "child": "right_finger1_link2",
+      "origin_matrix": [
+        [
+          0.22407340150205302,
+          0.8463459839096112,
+          -0.48320760161588105,
+          -0.0047549
+        ],
+        [
+          -0.9459231981593887,
+          0.06953639180239368,
+          -0.31685011188102497,
+          -0.0058191
+        ],
+        [
+          -0.23456430658395963,
+          0.5280749622309093,
+          0.8161595556884758,
+          0.014132
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -0.1387,
+        0.9324
+      ]
+    },
+    {
+      "name": "right_finger1_joint3",
+      "parent": "right_finger1_link2",
+      "child": "right_finger1_link3",
+      "origin_matrix": [
+        [
+          0.3313094788493617,
+          -0.942088736692958,
+          0.0519888586221144,
+          -0.000266705
+        ],
+        [
+          0.9433633335949159,
+          0.33176138477285766,
+          6.634970128618911e-05,
+          0.000991502
+        ],
+        [
+          -0.017310403035497666,
+          0.04902240069459769,
+          0.99864766268033,
+          0.0346656
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -0.4642,
+        1.5623
+      ]
+    },
+    {
+      "name": "right_finger1_joint4",
+      "parent": "right_finger1_link3",
+      "child": "right_finger1_link4",
+      "origin_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0002
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0295
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -0.4699,
+        1.5568
+      ]
+    },
+    {
+      "name": "right_finger2_joint2",
+      "parent": "right_finger2_link1",
+      "child": "right_finger2_link2",
+      "origin_matrix": [
+        [
+          0.0,
+          -0.9999999999999998,
+          0.0,
+          0.0022
+        ],
+        [
+          0.9999999999999998,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.9999999999999998,
+          0.00400001
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -0.37,
+        0.37
+      ]
+    },
+    {
+      "name": "right_finger2_joint3",
+      "parent": "right_finger2_link2",
+      "child": "right_finger2_link3",
+      "origin_matrix": [
+        [
+          -0.000268700488851803,
+          0.9999999639000227,
+          0.0,
+          0.0
+        ],
+        [
+          -0.9999999639000227,
+          -0.000268700488851803,
+          -0.0,
+          0.00475028
+        ],
+        [
+          -0.0,
+          0.0,
+          0.9999999999999998,
+          0.0436177
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -0.4777,
+        1.5485
+      ]
+    },
+    {
+      "name": "right_finger2_joint4",
+      "parent": "right_finger2_link3",
+      "child": "right_finger2_link4",
+      "origin_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.0002
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0295
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -0.4683,
+        1.5753
+      ]
+    },
+    {
+      "name": "right_finger3_joint2",
+      "parent": "right_finger3_link1",
+      "child": "right_finger3_link2",
+      "origin_matrix": [
+        [
+          0.0,
+          -0.9999999999999998,
+          0.0,
+          0.0022
+        ],
+        [
+          0.9999999999999998,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.9999999999999998,
+          0.00400001
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -0.37,
+        0.37
+      ]
+    },
+    {
+      "name": "right_finger3_joint3",
+      "parent": "right_finger3_link2",
+      "child": "right_finger3_link3",
+      "origin_matrix": [
+        [
+          -0.000268700488851803,
+          0.9999999639000227,
+          0.0,
+          0.0
+        ],
+        [
+          -0.9999999639000227,
+          -0.000268700488851803,
+          -0.0,
+          0.00475
+        ],
+        [
+          -0.0,
+          0.0,
+          0.9999999999999998,
+          0.0436177
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -0.4739,
+        1.5512
+      ]
+    },
+    {
+      "name": "right_finger3_joint4",
+      "parent": "right_finger3_link3",
+      "child": "right_finger3_link4",
+      "origin_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.0002
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0295
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -0.4684,
+        1.5745
+      ]
+    },
+    {
+      "name": "right_finger4_joint2",
+      "parent": "right_finger4_link1",
+      "child": "right_finger4_link2",
+      "origin_matrix": [
+        [
+          0.0,
+          -0.9999999999999998,
+          0.0,
+          0.0022
+        ],
+        [
+          0.9999999999999998,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.9999999999999998,
+          0.00400001
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -0.37,
+        0.37
+      ]
+    },
+    {
+      "name": "right_finger4_joint3",
+      "parent": "right_finger4_link2",
+      "child": "right_finger4_link3",
+      "origin_matrix": [
+        [
+          -0.000268700488851803,
+          0.9999999639000227,
+          0.0,
+          0.0
+        ],
+        [
+          -0.9999999639000227,
+          -0.000268700488851803,
+          -0.0,
+          0.00475
+        ],
+        [
+          -0.0,
+          0.0,
+          0.9999999999999998,
+          0.0436177
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -0.4765,
+        1.5487
+      ]
+    },
+    {
+      "name": "right_finger4_joint4",
+      "parent": "right_finger4_link3",
+      "child": "right_finger4_link4",
+      "origin_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.0002
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0295
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -0.4777,
+        1.5634
+      ]
+    },
+    {
+      "name": "right_finger5_joint2",
+      "parent": "right_finger5_link1",
+      "child": "right_finger5_link2",
+      "origin_matrix": [
+        [
+          0.0,
+          -0.9999999999999998,
+          0.0,
+          0.0022
+        ],
+        [
+          0.9999999999999998,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.9999999999999998,
+          0.00400001
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -0.37,
+        0.37
+      ]
+    },
+    {
+      "name": "right_finger5_joint3",
+      "parent": "right_finger5_link2",
+      "child": "right_finger5_link3",
+      "origin_matrix": [
+        [
+          -0.000268700488851803,
+          0.9999999639000227,
+          0.0,
+          0.0
+        ],
+        [
+          -0.9999999639000227,
+          -0.000268700488851803,
+          -0.0,
+          0.00475
+        ],
+        [
+          -0.0,
+          0.0,
+          0.9999999999999998,
+          0.0436177
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -0.4768,
+        1.549
+      ]
+    },
+    {
+      "name": "right_finger5_joint4",
+      "parent": "right_finger5_link3",
+      "child": "right_finger5_link4",
+      "origin_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.0002
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0295
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -0.4683,
+        1.5735
+      ]
+    }
+  ],
+  "joint_names": [
+    "right_finger1_joint1",
+    "right_finger1_joint2",
+    "right_finger1_joint3",
+    "right_finger1_joint4",
+    "right_finger2_joint1",
+    "right_finger2_joint2",
+    "right_finger2_joint3",
+    "right_finger2_joint4",
+    "right_finger3_joint1",
+    "right_finger3_joint2",
+    "right_finger3_joint3",
+    "right_finger3_joint4",
+    "right_finger4_joint1",
+    "right_finger4_joint2",
+    "right_finger4_joint3",
+    "right_finger4_joint4",
+    "right_finger5_joint1",
+    "right_finger5_joint2",
+    "right_finger5_joint3",
+    "right_finger5_joint4"
+  ],
+  "hand_home_rad": [
+    0.1,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "canonical_hand_to_physx": [
+    7,
+    12,
+    17,
+    22,
+    8,
+    13,
+    18,
+    23,
+    9,
+    14,
+    19,
+    24,
+    10,
+    15,
+    20,
+    25,
+    11,
+    16,
+    21,
+    26
+  ],
+  "geometry": [
+    {
+      "link": "right_palm_link",
+      "primitive_union": [
+        {
+          "type": "box",
+          "rgba": "0.6 0.8 0.9 1",
+          "contype": "1",
+          "conaffinity": "1",
+          "name": "right_palm_link_col2",
+          "size": "0.035 0.026 0.055",
+          "pos": "0 0 0.035",
+          "group": "3"
+        }
+      ],
+      "contact_mesh_sha256": "483ec85a0d3d963b399bb334617290c3f007b992fe4bdeec2266e16c2593a02d",
+      "contact_mesh_is_convex_overapproximation": true,
+      "source_inertial": {
+        "pos": "-0.00297947143114252 0.000455717622711663 0.0366540864104669",
+        "mass": "0.16914",
+        "quat": "-0.01772809 -0.04274722 0.09308295 0.99458230",
+        "diaginertia": "1.40677446e-04 9.58896475e-05 5.81329061e-05"
+      },
+      "sphere_count": 300,
+      "contact_mesh": "right_palm_link_contact.obj"
+    },
+    {
+      "link": "right_finger1_link1",
+      "primitive_union": [
+        {
+          "type": "enhanced_box",
+          "lo": [
+            -0.012835362926125526,
+            -0.010035551153123379,
+            -0.0037501254118978977
+          ],
+          "hi": [
+            0.00541054829955101,
+            0.007300447206944227,
+            0.02119341865181923
+          ]
+        }
+      ],
+      "contact_mesh_sha256": "ab72b0333b473bc41773409fef3de36cc7120db561ba08350e3fb9ddba60e655",
+      "contact_mesh_is_convex_overapproximation": true,
+      "source_inertial": {
+        "pos": "-0.00246282 -0.00124281 0.00778015",
+        "quat": "0.904243 0.21652 0.0443878 -0.365368",
+        "mass": "0.0075",
+        "diaginertia": "3.37599e-07 3.01198e-07 2.11203e-07"
+      },
+      "sphere_count": 36,
+      "contact_mesh": "right_finger1_link1_contact.obj"
+    },
+    {
+      "link": "right_finger1_link2",
+      "primitive_union": [
+        {
+          "type": "capsule",
+          "rgba": "0.9 0.8 0.6 1",
+          "contype": "2",
+          "conaffinity": "2",
+          "name": "right_finger1_link2_col2",
+          "size": "0.007 0.017",
+          "group": "3"
+        }
+      ],
+      "contact_mesh_sha256": "06100d8b2fa70d2d3d41c10cb6916d9a3724f3de43849748e5c1f38dfb1bdf74",
+      "contact_mesh_is_convex_overapproximation": true,
+      "source_inertial": {
+        "pos": "-0.00116283 1.22067e-05 0.0156645",
+        "quat": "0.815906 0.0024483 -0.00462559 0.57816",
+        "mass": "0.0248",
+        "diaginertia": "2.81725e-06 2.75299e-06 6.79766e-07"
+      },
+      "sphere_count": 10,
+      "contact_mesh": "right_finger1_link2_contact.obj"
+    },
+    {
+      "link": "right_finger1_link3",
+      "primitive_union": [
+        {
+          "type": "capsule",
+          "rgba": "0.6 0.8 0.9 1",
+          "contype": "1",
+          "conaffinity": "1",
+          "name": "right_finger1_link3_col2",
+          "size": "0.0065 0.017",
+          "group": "3"
+        }
+      ],
+      "contact_mesh_sha256": "e63cd0f1d5f1f7e63748f79fb79bd1383a8b1c3ebe1fcfd061ee5f25090e7f84",
+      "contact_mesh_is_convex_overapproximation": true,
+      "source_inertial": {
+        "pos": "-0.00112353 -1.57896e-05 0.0130562",
+        "quat": "0.999951 0 0.00989566 0",
+        "mass": "0.0165",
+        "diaginertia": "1.4604e-06 1.42e-06 4.49604e-07"
+      },
+      "sphere_count": 10,
+      "contact_mesh": "right_finger1_link3_contact.obj"
+    },
+    {
+      "link": "right_finger1_link4",
+      "primitive_union": [
+        {
+          "type": "capsule",
+          "rgba": "0.6 0.8 0.9 1",
+          "contype": "1",
+          "conaffinity": "1",
+          "name": "right_finger1_link4_col2",
+          "size": "0.006 0.014",
+          "group": "3"
+        },
+        {
+          "pos": "-0.00105 -0.0002 0.0313",
+          "type": "sphere",
+          "rgba": "0.6 0.8 0.9 1",
+          "contype": "1",
+          "conaffinity": "1",
+          "name": "right_finger1_tip_link_col2",
+          "size": "0.0085",
+          "group": "3"
+        }
+      ],
+      "contact_mesh_sha256": "dd48be4686f9d056fd410cf8f16faac1f52acfdea00523ac90a69eddfd47e09d",
+      "contact_mesh_is_convex_overapproximation": true,
+      "source_inertial": {
+        "pos": "-0.00163662 -0.000195004 0.0113477",
+        "quat": "0.705265 -0.0511723 -0.0492473 0.705378",
+        "mass": "0.0206",
+        "diaginertia": "2.60181e-06 2.58203e-06 7.59817e-07"
+      },
+      "sphere_count": 9,
+      "contact_mesh": "right_finger1_link4_contact.obj"
+    },
+    {
+      "link": "right_finger2_link1",
+      "primitive_union": [
+        {
+          "type": "enhanced_box",
+          "lo": [
+            -0.010486522689461708,
+            -0.006999999284744263,
+            -0.005865166429430246
+          ],
+          "hi": [
+            0.0022000002209097147,
+            0.007000000681728125,
+            0.007562398910522461
+          ]
+        }
+      ],
+      "contact_mesh_sha256": "850d6c4848073d9d6a3c006492bf83938aa7a2efe0f9d359cca07adc4a0bed23",
+      "contact_mesh_is_convex_overapproximation": true,
+      "source_inertial": {
+        "pos": "-0.00132915 -3.29106e-08 0.000319873",
+        "quat": "0.92388 0 0.382683 0",
+        "mass": "0.0032",
+        "diaginertia": "1.1e-07 7e-08 5e-08"
+      },
+      "sphere_count": 8,
+      "contact_mesh": "right_finger2_link1_contact.obj"
+    },
+    {
+      "link": "right_finger2_link2",
+      "primitive_union": [
+        {
+          "type": "capsule",
+          "rgba": "0.9 0.8 0.6 1",
+          "contype": "2",
+          "conaffinity": "2",
+          "name": "right_finger2_link2_col2",
+          "size": "0.007 0.017",
+          "group": "3"
+        }
+      ],
+      "contact_mesh_sha256": "06100d8b2fa70d2d3d41c10cb6916d9a3724f3de43849748e5c1f38dfb1bdf74",
+      "contact_mesh_is_convex_overapproximation": true,
+      "source_inertial": {
+        "pos": "-4.1182e-07 0.00615772 0.0209112",
+        "quat": "0.70703 0.0104245 0.0104245 0.70703",
+        "mass": "0.033",
+        "diaginertia": "6.34e-06 6.31472e-06 8.85281e-07"
+      },
+      "sphere_count": 10,
+      "contact_mesh": "right_finger2_link2_contact.obj"
+    },
+    {
+      "link": "right_finger2_link3",
+      "primitive_union": [
+        {
+          "type": "capsule",
+          "rgba": "0.6 0.8 0.9 1",
+          "contype": "1",
+          "conaffinity": "1",
+          "name": "right_finger2_link3_col2",
+          "size": "0.0065 0.017",
+          "group": "3"
+        }
+      ],
+      "contact_mesh_sha256": "e63cd0f1d5f1f7e63748f79fb79bd1383a8b1c3ebe1fcfd061ee5f25090e7f84",
+      "contact_mesh_is_convex_overapproximation": true,
+      "source_inertial": {
+        "pos": "-0.00112142 4.36128e-06 0.0157628",
+        "quat": "0.999892 0 -0.0146884 0",
+        "mass": "0.0165",
+        "diaginertia": "1.47088e-06 1.44e-06 4.49118e-07"
+      },
+      "sphere_count": 10,
+      "contact_mesh": "right_finger2_link3_contact.obj"
+    },
+    {
+      "link": "right_finger2_link4",
+      "primitive_union": [
+        {
+          "type": "capsule",
+          "rgba": "0.6 0.8 0.9 1",
+          "contype": "1",
+          "conaffinity": "1",
+          "name": "right_finger2_link4_col2",
+          "size": "0.006 0.014",
+          "group": "3"
+        },
+        {
+          "pos": "-0.00105 0.0002 0.0267",
+          "type": "sphere",
+          "rgba": "0.6 0.8 0.9 1",
+          "contype": "1",
+          "conaffinity": "1",
+          "name": "right_finger2_tip_link_col2",
+          "size": "0.0085",
+          "group": "3"
+        }
+      ],
+      "contact_mesh_sha256": "a6e4e56790cdda981ccc4ee2c7d07cb9d7fcf1280b0f6a8295272bd868b8cb94",
+      "contact_mesh_is_convex_overapproximation": true,
+      "source_inertial": {
+        "pos": "-0.000803077 -1.67703e-05 0.00770942",
+        "quat": "0.998113 0.0132268 -0.0537103 0.0266451",
+        "mass": "0.01718",
+        "diaginertia": "1.58809e-06 1.49171e-06 4.20573e-07"
+      },
+      "sphere_count": 9,
+      "contact_mesh": "right_finger2_link4_contact.obj"
+    },
+    {
+      "link": "right_finger3_link1",
+      "primitive_union": [
+        {
+          "type": "enhanced_box",
+          "lo": [
+            -0.010486522689461708,
+            -0.006999998819082975,
+            -0.005865166895091534
+          ],
+          "hi": [
+            0.0022000004537403584,
+            0.007000001147389412,
+            0.007562398910522461
+          ]
+        }
+      ],
+      "contact_mesh_sha256": "850d6c4848073d9d6a3c006492bf83938aa7a2efe0f9d359cca07adc4a0bed23",
+      "contact_mesh_is_convex_overapproximation": true,
+      "source_inertial": {
+        "pos": "-0.00132914 3.4987e-09 0.000319937",
+        "quat": "0.92388 0 0.382683 0",
+        "mass": "0.0032",
+        "diaginertia": "1.1e-07 7e-08 5e-08"
+      },
+      "sphere_count": 8,
+      "contact_mesh": "right_finger3_link1_contact.obj"
+    },
+    {
+      "link": "right_finger3_link2",
+      "primitive_union": [
+        {
+          "type": "capsule",
+          "rgba": "0.9 0.8 0.6 1",
+          "contype": "2",
+          "conaffinity": "2",
+          "name": "right_finger3_link2_col2",
+          "size": "0.007 0.017",
+          "group": "3"
+        }
+      ],
+      "contact_mesh_sha256": "06100d8b2fa70d2d3d41c10cb6916d9a3724f3de43849748e5c1f38dfb1bdf74",
+      "contact_mesh_is_convex_overapproximation": true,
+      "source_inertial": {
+        "pos": "-4.16442e-07 0.00615758 0.0209112",
+        "quat": "0.70703 0.0104245 0.0104245 0.70703",
+        "mass": "0.033",
+        "diaginertia": "6.34e-06 6.31472e-06 8.85281e-07"
+      },
+      "sphere_count": 10,
+      "contact_mesh": "right_finger3_link2_contact.obj"
+    },
+    {
+      "link": "right_finger3_link3",
+      "primitive_union": [
+        {
+          "type": "capsule",
+          "rgba": "0.6 0.8 0.9 1",
+          "contype": "1",
+          "conaffinity": "1",
+          "name": "right_finger3_link3_col2",
+          "size": "0.0065 0.017",
+          "group": "3"
+        }
+      ],
+      "contact_mesh_sha256": "e63cd0f1d5f1f7e63748f79fb79bd1383a8b1c3ebe1fcfd061ee5f25090e7f84",
+      "contact_mesh_is_convex_overapproximation": true,
+      "source_inertial": {
+        "pos": "-0.00112142 4.33099e-06 0.0157628",
+        "quat": "0.999892 0 -0.0146884 0",
+        "mass": "0.0165",
+        "diaginertia": "1.47088e-06 1.44e-06 4.49118e-07"
+      },
+      "sphere_count": 10,
+      "contact_mesh": "right_finger3_link3_contact.obj"
+    },
+    {
+      "link": "right_finger3_link4",
+      "primitive_union": [
+        {
+          "type": "capsule",
+          "rgba": "0.6 0.8 0.9 1",
+          "contype": "1",
+          "conaffinity": "1",
+          "name": "right_finger3_link4_col2",
+          "size": "0.006 0.014",
+          "group": "3"
+        },
+        {
+          "pos": "-0.00104909 0.00020104 0.0267",
+          "type": "sphere",
+          "rgba": "0.6 0.8 0.9 1",
+          "contype": "1",
+          "conaffinity": "1",
+          "name": "right_finger3_tip_link_col2",
+          "size": "0.0085",
+          "group": "3"
+        }
+      ],
+      "contact_mesh_sha256": "0f4652dcf35919eacd5f14cc950aa6688ffd45a71555aefb61677f9349a51758",
+      "contact_mesh_is_convex_overapproximation": true,
+      "source_inertial": {
+        "pos": "-0.000801144 -1.7052e-05 0.00761196",
+        "quat": "0.998033 0.0128625 -0.0554378 0.0263073",
+        "mass": "0.01718",
+        "diaginertia": "1.55453e-06 1.45763e-06 4.20205e-07"
+      },
+      "sphere_count": 9,
+      "contact_mesh": "right_finger3_link4_contact.obj"
+    },
+    {
+      "link": "right_finger4_link1",
+      "primitive_union": [
+        {
+          "type": "enhanced_box",
+          "lo": [
+            -0.010486521758139133,
+            -0.006999998353421688,
+            -0.005865166895091534
+          ],
+          "hi": [
+            0.0022000004537403584,
+            0.007000001613050699,
+            0.007562398444861174
+          ]
+        }
+      ],
+      "contact_mesh_sha256": "850d6c4848073d9d6a3c006492bf83938aa7a2efe0f9d359cca07adc4a0bed23",
+      "contact_mesh_is_convex_overapproximation": true,
+      "source_inertial": {
+        "pos": "-0.00132914 1.00475e-08 0.000319948",
+        "quat": "0.92388 0 0.382683 0",
+        "mass": "0.0032",
+        "diaginertia": "1.1e-07 7e-08 5e-08"
+      },
+      "sphere_count": 8,
+      "contact_mesh": "right_finger4_link1_contact.obj"
+    },
+    {
+      "link": "right_finger4_link2",
+      "primitive_union": [
+        {
+          "type": "capsule",
+          "rgba": "0.9 0.8 0.6 1",
+          "contype": "2",
+          "conaffinity": "2",
+          "name": "right_finger4_link2_col2",
+          "size": "0.007 0.017",
+          "group": "3"
+        }
+      ],
+      "contact_mesh_sha256": "06100d8b2fa70d2d3d41c10cb6916d9a3724f3de43849748e5c1f38dfb1bdf74",
+      "contact_mesh_is_convex_overapproximation": true,
+      "source_inertial": {
+        "pos": "-4.16197e-07 0.00615758 0.0209112",
+        "quat": "0.70703 0.0104245 0.0104245 0.70703",
+        "mass": "0.033",
+        "diaginertia": "6.34e-06 6.31472e-06 8.85281e-07"
+      },
+      "sphere_count": 10,
+      "contact_mesh": "right_finger4_link2_contact.obj"
+    },
+    {
+      "link": "right_finger4_link3",
+      "primitive_union": [
+        {
+          "type": "capsule",
+          "rgba": "0.6 0.8 0.9 1",
+          "contype": "1",
+          "conaffinity": "1",
+          "name": "right_finger4_link3_col2",
+          "size": "0.0065 0.017",
+          "group": "3"
+        }
+      ],
+      "contact_mesh_sha256": "e63cd0f1d5f1f7e63748f79fb79bd1383a8b1c3ebe1fcfd061ee5f25090e7f84",
+      "contact_mesh_is_convex_overapproximation": true,
+      "source_inertial": {
+        "pos": "-0.00112141 4.34937e-06 0.0157628",
+        "quat": "0.999892 0 -0.0146884 0",
+        "mass": "0.0165",
+        "diaginertia": "1.47088e-06 1.44e-06 4.49118e-07"
+      },
+      "sphere_count": 10,
+      "contact_mesh": "right_finger4_link3_contact.obj"
+    },
+    {
+      "link": "right_finger4_link4",
+      "primitive_union": [
+        {
+          "type": "capsule",
+          "rgba": "0.6 0.8 0.9 1",
+          "contype": "1",
+          "conaffinity": "1",
+          "name": "right_finger4_link4_col2",
+          "size": "0.006 0.014",
+          "group": "3"
+        },
+        {
+          "pos": "-0.00105961 0.000190451 0.0267",
+          "type": "sphere",
+          "rgba": "0.6 0.8 0.9 1",
+          "contype": "1",
+          "conaffinity": "1",
+          "name": "right_finger4_tip_link_col2",
+          "size": "0.0085",
+          "group": "3"
+        }
+      ],
+      "contact_mesh_sha256": "5f6036556bb87672caf89ae75c26de58fa4a670526a4e6e36ae615ccd4773441",
+      "contact_mesh_is_convex_overapproximation": true,
+      "source_inertial": {
+        "pos": "-0.000801413 -2.37496e-05 0.00770949",
+        "quat": "0.998083 0.0137537 -0.0536109 0.0276923",
+        "mass": "0.01718",
+        "diaginertia": "1.58832e-06 1.49181e-06 4.20836e-07"
+      },
+      "sphere_count": 9,
+      "contact_mesh": "right_finger4_link4_contact.obj"
+    },
+    {
+      "link": "right_finger5_link1",
+      "primitive_union": [
+        {
+          "type": "enhanced_box",
+          "lo": [
+            -0.010486521758139133,
+            -0.006999997887760401,
+            -0.005865166895091534
+          ],
+          "hi": [
+            0.002200000686571002,
+            0.0070000020787119865,
+            0.007562398444861174
+          ]
+        }
+      ],
+      "contact_mesh_sha256": "850d6c4848073d9d6a3c006492bf83938aa7a2efe0f9d359cca07adc4a0bed23",
+      "contact_mesh_is_convex_overapproximation": true,
+      "source_inertial": {
+        "pos": "-0.00132914 1.72348e-08 0.000319969",
+        "quat": "0.92388 0 0.382683 0",
+        "mass": "0.0032",
+        "diaginertia": "1.1e-07 7e-08 5e-08"
+      },
+      "sphere_count": 8,
+      "contact_mesh": "right_finger5_link1_contact.obj"
+    },
+    {
+      "link": "right_finger5_link2",
+      "primitive_union": [
+        {
+          "type": "capsule",
+          "rgba": "0.9 0.8 0.6 1",
+          "contype": "2",
+          "conaffinity": "2",
+          "name": "right_finger5_link2_col2",
+          "size": "0.007 0.017",
+          "group": "3"
+        }
+      ],
+      "contact_mesh_sha256": "06100d8b2fa70d2d3d41c10cb6916d9a3724f3de43849748e5c1f38dfb1bdf74",
+      "contact_mesh_is_convex_overapproximation": true,
+      "source_inertial": {
+        "pos": "-4.14939e-07 0.00615759 0.0209112",
+        "quat": "0.70703 0.0104245 0.0104245 0.70703",
+        "mass": "0.033",
+        "diaginertia": "6.34e-06 6.31472e-06 8.85281e-07"
+      },
+      "sphere_count": 10,
+      "contact_mesh": "right_finger5_link2_contact.obj"
+    },
+    {
+      "link": "right_finger5_link3",
+      "primitive_union": [
+        {
+          "type": "capsule",
+          "rgba": "0.6 0.8 0.9 1",
+          "contype": "1",
+          "conaffinity": "1",
+          "name": "right_finger5_link3_col2",
+          "size": "0.0065 0.017",
+          "group": "3"
+        }
+      ],
+      "contact_mesh_sha256": "e63cd0f1d5f1f7e63748f79fb79bd1383a8b1c3ebe1fcfd061ee5f25090e7f84",
+      "contact_mesh_is_convex_overapproximation": true,
+      "source_inertial": {
+        "pos": "-0.00112141 4.37031e-06 0.0157628",
+        "quat": "0.999892 0 -0.0146884 0",
+        "mass": "0.0165",
+        "diaginertia": "1.47088e-06 1.44e-06 4.49118e-07"
+      },
+      "sphere_count": 10,
+      "contact_mesh": "right_finger5_link3_contact.obj"
+    },
+    {
+      "link": "right_finger5_link4",
+      "primitive_union": [
+        {
+          "type": "capsule",
+          "rgba": "0.6 0.8 0.9 1",
+          "contype": "1",
+          "conaffinity": "1",
+          "name": "right_finger5_link4_col2",
+          "size": "0.006 0.014",
+          "group": "3"
+        },
+        {
+          "pos": "-0.00104464 0.00021131 0.0267",
+          "type": "sphere",
+          "rgba": "0.6 0.8 0.9 1",
+          "contype": "1",
+          "conaffinity": "1",
+          "name": "right_finger5_tip_link_col2",
+          "size": "0.0085",
+          "group": "3"
+        }
+      ],
+      "contact_mesh_sha256": "63c9d8d0929787c12f8b3448f13d3993031422e10d0e5c2d42fff09e50c06e45",
+      "contact_mesh_is_convex_overapproximation": true,
+      "source_inertial": {
+        "pos": "-0.000805572 -1.62002e-05 0.0077094",
+        "quat": "0.998111 0.0131911 -0.0538918 0.0263751",
+        "mass": "0.01718",
+        "diaginertia": "1.58815e-06 1.49167e-06 4.20431e-07"
+      },
+      "sphere_count": 9,
+      "contact_mesh": "right_finger5_link4_contact.obj"
+    }
+  ],
+  "self_collision_exclusions": [
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger1_link1"
+      ],
+      "reason": "directly adjacent joint housing"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger2_link1"
+      ],
+      "reason": "directly adjacent joint housing"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger3_link1"
+      ],
+      "reason": "directly adjacent joint housing"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger4_link1"
+      ],
+      "reason": "directly adjacent joint housing"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger5_link1"
+      ],
+      "reason": "directly adjacent joint housing"
+    },
+    {
+      "links": [
+        "right_finger1_link1",
+        "right_finger1_link2"
+      ],
+      "reason": "directly adjacent joint housing"
+    },
+    {
+      "links": [
+        "right_finger1_link2",
+        "right_finger1_link3"
+      ],
+      "reason": "directly adjacent joint housing"
+    },
+    {
+      "links": [
+        "right_finger1_link3",
+        "right_finger1_link4"
+      ],
+      "reason": "directly adjacent joint housing"
+    },
+    {
+      "links": [
+        "right_finger2_link1",
+        "right_finger2_link2"
+      ],
+      "reason": "directly adjacent joint housing"
+    },
+    {
+      "links": [
+        "right_finger2_link2",
+        "right_finger2_link3"
+      ],
+      "reason": "directly adjacent joint housing"
+    },
+    {
+      "links": [
+        "right_finger2_link3",
+        "right_finger2_link4"
+      ],
+      "reason": "directly adjacent joint housing"
+    },
+    {
+      "links": [
+        "right_finger3_link1",
+        "right_finger3_link2"
+      ],
+      "reason": "directly adjacent joint housing"
+    },
+    {
+      "links": [
+        "right_finger3_link2",
+        "right_finger3_link3"
+      ],
+      "reason": "directly adjacent joint housing"
+    },
+    {
+      "links": [
+        "right_finger3_link3",
+        "right_finger3_link4"
+      ],
+      "reason": "directly adjacent joint housing"
+    },
+    {
+      "links": [
+        "right_finger4_link1",
+        "right_finger4_link2"
+      ],
+      "reason": "directly adjacent joint housing"
+    },
+    {
+      "links": [
+        "right_finger4_link2",
+        "right_finger4_link3"
+      ],
+      "reason": "directly adjacent joint housing"
+    },
+    {
+      "links": [
+        "right_finger4_link3",
+        "right_finger4_link4"
+      ],
+      "reason": "directly adjacent joint housing"
+    },
+    {
+      "links": [
+        "right_finger5_link1",
+        "right_finger5_link2"
+      ],
+      "reason": "directly adjacent joint housing"
+    },
+    {
+      "links": [
+        "right_finger5_link2",
+        "right_finger5_link3"
+      ],
+      "reason": "directly adjacent joint housing"
+    },
+    {
+      "links": [
+        "right_finger5_link3",
+        "right_finger5_link4"
+      ],
+      "reason": "directly adjacent joint housing"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger1_link2"
+      ],
+      "reason": "palm/proximal housing, graph distance two; baseline primitive overlap; explicit limitation"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger2_link2"
+      ],
+      "reason": "palm/proximal housing, graph distance two; baseline primitive overlap; explicit limitation"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger3_link2"
+      ],
+      "reason": "palm/proximal housing, graph distance two; baseline primitive overlap; explicit limitation"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger4_link2"
+      ],
+      "reason": "palm/proximal housing, graph distance two; baseline primitive overlap; explicit limitation"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger5_link2"
+      ],
+      "reason": "palm/proximal housing, graph distance two; baseline primitive overlap; explicit limitation"
+    }
+  ],
+  "urdf_sha256": "59288214bd457dbcc9ec674905d7a6e8b5658973434458712a10e14f5fdfca25",
+  "free_palm_state": "xyz + quaternion wxyz (7 numbers, SE3 six degrees of freedom), followed by 20 radians",
+  "source_collider_reference": "Stage3.5 primitive geometry union + ten added source-AABB proximal boxes",
+  "not_a_dynamics_asset": true
+}

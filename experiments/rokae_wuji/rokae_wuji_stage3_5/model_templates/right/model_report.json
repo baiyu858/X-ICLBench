@@ -1,0 +1,5677 @@
+{
+  "side": "right",
+  "official_commit": "c9598b53fc2a01355e74837de397bd7b2b1ab602",
+  "source_mjcf": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_wuji1_right.xml",
+  "source_mjcf_sha256": "df86bf6bd1871a66fc806ade5661ae85abbab0f0cdee002e90e9444eb6e30301",
+  "planner_urdf": "@MODELS_ROOT@/right/rokae_wuji_fixed_hand.urdf",
+  "planner_urdf_sha256": "5341568c9041301e14908cc5ebbfc79de7e8477b73e00091ae5e5e3e3f480650",
+  "base_pose_world_xyz_wxyz": [
+    -0.75,
+    -0.065,
+    1.34,
+    0.7071067811865476,
+    0.7071067811865475,
+    0.0,
+    0.0
+  ],
+  "palm_tcp": "right_palm_link",
+  "curobo_joint_names": [
+    "joint1_right",
+    "joint2_right",
+    "joint3_right",
+    "joint4_right",
+    "joint5_right",
+    "joint6_right",
+    "joint7_right"
+  ],
+  "canonical_joint_names": [
+    "joint1_right",
+    "joint2_right",
+    "joint3_right",
+    "joint4_right",
+    "joint5_right",
+    "joint6_right",
+    "joint7_right",
+    "right_finger1_joint1",
+    "right_finger1_joint2",
+    "right_finger1_joint3",
+    "right_finger1_joint4",
+    "right_finger2_joint1",
+    "right_finger2_joint2",
+    "right_finger2_joint3",
+    "right_finger2_joint4",
+    "right_finger3_joint1",
+    "right_finger3_joint2",
+    "right_finger3_joint3",
+    "right_finger3_joint4",
+    "right_finger4_joint1",
+    "right_finger4_joint2",
+    "right_finger4_joint3",
+    "right_finger4_joint4",
+    "right_finger5_joint1",
+    "right_finger5_joint2",
+    "right_finger5_joint3",
+    "right_finger5_joint4"
+  ],
+  "canonical_to_physics_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    12,
+    17,
+    22,
+    8,
+    13,
+    18,
+    23,
+    9,
+    14,
+    19,
+    24,
+    10,
+    15,
+    20,
+    25,
+    11,
+    16,
+    21,
+    26
+  ],
+  "arm_physics_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "hand_physics_indices": [
+    7,
+    12,
+    17,
+    22,
+    8,
+    13,
+    18,
+    23,
+    9,
+    14,
+    19,
+    24,
+    10,
+    15,
+    20,
+    25,
+    11,
+    16,
+    21,
+    26
+  ],
+  "fixed_hand_joints": [
+    {
+      "name": "right_finger1_joint1",
+      "angle_rad": 0.10000000149011612,
+      "child": "right_finger1_link1"
+    },
+    {
+      "name": "right_finger1_joint2",
+      "angle_rad": 0.0,
+      "child": "right_finger1_link2"
+    },
+    {
+      "name": "right_finger1_joint3",
+      "angle_rad": 0.0,
+      "child": "right_finger1_link3"
+    },
+    {
+      "name": "right_finger1_joint4",
+      "angle_rad": 0.0,
+      "child": "right_finger1_link4"
+    },
+    {
+      "name": "right_finger2_joint1",
+      "angle_rad": 0.0,
+      "child": "right_finger2_link1"
+    },
+    {
+      "name": "right_finger2_joint2",
+      "angle_rad": 0.0,
+      "child": "right_finger2_link2"
+    },
+    {
+      "name": "right_finger2_joint3",
+      "angle_rad": 0.0,
+      "child": "right_finger2_link3"
+    },
+    {
+      "name": "right_finger2_joint4",
+      "angle_rad": 0.0,
+      "child": "right_finger2_link4"
+    },
+    {
+      "name": "right_finger3_joint1",
+      "angle_rad": 0.0,
+      "child": "right_finger3_link1"
+    },
+    {
+      "name": "right_finger3_joint2",
+      "angle_rad": 0.0,
+      "child": "right_finger3_link2"
+    },
+    {
+      "name": "right_finger3_joint3",
+      "angle_rad": 0.0,
+      "child": "right_finger3_link3"
+    },
+    {
+      "name": "right_finger3_joint4",
+      "angle_rad": 0.0,
+      "child": "right_finger3_link4"
+    },
+    {
+      "name": "right_finger4_joint1",
+      "angle_rad": 0.0,
+      "child": "right_finger4_link1"
+    },
+    {
+      "name": "right_finger4_joint2",
+      "angle_rad": 0.0,
+      "child": "right_finger4_link2"
+    },
+    {
+      "name": "right_finger4_joint3",
+      "angle_rad": 0.0,
+      "child": "right_finger4_link3"
+    },
+    {
+      "name": "right_finger4_joint4",
+      "angle_rad": 0.0,
+      "child": "right_finger4_link4"
+    },
+    {
+      "name": "right_finger5_joint1",
+      "angle_rad": 0.0,
+      "child": "right_finger5_link1"
+    },
+    {
+      "name": "right_finger5_joint2",
+      "angle_rad": 0.0,
+      "child": "right_finger5_link2"
+    },
+    {
+      "name": "right_finger5_joint3",
+      "angle_rad": 0.0,
+      "child": "right_finger5_link3"
+    },
+    {
+      "name": "right_finger5_joint4",
+      "angle_rad": 0.0,
+      "child": "right_finger5_link4"
+    }
+  ],
+  "safe_hand": "accepted official Home/Open, 20 joints, thumb base=0.10",
+  "home_arm": [
+    -1.570796251296997,
+    1.570796251296997,
+    1.570796251296997,
+    1.570796251296997,
+    -1.570796251296997,
+    0.0,
+    0.0
+  ],
+  "body_groups": {
+    "base_right": 0,
+    "link0_right": 0,
+    "link1_right": 1,
+    "link2_right": 2,
+    "link3_right": 3,
+    "link4_right": 4,
+    "link5_right": 5,
+    "link6_right": 6,
+    "link7_right": 7,
+    "attachment_right": 7,
+    "right_wrist_fisheye_mount": 7,
+    "right_hand_mount": 7,
+    "right_palm_link": 7,
+    "right_finger1_link1": 7,
+    "right_finger1_link2": 7,
+    "right_finger1_link3": 7,
+    "right_finger1_link4": 7,
+    "right_finger2_link1": 7,
+    "right_finger2_link2": 7,
+    "right_finger2_link3": 7,
+    "right_finger2_link4": 7,
+    "right_finger3_link1": 7,
+    "right_finger3_link2": 7,
+    "right_finger3_link3": 7,
+    "right_finger3_link4": 7,
+    "right_finger4_link1": 7,
+    "right_finger4_link2": 7,
+    "right_finger4_link3": 7,
+    "right_finger4_link4": 7,
+    "right_finger5_link1": 7,
+    "right_finger5_link2": 7,
+    "right_finger5_link3": 7,
+    "right_finger5_link4": 7
+  },
+  "link_edges": [
+    [
+      "base_right",
+      "link0_right"
+    ],
+    [
+      "link0_right",
+      "link1_right"
+    ],
+    [
+      "link1_right",
+      "link2_right"
+    ],
+    [
+      "link2_right",
+      "link3_right"
+    ],
+    [
+      "link3_right",
+      "link4_right"
+    ],
+    [
+      "link4_right",
+      "link5_right"
+    ],
+    [
+      "link5_right",
+      "link6_right"
+    ],
+    [
+      "link6_right",
+      "link7_right"
+    ],
+    [
+      "link7_right",
+      "attachment_right"
+    ],
+    [
+      "attachment_right",
+      "right_wrist_fisheye_mount"
+    ],
+    [
+      "attachment_right",
+      "right_hand_mount"
+    ],
+    [
+      "right_hand_mount",
+      "right_palm_link"
+    ],
+    [
+      "right_palm_link",
+      "right_finger1_link1"
+    ],
+    [
+      "right_finger1_link1",
+      "right_finger1_link2"
+    ],
+    [
+      "right_finger1_link2",
+      "right_finger1_link3"
+    ],
+    [
+      "right_finger1_link3",
+      "right_finger1_link4"
+    ],
+    [
+      "right_palm_link",
+      "right_finger2_link1"
+    ],
+    [
+      "right_finger2_link1",
+      "right_finger2_link2"
+    ],
+    [
+      "right_finger2_link2",
+      "right_finger2_link3"
+    ],
+    [
+      "right_finger2_link3",
+      "right_finger2_link4"
+    ],
+    [
+      "right_palm_link",
+      "right_finger3_link1"
+    ],
+    [
+      "right_finger3_link1",
+      "right_finger3_link2"
+    ],
+    [
+      "right_finger3_link2",
+      "right_finger3_link3"
+    ],
+    [
+      "right_finger3_link3",
+      "right_finger3_link4"
+    ],
+    [
+      "right_palm_link",
+      "right_finger4_link1"
+    ],
+    [
+      "right_finger4_link1",
+      "right_finger4_link2"
+    ],
+    [
+      "right_finger4_link2",
+      "right_finger4_link3"
+    ],
+    [
+      "right_finger4_link3",
+      "right_finger4_link4"
+    ],
+    [
+      "right_palm_link",
+      "right_finger5_link1"
+    ],
+    [
+      "right_finger5_link1",
+      "right_finger5_link2"
+    ],
+    [
+      "right_finger5_link2",
+      "right_finger5_link3"
+    ],
+    [
+      "right_finger5_link3",
+      "right_finger5_link4"
+    ]
+  ],
+  "collision_sphere_count": 4677,
+  "covered_link_names": [
+    "link0_right",
+    "link1_right",
+    "link2_right",
+    "link3_right",
+    "link4_right",
+    "link5_right",
+    "link6_right",
+    "link7_right",
+    "attachment_right",
+    "right_palm_link",
+    "right_finger1_link1",
+    "right_finger1_link2",
+    "right_finger1_link3",
+    "right_finger1_link4",
+    "right_finger2_link1",
+    "right_finger2_link2",
+    "right_finger2_link3",
+    "right_finger2_link4",
+    "right_finger3_link1",
+    "right_finger3_link2",
+    "right_finger3_link3",
+    "right_finger3_link4",
+    "right_finger4_link1",
+    "right_finger4_link2",
+    "right_finger4_link3",
+    "right_finger4_link4",
+    "right_finger5_link1",
+    "right_finger5_link2",
+    "right_finger5_link3",
+    "right_finger5_link4"
+  ],
+  "geometric_coverage": "conservative mesh convex hull covers including visual-only proximal fingers; does not prove exact imported USD shape equivalence",
+  "geometry": [
+    {
+      "cell_size_max_m": 0.045,
+      "refined_cell_size_max_m": 0.009,
+      "refinement_band": "upper",
+      "aabb_min": [
+        -0.05249961853027344,
+        -0.05648447036743164,
+        -3.5852720792206583e-13
+      ],
+      "aabb_max": [
+        0.0565,
+        0.05649812316894531,
+        0.1031999969482422
+      ],
+      "grid_cells": 27,
+      "retained_cells": 1091,
+      "coarse_radius_m": 0.03131214826910125,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "link0_right",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_base.stl",
+      "mesh_sha256": "4bbc32045fe84b14e460875dfd2741288e3cc7c33257f411d8e6cb7633660a5c",
+      "mesh_scale": [
+        0.001,
+        0.001,
+        0.001
+      ],
+      "mesh_vertex_count": 69564,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "mesh": "rokae_link0_right_AR5_5_08R_W4C1C9_ZY2_base",
+        "pos": "0 0 0",
+        "quat": "1 0 0 0",
+        "group": "2",
+        "contype": "0",
+        "conaffinity": "0",
+        "rgba": "0.94 0.94 0.94 1",
+        "density": "0"
+      }
+    },
+    {
+      "cell_size_max_m": 0.045,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.051998908996582036,
+        -0.055,
+        0.101
+      ],
+      "aabb_max": [
+        0.05199820327758789,
+        0.06229691314697266,
+        0.2265
+      ],
+      "grid_cells": 27,
+      "retained_cells": 27,
+      "coarse_radius_m": 0.033468150363515074,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "link1_right",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link1.stl",
+      "mesh_sha256": "87def8c59f505c3c54535aef2f1c7955e8b1166de335a3435b987bc0b94d70b6",
+      "mesh_scale": [
+        0.001,
+        0.001,
+        0.001
+      ],
+      "mesh_vertex_count": 40092,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "mesh": "rokae_link1_right_AR5_5_08R_W4C1C9_ZY2_link1",
+        "pos": "0 0 0",
+        "quat": "1 0 0 0",
+        "group": "2",
+        "contype": "0",
+        "conaffinity": "0",
+        "rgba": "0.94 0.94 0.94 1",
+        "density": "0"
+      }
+    },
+    {
+      "cell_size_max_m": 0.045,
+      "refined_cell_size_max_m": 0.009,
+      "refinement_band": "lower",
+      "aabb_min": [
+        -0.056581188201904296,
+        -0.07084302520751953,
+        -0.056654964447021484
+      ],
+      "aabb_max": [
+        0.05658098602294922,
+        0.07084302520751953,
+        0.183
+      ],
+      "grid_cells": 72,
+      "retained_cells": 3056,
+      "coarse_radius_m": 0.03268386246706074,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "link2_right",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link2.stl",
+      "mesh_sha256": "4418b25a88f15494f081a3ccd87b14ad2094e32852cf22c4db8679f75dbe9a66",
+      "mesh_scale": [
+        0.001,
+        0.001,
+        0.001
+      ],
+      "mesh_vertex_count": 142602,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "mesh": "rokae_link2_right_AR5_5_08R_W4C1C9_ZY2_link2",
+        "pos": "0 0 0",
+        "quat": "1 0 0 0",
+        "group": "2",
+        "contype": "0",
+        "conaffinity": "0",
+        "rgba": "0.94 0.94 0.94 1",
+        "density": "0"
+      }
+    },
+    {
+      "cell_size_max_m": 0.045,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.04837018585205078,
+        -0.059252197265625,
+        -0.16
+      ],
+      "aabb_max": [
+        0.06181215667724609,
+        0.052352195739746095,
+        0.05132260513305664
+      ],
+      "grid_cells": 45,
+      "retained_cells": 45,
+      "coarse_radius_m": 0.033612289742254026,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "link3_right",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link3.stl",
+      "mesh_sha256": "63c99f8a08819e17986aed7d1a518d48b3f82abfa85f074959d07513e0883bc9",
+      "mesh_scale": [
+        0.001,
+        0.001,
+        0.001
+      ],
+      "mesh_vertex_count": 111984,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "mesh": "rokae_link3_right_AR5_5_08R_W4C1C9_ZY2_link3",
+        "pos": "0 0 0",
+        "quat": "1 0 0 0",
+        "group": "2",
+        "contype": "0",
+        "conaffinity": "0",
+        "rgba": "0.94 0.94 0.94 1",
+        "density": "0"
+      }
+    },
+    {
+      "cell_size_max_m": 0.045,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.05625145721435547,
+        -0.0667608871459961,
+        -0.049574581146240235
+      ],
+      "aabb_max": [
+        0.04957443618774414,
+        0.0667626953125,
+        0.14
+      ],
+      "grid_cells": 45,
+      "retained_cells": 45,
+      "coarse_radius_m": 0.03414248519926027,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "link4_right",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link4.stl",
+      "mesh_sha256": "1246afa1fe4e081e30e549c7aeafecc1aa7ef819f5ea5c867b9bc93859705db1",
+      "mesh_scale": [
+        0.001,
+        0.001,
+        0.001
+      ],
+      "mesh_vertex_count": 108462,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "mesh": "rokae_link4_right_AR5_5_08R_W4C1C9_ZY2_link4",
+        "pos": "0 0 0",
+        "quat": "1 0 0 0",
+        "group": "2",
+        "contype": "0",
+        "conaffinity": "0",
+        "rgba": "0.94 0.94 0.94 1",
+        "density": "0"
+      }
+    },
+    {
+      "cell_size_max_m": 0.045,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.04460064697265625,
+        -0.05335042190551758,
+        -0.14100000000000001
+      ],
+      "aabb_max": [
+        0.04460064697265625,
+        0.05335042190551758,
+        0.01414504337310791
+      ],
+      "grid_cells": 24,
+      "retained_cells": 24,
+      "coarse_radius_m": 0.034491301534359115,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "link5_right",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link5.stl",
+      "mesh_sha256": "abb885d5bb977d62443aa6a4501d5223debb42d5ec9fdec4e5aab88f2c604f70",
+      "mesh_scale": [
+        0.001,
+        0.001,
+        0.001
+      ],
+      "mesh_vertex_count": 257628,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "mesh": "rokae_link5_right_AR5_5_08R_W4C1C9_ZY2_link5",
+        "pos": "0 0 0",
+        "quat": "1 0 0 0",
+        "group": "2",
+        "contype": "0",
+        "conaffinity": "0",
+        "rgba": "0.94 0.94 0.94 1",
+        "density": "0"
+      }
+    },
+    {
+      "cell_size_max_m": 0.045,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.04090000152587891,
+        -0.044899986267089846,
+        -0.03899925231933594
+      ],
+      "aabb_max": [
+        0.052400001525878905,
+        0.038,
+        0.038999256134033204
+      ],
+      "grid_cells": 12,
+      "retained_cells": 12,
+      "coarse_radius_m": 0.03242781916920103,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "link6_right",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link6.stl",
+      "mesh_sha256": "80a70e99f5a5c40a671af3d57d93503da2b6974fb2d1bae481f82fdd44f7249c",
+      "mesh_scale": [
+        0.001,
+        0.001,
+        0.001
+      ],
+      "mesh_vertex_count": 42852,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "mesh": "rokae_link6_right_AR5_5_08R_W4C1C9_ZY2_link6",
+        "pos": "0 0 0",
+        "quat": "1 0 0 0",
+        "group": "2",
+        "contype": "0",
+        "conaffinity": "0",
+        "rgba": "0.94 0.94 0.94 1",
+        "density": "0"
+      }
+    },
+    {
+      "cell_size_max_m": 0.045,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.05486178970336914,
+        -0.03570290374755859,
+        -0.035714595794677735
+      ],
+      "aabb_max": [
+        0.054858001708984375,
+        0.03570322036743164,
+        0.09
+      ],
+      "grid_cells": 18,
+      "retained_cells": 18,
+      "coarse_radius_m": 0.033046671536010035,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "link7_right",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link7.stl",
+      "mesh_sha256": "430c3461cd039ca4e83b5bc5dfdce6426473e6f1916f9f1c6db6416e6d77e01f",
+      "mesh_scale": [
+        0.001,
+        0.001,
+        0.001
+      ],
+      "mesh_vertex_count": 163365,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "mesh": "rokae_link7_right_AR5_5_08R_W4C1C9_ZY2_link7",
+        "pos": "0 0 0",
+        "quat": "1 0 0 0",
+        "group": "2",
+        "contype": "0",
+        "conaffinity": "0",
+        "rgba": "0.94 0.94 0.94 1",
+        "density": "0"
+      }
+    },
+    {
+      "cell_size_max_m": 0.045,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.06948196733808892,
+        -0.06948196733209906,
+        0.0
+      ],
+      "aabb_max": [
+        0.03148445785258655,
+        0.03148445785273129,
+        0.03856454849243164
+      ],
+      "grid_cells": 9,
+      "retained_cells": 9,
+      "coarse_radius_m": 0.03062926053548134,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "attachment_right",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wrist_fisheye/meshes/wrist_fisheye_flange_assembly.stl",
+      "mesh_sha256": "81007ca10b773904635bc1c2eccb35926330765517a73ee4161c3f8258d84a5d",
+      "mesh_scale": [
+        0.001,
+        0.001,
+        0.001
+      ],
+      "mesh_vertex_count": 60144,
+      "source_geom_attributes": {
+        "name": "right_wrist_fisheye_flange_assembly_visual",
+        "type": "mesh",
+        "mesh": "right_wrist_fisheye_flange_assembly",
+        "pos": "0 0 0",
+        "quat": "0.9238795325 0 0 -0.3826834324",
+        "rgba": "0.79 0.82 0.93 1",
+        "group": "2",
+        "contype": "0",
+        "conaffinity": "0",
+        "density": "0"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.01779874414205551,
+        -0.04290071129798889,
+        -0.009000008925795555
+      ],
+      "aabb_max": [
+        0.01407173927873373,
+        0.03819490596652031,
+        0.09583218395709991
+      ],
+      "grid_cells": 60,
+      "retained_cells": 60,
+      "coarse_radius_m": 0.014337571284044132,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_palm_link",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_palm_link.STL",
+      "mesh_sha256": "1ba4495e3b7adc707d50150a8625a0ed3731fa42ab6d40e62ae7437da103ce5e",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 27366,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_palm_link"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.012835362926125526,
+        -0.010035551153123379,
+        -0.0037501254118978977
+      ],
+      "aabb_max": [
+        0.00541054829955101,
+        0.007300447206944227,
+        0.02119341865181923
+      ],
+      "grid_cells": 4,
+      "retained_cells": 4,
+      "coarse_radius_m": 0.011611527202189355,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger1_link1",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger1_link1.STL",
+      "mesh_sha256": "bf75dfb099a56ab2b657cffe587ceaba96521d6f3128b692c30208a5d6aef326",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 21990,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger1_link1"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.008549991995096207,
+        -0.007497915532439947,
+        -0.00523008406162262
+      ],
+      "aabb_max": [
+        0.006450006738305092,
+        0.007497545797377825,
+        0.03879815340042114
+      ],
+      "grid_cells": 3,
+      "retained_cells": 3,
+      "coarse_radius_m": 0.012896231250165707,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger1_link2",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger1_link2.STL",
+      "mesh_sha256": "9d029f972a39492aeb9fe91fd49156816548402061d61bcb6a4681210a34e063",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 4908,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger1_link2"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.008550000376999378,
+        -0.007500000298023224,
+        -0.005179811734706163
+      ],
+      "aabb_max": [
+        0.0064500002190470695,
+        0.007499999832361937,
+        0.03324888274073601
+      ],
+      "grid_cells": 3,
+      "retained_cells": 3,
+      "coarse_radius_m": 0.012390368969512186,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger1_link3",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger1_link3.STL",
+      "mesh_sha256": "da791bd67141cdf1209bfb636e5ce47e746d2261b154eb3af0e35f6f4ee46b45",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 5346,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger1_link3"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.008550000376999378,
+        -0.007699999958276749,
+        -0.005207734648138285
+      ],
+      "aabb_max": [
+        0.0064500002190470695,
+        0.007300000172108412,
+        0.01730000041425228
+      ],
+      "grid_cells": 2,
+      "retained_cells": 2,
+      "coarse_radius_m": 0.012006764303952169,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger1_link4",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger1_link4.STL",
+      "mesh_sha256": "cdfa7e01e9c352f5a477dc203507b2d448ba9e5071a565a54744f94156c3d5f2",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 3954,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger1_link4"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.008544425401091576,
+        -0.007704446431994438,
+        0.017299999567866327
+      ],
+      "aabb_max": [
+        0.006455344226956368,
+        0.007311988282203675,
+        0.03313502328582108
+      ],
+      "grid_cells": 1,
+      "retained_cells": 1,
+      "coarse_radius_m": 0.013240415180126275,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger1_link4",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger1_tip_link.STL",
+      "mesh_sha256": "e1e38aa11dc3df0f1c1848111fd0a95e88991f965dc4a9c5c4c989a0df3de716",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 5760,
+      "source_geom_attributes": {
+        "pos": "-0.00105 -0.0002 0.0313",
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger1_tip_link",
+        "name": "right_finger1_tip_link_vis"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.010486522689461708,
+        -0.006999999284744263,
+        -0.005865166429430246
+      ],
+      "aabb_max": [
+        0.0022000002209097147,
+        0.007000000681728125,
+        0.007562398910522461
+      ],
+      "grid_cells": 1,
+      "retained_cells": 1,
+      "coarse_radius_m": 0.011589298658410106,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger2_link1",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger2_link1.STL",
+      "mesh_sha256": "36e0471a0373a7634fc10911b33f3b30a5fe829f6526e656a911406cebf19731",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 3366,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger2_link1"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.007500000298023224,
+        -0.0016999749932438135,
+        -0.005308049265295267
+      ],
+      "aabb_max": [
+        0.007499999832361937,
+        0.013300267048180103,
+        0.048803333193063736
+      ],
+      "grid_cells": 4,
+      "retained_cells": 4,
+      "coarse_radius_m": 0.012579843721058616,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger2_link2",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger2_link2.STL",
+      "mesh_sha256": "890d04d52e3f5b94f926dfbee28ef21fe26be95dfe665cd0656e7a25f4a29424",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 3114,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger2_link2"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.008550000376999378,
+        -0.007499846164137125,
+        -0.00374150020070374
+      ],
+      "aabb_max": [
+        0.0064500002190470695,
+        0.0074998545460402966,
+        0.03467981144785881
+      ],
+      "grid_cells": 3,
+      "retained_cells": 3,
+      "coarse_radius_m": 0.012389642338890472,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger2_link3",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger2_link3.STL",
+      "mesh_sha256": "3e9658abdea6acedd342c1866dc45ad61132538ce8de2c7f0dea3e49620d4810",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 5472,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger2_link3"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.008549999445676804,
+        -0.007299465127289295,
+        -0.0037498166784644127
+      ],
+      "aabb_max": [
+        0.0064500002190470695,
+        0.0076998332515358925,
+        0.010699999518692493
+      ],
+      "grid_cells": 1,
+      "retained_cells": 1,
+      "coarse_radius_m": 0.012833317282861457,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger2_link4",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger2_link4.STL",
+      "mesh_sha256": "0e09c2fed7107c1530b726d8bd6f2282e6d02c4abe9fb52a7528a19c6f567709",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 3288,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger2_link4"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.008547592829167843,
+        -0.007300347681343556,
+        0.01070000110268593
+      ],
+      "aabb_max": [
+        0.006451998916268349,
+        0.007702866443246603,
+        0.02899907035827637
+      ],
+      "grid_cells": 2,
+      "retained_cells": 2,
+      "coarse_radius_m": 0.011552036297805714,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger2_link4",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger2_tip_link.STL",
+      "mesh_sha256": "08da856de7216b963733c1b16cf87e20ba5ca8b0b649994a14d7c9b7eb5d5637",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 6762,
+      "source_geom_attributes": {
+        "pos": "-0.00105 0.0002 0.0267",
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger2_tip_link",
+        "name": "right_finger2_tip_link_vis"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.010486522689461708,
+        -0.006999998819082975,
+        -0.005865166895091534
+      ],
+      "aabb_max": [
+        0.0022000004537403584,
+        0.007000001147389412,
+        0.007562398910522461
+      ],
+      "grid_cells": 1,
+      "retained_cells": 1,
+      "coarse_radius_m": 0.011589298857009456,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger3_link1",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger3_link1.STL",
+      "mesh_sha256": "558fac18be219c0e6bb6224b82c711b3efe762b547818ea074eda93dc38bad07",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 3366,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger3_link1"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.007500000298023224,
+        -0.0017000006046146154,
+        -0.005307963117957115
+      ],
+      "aabb_max": [
+        0.007499999832361937,
+        0.013299999758601189,
+        0.04880337417125702
+      ],
+      "grid_cells": 4,
+      "retained_cells": 4,
+      "coarse_radius_m": 0.012579768641152771,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger3_link2",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger3_link2.STL",
+      "mesh_sha256": "e415003612b0630834832c59feb6c6ec73a7ccf291de133b28df22653130139f",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 3114,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger3_link2"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.008550000376999378,
+        -0.007499846164137125,
+        -0.00374150020070374
+      ],
+      "aabb_max": [
+        0.0064500002190470695,
+        0.0074998545460402966,
+        0.03467981144785881
+      ],
+      "grid_cells": 3,
+      "retained_cells": 3,
+      "coarse_radius_m": 0.012389642338890472,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger3_link3",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger3_link3.STL",
+      "mesh_sha256": "802facc87a170fc5976de6306cf0f6e2deb3d9493d56e4824b51bdccb21f1292",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 5472,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger3_link3"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.008549999445676804,
+        -0.007299465127289295,
+        -0.0037498173769563437
+      ],
+      "aabb_max": [
+        0.006449999753385782,
+        0.0076998332515358925,
+        0.010700000450015068
+      ],
+      "grid_cells": 1,
+      "retained_cells": 1,
+      "coarse_radius_m": 0.012833317605568394,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger3_link4",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger3_link4.STL",
+      "mesh_sha256": "266dfba22df8d9e35dee4947a212668e0b11cb6a5802fe47c3d791092ffe4dde",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 3288,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger3_link4"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.00854883651262164,
+        -0.007301677431634664,
+        0.01069999924004078
+      ],
+      "aabb_max": [
+        0.006450754767153263,
+        0.007701536692955494,
+        0.028999070591107012
+      ],
+      "grid_cells": 2,
+      "retained_cells": 2,
+      "coarse_radius_m": 0.011552036354107165,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger3_link4",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger3_tip_link.STL",
+      "mesh_sha256": "7a99f65a6a473899913d4273e61319e3724fbf81ac8532969ed5c2ff1c1bde54",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 6762,
+      "source_geom_attributes": {
+        "pos": "-0.00104909 0.00020104 0.0267",
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger3_tip_link",
+        "name": "right_finger3_tip_link_vis"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.010486521758139133,
+        -0.006999998353421688,
+        -0.005865166895091534
+      ],
+      "aabb_max": [
+        0.0022000004537403584,
+        0.007000001613050699,
+        0.007562398444861174
+      ],
+      "grid_cells": 1,
+      "retained_cells": 1,
+      "coarse_radius_m": 0.011589298467254584,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger4_link1",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger4_link1.STL",
+      "mesh_sha256": "508321fefaeae1ae0567f89acd2492fac27cc468a2f562d895afcff192b0d00c",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 3366,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger4_link1"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.007500000763684511,
+        -0.0017000006046146154,
+        -0.005307963117957115
+      ],
+      "aabb_max": [
+        0.007499999832361937,
+        0.013299998827278614,
+        0.04880337417125702
+      ],
+      "grid_cells": 4,
+      "retained_cells": 4,
+      "coarse_radius_m": 0.01257976850234022,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger4_link2",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger4_link2.STL",
+      "mesh_sha256": "26ebd4e9cd59a386b80b8a7ce04b8635d4b4a32a397e6aa3c54c3b1271809daa",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 3114,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger4_link2"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.008550000376999378,
+        -0.007499846164137125,
+        -0.00374150020070374
+      ],
+      "aabb_max": [
+        0.0064500002190470695,
+        0.0074998545460402966,
+        0.03467981144785881
+      ],
+      "grid_cells": 3,
+      "retained_cells": 3,
+      "coarse_radius_m": 0.012389642338890472,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger4_link3",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger4_link3.STL",
+      "mesh_sha256": "4070aedb2114726b1f548a49425cd26cd3d4d423dcb4801601be9a3643df9327",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 5472,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger4_link3"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.008549999445676804,
+        -0.007299465127289295,
+        -0.0037498173769563437
+      ],
+      "aabb_max": [
+        0.006449999753385782,
+        0.0076998332515358925,
+        0.010700000450015068
+      ],
+      "grid_cells": 1,
+      "retained_cells": 1,
+      "coarse_radius_m": 0.012833317605568394,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger4_link4",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger4_link4.STL",
+      "mesh_sha256": "05be89250fc099f835470adb43a4bdf05c65d464c0e5920194ec5be5e7908ee0",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 3288,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger4_link4"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.00855826500256419,
+        -0.0073590858801057335,
+        0.01069999924004078
+      ],
+      "aabb_max": [
+        0.006440468063458204,
+        0.007689957697058678,
+        0.028999151616171004
+      ],
+      "grid_cells": 2,
+      "retained_cells": 2,
+      "coarse_radius_m": 0.011566659528515516,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger4_link4",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger4_tip_link.STL",
+      "mesh_sha256": "885b8d7c77aae7c3144271e81925bbd790a928a2da37383de2ec54c40ae83e69",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 6804,
+      "source_geom_attributes": {
+        "pos": "-0.00105961 0.000190451 0.0267",
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger4_tip_link",
+        "name": "right_finger4_tip_link_vis"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.010486521758139133,
+        -0.006999997887760401,
+        -0.005865166895091534
+      ],
+      "aabb_max": [
+        0.002200000686571002,
+        0.0070000020787119865,
+        0.007562398444861174
+      ],
+      "grid_cells": 1,
+      "retained_cells": 1,
+      "coarse_radius_m": 0.01158929853097309,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger5_link1",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger5_link1.STL",
+      "mesh_sha256": "85ce22b8285a7d85e4c866151c972cde0736d4f618f35015b0b96fe39e367e49",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 3366,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger5_link1"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.007500000763684511,
+        -0.0017000006046146154,
+        -0.005307963117957115
+      ],
+      "aabb_max": [
+        0.007499999832361937,
+        0.013299998827278614,
+        0.04880337417125702
+      ],
+      "grid_cells": 4,
+      "retained_cells": 4,
+      "coarse_radius_m": 0.01257976850234022,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger5_link2",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger5_link2.STL",
+      "mesh_sha256": "95eb71cc2f4c41852a6711973147d3caf10cf7f2bf6203471cef20ff63fef50c",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 3114,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger5_link2"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.008550000376999378,
+        -0.007499846164137125,
+        -0.00374150020070374
+      ],
+      "aabb_max": [
+        0.0064500002190470695,
+        0.0074998545460402966,
+        0.03467981144785881
+      ],
+      "grid_cells": 3,
+      "retained_cells": 3,
+      "coarse_radius_m": 0.012389642338890472,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger5_link3",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger5_link3.STL",
+      "mesh_sha256": "4e0826e1ef004024e13fb594ab7a16765dcd3c5972bb2693e0f9a35c5c8325c8",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 5472,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger5_link3"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.008549999445676804,
+        -0.007299465127289295,
+        -0.0037498187739402056
+      ],
+      "aabb_max": [
+        0.006449999753385782,
+        0.0076998332515358925,
+        0.010699999518692493
+      ],
+      "grid_cells": 1,
+      "retained_cells": 1,
+      "coarse_radius_m": 0.012833317736647533,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger5_link4",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger5_link4.STL",
+      "mesh_sha256": "291ac27b50d62223883fda5ff744be19d39ad7f83762c8bd5482ae244c2e1966",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 3288,
+      "source_geom_attributes": {
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger5_link4"
+      }
+    },
+    {
+      "cell_size_max_m": 0.018,
+      "refined_cell_size_max_m": null,
+      "refinement_band": null,
+      "aabb_min": [
+        -0.008544386978282928,
+        -0.007291407431634664,
+        0.01069999924004078
+      ],
+      "aabb_max": [
+        0.006455204767153263,
+        0.007711806692955494,
+        0.02899907035827637
+      ],
+      "grid_cells": 2,
+      "retained_cells": 2,
+      "coarse_radius_m": 0.01155203648221408,
+      "construction": "hull intersecting cells conservatively retained; full cells circumscribed plus explicit configured buffer (0 for source hull; planner enforces positive margins)",
+      "link": "right_finger5_link4",
+      "mesh": "@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger5_tip_link.STL",
+      "mesh_sha256": "d927bbf9ab91cf101e3c6b0e380a78034626cda4df8766fea88b9b5683681012",
+      "mesh_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh_vertex_count": 6762,
+      "source_geom_attributes": {
+        "pos": "-0.00104464 0.00021131 0.0267",
+        "type": "mesh",
+        "contype": "0",
+        "conaffinity": "0",
+        "group": "1",
+        "density": "0",
+        "rgba": "0.02 0.02 0.02 1",
+        "mesh": "right_finger5_tip_link",
+        "name": "right_finger5_tip_link_vis"
+      }
+    },
+    {
+      "link": "right_palm_link",
+      "aabb_min": [
+        -0.035,
+        -0.026,
+        -0.019999999999999997
+      ],
+      "aabb_max": [
+        0.035,
+        0.026,
+        0.09
+      ],
+      "source": "actual official primitive box"
+    },
+    {
+      "link": "right_finger1_link2",
+      "aabb_min": [
+        -0.007,
+        -0.007,
+        -0.024
+      ],
+      "aabb_max": [
+        0.007,
+        0.007,
+        0.024
+      ],
+      "source": "actual official primitive capsule"
+    },
+    {
+      "link": "right_finger1_link3",
+      "aabb_min": [
+        -0.0065,
+        -0.0065,
+        -0.0235
+      ],
+      "aabb_max": [
+        0.0065,
+        0.0065,
+        0.0235
+      ],
+      "source": "actual official primitive capsule"
+    },
+    {
+      "link": "right_finger1_link4",
+      "aabb_min": [
+        -0.006,
+        -0.006,
+        -0.02
+      ],
+      "aabb_max": [
+        0.006,
+        0.006,
+        0.02
+      ],
+      "source": "actual official primitive capsule"
+    },
+    {
+      "link": "right_finger1_link4",
+      "aabb_min": [
+        -0.009550000000000001,
+        -0.008700000000000001,
+        0.0228
+      ],
+      "aabb_max": [
+        0.007450000000000001,
+        0.0083,
+        0.0398
+      ],
+      "source": "actual official primitive sphere"
+    },
+    {
+      "link": "right_finger2_link2",
+      "aabb_min": [
+        -0.007,
+        -0.007,
+        -0.024
+      ],
+      "aabb_max": [
+        0.007,
+        0.007,
+        0.024
+      ],
+      "source": "actual official primitive capsule"
+    },
+    {
+      "link": "right_finger2_link3",
+      "aabb_min": [
+        -0.0065,
+        -0.0065,
+        -0.0235
+      ],
+      "aabb_max": [
+        0.0065,
+        0.0065,
+        0.0235
+      ],
+      "source": "actual official primitive capsule"
+    },
+    {
+      "link": "right_finger2_link4",
+      "aabb_min": [
+        -0.006,
+        -0.006,
+        -0.02
+      ],
+      "aabb_max": [
+        0.006,
+        0.006,
+        0.02
+      ],
+      "source": "actual official primitive capsule"
+    },
+    {
+      "link": "right_finger2_link4",
+      "aabb_min": [
+        -0.009550000000000001,
+        -0.0083,
+        0.0182
+      ],
+      "aabb_max": [
+        0.007450000000000001,
+        0.008700000000000001,
+        0.0352
+      ],
+      "source": "actual official primitive sphere"
+    },
+    {
+      "link": "right_finger3_link2",
+      "aabb_min": [
+        -0.007,
+        -0.007,
+        -0.024
+      ],
+      "aabb_max": [
+        0.007,
+        0.007,
+        0.024
+      ],
+      "source": "actual official primitive capsule"
+    },
+    {
+      "link": "right_finger3_link3",
+      "aabb_min": [
+        -0.0065,
+        -0.0065,
+        -0.0235
+      ],
+      "aabb_max": [
+        0.0065,
+        0.0065,
+        0.0235
+      ],
+      "source": "actual official primitive capsule"
+    },
+    {
+      "link": "right_finger3_link4",
+      "aabb_min": [
+        -0.006,
+        -0.006,
+        -0.02
+      ],
+      "aabb_max": [
+        0.006,
+        0.006,
+        0.02
+      ],
+      "source": "actual official primitive capsule"
+    },
+    {
+      "link": "right_finger3_link4",
+      "aabb_min": [
+        -0.00954909,
+        -0.008298960000000001,
+        0.0182
+      ],
+      "aabb_max": [
+        0.007450910000000001,
+        0.00870104,
+        0.0352
+      ],
+      "source": "actual official primitive sphere"
+    },
+    {
+      "link": "right_finger4_link2",
+      "aabb_min": [
+        -0.007,
+        -0.007,
+        -0.024
+      ],
+      "aabb_max": [
+        0.007,
+        0.007,
+        0.024
+      ],
+      "source": "actual official primitive capsule"
+    },
+    {
+      "link": "right_finger4_link3",
+      "aabb_min": [
+        -0.0065,
+        -0.0065,
+        -0.0235
+      ],
+      "aabb_max": [
+        0.0065,
+        0.0065,
+        0.0235
+      ],
+      "source": "actual official primitive capsule"
+    },
+    {
+      "link": "right_finger4_link4",
+      "aabb_min": [
+        -0.006,
+        -0.006,
+        -0.02
+      ],
+      "aabb_max": [
+        0.006,
+        0.006,
+        0.02
+      ],
+      "source": "actual official primitive capsule"
+    },
+    {
+      "link": "right_finger4_link4",
+      "aabb_min": [
+        -0.00955961,
+        -0.008309549000000001,
+        0.0182
+      ],
+      "aabb_max": [
+        0.007440390000000001,
+        0.008690451,
+        0.0352
+      ],
+      "source": "actual official primitive sphere"
+    },
+    {
+      "link": "right_finger5_link2",
+      "aabb_min": [
+        -0.007,
+        -0.007,
+        -0.024
+      ],
+      "aabb_max": [
+        0.007,
+        0.007,
+        0.024
+      ],
+      "source": "actual official primitive capsule"
+    },
+    {
+      "link": "right_finger5_link3",
+      "aabb_min": [
+        -0.0065,
+        -0.0065,
+        -0.0235
+      ],
+      "aabb_max": [
+        0.0065,
+        0.0065,
+        0.0235
+      ],
+      "source": "actual official primitive capsule"
+    },
+    {
+      "link": "right_finger5_link4",
+      "aabb_min": [
+        -0.006,
+        -0.006,
+        -0.02
+      ],
+      "aabb_max": [
+        0.006,
+        0.006,
+        0.02
+      ],
+      "source": "actual official primitive capsule"
+    },
+    {
+      "link": "right_finger5_link4",
+      "aabb_min": [
+        -0.00954464,
+        -0.008288690000000001,
+        0.0182
+      ],
+      "aabb_max": [
+        0.00745536,
+        0.00871131,
+        0.0352
+      ],
+      "source": "actual official primitive sphere"
+    }
+  ],
+  "self_collision_exclusions": [
+    {
+      "links": [
+        "link0_right",
+        "link1_right"
+      ],
+      "groups": [
+        0,
+        1
+      ],
+      "reason": "adjacent actuated links with shared joint housing"
+    },
+    {
+      "links": [
+        "link1_right",
+        "link2_right"
+      ],
+      "groups": [
+        1,
+        2
+      ],
+      "reason": "adjacent actuated links with shared joint housing"
+    },
+    {
+      "links": [
+        "link2_right",
+        "link3_right"
+      ],
+      "groups": [
+        2,
+        3
+      ],
+      "reason": "adjacent actuated links with shared joint housing"
+    },
+    {
+      "links": [
+        "link3_right",
+        "link4_right"
+      ],
+      "groups": [
+        3,
+        4
+      ],
+      "reason": "adjacent actuated links with shared joint housing"
+    },
+    {
+      "links": [
+        "link4_right",
+        "link5_right"
+      ],
+      "groups": [
+        4,
+        5
+      ],
+      "reason": "adjacent actuated links with shared joint housing"
+    },
+    {
+      "links": [
+        "link5_right",
+        "link6_right"
+      ],
+      "groups": [
+        5,
+        6
+      ],
+      "reason": "adjacent actuated links with shared joint housing"
+    },
+    {
+      "links": [
+        "link5_right",
+        "link7_right"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7"
+    },
+    {
+      "links": [
+        "link5_right",
+        "attachment_right"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7"
+    },
+    {
+      "links": [
+        "link6_right",
+        "link7_right"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing"
+    },
+    {
+      "links": [
+        "link6_right",
+        "attachment_right"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing"
+    },
+    {
+      "links": [
+        "link7_right",
+        "attachment_right"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "link7_right",
+        "right_palm_link"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "link7_right",
+        "right_finger1_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "link7_right",
+        "right_finger1_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "link7_right",
+        "right_finger1_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "link7_right",
+        "right_finger1_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "link7_right",
+        "right_finger2_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "link7_right",
+        "right_finger2_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "link7_right",
+        "right_finger2_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "link7_right",
+        "right_finger2_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "link7_right",
+        "right_finger3_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "link7_right",
+        "right_finger3_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "link7_right",
+        "right_finger3_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "link7_right",
+        "right_finger3_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "link7_right",
+        "right_finger4_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "link7_right",
+        "right_finger4_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "link7_right",
+        "right_finger4_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "link7_right",
+        "right_finger4_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "link7_right",
+        "right_finger5_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "link7_right",
+        "right_finger5_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "link7_right",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "link7_right",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "attachment_right",
+        "right_palm_link"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "attachment_right",
+        "right_finger1_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "attachment_right",
+        "right_finger1_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "attachment_right",
+        "right_finger1_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "attachment_right",
+        "right_finger1_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "attachment_right",
+        "right_finger2_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "attachment_right",
+        "right_finger2_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "attachment_right",
+        "right_finger2_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "attachment_right",
+        "right_finger2_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "attachment_right",
+        "right_finger3_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "attachment_right",
+        "right_finger3_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "attachment_right",
+        "right_finger3_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "attachment_right",
+        "right_finger3_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "attachment_right",
+        "right_finger4_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "attachment_right",
+        "right_finger4_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "attachment_right",
+        "right_finger4_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "attachment_right",
+        "right_finger4_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "attachment_right",
+        "right_finger5_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "attachment_right",
+        "right_finger5_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "attachment_right",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "attachment_right",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger1_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger1_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger1_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger1_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger2_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger2_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger2_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger2_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger3_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger3_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger3_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger3_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger4_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger4_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger4_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger4_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger5_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger5_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_palm_link",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link1",
+        "right_finger1_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link1",
+        "right_finger1_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link1",
+        "right_finger1_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link1",
+        "right_finger2_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link1",
+        "right_finger2_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link1",
+        "right_finger2_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link1",
+        "right_finger2_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link1",
+        "right_finger3_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link1",
+        "right_finger3_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link1",
+        "right_finger3_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link1",
+        "right_finger3_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link1",
+        "right_finger4_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link1",
+        "right_finger4_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link1",
+        "right_finger4_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link1",
+        "right_finger4_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link1",
+        "right_finger5_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link1",
+        "right_finger5_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link1",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link1",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link2",
+        "right_finger1_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link2",
+        "right_finger1_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link2",
+        "right_finger2_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link2",
+        "right_finger2_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link2",
+        "right_finger2_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link2",
+        "right_finger2_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link2",
+        "right_finger3_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link2",
+        "right_finger3_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link2",
+        "right_finger3_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link2",
+        "right_finger3_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link2",
+        "right_finger4_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link2",
+        "right_finger4_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link2",
+        "right_finger4_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link2",
+        "right_finger4_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link2",
+        "right_finger5_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link2",
+        "right_finger5_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link2",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link2",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link3",
+        "right_finger1_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link3",
+        "right_finger2_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link3",
+        "right_finger2_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link3",
+        "right_finger2_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link3",
+        "right_finger2_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link3",
+        "right_finger3_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link3",
+        "right_finger3_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link3",
+        "right_finger3_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link3",
+        "right_finger3_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link3",
+        "right_finger4_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link3",
+        "right_finger4_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link3",
+        "right_finger4_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link3",
+        "right_finger4_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link3",
+        "right_finger5_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link3",
+        "right_finger5_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link3",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link3",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link4",
+        "right_finger2_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link4",
+        "right_finger2_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link4",
+        "right_finger2_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link4",
+        "right_finger2_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link4",
+        "right_finger3_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link4",
+        "right_finger3_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link4",
+        "right_finger3_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link4",
+        "right_finger3_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link4",
+        "right_finger4_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link4",
+        "right_finger4_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link4",
+        "right_finger4_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link4",
+        "right_finger4_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link4",
+        "right_finger5_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link4",
+        "right_finger5_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link4",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger1_link4",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link1",
+        "right_finger2_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link1",
+        "right_finger2_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link1",
+        "right_finger2_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link1",
+        "right_finger3_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link1",
+        "right_finger3_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link1",
+        "right_finger3_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link1",
+        "right_finger3_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link1",
+        "right_finger4_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link1",
+        "right_finger4_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link1",
+        "right_finger4_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link1",
+        "right_finger4_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link1",
+        "right_finger5_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link1",
+        "right_finger5_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link1",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link1",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link2",
+        "right_finger2_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link2",
+        "right_finger2_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link2",
+        "right_finger3_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link2",
+        "right_finger3_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link2",
+        "right_finger3_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link2",
+        "right_finger3_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link2",
+        "right_finger4_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link2",
+        "right_finger4_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link2",
+        "right_finger4_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link2",
+        "right_finger4_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link2",
+        "right_finger5_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link2",
+        "right_finger5_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link2",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link2",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link3",
+        "right_finger2_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link3",
+        "right_finger3_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link3",
+        "right_finger3_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link3",
+        "right_finger3_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link3",
+        "right_finger3_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link3",
+        "right_finger4_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link3",
+        "right_finger4_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link3",
+        "right_finger4_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link3",
+        "right_finger4_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link3",
+        "right_finger5_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link3",
+        "right_finger5_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link3",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link3",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link4",
+        "right_finger3_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link4",
+        "right_finger3_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link4",
+        "right_finger3_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link4",
+        "right_finger3_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link4",
+        "right_finger4_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link4",
+        "right_finger4_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link4",
+        "right_finger4_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link4",
+        "right_finger4_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link4",
+        "right_finger5_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link4",
+        "right_finger5_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link4",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger2_link4",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link1",
+        "right_finger3_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link1",
+        "right_finger3_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link1",
+        "right_finger3_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link1",
+        "right_finger4_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link1",
+        "right_finger4_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link1",
+        "right_finger4_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link1",
+        "right_finger4_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link1",
+        "right_finger5_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link1",
+        "right_finger5_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link1",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link1",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link2",
+        "right_finger3_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link2",
+        "right_finger3_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link2",
+        "right_finger4_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link2",
+        "right_finger4_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link2",
+        "right_finger4_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link2",
+        "right_finger4_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link2",
+        "right_finger5_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link2",
+        "right_finger5_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link2",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link2",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link3",
+        "right_finger3_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link3",
+        "right_finger4_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link3",
+        "right_finger4_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link3",
+        "right_finger4_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link3",
+        "right_finger4_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link3",
+        "right_finger5_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link3",
+        "right_finger5_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link3",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link3",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link4",
+        "right_finger4_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link4",
+        "right_finger4_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link4",
+        "right_finger4_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link4",
+        "right_finger4_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link4",
+        "right_finger5_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link4",
+        "right_finger5_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link4",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger3_link4",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger4_link1",
+        "right_finger4_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger4_link1",
+        "right_finger4_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger4_link1",
+        "right_finger4_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger4_link1",
+        "right_finger5_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger4_link1",
+        "right_finger5_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger4_link1",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger4_link1",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger4_link2",
+        "right_finger4_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger4_link2",
+        "right_finger4_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger4_link2",
+        "right_finger5_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger4_link2",
+        "right_finger5_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger4_link2",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger4_link2",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger4_link3",
+        "right_finger4_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger4_link3",
+        "right_finger5_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger4_link3",
+        "right_finger5_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger4_link3",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger4_link3",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger4_link4",
+        "right_finger5_link1"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger4_link4",
+        "right_finger5_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger4_link4",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger4_link4",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger5_link1",
+        "right_finger5_link2"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger5_link1",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger5_link1",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger5_link2",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger5_link2",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    },
+    {
+      "links": [
+        "right_finger5_link3",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        7,
+        7
+      ],
+      "reason": "same fixed rigid cluster (hand frozen at Home)"
+    }
+  ],
+  "physx_limitations": [
+    "official self collision remains disabled",
+    "fixed Home hand only; intra-rigid-hand overlaps excluded, not general articulated hand certification"
+  ],
+  "fingers_participate_in_optimizer": false,
+  "stage3_5_proxy_additions": [
+    {
+      "link": "right_palm_link",
+      "source": "existing official primitive box",
+      "spheres": 84
+    },
+    {
+      "link": "right_finger1_link1",
+      "source": "enhanced AABB box",
+      "spheres": 12
+    },
+    {
+      "link": "right_finger1_link2",
+      "source": "existing official primitive capsule",
+      "spheres": 7
+    },
+    {
+      "link": "right_finger1_link3",
+      "source": "existing official primitive capsule",
+      "spheres": 7
+    },
+    {
+      "link": "right_finger1_link4",
+      "source": "existing official primitive capsule",
+      "spheres": 6
+    },
+    {
+      "link": "right_finger1_link4",
+      "source": "existing official primitive sphere",
+      "spheres": 1
+    },
+    {
+      "link": "right_finger2_link1",
+      "source": "enhanced AABB box",
+      "spheres": 8
+    },
+    {
+      "link": "right_finger2_link2",
+      "source": "existing official primitive capsule",
+      "spheres": 7
+    },
+    {
+      "link": "right_finger2_link3",
+      "source": "existing official primitive capsule",
+      "spheres": 7
+    },
+    {
+      "link": "right_finger2_link4",
+      "source": "existing official primitive capsule",
+      "spheres": 6
+    },
+    {
+      "link": "right_finger2_link4",
+      "source": "existing official primitive sphere",
+      "spheres": 1
+    },
+    {
+      "link": "right_finger3_link1",
+      "source": "enhanced AABB box",
+      "spheres": 8
+    },
+    {
+      "link": "right_finger3_link2",
+      "source": "existing official primitive capsule",
+      "spheres": 7
+    },
+    {
+      "link": "right_finger3_link3",
+      "source": "existing official primitive capsule",
+      "spheres": 7
+    },
+    {
+      "link": "right_finger3_link4",
+      "source": "existing official primitive capsule",
+      "spheres": 6
+    },
+    {
+      "link": "right_finger3_link4",
+      "source": "existing official primitive sphere",
+      "spheres": 1
+    },
+    {
+      "link": "right_finger4_link1",
+      "source": "enhanced AABB box",
+      "spheres": 8
+    },
+    {
+      "link": "right_finger4_link2",
+      "source": "existing official primitive capsule",
+      "spheres": 7
+    },
+    {
+      "link": "right_finger4_link3",
+      "source": "existing official primitive capsule",
+      "spheres": 7
+    },
+    {
+      "link": "right_finger4_link4",
+      "source": "existing official primitive capsule",
+      "spheres": 6
+    },
+    {
+      "link": "right_finger4_link4",
+      "source": "existing official primitive sphere",
+      "spheres": 1
+    },
+    {
+      "link": "right_finger5_link1",
+      "source": "enhanced AABB box",
+      "spheres": 8
+    },
+    {
+      "link": "right_finger5_link2",
+      "source": "existing official primitive capsule",
+      "spheres": 7
+    },
+    {
+      "link": "right_finger5_link3",
+      "source": "existing official primitive capsule",
+      "spheres": 7
+    },
+    {
+      "link": "right_finger5_link4",
+      "source": "existing official primitive capsule",
+      "spheres": 6
+    },
+    {
+      "link": "right_finger5_link4",
+      "source": "existing official primitive sphere",
+      "spheres": 1
+    }
+  ],
+  "stage3_5_margin_policy": {
+    "required_planned_world_gap_m": 0.01,
+    "required_planned_self_gap_m": 0.006,
+    "self_padding_per_link_m": 0.003,
+    "source_hull_buffer_m": 0.0,
+    "primitive_capsule_buffer_m": 0.002,
+    "basis": "Stage3 measured TCP lag4.087mm; provisional >2x, must also validate all-link proxy-center tracking"
+  },
+  "stage3_5_reenabled_pairs": [
+    {
+      "side": "right",
+      "links": [
+        "link5_right",
+        "right_palm_link"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7",
+      "home_proxy_gap_m": 0.03461227968006422,
+      "review": "adjacent arm housing or wrist; requires source geometry review"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link5_right",
+        "right_finger1_link1"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7",
+      "home_proxy_gap_m": 0.07689399981823428,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link5_right",
+        "right_finger1_link2"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7",
+      "home_proxy_gap_m": 0.082236230604896,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link5_right",
+        "right_finger1_link3"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7",
+      "home_proxy_gap_m": 0.09694136235249926,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link5_right",
+        "right_finger1_link4"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7",
+      "home_proxy_gap_m": 0.11792291325412223,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link5_right",
+        "right_finger2_link1"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7",
+      "home_proxy_gap_m": 0.14207029023808032,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link5_right",
+        "right_finger2_link2"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7",
+      "home_proxy_gap_m": 0.13049235145443158,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link5_right",
+        "right_finger2_link3"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7",
+      "home_proxy_gap_m": 0.17427432665487175,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link5_right",
+        "right_finger2_link4"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7",
+      "home_proxy_gap_m": 0.2071849172302227,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link5_right",
+        "right_finger3_link1"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7",
+      "home_proxy_gap_m": 0.14036658352660514,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link5_right",
+        "right_finger3_link2"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7",
+      "home_proxy_gap_m": 0.12877636615547175,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link5_right",
+        "right_finger3_link3"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7",
+      "home_proxy_gap_m": 0.17256911825154608,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link5_right",
+        "right_finger3_link4"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7",
+      "home_proxy_gap_m": 0.20537826826334268,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link5_right",
+        "right_finger4_link1"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7",
+      "home_proxy_gap_m": 0.1346743630363177,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link5_right",
+        "right_finger4_link2"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7",
+      "home_proxy_gap_m": 0.12326892710347413,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link5_right",
+        "right_finger4_link3"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7",
+      "home_proxy_gap_m": 0.16672215331254478,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link5_right",
+        "right_finger4_link4"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7",
+      "home_proxy_gap_m": 0.19946078255455663,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link5_right",
+        "right_finger5_link1"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7",
+      "home_proxy_gap_m": 0.12447581233480134,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link5_right",
+        "right_finger5_link2"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7",
+      "home_proxy_gap_m": 0.11322743569352973,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link5_right",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7",
+      "home_proxy_gap_m": 0.15658491677807201,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link5_right",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        5,
+        7
+      ],
+      "reason": "co-located wrist-axis housing, groups 5 through 7",
+      "home_proxy_gap_m": 0.18934745451681265,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link6_right",
+        "right_palm_link"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing",
+      "home_proxy_gap_m": 0.011640485936536316,
+      "review": "adjacent arm housing or wrist; requires source geometry review"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link6_right",
+        "right_finger1_link1"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing",
+      "home_proxy_gap_m": 0.05659158528280741,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link6_right",
+        "right_finger1_link2"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing",
+      "home_proxy_gap_m": 0.06073104509325737,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link6_right",
+        "right_finger1_link3"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing",
+      "home_proxy_gap_m": 0.07171363228931377,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link6_right",
+        "right_finger1_link4"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing",
+      "home_proxy_gap_m": 0.09091696436234344,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link6_right",
+        "right_finger2_link1"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing",
+      "home_proxy_gap_m": 0.11923804749185998,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link6_right",
+        "right_finger2_link2"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing",
+      "home_proxy_gap_m": 0.10867157954585853,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link6_right",
+        "right_finger2_link3"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing",
+      "home_proxy_gap_m": 0.15124335856272103,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link6_right",
+        "right_finger2_link4"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing",
+      "home_proxy_gap_m": 0.18386384228591715,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link6_right",
+        "right_finger3_link1"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing",
+      "home_proxy_gap_m": 0.11654190287231986,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link6_right",
+        "right_finger3_link2"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing",
+      "home_proxy_gap_m": 0.10566464514216652,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link6_right",
+        "right_finger3_link3"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing",
+      "home_proxy_gap_m": 0.14881928368465042,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link6_right",
+        "right_finger3_link4"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing",
+      "home_proxy_gap_m": 0.18165915831234072,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link6_right",
+        "right_finger4_link1"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing",
+      "home_proxy_gap_m": 0.11191822287264162,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link6_right",
+        "right_finger4_link2"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing",
+      "home_proxy_gap_m": 0.10139554722439344,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link6_right",
+        "right_finger4_link3"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing",
+      "home_proxy_gap_m": 0.14384516499485195,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link6_right",
+        "right_finger4_link4"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing",
+      "home_proxy_gap_m": 0.17636827076815537,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link6_right",
+        "right_finger5_link1"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing",
+      "home_proxy_gap_m": 0.10192589938203975,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link6_right",
+        "right_finger5_link2"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing",
+      "home_proxy_gap_m": 0.0916317344336069,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link6_right",
+        "right_finger5_link3"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing",
+      "home_proxy_gap_m": 0.13394342368781795,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    },
+    {
+      "side": "right",
+      "links": [
+        "link6_right",
+        "right_finger5_link4"
+      ],
+      "groups": [
+        6,
+        7
+      ],
+      "reason": "adjacent actuated links with shared joint housing",
+      "home_proxy_gap_m": 0.166509105426226,
+      "review": "candidate for re-enabling: finger vs moving arm/wrist"
+    }
+  ]
+}

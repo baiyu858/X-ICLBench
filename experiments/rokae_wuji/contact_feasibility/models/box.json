@@ -1,0 +1,27 @@
+{
+  "object_id": "box",
+  "mesh": "box.obj",
+  "mesh_sha256": "166036dcca7d07d69fe505a818136d1063c90af815658e5a9519ffbc3968651b",
+  "mass_kg": 0.05,
+  "com_object_m": [
+    0,
+    0,
+    0
+  ],
+  "friction_coefficient": 0.5,
+  "object_pose_wxyz": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+  ],
+  "dimensions_m": [
+    0.045,
+    0.045,
+    0.055
+  ],
+  "units": "meters, kilograms, radians"
+}

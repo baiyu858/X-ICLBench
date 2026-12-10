@@ -1,0 +1,660 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="rokae_wuji1_right_stage3_fixed_home_hand">
+  <link name="base_right" />
+  <link name="link0_right">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_base.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_base.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="fixed_link0_right" type="fixed">
+    <parent link="base_right" />
+    <child link="link0_right" />
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="link1_right">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link1.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link1.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint1_right" type="revolute">
+    <parent link="link0_right" />
+    <child link="link1_right" />
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+    <axis xyz="0.0 0.0 1.0" />
+    <limit lower="-3.1067" upper="3.1067" velocity="0.10" effort="100" />
+  </joint>
+  <link name="link2_right">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link2.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link2.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint2_right" type="revolute">
+    <parent link="link1_right" />
+    <child link="link2_right" />
+    <origin xyz="0.0 0.0 0.1745" rpy="0.0 0.0 0.0" />
+    <axis xyz="0.0 1.0 0.0" />
+    <limit lower="-2.0944" upper="2.0944" velocity="0.10" effort="100" />
+  </joint>
+  <link name="link3_right">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link3.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link3.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint3_right" type="revolute">
+    <parent link="link2_right" />
+    <child link="link3_right" />
+    <origin xyz="0.0 0.0 0.332" rpy="0.0 0.0 0.0" />
+    <axis xyz="0.0 0.0 1.0" />
+    <limit lower="-3.1067" upper="3.1067" velocity="0.10" effort="100" />
+  </joint>
+  <link name="link4_right">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link4.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link4.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint4_right" type="revolute">
+    <parent link="link3_right" />
+    <child link="link4_right" />
+    <origin xyz="0.0105 0.0 0.0" rpy="0.0 0.0 0.0" />
+    <axis xyz="0.0 1.0 0.0" />
+    <limit lower="-1.0472" upper="2.5307" velocity="0.10" effort="100" />
+  </joint>
+  <link name="link5_right">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link5.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link5.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint5_right" type="revolute">
+    <parent link="link4_right" />
+    <child link="link5_right" />
+    <origin xyz="-0.0105 0.0 0.278" rpy="0.0 0.0 0.0" />
+    <axis xyz="0.0 0.0 1.0" />
+    <limit lower="-3.1067" upper="3.1067" velocity="0.10" effort="100" />
+  </joint>
+  <link name="link6_right">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link6.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link6.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint6_right" type="revolute">
+    <parent link="link5_right" />
+    <child link="link6_right" />
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+    <axis xyz="0.0 1.0 0.0" />
+    <limit lower="-1.0472" upper="1.0472" velocity="0.10" effort="100" />
+  </joint>
+  <link name="link7_right">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link7.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/rokae_arm/meshes/right/AR5-5_08R-W4C1C9-ZY2_link7.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint7_right" type="revolute">
+    <parent link="link6_right" />
+    <child link="link7_right" />
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+    <axis xyz="1.0 0.0 0.0" />
+    <limit lower="-1.0472" upper="1.0472" velocity="0.10" effort="100" />
+  </joint>
+  <link name="attachment_right">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 -0.7853981634705928" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wrist_fisheye/meshes/wrist_fisheye_flange_assembly.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 -0.7853981634705928" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wrist_fisheye/meshes/wrist_fisheye_flange_assembly.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="fixed_attachment_right" type="fixed">
+    <parent link="link7_right" />
+    <child link="attachment_right" />
+    <origin xyz="0.0 0.0 0.09" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="right_wrist_fisheye_mount" />
+  <joint name="fixed_right_wrist_fisheye_mount" type="fixed">
+    <parent link="attachment_right" />
+    <child link="right_wrist_fisheye_mount" />
+    <origin xyz="-0.04184658 -0.04184658 0.00988" rpy="0.1654200585866022 4.907611650395438e-09 -0.7853981618209769" />
+  </joint>
+  <link name="right_hand_mount" />
+  <joint name="fixed_right_hand_mount" type="fixed">
+    <parent link="attachment_right" />
+    <child link="right_hand_mount" />
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 -1.5707963267948966" />
+  </joint>
+  <link name="right_palm_link">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_palm_link.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_palm_link.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="fixed_right_palm_link" type="fixed">
+    <parent link="right_hand_mount" />
+    <child link="right_palm_link" />
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="right_finger1_link1">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger1_link1.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger1_link1.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_finger1_joint1" type="fixed">
+    <parent link="right_palm_link" />
+    <child link="right_finger1_link1" />
+    <origin xyz="0.0084399 0.020587 0.028893" rpy="-1.291744900286073 -0.34578906543176813 -0.8338859822004958" />
+  </joint>
+  <link name="right_finger1_link2">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger1_link2.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger1_link2.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_finger1_joint2" type="fixed">
+    <parent link="right_finger1_link1" />
+    <child link="right_finger1_link2" />
+    <origin xyz="-0.0047549 -0.0058191 0.014132" rpy="0.5742804059745736 0.23677034597547908 -1.3382003858935507" />
+  </joint>
+  <link name="right_finger1_link3">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger1_link3.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger1_link3.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_finger1_joint3" type="fixed">
+    <parent link="right_finger1_link2" />
+    <child link="right_finger1_link3" />
+    <origin xyz="-0.000266705 0.000991502 0.0346656" rpy="0.049049412308411644 0.017311267662623253 1.2330526048150574" />
+  </joint>
+  <link name="right_finger1_link4">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger1_link4.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger1_link4.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00105 -0.0002 0.0313" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger1_tip_link.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00105 -0.0002 0.0313" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger1_tip_link.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_finger1_joint4" type="fixed">
+    <parent link="right_finger1_link3" />
+    <child link="right_finger1_link4" />
+    <origin xyz="0.0 0.0002 0.0295" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="right_finger2_link1">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger2_link1.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger2_link1.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_finger2_joint1" type="fixed">
+    <parent link="right_palm_link" />
+    <child link="right_finger2_link1" />
+    <origin xyz="-0.0058701 0.029434 0.091917" rpy="-0.11070998814237805 -0.07113906796297509 -0.21822014134711387" />
+  </joint>
+  <link name="right_finger2_link2">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger2_link2.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger2_link2.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_finger2_joint2" type="fixed">
+    <parent link="right_finger2_link1" />
+    <child link="right_finger2_link2" />
+    <origin xyz="0.0022 0.0 0.00400001" rpy="0.0 0.0 1.5707963267948966" />
+  </joint>
+  <link name="right_finger2_link3">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger2_link3.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger2_link3.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_finger2_joint3" type="fixed">
+    <parent link="right_finger2_link2" />
+    <child link="right_finger2_link3" />
+    <origin xyz="0.0 0.00475028 0.0436177" rpy="0.0 0.0 -1.5710650272869815" />
+  </joint>
+  <link name="right_finger2_link4">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger2_link4.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger2_link4.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00105 0.0002 0.0267" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger2_tip_link.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00105 0.0002 0.0267" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger2_tip_link.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_finger2_joint4" type="fixed">
+    <parent link="right_finger2_link3" />
+    <child link="right_finger2_link4" />
+    <origin xyz="0.0 -0.0002 0.0295" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="right_finger3_link1">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger3_link1.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger3_link1.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_finger3_joint1" type="fixed">
+    <parent link="right_palm_link" />
+    <child link="right_finger3_link1" />
+    <origin xyz="-0.01046 0.0074615 0.089544" rpy="-5.08859573425328e-05 -0.08726609275730413 0.000583869431690388" />
+  </joint>
+  <link name="right_finger3_link2">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger3_link2.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger3_link2.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_finger3_joint2" type="fixed">
+    <parent link="right_finger3_link1" />
+    <child link="right_finger3_link2" />
+    <origin xyz="0.0022 0.0 0.00400001" rpy="0.0 0.0 1.5707963267948966" />
+  </joint>
+  <link name="right_finger3_link3">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger3_link3.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger3_link3.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_finger3_joint3" type="fixed">
+    <parent link="right_finger3_link2" />
+    <child link="right_finger3_link3" />
+    <origin xyz="0.0 0.00475 0.0436177" rpy="0.0 0.0 -1.5710650272869815" />
+  </joint>
+  <link name="right_finger3_link4">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger3_link4.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger3_link4.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00104909 0.00020104 0.0267" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger3_tip_link.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00104909 0.00020104 0.0267" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger3_tip_link.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_finger3_joint4" type="fixed">
+    <parent link="right_finger3_link3" />
+    <child link="right_finger3_link4" />
+    <origin xyz="0.0 -0.0002 0.0295" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="right_finger4_link1">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger4_link1.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger4_link1.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_finger4_joint1" type="fixed">
+    <parent link="right_palm_link" />
+    <child link="right_finger4_link1" />
+    <origin xyz="-0.0076649 -0.013712 0.084429" rpy="0.09037489258255473 -0.08343601511061105 0.047126960596944115" />
+  </joint>
+  <link name="right_finger4_link2">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger4_link2.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger4_link2.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_finger4_joint2" type="fixed">
+    <parent link="right_finger4_link1" />
+    <child link="right_finger4_link2" />
+    <origin xyz="0.0022 0.0 0.00400001" rpy="0.0 0.0 1.5707963267948966" />
+  </joint>
+  <link name="right_finger4_link3">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger4_link3.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger4_link3.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_finger4_joint3" type="fixed">
+    <parent link="right_finger4_link2" />
+    <child link="right_finger4_link3" />
+    <origin xyz="0.0 0.00475 0.0436177" rpy="0.0 0.0 -1.5710650272869815" />
+  </joint>
+  <link name="right_finger4_link4">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger4_link4.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger4_link4.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00105961 0.000190451 0.0267" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger4_tip_link.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00105961 0.000190451 0.0267" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger4_tip_link.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_finger4_joint4" type="fixed">
+    <parent link="right_finger4_link3" />
+    <child link="right_finger4_link4" />
+    <origin xyz="0.0 -0.0002 0.0295" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="right_finger5_link1">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger5_link1.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger5_link1.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_finger5_joint1" type="fixed">
+    <parent link="right_palm_link" />
+    <child link="right_finger5_link1" />
+    <origin xyz="-0.00226865 -0.0340011 0.0742813" rpy="0.19248366718448762 -0.0925173515537947 0.15767281485546675" />
+  </joint>
+  <link name="right_finger5_link2">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger5_link2.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger5_link2.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_finger5_joint2" type="fixed">
+    <parent link="right_finger5_link1" />
+    <child link="right_finger5_link2" />
+    <origin xyz="0.0022 0.0 0.00400001" rpy="0.0 0.0 1.5707963267948966" />
+  </joint>
+  <link name="right_finger5_link3">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger5_link3.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger5_link3.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_finger5_joint3" type="fixed">
+    <parent link="right_finger5_link2" />
+    <child link="right_finger5_link3" />
+    <origin xyz="0.0 0.00475 0.0436177" rpy="0.0 0.0 -1.5710650272869815" />
+  </joint>
+  <link name="right_finger5_link4">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger5_link4.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger5_link4.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00104464 0.00021131 0.0267" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger5_tip_link.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00104464 0.00021131 0.0267" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="@HANDSON_ROOT@/handson/handson/sim/envs/xmls/wuji_hand1/meshes/right/right_finger5_tip_link.STL" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_finger5_joint4" type="fixed">
+    <parent link="right_finger5_link3" />
+    <child link="right_finger5_link4" />
+    <origin xyz="0.0 -0.0002 0.0295" rpy="0.0 0.0 0.0" />
+  </joint>
+</robot>

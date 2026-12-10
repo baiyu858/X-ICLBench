@@ -1,0 +1,7 @@
+**/cache/
+**/runs/
+**/vendor/
+rokae_wuji_stage1/configs/source_contract.json
+rokae_wuji_stage3/models/
+rokae_wuji_stage3_5/models/
+rokae_wuji_stage3_5/pair_enumeration_equivalence.json

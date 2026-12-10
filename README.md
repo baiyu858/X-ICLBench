@@ -67,3 +67,6 @@ Task workers import shared modules from `core.common`. A task's
 live in `src/core/common/`, with compatibility variants in `common/compatibility/`.
 Task-specific replacements live in `overrides/` beside the task's scene,
 action sequence and success checks. See [the architecture guide](docs/architecture.md).
+
+The [ROKAE and Wuji Hand 1 experiment](experiments/rokae_wuji/README.md)
+documents the separate robot adapter, motion tests, and offline contact checks.

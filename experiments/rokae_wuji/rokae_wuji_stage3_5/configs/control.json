@@ -1,0 +1,45 @@
+{
+  "dt": 0.004,
+  "arm": {
+    "position_margin_rad": 0.02,
+    "velocity_limit_rad_s": 0.25,
+    "acceleration_limit_rad_s2": 1.5,
+    "profile_velocity_rad_s": 0.12,
+    "profile_acceleration_rad_s2": 0.3,
+    "target_rate_limit_rad_s": 0.12
+  },
+  "hand": {
+    "position_margin_rad": 0.02,
+    "velocity_limit_rad_s": 0.35,
+    "acceleration_limit_rad_s2": 3.0,
+    "profile_velocity_rad_s": 0.18,
+    "profile_acceleration_rad_s2": 0.5,
+    "target_rate_limit_rad_s": 0.18
+  },
+  "ik": {
+    "method": "isaaclab_dls",
+    "lambda_val": 0.04,
+    "max_iterations": 200,
+    "max_iteration_delta_rad": 0.08,
+    "position_tolerance_m": 0.0005,
+    "orientation_tolerance_rad": 0.004363323129985824
+  },
+  "acceptance": {
+    "tcp_position_error_m": 0.005,
+    "tcp_orientation_error_rad": 0.08726646259971647,
+    "home_joint_error_rad": 0.01,
+    "hand_joint_error_rad": 0.02,
+    "root_translation_drift_m": 0.001,
+    "joint_limit_violation_rad": 0.0001,
+    "minimum_robot_link_height_m": 0.15,
+    "maximum_joint_tracking_error_rad": 0.08
+  },
+  "hand_presets": {
+    "pre_grasp_ratio": 0.08,
+    "close_ratio": 0.22,
+    "maximum_test_ratio": 0.3
+  },
+  "settle_seconds": 1.0,
+  "minimum_segment_seconds": 1.5,
+  "repeat_cycles": 2
+}
