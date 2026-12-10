@@ -1,6 +1,6 @@
 """One local catalog for every task's visual Hard distractors. No task imports."""
-from xiclbench.paths import within_resource_root as _within_resource_root
-from xiclbench.paths import expand_path as _public_path, load as _public_load, loads as _public_loads
+from collection_pipeline.resource_paths import within_resource_root as _within_resource_root
+from collection_pipeline.resource_paths import expand_path as _public_path, load as _public_load, loads as _public_loads
 from pathlib import Path as _PublicPath
 import hashlib
 import json

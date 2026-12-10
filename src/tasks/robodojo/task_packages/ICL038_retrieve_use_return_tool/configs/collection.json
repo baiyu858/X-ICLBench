@@ -1,9 +1,0 @@
-{
-  "task": "ICL038_retrieve_use_return_tool",
-  "entry": "tools/run_expert.py",
-  "splits": [
-    "clean",
-    "hard"
-  ],
-  "hard_entry": "hard/run.py"
-}

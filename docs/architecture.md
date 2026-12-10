@@ -1,51 +1,71 @@
 # Code architecture
 
-`src/core/common/` holds the common base used by task workers. It supplies
-cuRobo planning adapters, X5 state/control, scene creation, camera capture,
-trajectory/depth storage and general Hard-scene utilities.
+The collection launcher decides which episode to run and whether to keep its output.
+Each task supplies its own scene, motion goals, action sequence, and success
+checks. The shared components plan and execute the motions in simulation and record
+the observations. A task can opt into a compatible implementation when it needs
+different scene, launch, or recording behavior.
 
 ```text
-scripts/collect.py
-  -> xiclbench.collection             task selection, retries and output admission
-  -> xiclbench.worker                 one isolated task process
-  -> task/tools/                      task-specific expert and action sequence
-       -> core/common/                planning, control, simulation and capture
-            -> RoboDojo / cuRobo / Isaac Sim
-       -> task success predicates     measured task outcome
+scripts/collect.py or <task>/collect.py
+  -> collection_pipeline/launcher.py      select task, split, seed, and output
+  -> collection_pipeline/task_worker.py   load the task in an isolated process
+  -> <task>/collection_tools/             generate the scene and choose actions
+       -> core/common/                    plan, execute, and record in simulation
+       -> task success checks             measure the outcome
+  -> collection_pipeline/launcher.py      accept the episode or retry the slot
 ```
 
-The task expert chooses goals, grasps, action order and feedback transitions.
-The planning layer solves motions to those goals. Task-specific scene geometry,
-contact exemptions, controllers and success conditions stay in the task package.
-This extraction does not impose a new `BaseTask` interface on existing experts.
+## Repository directories
 
 | Location | Responsibility |
 | --- | --- |
-| `src/core/common/` | Shared planning, control, scene and recording modules |
-| `src/core/common/compat/<module>/<id>/` | One copy of an alternate implementation used by multiple tasks |
-| `<task>/configs/modules.json` | Implementation selected for each module |
-| `<task>/overrides/` | Module implementations unique to that task |
-| `<task>/tools/` | Scene adapters, expert actions, local controllers and success checks |
-| `<task>/assets/`, `<task>/configs/` | Task assets, calibration and scene templates |
-| `src/assets/shared/` | Common asset library and complete texture dependencies |
-| `src/xiclbench/` | Collection orchestration, resource paths and module selection |
+| `scripts/` | Public collection and setup commands. `setup_robodojo.py` fetches the pinned native stack. `prepare_runtime.py` applies the patches and prepares the robot and task configuration. |
+| `src/collection_pipeline/` | Collection orchestration, resource resolution, and dependency checks. |
+| `src/core/common/` | Shared cuRobo planning adapters, X5 arm control, scene construction, Hard appearance, camera capture, and trajectory and depth export. |
+| `src/core/common/compatibility/` | Alternate shared implementations selected by tasks with specific launch, capture, or simulation requirements. |
+| `src/core/robodojo_patches/` | Patch applied to the pinned RoboDojo checkout for planner, robot, scene, and capture support. |
+| `src/tasks/` | Individual robot tasks, with their own executable experts, configuration, assets, and success checks. |
+| `src/assets/shared/` | Shared objects, distractor catalogs, materials, textures, and table coverings. Official robot and scene assets come from RoboDojo. |
+| `requirements/` | Python dependencies and the pinned versions for the native simulation stack. |
+| `tests/` | CPU tests for entry points, retries, module selection, and resource paths. |
 
-Workers configure the selected task before importing `core.common`. The
-package searches that task's selected compatibility and override directories,
-then the shared defaults. Each worker runs one task, so imports such as
-`core.common.native_curobo` resolve to the implementation in its manifest.
+## Collection pipeline
 
-Compatibility directories preserve existing differences in scene teardown,
-lighting, launch and data-writing behavior. They are selected dependencies,
-not extra expert versions to choose manually. Identical modules are stored once;
-implementations with different behavior are not automatically replaced by the
-most common or newest version.
+| File in `src/collection_pipeline/` | Responsibility |
+| --- | --- |
+| `launcher.py` | Lists tasks, maps Clean and Hard to their native commands, sets seeds, and supervises retries and timeouts. It accepts an episode after the worker exits successfully and the saved result reports a valid task outcome. |
+| `task_worker.py` | Configures one task and runs its native entry in a separate Python process, so each task loads the modules it selected. |
+| `resource_paths.py` | Resolves the checkout, shared assets, installed RoboDojo assets, and temporary output locations. It also resolves legacy paths in frozen asset manifests. |
+| `module_registry.py` | Loads the per-task module selection and resolves common imports to the implementation selected by the task. |
+| `dependency_check.py` | Checks availability of Python dependencies, official assets, and native source files for `--check`. |
+| `asset_overlay.py` | Creates an asset view for task-specific model replacements by referencing the official asset tree. |
 
-Frozen input manifests can still contain the previous logical
-`<task>/runtime/shared_runtime/...` paths. The path resolver maps these to the
-selected common module or shared asset root. Runtime source audits hash the
-selected implementation. Task samplers use the seed and the native or configured scene template to generate poses.
+## Inside a task package
 
-After changing a shared implementation, verify every task that selects it.
-Module-resolution tests and entry checks validate packaging; successful physical
-collection remains a separate task-level requirement.
+| Location | Responsibility |
+| --- | --- |
+| `collect.py` | Public entry for this task using the common launcher. |
+| `configs/collection.json` | Native entries and supported Clean and Hard splits. Both splits can use the same expert with different scene options. |
+| `configs/modules.json` | Implementations used by the task when it imports shared modules under `core.common`. |
+| `collection_tools/` | Scene generation, grasp and motion goals, expert action order, and task or recording validation. |
+| `assets/` | Task-specific models, calibration, and scene inputs. |
+| `overrides/` | Implementations unique to this task. A task using shared implementations needs only its module selection. |
+
+## Example episode
+
+```bash
+python scripts/collect.py --task ICL020 --split hard --seed 43 --dry-run
+```
+
+The dry run prints the native command. During collection, ICL020 generates the
+four-button layout from the seed, selects motion goals for the ordered presses,
+and checks that the buttons are pressed and released and the arms return home.
+The shared cuRobo adapter plans trajectories to the selected goals. The
+Hard scene adds sampled obstacles and appearance changes. The worker writes the
+episode result and synchronized recordings, and failed attempts and logs go into
+`.attempts/` under the output directory.
+
+See [the task list](tasks.md) for entry points and [installation](installation.md)
+for simulator and asset setup. Entry and dependency tests cover packaging.
+Physical validation runs a complete episode and verifies the saved data.

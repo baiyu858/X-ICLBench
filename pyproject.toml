@@ -9,8 +9,8 @@ description = "Native robot task collection for X-ICLBench"
 requires-python = ">=3.11"
 
 [project.scripts]
-xiclbench-collect = "xiclbench.collection:main"
+xiclbench-collect = "collection_pipeline.launcher:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
-include = ["xiclbench*", "core", "core.common*"]
+include = ["collection_pipeline*", "core", "core.common*"]

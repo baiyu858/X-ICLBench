@@ -6,7 +6,7 @@ joint/Cartesian streams, and a depth table containing little-endian uint16
 millimetres.  Imports are lazy so collectors that only write native traces do
 not need pyarrow until export time.
 """
-from xiclbench.paths import expand_path as _public_path, load as _public_load, loads as _public_loads
+from collection_pipeline.resource_paths import expand_path as _public_path, load as _public_load, loads as _public_loads
 from pathlib import Path as _PublicPath
 from pathlib import Path
 DEPTH_SCALE_M = 0.001

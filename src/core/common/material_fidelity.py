@@ -4,7 +4,7 @@ Identical signatures are necessary, not sufficient: native RTX visual acceptance
 is still required. Different shader conversions need a separately reviewed proof;
 this gate never declares a guessed single-color/PBR approximation equivalent.
 """
-from xiclbench.paths import expand_path as _public_path, load as _public_load, loads as _public_loads
+from collection_pipeline.resource_paths import expand_path as _public_path, load as _public_load, loads as _public_loads
 from pathlib import Path as _PublicPath
 import collections
 import hashlib

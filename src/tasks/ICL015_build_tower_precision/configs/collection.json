@@ -1,0 +1,9 @@
+{
+  "task": "ICL015_build_tower_precision",
+  "entry": "collection_tools/run_expert.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "hard_entry": "collection_tools/run_expert.py"
+}

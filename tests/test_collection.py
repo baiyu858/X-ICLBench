@@ -12,7 +12,7 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'src'))
-from xiclbench import collection
+from collection_pipeline import launcher as collection
 
 
 class CollectionContract(unittest.TestCase):
@@ -24,7 +24,7 @@ class CollectionContract(unittest.TestCase):
                     self.assertEqual(collection.main(['--task', task, '--split', split, '--dry-run']), 0)
                     command = json.loads(output.getvalue())['commands'][0]
                     entry = command[command.index('--entry') + 1]
-                    self.assertTrue((ROOT / 'src/tasks/robodojo/task_packages' / task / entry).is_file())
+                    self.assertTrue((ROOT / 'src/tasks' / task / entry).is_file())
                     self.assertFalse(any('/nas/' in arg or '/autodl-fs/' in arg for arg in command))
 
     def test_renamed_task_ids_resolve_to_the_same_collector(self):
@@ -94,7 +94,7 @@ class CollectionContract(unittest.TestCase):
             collection.main(['--task', 'T02', '--dry-run', '--', '--output-dir', '/tmp/unmanaged'])
 
     def test_dynamic_background_dependency_and_root_config_are_bundled(self):
-        task = ROOT / 'src/tasks/robodojo/task_packages/ICL001_pick_place_block'
+        task = ROOT / 'src/tasks/ICL001_pick_place_block'
         self.assertTrue((task / 'randomization.json').is_file())
         self.assertTrue((ROOT / 'src/core/common/background_randomization.py').is_file())
 

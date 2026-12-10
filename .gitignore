@@ -12,5 +12,5 @@ build/
 dist/
 *.log
 /core
-src/tasks/robodojo/task_packages/*/runtime/Assets
+src/tasks/*/runtime/Assets
 src/tasks/**/reports/

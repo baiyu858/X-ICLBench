@@ -1,0 +1,10 @@
+{
+  "task": "ICL014_fasten_screws",
+  "entry": "collection_tools/run_t14_expert.py",
+  "hard_entry": "collection_tools/run_t14_expert.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "legacy_name": "T14_fasten_screws"
+}

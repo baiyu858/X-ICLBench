@@ -4,7 +4,7 @@ Uses the shared frozen asset pools, lighting, materials and USD application.
 Only the sampler is specialized: largest-first packing in the visible perimeter,
 with the shared conservative circular footprints and 4 cm clearance retained.
 """
-from xiclbench.paths import expand_path as _public_path, load as _public_load, loads as _public_loads
+from collection_pipeline.resource_paths import expand_path as _public_path, load as _public_load, loads as _public_loads
 from pathlib import Path as _PublicPath
 from dataclasses import asdict, replace
 from itertools import product

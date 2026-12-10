@@ -10,7 +10,7 @@ import unittest
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
-from xiclbench.paths import load, canonical_config, x5_config_digest
+from collection_pipeline.resource_paths import load, canonical_config, x5_config_digest
 
 
 class ResourceConfiguration(unittest.TestCase):
@@ -19,10 +19,10 @@ class ResourceConfiguration(unittest.TestCase):
         code = '''
 import random
 import sys
-from xiclbench.paths import configure
+from collection_pipeline.resource_paths import configure
 root = configure('ICL020_press_button_sequence')
-sys.path.insert(0, str(root / 'src/tasks/robodojo'))
-from task_packages.ICL020_press_button_sequence.tools.expert.scene import generate_layout
+sys.path.insert(0, str(root / 'src'))
+from tasks.ICL020_press_button_sequence.collection_tools.expert.scene import generate_layout
 template = {'Articulation': {'SpringButton': [
     {'label': f'button{i}', 'category_idx': category}
     for i, category in enumerate((2, 2, 3))]}, 'Geometry': {'number_card': [{}]}}
@@ -47,11 +47,11 @@ assert len(template['Articulation']['SpringButton']) == 3
         code = '''
 import os, sys
 from pathlib import Path
-from xiclbench.paths import configure
+from collection_pipeline.resource_paths import configure
 configure('ICL057_play_Xylophone')
 task = Path(os.environ['XICLBENCH_TASK_ROOT'])
 sys.path.insert(0, str(task.parent.parent))
-from task_packages.ICL057_play_Xylophone.tools.hard_interface import config
+from tasks.ICL057_play_Xylophone.collection_tools.hard_interface import config
 for slot in (0, 49, 50, 74):
     selected = config(slot, 42)
     assert Path(selected.catalog_path).is_relative_to(task / 'assets')

@@ -1,5 +1,5 @@
 """CPU geometry checks for the real URDF X5 fingers; never executes IK paths."""
-from xiclbench.paths import expand_path as _public_path, load as _public_load, loads as _public_loads
+from collection_pipeline.resource_paths import expand_path as _public_path, load as _public_load, loads as _public_loads
 from pathlib import Path as _PublicPath
 from functools import lru_cache
 from pathlib import Path

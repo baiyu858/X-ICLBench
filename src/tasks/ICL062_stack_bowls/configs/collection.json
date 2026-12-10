@@ -1,0 +1,9 @@
+{
+  "task": "ICL062_stack_bowls",
+  "entry": "collection_tools/run_expert.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "hard_entry": "collection_tools/run_expert.py"
+}

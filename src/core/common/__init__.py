@@ -5,7 +5,7 @@ were previously bundled with that task; no planner or physics policy is merged.
 """
 from pathlib import Path
 
-from xiclbench.modules import module_paths
+from collection_pipeline.module_registry import module_paths
 
 _common = Path(__file__).parent
 __path__ = list(dict.fromkeys([str(p.parent) for p in module_paths().values()

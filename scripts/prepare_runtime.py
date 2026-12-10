@@ -9,12 +9,12 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'src'))
-from xiclbench.paths import configure
+from collection_pipeline.resource_paths import configure
 
 
 def apply_runtime_patch(native):
     """Install the native planner/camera fixes used by the collection source."""
-    patch = (ROOT / 'src/core/robodojo/runtime.patch').read_text()
+    patch = (ROOT / 'src/core/robodojo_patches/collection_support.patch').read_text()
     sections = re.split(r'(?=^diff --git )', patch, flags=re.MULTILINE)
     for section in filter(str.strip, sections):
         command = ['git', '-C', str(native), 'apply', '--check', '-']
@@ -45,8 +45,8 @@ def main():
     if (native / 'Assets').resolve() != assets.resolve():
         parser.error('Link the configured asset directory at ROBODOJO_ROOT/Assets before preparing the overlay')
     apply_runtime_patch(native)
-    subprocess.run([sys.executable, '-m', 'xiclbench.worker', '--task', 'ICL001_pick_place_block',
-                    '--entry', 'tools/install_to_robodojo.py', '--', str(native)], check=True,
+    subprocess.run([sys.executable, '-m', 'collection_pipeline.task_worker', '--task', 'ICL001_pick_place_block',
+                    '--entry', 'collection_tools/install_to_robodojo.py', '--', str(native)], check=True,
                    env={**os.environ, 'PYTHONPATH': str(ROOT / 'src')})
 
 

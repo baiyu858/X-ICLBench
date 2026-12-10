@@ -1,0 +1,9 @@
+{
+  "task": "ICL059_push_T",
+  "entry": "collection_tools/run_push_t_expert.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "hard_entry": "collection_tools/run_push_t_expert.py"
+}

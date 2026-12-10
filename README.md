@@ -28,7 +28,7 @@ python scripts/collect.py --task ICL002 --split clean --gpu 0 --seed 42 \
 Each task also has its own entry:
 
 ```bash
-python src/tasks/robodojo/task_packages/ICL002_hanging_mug/collect.py \
+python src/tasks/ICL002_hanging_mug/collect.py \
     --split hard --gpu 0 --episodes 1 --output outputs/ICL002-hard
 ```
 
@@ -40,18 +40,18 @@ See [task interfaces](docs/tasks.md) for supported variants and required inputs.
 
 ```text
 src/
-├── xiclbench/                         collection and resource configuration
+├── collection_pipeline/              task launch, retry, and resource selection
 ├── assets/shared/                    common object assets and textures
 ├── core/
 │   ├── common/                       shared planning, control, scenes and capture
-│   │   └── compat/                   shared compatibility implementations
-│   └── robodojo/runtime.patch        native planner and capture fixes
-└── tasks/robodojo/task_packages/
+│   │   └── compatibility/            shared compatibility implementations
+│   └── robodojo_patches/             patches applied to the pinned simulator stack
+└── tasks/
     └── <task>/
         ├── collect.py                 public collection entry
         ├── configs/collection.json    native entry and supported variants
         ├── configs/modules.json      selected shared modules
-        ├── tools/                     expert implementation and dependencies
+        ├── collection_tools/          task scene, actions, and success checks
         ├── assets/                   task geometry and calibration
         └── overrides/                task-specific module implementations
 scripts/                              setup and collection launchers
@@ -64,6 +64,6 @@ Development queues, collection inventories, historical data receipts and source-
 
 Task workers import shared modules from `core.common`. A task's
 `configs/modules.json` selects its implementations. Modules used by several tasks
-live in `src/core/common/`, with compatibility variants in `common/compat/`.
+live in `src/core/common/`, with compatibility variants in `common/compatibility/`.
 Task-specific replacements live in `overrides/` beside the task's scene,
 action sequence and success checks. See [the architecture guide](docs/architecture.md).

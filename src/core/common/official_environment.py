@@ -3,7 +3,7 @@
 Do not compose the adapted tabletop, move bases/objects, or override physics here.
 The task's native loaders and saved layout own all non-camera scene properties.
 """
-from xiclbench.paths import expand_path as _public_path, load as _public_load, loads as _public_loads
+from collection_pipeline.resource_paths import expand_path as _public_path, load as _public_load, loads as _public_loads
 from pathlib import Path as _PublicPath
 import math
 import copy

@@ -4,23 +4,23 @@ The 17 registered tasks each expose `--split clean` and `--split hard` through t
 
 | Task | Variants | Native episode entry |
 | --- | --- | --- |
-| ICL001_pick_place_block | clean, hard | `tools/run_p00_oracle.py` |
-| ICL002_hanging_mug | clean, hard | `tools/run_t02_expert.py` |
-| ICL003_stack_blocks_three | clean, hard | `tools/run_expert.py` |
-| ICL005_beat_block_hammer | clean, hard | `tools/run_expert.py` |
-| ICL011_plug_in_charger | clean, hard | `tools/run_expert.py` |
-| ICL012_insert_tubes | clean, hard | `tools/run_t12_bimanual.py` |
-| ICL013_insert_key_turn | clean, hard | `tools/run_expert.py` |
-| ICL014_fasten_screws | clean, hard | `tools/run_t14_expert.py` |
-| ICL015_build_tower_precision | clean, hard | `tools/run_expert.py` |
-| ICL020_press_button_sequence | clean, hard | `tools/run_expert.py` |
-| ICL032_sort_blocks_size | clean, hard | `tools/collect_t32_experts.py` |
-| ICL035_fill_pen_holder | clean, hard | `tools/run_t15_expert.py` |
-| ICL038_retrieve_use_return_tool | clean, hard | `tools/run_expert.py` |
-| ICL057_play_Xylophone | clean, hard | `tools/check_integration.py` |
-| ICL059_push_T | clean, hard | `tools/run_push_t_expert.py` |
-| ICL060_put_bottles_into_dustbin | clean, hard | `tools/run_expert.py` |
-| ICL062_stack_bowls | clean, hard | `tools/run_expert.py` |
+| ICL001_pick_place_block | clean, hard | `collection_tools/run_p00_oracle.py` |
+| ICL002_hanging_mug | clean, hard | `collection_tools/run_t02_expert.py` |
+| ICL003_stack_blocks_three | clean, hard | `collection_tools/run_expert.py` |
+| ICL005_beat_block_hammer | clean, hard | `collection_tools/run_expert.py` |
+| ICL011_plug_in_charger | clean, hard | `collection_tools/run_expert.py` |
+| ICL012_insert_tubes | clean, hard | `collection_tools/run_t12_bimanual.py` |
+| ICL013_insert_key_turn | clean, hard | `collection_tools/run_expert.py` |
+| ICL014_fasten_screws | clean, hard | `collection_tools/run_t14_expert.py` |
+| ICL015_build_tower_precision | clean, hard | `collection_tools/run_expert.py` |
+| ICL020_press_button_sequence | clean, hard | `collection_tools/run_expert.py` |
+| ICL032_sort_blocks_size | clean, hard | `collection_tools/collect_t32_experts.py` |
+| ICL035_fill_pen_holder | clean, hard | `collection_tools/run_t15_expert.py` |
+| ICL038_retrieve_use_return_tool | clean, hard | `collection_tools/run_expert.py` |
+| ICL057_play_Xylophone | clean, hard | `collection_tools/check_integration.py` |
+| ICL059_push_T | clean, hard | `collection_tools/run_push_t_expert.py` |
+| ICL060_put_bottles_into_dustbin | clean, hard | `collection_tools/run_expert.py` |
+| ICL062_stack_bowls | clean, hard | `collection_tools/run_expert.py` |
 
 Default collection generates a fresh initial scene from `--seed`. Hard
 also uses the slot and `--batch-seed` to schedule lighting and select the

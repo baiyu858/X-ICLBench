@@ -1,5 +1,5 @@
 """CPU X5 FK/IK from the same URDF as the runtime robot; no CUDA planner."""
-from xiclbench.paths import expand_path as _public_path, load as _public_load, loads as _public_loads
+from collection_pipeline.resource_paths import expand_path as _public_path, load as _public_load, loads as _public_loads
 from pathlib import Path as _PublicPath
 import xml.etree.ElementTree as ET
 import numpy as np

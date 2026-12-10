@@ -1,0 +1,10 @@
+{
+  "task": "ICL020_press_button_sequence",
+  "entry": "collection_tools/run_expert.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "hard_entry": "collection_tools/run_expert.py",
+  "legacy_name": "T20_press_button_sequence"
+}

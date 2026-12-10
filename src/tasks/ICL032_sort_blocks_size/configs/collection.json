@@ -1,0 +1,10 @@
+{
+  "task": "ICL032_sort_blocks_size",
+  "entry": "collection_tools/collect_t32_experts.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "hard_entry": "collection_tools/collect_t32_experts.py",
+  "legacy_name": "T32_sort_blocks_size"
+}

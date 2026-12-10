@@ -1,0 +1,10 @@
+{
+  "task": "ICL035_fill_pen_holder",
+  "entry": "collection_tools/run_t15_expert.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "hard_entry": "collection_tools/run_t15_expert.py",
+  "legacy_name": "T15_fill_pen_holder"
+}

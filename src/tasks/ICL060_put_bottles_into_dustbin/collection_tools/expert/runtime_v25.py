@@ -1,0 +1,96 @@
+"""Search checked recipient entries and giver retreats during physical exchange."""
+from collection_pipeline.resource_paths import expand_path as _public_path, load as _public_load, loads as _public_loads
+from pathlib import Path as _PublicPath
+import numpy as np
+from scipy.spatial.transform import Rotation
+from .runtime_v24 import Episode as BaseEpisode
+from .runtime_v23 import fatal_planning_error
+from .runtime import TCP, OPEN
+
+class Episode(BaseEpisode):
+
+    def handover(self, giver, label):
+        receiver = self.arms[1 - giver.index]
+        (center, giver_r, path) = self.plan_handover_stage(giver, label, self.payload_offsets[label], self.payload_rotations[label], giver.robot.get_joint_positions()[giver.arm])
+        self.move_object(giver, label, center, giver_r, 'handover_stage', path=path)
+        (center, object_r) = self.pose(label)
+        receiver.target = label
+        audit = []
+        selected = None
+        initial = receiver.robot.get_joint_positions()[receiver.arm]
+        for band in (-0.065, 0.065, -0.045, 0.045):
+            for yaw in (0.0, -25.0, 25.0):
+                self.check_time_budget()
+                direction = Rotation.from_euler('z', yaw, degrees=True).apply([1.0 if receiver.index == 0 else -1.0, 0.0, 0.0])
+                side = np.array([0.0, 0.0, 1.0])
+                rotation = np.column_stack([direction, side, np.cross(direction, side)])
+                target = center + band * object_r[:, 2] - rotation @ TCP
+                pre = target - 0.055 * direction
+                for high in (False, True):
+                    try:
+                        if high:
+                            upper = pre + np.array([0.0, 0.0, 0.09])
+                            p0 = self.curobo_backend.plan_pose(receiver.index, initial, upper, rotation, 'handover_approach', label)
+                            p1 = self.curobo_backend.plan_pose(receiver.index, p0[-1], pre, rotation, 'handover_approach', label)
+                            entry = np.concatenate([p0, p1[1:]])
+                        else:
+                            entry = self.curobo_backend.plan_pose(receiver.index, initial, pre, rotation, 'handover_approach', label)
+                        contact = self.curobo_backend.plan_pose(receiver.index, entry[-1], target, rotation, 'handover_approach', label)
+                        if hasattr(self, 'self_mesh_clearance'):
+                            self.verify_self_collision_path(receiver, entry, 'handover_approach')
+                            self.verify_self_collision_path(receiver, contact, 'handover_approach')
+                    except RuntimeError as exc:
+                        if fatal_planning_error(exc):
+                            raise
+                        audit.append(dict(band_m=band, yaw_deg=yaw, high_entry=high, passed=False, error=str(exc)))
+                        continue
+                    selected = (pre, target, rotation, entry, contact)
+                    audit.append(dict(band_m=band, yaw_deg=yaw, high_entry=high, passed=True))
+                    break
+                if selected is not None:
+                    break
+            if selected is not None:
+                break
+        self.result.setdefault('recipient_entry_search', []).append(dict(label=label, attempts=audit))
+        if selected is None:
+            raise RuntimeError(label + ': all checked recipient entry routes failed')
+        (pre, target, rotation, entry, contact) = selected
+        self.move(receiver, pre, rotation, 'handover_approach', label, path=entry)
+        self.move(receiver, target, rotation, 'handover_approach', label, path=contact)
+        self.close_on_contact(receiver, label)
+        self.grip(giver, OPEN, 0.1)
+        giver.target = None
+        self.wait(0.04)
+        (giver_p, giver_r) = giver.pose()
+        away = np.array([-1.0 if giver.index == 0 else 1.0, 0.0, 0.0])
+        retreats = []
+        for delta in (away * 0.1, away * 0.07 + np.array([0.0, 0.0, 0.04]), away * 0.07 + np.array([0.0, -0.04, 0.0]), away * 0.07 + np.array([0.0, 0.04, 0.0])):
+            try:
+                route = self.curobo_backend.plan_pose(giver.index, giver.robot.get_joint_positions()[giver.arm], giver_p + delta, giver_r, 'handover_retreat')
+                if hasattr(self, 'self_mesh_clearance'):
+                    self.verify_self_collision_path(giver, route, 'handover_retreat')
+            except RuntimeError as exc:
+                if fatal_planning_error(exc):
+                    raise
+                retreats.append(dict(delta_m=delta.tolist(), passed=False, error=str(exc)))
+                continue
+            retreats.append(dict(delta_m=delta.tolist(), passed=True))
+            self.move(giver, giver_p + delta, giver_r, 'handover_retreat', path=route)
+            break
+        else:
+            raise RuntimeError(label + ': all checked giver retreat routes failed')
+        self.result.setdefault('giver_retreat_search', []).append(dict(label=label, attempts=retreats))
+        (before, object_r) = self.pose(label)
+        (tool_p, tool_r) = receiver.pose()
+        self.payload_offsets[label] = tool_r.T @ (before - tool_p)
+        self.payload_rotations[label] = tool_r.T @ object_r
+        self.move_object(receiver, label, before + np.array([0, 0, 0.028]), tool_r, 'trial_lift')
+        (after, _) = self.pose(label)
+        if after[2] - before[2] < 0.01:
+            raise RuntimeError(label + ': physical handover failed')
+        self.handover_count += 1
+        self.result.setdefault('handovers', []).append(dict(label=label, giver=giver.index, receiver=receiver.index, rise_m=float(after[2] - before[2])))
+        receiver.mark('lift_clear')
+        route = self.curobo_backend.plan_joints(giver.index, giver.robot.get_joint_positions()[giver.arm], self.parking[giver.index], 'return_to_origin')
+        self.follow(giver, route, 'return_to_origin')
+        return receiver

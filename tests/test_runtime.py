@@ -15,11 +15,11 @@ class CommonModules(unittest.TestCase):
         code = '''
 import hashlib, sys
 from pathlib import Path
-from xiclbench.paths import configure
-from xiclbench.modules import module_path
+from collection_pipeline.resource_paths import configure
+from collection_pipeline.module_registry import module_path
 root = configure('ICL032_sort_blocks_size')
-sys.path.insert(0, str(root / 'src/tasks/robodojo'))
-from task_packages.ICL032_sort_blocks_size.tools.t32_hard import batch_plan
+sys.path.insert(0, str(root / 'src'))
+from tasks.ICL032_sort_blocks_size.collection_tools.t32_hard import batch_plan
 plan = batch_plan(42, 42, count=1)
 for name, expected in plan['shared_sources_sha256'].items():
     assert hashlib.sha256(module_path(name).read_bytes()).hexdigest() == expected
@@ -35,8 +35,8 @@ for name, expected in plan['shared_sources_sha256'].items():
         code = '''
 import importlib.util, json, os, sys
 from pathlib import Path
-from xiclbench.paths import configure, expand_path
-from xiclbench.modules import module_paths
+from collection_pipeline.resource_paths import configure, expand_path
+from collection_pipeline.module_registry import module_paths
 configure(sys.argv[1])
 task = Path(os.environ['XICLBENCH_TASK_ROOT'])
 root = configure()
@@ -55,7 +55,7 @@ assert CURATED_CATALOG.is_relative_to(assets), CURATED_CATALOG
 assert DEFAULT_CATALOG.is_relative_to(assets), DEFAULT_CATALOG
 assert Path(expand_path('${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/unified/catalog.json')).is_file()
 '''
-        for manifest in sorted((ROOT / 'src/tasks/robodojo/task_packages').glob('*/configs/modules.json')):
+        for manifest in sorted((ROOT / 'src/tasks').glob('*/configs/modules.json')):
             task = manifest.parent.parent.name
             with self.subTest(task=task):
                 result = subprocess.run([sys.executable, '-c', code, task],
@@ -65,7 +65,7 @@ assert Path(expand_path('${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/di
 
     def test_identical_implementations_are_stored_once_and_task_overrides_stay_local(self):
         implementations = {}
-        for manifest in sorted((ROOT / 'src/tasks/robodojo/task_packages').glob('*/configs/modules.json')):
+        for manifest in sorted((ROOT / 'src/tasks').glob('*/configs/modules.json')):
             task = manifest.parent.parent
             self.assertFalse((task / 'runtime').exists())
             for name, relative in json.loads(manifest.read_text())['modules'].items():

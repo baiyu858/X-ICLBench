@@ -1,0 +1,10 @@
+{
+  "task": "ICL001_pick_place_block",
+  "entry": "collection_tools/run_p00_oracle.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "hard_entry": "collection_tools/run_p00_oracle.py",
+  "legacy_name": "T01_pick_place_block"
+}

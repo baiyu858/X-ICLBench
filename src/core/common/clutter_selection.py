@@ -1,6 +1,6 @@
 """Frozen per-task clutter pools for 50 training and 25 evaluation episodes."""
-from xiclbench.paths import canonical_config as _canonical_config
-from xiclbench.paths import expand_path as _public_path, load as _public_load, loads as _public_loads
+from collection_pipeline.resource_paths import canonical_config as _canonical_config
+from collection_pipeline.resource_paths import expand_path as _public_path, load as _public_load, loads as _public_loads
 from pathlib import Path as _PublicPath
 import hashlib
 import json
