@@ -1,0 +1,71 @@
+{
+  "camera_position_m": [
+    0,
+    0.025,
+    1.865
+  ],
+  "camera_target_m": [
+    0,
+    0.025,
+    0.765
+  ],
+  "camera_orientation_wxyz": [
+    1,
+    0,
+    0,
+    0
+  ],
+  "camera_intrinsics_status": "approximate_preview_values_not_calibrated",
+  "camera_height_above_table_m": 1.105,
+  "camera_horizontal_fov_deg": 42.41803935862575,
+  "camera_vertical_fov_deg": 32.45439359526891,
+  "camera_focal_length_mm": 27.0,
+  "table_dimensions_m": [
+    1.26,
+    0.94,
+    0.76
+  ],
+  "white_mat_dimensions_m": [
+    0.96,
+    0.67,
+    0.005
+  ],
+  "rack_center_m": [
+    0,
+    0.12,
+    0.765
+  ],
+  "tube_tip_positions_m": [
+    [
+      -0.255,
+      -0.205,
+      0.775
+    ],
+    [
+      -0.255,
+      -0.115,
+      0.775
+    ],
+    [
+      -0.255,
+      -0.025,
+      0.775
+    ]
+  ],
+  "layout_status": "fixed_visual_blockout_not_random_layout_or_robot_task",
+  "robot_included": false,
+  "background_surface_materials": "UsdPreviewSurface_approximation",
+  "screen_prims": [
+    "/World/Environment/Backboard",
+    "/World/Environment/LeftScreen",
+    "/World/Environment/RightScreen"
+  ],
+  "appearance_overrides": "opaque colored tubes; charcoal rack; source asset geometry unchanged",
+  "scene_usd": "scene.usda",
+  "asset_references_relative_to_scene_usd": {
+    "rack": "assets/rack/object.usd",
+    "tube_red": "assets/tube_red/object.usd",
+    "tube_yellow": "assets/tube_yellow/object.usd",
+    "tube_green": "assets/tube_green/object.usd"
+  }
+}

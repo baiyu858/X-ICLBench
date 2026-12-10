@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "units": "m",
+  "asset_id": "robodojo_t15_pen_00001_scaled",
+  "role": "pen",
+  "usd": "assets/pen/object.usd",
+  "source_category": "pen",
+  "source_index": "00001",
+  "source_sha256": "41e4041e99bf385d7279935e02761e0d4ecc61f526377b38d990da3fe6eaced5",
+  "uniform_scale": 1.034482682077275,
+  "target_height_or_length_m": 0.15,
+  "measured_extents_m": [
+    0.014275861336753293,
+    0.01324137796795577,
+    0.150000005138331
+  ],
+  "origin": "bottom_center",
+  "source_physics": "preserved; dynamic interaction not yet validated",
+  "geometry": {
+    "aligned_bbox": {
+      "min": [
+        -0.007137930668534681,
+        -0.0066206889969296955,
+        -2.565449921942964e-09
+      ],
+      "max": [
+        0.007137930668218611,
+        0.006620688971026074,
+        0.1500000025728811
+      ],
+      "extents": [
+        0.014275861336753293,
+        0.01324137796795577,
+        0.150000005138331
+      ]
+    }
+  },
+  "validation": {
+    "usd_parse": true,
+    "target_dimension": true,
+    "physx_interaction": "not_run"
+  }
+}

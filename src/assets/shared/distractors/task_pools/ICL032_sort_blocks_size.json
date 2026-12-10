@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "policy": "task15_episode9to11_train50_eval25_shared_v2",
+  "task_id": "ICL032_sort_blocks_size",
+  "seed": 0,
+  "pool_size": 15,
+  "catalog_sha256": "2df47d1ad459f4e9b5fc725b72b09e935f19e1fd26a5013e662ff809d8437f55",
+  "pools": {
+    "train": [
+      "bowl_blue",
+      "bowl_green",
+      "button_green",
+      "ceramic_cup",
+      "eraser",
+      "mineral_water_bottle",
+      "onion",
+      "pen",
+      "phone",
+      "potato",
+      "red_food_tongs",
+      "remote_control",
+      "starfruit",
+      "tape_roll",
+      "toaster"
+    ],
+    "eval": [
+      "badminton_racket",
+      "button_red",
+      "calculator",
+      "camera",
+      "gamepad",
+      "mineral_water_bottle",
+      "mini_fan",
+      "onion",
+      "peach",
+      "red_food_tongs",
+      "small_speaker",
+      "table_tennis_paddle",
+      "tissue_box",
+      "trophy",
+      "xylophone"
+    ]
+  },
+  "excluded_asset_ids": [
+    "building_block_blue",
+    "building_block_green",
+    "building_block_red",
+    "building_block_yellow",
+    "square_block_1",
+    "square_block_2",
+    "square_block_3",
+    "square_block_4",
+    "square_block_5"
+  ],
+  "episode_ranges": {
+    "train": [
+      0,
+      49
+    ],
+    "eval": [
+      50,
+      74
+    ]
+  },
+  "pool_sha256": "a414bb8645fabf08cb1f0b562d1fb801833446f302b72bb13d82e8c5df554780"
+}

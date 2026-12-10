@@ -1,0 +1,7 @@
+{
+  "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/toy_plane/00000/object.usdz",
+  "source_sha256": "066dc5617a35672437f5e3fcf800e819ca8400399a04103435c985e5aec1e9ee",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "existing repository asset"
+}

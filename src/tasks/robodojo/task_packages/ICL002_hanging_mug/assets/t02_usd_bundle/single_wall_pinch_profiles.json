@@ -1,0 +1,1704 @@
+{
+  "version": 2,
+  "mode": "single_wall_open_descent_v7",
+  "physical_execution": "not_run",
+  "scope": "sampled geometry only; closing force, lift retention and hook execution need PhysX",
+  "mugs": {
+    "0": {
+      "profiles": [
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.02,
+          "grasp_local_m": [
+            -0.07026051539105985,
+            6.757176311879729e-18,
+            0.017337996065616607
+          ],
+          "wall_thickness_m": 0.003843093596926958,
+          "contact_joint_position_m": 0.0021640625,
+          "source_wall_midpoint_local_m": [
+            -0.07090114039105985,
+            6.835630247450106e-18,
+            0.017337996065616607
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0041640625,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0041640625,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.015083983540534973,
+            0.0
+          ],
+          "inner_wall_radius_m": 0.0538956100520614,
+          "outer_wall_radius_m": 0.05773870364898836,
+          "centre_shift_radial_m": -0.0006406249999999999,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.02,
+          "grasp_local_m": [
+            -0.07024391382855985,
+            6.755143206842082e-18,
+            0.017337996065616607
+          ],
+          "wall_thickness_m": 0.003843093596926958,
+          "contact_joint_position_m": 0.0021767578125,
+          "source_wall_midpoint_local_m": [
+            -0.07090114039105985,
+            6.835630247450106e-18,
+            0.017337996065616607
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0041767578125,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0041767578125,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.015083983540534973,
+            0.0
+          ],
+          "inner_wall_radius_m": 0.0538956100520614,
+          "outer_wall_radius_m": 0.05773870364898836,
+          "centre_shift_radial_m": -0.0006572265625,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.015,
+          "grasp_local_m": [
+            -0.0700837020887727,
+            6.7355229274104636e-18,
+            0.022337996065616608
+          ],
+          "wall_thickness_m": 0.003734043838522952,
+          "contact_joint_position_m": 0.0023398437500000003,
+          "source_wall_midpoint_local_m": [
+            -0.0707965927137727,
+            6.8228268496153044e-18,
+            0.022337996065616608
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.004339843750000001,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.004339843750000001,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.015083983540534973,
+            0.0
+          ],
+          "inner_wall_radius_m": 0.05384558725397625,
+          "outer_wall_radius_m": 0.0575796310924992,
+          "centre_shift_radial_m": -0.0007128906250000001,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.015,
+          "grasp_local_m": [
+            -0.0700700302137727,
+            6.733848605614755e-18,
+            0.022337996065616608
+          ],
+          "wall_thickness_m": 0.003734043838522952,
+          "contact_joint_position_m": 0.002349609375,
+          "source_wall_midpoint_local_m": [
+            -0.0707965927137727,
+            6.8228268496153044e-18,
+            0.022337996065616608
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.004349609375000001,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.004349609375000001,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.015083983540534973,
+            0.0
+          ],
+          "inner_wall_radius_m": 0.05384558725397625,
+          "outer_wall_radius_m": 0.0575796310924992,
+          "centre_shift_radial_m": -0.0007265625000000001,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.01,
+          "grasp_local_m": [
+            -0.0699520728513817,
+            6.719402994985957e-18,
+            0.027337996065616606
+          ],
+          "wall_thickness_m": 0.0035759316914358713,
+          "contact_joint_position_m": 0.0023720703125,
+          "source_wall_midpoint_local_m": [
+            -0.0704784400388817,
+            6.7838643841207636e-18,
+            0.027337996065616606
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0043720703125,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0043720703125,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.015083983540534973,
+            0.0
+          ],
+          "inner_wall_radius_m": 0.0536064906526288,
+          "outer_wall_radius_m": 0.05718242234406467,
+          "centre_shift_radial_m": -0.0005263671875,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.01,
+          "grasp_local_m": [
+            -0.0699364478513817,
+            6.717489484362289e-18,
+            0.027337996065616606
+          ],
+          "wall_thickness_m": 0.0035759316914358713,
+          "contact_joint_position_m": 0.0023837890625,
+          "source_wall_midpoint_local_m": [
+            -0.0704784400388817,
+            6.7838643841207636e-18,
+            0.027337996065616606
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0043837890625,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0043837890625,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.015083983540534973,
+            0.0
+          ],
+          "inner_wall_radius_m": 0.0536064906526288,
+          "outer_wall_radius_m": 0.05718242234406467,
+          "centre_shift_radial_m": -0.0005419921875,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        }
+      ],
+      "rejected": []
+    },
+    "1": {
+      "profiles": [
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.02,
+          "grasp_local_m": [
+            -0.06022377394985438,
+            5.9561803936964005e-05,
+            0.014290004521608352
+          ],
+          "wall_thickness_m": 0.0031582922225591864,
+          "contact_joint_position_m": 0.0037353515624999997,
+          "source_wall_midpoint_local_m": [
+            -0.06195912551235438,
+            5.9561803936964215e-05,
+            0.014290004521608352
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.005735351562499999,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.005735351562499999,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.013781728222966194,
+            5.956180393695831e-05
+          ],
+          "inner_wall_radius_m": 0.04659825117810859,
+          "outer_wall_radius_m": 0.04975654340066778,
+          "centre_shift_radial_m": -0.0017353515624999997,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.02,
+          "grasp_local_m": [
+            -0.06022670363735438,
+            5.9561803936964005e-05,
+            0.014290004521608352
+          ],
+          "wall_thickness_m": 0.0031582922225591864,
+          "contact_joint_position_m": 0.0037285156249999996,
+          "source_wall_midpoint_local_m": [
+            -0.06195912551235438,
+            5.9561803936964215e-05,
+            0.014290004521608352
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.005728515625,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.005728515625,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.013781728222966194,
+            5.956180393695831e-05
+          ],
+          "inner_wall_radius_m": 0.04659825117810859,
+          "outer_wall_radius_m": 0.04975654340066778,
+          "centre_shift_radial_m": -0.0017324218749999998,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.015,
+          "grasp_local_m": [
+            -0.059831286721876153,
+            5.956180393696395e-05,
+            0.019290004521608353
+          ],
+          "wall_thickness_m": 0.0030693509855785617,
+          "contact_joint_position_m": 0.0035234375000000005,
+          "source_wall_midpoint_local_m": [
+            -0.06113402109687616,
+            5.9561803936964113e-05,
+            0.019290004521608353
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.005523437500000001,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.005523437500000001,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.013781728222966194,
+            5.956180393695831e-05
+          ],
+          "inner_wall_radius_m": 0.04581761738112068,
+          "outer_wall_radius_m": 0.04888696836669924,
+          "centre_shift_radial_m": -0.0013027343750000005,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.015,
+          "grasp_local_m": [
+            -0.059836169534376156,
+            5.956180393696396e-05,
+            0.019290004521608353
+          ],
+          "wall_thickness_m": 0.0030693509855785617,
+          "contact_joint_position_m": 0.0035146484375000006,
+          "source_wall_midpoint_local_m": [
+            -0.06113402109687616,
+            5.9561803936964113e-05,
+            0.019290004521608353
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0055146484375,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0055146484375,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.013781728222966194,
+            5.956180393695831e-05
+          ],
+          "inner_wall_radius_m": 0.04581761738112068,
+          "outer_wall_radius_m": 0.04888696836669924,
+          "centre_shift_radial_m": -0.0012978515625000002,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.01,
+          "grasp_local_m": [
+            -0.05930385601906782,
+            5.956180393696389e-05,
+            0.02429000452160835
+          ],
+          "wall_thickness_m": 0.002929819731543208,
+          "contact_joint_position_m": 0.0032001953125,
+          "source_wall_midpoint_local_m": [
+            -0.06015248883156782,
+            5.956180393696399e-05,
+            0.02429000452160835
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0052001953125,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0052001953125,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.013781728222966194,
+            5.956180393695831e-05
+          ],
+          "inner_wall_radius_m": 0.04490585074283002,
+          "outer_wall_radius_m": 0.047835670474373225,
+          "centre_shift_radial_m": -0.0008486328124999998,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.01,
+          "grasp_local_m": [
+            -0.05930873883156782,
+            5.956180393696389e-05,
+            0.02429000452160835
+          ],
+          "wall_thickness_m": 0.002929819731543208,
+          "contact_joint_position_m": 0.00319140625,
+          "source_wall_midpoint_local_m": [
+            -0.06015248883156782,
+            5.956180393696399e-05,
+            0.02429000452160835
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.00519140625,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.00519140625,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.013781728222966194,
+            5.956180393695831e-05
+          ],
+          "inner_wall_radius_m": 0.04490585074283002,
+          "outer_wall_radius_m": 0.047835670474373225,
+          "centre_shift_radial_m": -0.0008437499999999997,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        }
+      ],
+      "rejected": []
+    },
+    "2": {
+      "profiles": [
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.02,
+          "grasp_local_m": [
+            -0.046583665767914825,
+            4.229135811329302e-05,
+            0.014290000796318054
+          ],
+          "wall_thickness_m": 0.0026094343099124506,
+          "contact_joint_position_m": 0.0022656250000000003,
+          "source_wall_midpoint_local_m": [
+            -0.04717741576791482,
+            4.2291358113293094e-05,
+            0.014290000796318054
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.005265625,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.005265625,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.012776361778378487,
+            4.229135811328888e-05
+          ],
+          "inner_wall_radius_m": 0.03309633683458011,
+          "outer_wall_radius_m": 0.03570577114449256,
+          "centre_shift_radial_m": -0.0005937499999999999,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.02,
+          "grasp_local_m": [
+            -0.04657585326791482,
+            4.229135811329302e-05,
+            0.014290000796318054
+          ],
+          "wall_thickness_m": 0.0026094343099124506,
+          "contact_joint_position_m": 0.00226953125,
+          "source_wall_midpoint_local_m": [
+            -0.04717741576791482,
+            4.2291358113293094e-05,
+            0.014290000796318054
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.00526953125,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.00526953125,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.012776361778378487,
+            4.229135811328888e-05
+          ],
+          "inner_wall_radius_m": 0.03309633683458011,
+          "outer_wall_radius_m": 0.03570577114449256,
+          "centre_shift_radial_m": -0.0006015624999999999,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.015,
+          "grasp_local_m": [
+            -0.04704045439477989,
+            4.2291358113293074e-05,
+            0.019290000796318055
+          ],
+          "wall_thickness_m": 0.0025971470236356153,
+          "contact_joint_position_m": 0.0025781249999999997,
+          "source_wall_midpoint_local_m": [
+            -0.04707365751977989,
+            4.229135811329308e-05,
+            0.019290000796318055
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.004578125,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.004578125,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.012776361778378487,
+            4.229135811328888e-05
+          ],
+          "inner_wall_radius_m": 0.032998722229583596,
+          "outer_wall_radius_m": 0.03559586925321921,
+          "centre_shift_radial_m": -3.320312499999981e-05,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.015,
+          "grasp_local_m": [
+            -0.047039477832279894,
+            4.2291358113293074e-05,
+            0.019290000796318055
+          ],
+          "wall_thickness_m": 0.0025971470236356153,
+          "contact_joint_position_m": 0.0025751953124999996,
+          "source_wall_midpoint_local_m": [
+            -0.04707365751977989,
+            4.229135811329308e-05,
+            0.019290000796318055
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0045751953125,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0045751953125,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.012776361778378487,
+            4.229135811328888e-05
+          ],
+          "inner_wall_radius_m": 0.032998722229583596,
+          "outer_wall_radius_m": 0.03559586925321921,
+          "centre_shift_radial_m": -3.417968750000014e-05,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.01,
+          "grasp_local_m": [
+            -0.04769764584360555,
+            4.229135811329316e-05,
+            0.024290000796318052
+          ],
+          "wall_thickness_m": 0.002604596654885487,
+          "contact_joint_position_m": 0.0026767578125,
+          "source_wall_midpoint_local_m": [
+            -0.04694862240610555,
+            4.229135811329307e-05,
+            0.024290000796318052
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0046767578125,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0046767578125,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.012776361778378487,
+            4.229135811328888e-05
+          ],
+          "inner_wall_radius_m": 0.032869962300284314,
+          "outer_wall_radius_m": 0.0354745589551698,
+          "centre_shift_radial_m": 0.0007490234375000002,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.01,
+          "grasp_local_m": [
+            -0.047693739593605546,
+            4.2291358113293155e-05,
+            0.024290000796318052
+          ],
+          "wall_thickness_m": 0.002604596654885487,
+          "contact_joint_position_m": 0.0026767578125,
+          "source_wall_midpoint_local_m": [
+            -0.04694862240610555,
+            4.229135811329307e-05,
+            0.024290000796318052
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0046767578125,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0046767578125,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.012776361778378487,
+            4.229135811328888e-05
+          ],
+          "inner_wall_radius_m": 0.032869962300284314,
+          "outer_wall_radius_m": 0.0354745589551698,
+          "centre_shift_radial_m": 0.0007451171875000002,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        }
+      ],
+      "rejected": []
+    },
+    "3": {
+      "profiles": [
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.02,
+          "grasp_local_m": [
+            -0.048404705120809945,
+            2.2782012820248853e-05,
+            0.014289997071027755
+          ],
+          "wall_thickness_m": 0.0019984289278155223,
+          "contact_joint_position_m": 0.0020068359375000006,
+          "source_wall_midpoint_local_m": [
+            -0.04867716605830995,
+            2.2782012820248887e-05,
+            0.014289997071027755
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.004006835937500001,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.004006835937500001,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.007424583658576012,
+            2.2782012820243835e-05
+          ],
+          "inner_wall_radius_m": 0.04025336793582618,
+          "outer_wall_radius_m": 0.0422517968636417,
+          "centre_shift_radial_m": -0.00027246093750000013,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.02,
+          "grasp_local_m": [
+            -0.04839982230830995,
+            2.2782012820248853e-05,
+            0.014289997071027755
+          ],
+          "wall_thickness_m": 0.0019984289278155223,
+          "contact_joint_position_m": 0.0020078125,
+          "source_wall_midpoint_local_m": [
+            -0.04867716605830995,
+            2.2782012820248887e-05,
+            0.014289997071027755
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0040078125,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0040078125,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.007424583658576012,
+            2.2782012820243835e-05
+          ],
+          "inner_wall_radius_m": 0.04025336793582618,
+          "outer_wall_radius_m": 0.0422517968636417,
+          "centre_shift_radial_m": -0.00027734375000000003,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.015,
+          "grasp_local_m": [
+            -0.049129192269680294,
+            2.278201282024894e-05,
+            0.019289997071027756
+          ],
+          "wall_thickness_m": 0.0019385623680924849,
+          "contact_joint_position_m": 0.0016630859374999999,
+          "source_wall_midpoint_local_m": [
+            -0.0493391532071803,
+            2.278201282024897e-05,
+            0.019289997071027756
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0036630859375,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0036630859375,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.007424583658576012,
+            2.2782012820243835e-05
+          ],
+          "inner_wall_radius_m": 0.04094528836455805,
+          "outer_wall_radius_m": 0.04288385073265053,
+          "centre_shift_radial_m": -0.00020996093749999997,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.015,
+          "grasp_local_m": [
+            -0.0491155203946803,
+            2.278201282024894e-05,
+            0.019289997071027756
+          ],
+          "wall_thickness_m": 0.0019385623680924849,
+          "contact_joint_position_m": 0.0016708984374999999,
+          "source_wall_midpoint_local_m": [
+            -0.0493391532071803,
+            2.278201282024897e-05,
+            0.019289997071027756
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0036708984375,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0036708984375,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.007424583658576012,
+            2.2782012820243835e-05
+          ],
+          "inner_wall_radius_m": 0.04094528836455805,
+          "outer_wall_radius_m": 0.04288385073265053,
+          "centre_shift_radial_m": -0.00022363281249999998,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.01,
+          "grasp_local_m": [
+            -0.049605942185778816,
+            2.2782012820249e-05,
+            0.024289997071027754
+          ],
+          "wall_thickness_m": 0.0018801307021797664,
+          "contact_joint_position_m": 0.0013652343750000001,
+          "source_wall_midpoint_local_m": [
+            -0.04984617656077882,
+            2.278201282024903e-05,
+            0.024289997071027754
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.003365234375,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.003365234375,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.007424583658576012,
+            2.2782012820243835e-05
+          ],
+          "inner_wall_radius_m": 0.04148152755111292,
+          "outer_wall_radius_m": 0.04336165825329269,
+          "centre_shift_radial_m": -0.000240234375,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.01,
+          "grasp_local_m": [
+            -0.049597153123278816,
+            2.2782012820249e-05,
+            0.024289997071027754
+          ],
+          "wall_thickness_m": 0.0018801307021797664,
+          "contact_joint_position_m": 0.0013701171875,
+          "source_wall_midpoint_local_m": [
+            -0.04984617656077882,
+            2.278201282024903e-05,
+            0.024289997071027754
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0033701171875,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0033701171875,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.007424583658576012,
+            2.2782012820243835e-05
+          ],
+          "inner_wall_radius_m": 0.04148152755111292,
+          "outer_wall_radius_m": 0.04336165825329269,
+          "centre_shift_radial_m": -0.0002490234375,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        }
+      ],
+      "rejected": []
+    },
+    "4": {
+      "profiles": [
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.015,
+          "grasp_local_m": [
+            -0.0431194347565379,
+            4.43533062934912e-05,
+            0.023100004196166993
+          ],
+          "wall_thickness_m": 0.002909106101154947,
+          "contact_joint_position_m": 0.0019824218750000002,
+          "source_wall_midpoint_local_m": [
+            -0.0440471691315379,
+            4.4353306293491316e-05,
+            0.023100004196166993
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.003982421875,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.003982421875,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.013267550617456436,
+            4.435330629348755e-05
+          ],
+          "inner_wall_radius_m": 0.029325065463503993,
+          "outer_wall_radius_m": 0.03223417156465894,
+          "centre_shift_radial_m": -0.000927734375,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.015,
+          "grasp_local_m": [
+            -0.0431135753815379,
+            4.43533062934912e-05,
+            0.023100004196166993
+          ],
+          "wall_thickness_m": 0.002909106101154947,
+          "contact_joint_position_m": 0.001982421875,
+          "source_wall_midpoint_local_m": [
+            -0.0440471691315379,
+            4.4353306293491316e-05,
+            0.023100004196166993
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.003982421874999999,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.003982421874999999,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.013267550617456436,
+            4.435330629348755e-05
+          ],
+          "inner_wall_radius_m": 0.029325065463503993,
+          "outer_wall_radius_m": 0.03223417156465894,
+          "centre_shift_radial_m": -0.0009335937499999999,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.01,
+          "grasp_local_m": [
+            -0.04315370141518456,
+            4.435330629349121e-05,
+            0.02810000419616699
+          ],
+          "wall_thickness_m": 0.002898075222812227,
+          "contact_joint_position_m": 0.0019462890624999999,
+          "source_wall_midpoint_local_m": [
+            -0.04405116235268456,
+            4.4353306293491316e-05,
+            0.02810000419616699
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0039462890625,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0039462890625,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.013267550617456436,
+            4.435330629348755e-05
+          ],
+          "inner_wall_radius_m": 0.02933457412382201,
+          "outer_wall_radius_m": 0.03223264934663424,
+          "centre_shift_radial_m": -0.0008974609374999999,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.01,
+          "grasp_local_m": [
+            -0.04314784204018456,
+            4.435330629349121e-05,
+            0.02810000419616699
+          ],
+          "wall_thickness_m": 0.002898075222812227,
+          "contact_joint_position_m": 0.0019482421875,
+          "source_wall_midpoint_local_m": [
+            -0.04405116235268456,
+            4.4353306293491316e-05,
+            0.02810000419616699
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0039482421875,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0039482421875,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.013267550617456436,
+            4.435330629348755e-05
+          ],
+          "inner_wall_radius_m": 0.02933457412382201,
+          "outer_wall_radius_m": 0.03223264934663424,
+          "centre_shift_radial_m": -0.0009033203124999999,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        }
+      ],
+      "rejected": [
+        {
+          "depth_m": 0.02,
+          "sign": 1,
+          "reason": "Fully open descent would intersect the cup; reject rather than close above rim"
+        },
+        {
+          "depth_m": 0.02,
+          "sign": -1,
+          "reason": "Fully open descent would intersect the cup; reject rather than close above rim"
+        }
+      ]
+    },
+    "5": {
+      "profiles": [],
+      "rejected": [
+        {
+          "depth_m": 0.02,
+          "sign": 1,
+          "reason": "Fully open descent would intersect the cup; reject rather than close above rim"
+        },
+        {
+          "depth_m": 0.02,
+          "sign": -1,
+          "reason": "Fully open descent would intersect the cup; reject rather than close above rim"
+        },
+        {
+          "depth_m": 0.015,
+          "sign": 1,
+          "reason": "Fully open descent would intersect the cup; reject rather than close above rim"
+        },
+        {
+          "depth_m": 0.015,
+          "sign": -1,
+          "reason": "Fully open descent would intersect the cup; reject rather than close above rim"
+        },
+        {
+          "depth_m": 0.01,
+          "sign": 1,
+          "reason": "Fully open descent would intersect the cup; reject rather than close above rim"
+        },
+        {
+          "depth_m": 0.01,
+          "sign": -1,
+          "reason": "Fully open descent would intersect the cup; reject rather than close above rim"
+        }
+      ]
+    },
+    "6": {
+      "profiles": [
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.02,
+          "grasp_local_m": [
+            -0.0484188875821127,
+            5.665235221386388e-05,
+            0.014290000796318054
+          ],
+          "wall_thickness_m": 0.0034864516416090383,
+          "contact_joint_position_m": 0.0025595703125,
+          "source_wall_midpoint_local_m": [
+            -0.048697207894612696,
+            5.6652352213863915e-05,
+            0.014290000796318054
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0045595703125000005,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0045595703125000005,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.013144677504897118,
+            5.665235221385956e-05
+          ],
+          "inner_wall_radius_m": 0.033809304568911056,
+          "outer_wall_radius_m": 0.037295756210520094,
+          "centre_shift_radial_m": -0.0002783203124999997,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.02,
+          "grasp_local_m": [
+            -0.0484198641446127,
+            5.665235221386388e-05,
+            0.014290000796318054
+          ],
+          "wall_thickness_m": 0.0034864516416090383,
+          "contact_joint_position_m": 0.0025546875,
+          "source_wall_midpoint_local_m": [
+            -0.048697207894612696,
+            5.6652352213863915e-05,
+            0.014290000796318054
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0045546875,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0045546875,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.013144677504897118,
+            5.665235221385956e-05
+          ],
+          "inner_wall_radius_m": 0.033809304568911056,
+          "outer_wall_radius_m": 0.037295756210520094,
+          "centre_shift_radial_m": -0.0002773437499999998,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.015,
+          "grasp_local_m": [
+            -0.04904787386274076,
+            5.665235221386395e-05,
+            0.019290000796318055
+          ],
+          "wall_thickness_m": 0.003795299534344314,
+          "contact_joint_position_m": 0.0027001953125,
+          "source_wall_midpoint_local_m": [
+            -0.04874806917524076,
+            5.6652352213863915e-05,
+            0.019290000796318055
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.004700195312500001,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.004700195312500001,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.013144677504897118,
+            5.665235221385956e-05
+          ],
+          "inner_wall_radius_m": 0.03370574190317148,
+          "outer_wall_radius_m": 0.03750104143751579,
+          "centre_shift_radial_m": 0.00029980468749999994,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.015,
+          "grasp_local_m": [
+            -0.04905763948774076,
+            5.6652352213863956e-05,
+            0.019290000796318055
+          ],
+          "wall_thickness_m": 0.003795299534344314,
+          "contact_joint_position_m": 0.0026865234375000003,
+          "source_wall_midpoint_local_m": [
+            -0.04874806917524076,
+            5.6652352213863915e-05,
+            0.019290000796318055
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0046865234375,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0046865234375,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.013144677504897118,
+            5.665235221385956e-05
+          ],
+          "inner_wall_radius_m": 0.03370574190317148,
+          "outer_wall_radius_m": 0.03750104143751579,
+          "centre_shift_radial_m": 0.00030957031249999995,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.01,
+          "grasp_local_m": [
+            -0.04947777662963247,
+            5.665235221386401e-05,
+            0.024290000796318052
+          ],
+          "wall_thickness_m": 0.0037883856504348987,
+          "contact_joint_position_m": 0.0027548828125,
+          "source_wall_midpoint_local_m": [
+            -0.04910570631713247,
+            5.665235221386396e-05,
+            0.024290000796318052
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0047548828125,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0047548828125,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.013144677504897118,
+            5.665235221385956e-05
+          ],
+          "inner_wall_radius_m": 0.0340668359870179,
+          "outer_wall_radius_m": 0.0378552216374528,
+          "centre_shift_radial_m": 0.0003720703124999998,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.01,
+          "grasp_local_m": [
+            -0.04949535475463247,
+            5.665235221386401e-05,
+            0.024290000796318052
+          ],
+          "wall_thickness_m": 0.0037883856504348987,
+          "contact_joint_position_m": 0.0027333984375000004,
+          "source_wall_midpoint_local_m": [
+            -0.04910570631713247,
+            5.665235221386396e-05,
+            0.024290000796318052
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0047333984375,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0047333984375,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.013144677504897118,
+            5.665235221385956e-05
+          ],
+          "inner_wall_radius_m": 0.0340668359870179,
+          "outer_wall_radius_m": 0.0378552216374528,
+          "centre_shift_radial_m": 0.0003896484375,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        }
+      ],
+      "rejected": []
+    },
+    "7": {
+      "profiles": [
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.02,
+          "grasp_local_m": [
+            -0.0553043298823962,
+            3.540515899658618e-05,
+            0.014290000796318054
+          ],
+          "wall_thickness_m": 0.0033030725697382607,
+          "contact_joint_position_m": 0.00187890625,
+          "source_wall_midpoint_local_m": [
+            -0.0559312830073962,
+            3.540515899658625e-05,
+            0.014290000796318054
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.00387890625,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.00387890625,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.02146628499031067,
+            3.540515899658203e-05
+          ],
+          "inner_wall_radius_m": 0.0328134617322164,
+          "outer_wall_radius_m": 0.03611653430195466,
+          "centre_shift_radial_m": -0.0006269531249999999,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.02,
+          "grasp_local_m": [
+            -0.0553092126948962,
+            3.540515899658618e-05,
+            0.014290000796318054
+          ],
+          "wall_thickness_m": 0.0033030725697382607,
+          "contact_joint_position_m": 0.0018701171875000003,
+          "source_wall_midpoint_local_m": [
+            -0.0559312830073962,
+            3.540515899658625e-05,
+            0.014290000796318054
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0038701171875,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0038701171875,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.02146628499031067,
+            3.540515899658203e-05
+          ],
+          "inner_wall_radius_m": 0.0328134617322164,
+          "outer_wall_radius_m": 0.03611653430195466,
+          "centre_shift_radial_m": -0.0006220703125000002,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.015,
+          "grasp_local_m": [
+            -0.05530575563895155,
+            3.540515899658618e-05,
+            0.019290000796318055
+          ],
+          "wall_thickness_m": 0.0033018297861082055,
+          "contact_joint_position_m": 0.0018779296875,
+          "source_wall_midpoint_local_m": [
+            -0.05593173220145155,
+            3.540515899658625e-05,
+            0.019290000796318055
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0038779296875,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0038779296875,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.02146628499031067,
+            3.540515899658203e-05
+          ],
+          "inner_wall_radius_m": 0.03281453231808677,
+          "outer_wall_radius_m": 0.03611636210419498,
+          "centre_shift_radial_m": -0.0006259765625,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.015,
+          "grasp_local_m": [
+            -0.055310638451451545,
+            3.540515899658618e-05,
+            0.019290000796318055
+          ],
+          "wall_thickness_m": 0.0033018297861082055,
+          "contact_joint_position_m": 0.0018691406250000004,
+          "source_wall_midpoint_local_m": [
+            -0.05593173220145155,
+            3.540515899658625e-05,
+            0.019290000796318055
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0038691406250000006,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0038691406250000006,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.02146628499031067,
+            3.540515899658203e-05
+          ],
+          "inner_wall_radius_m": 0.03281453231808677,
+          "outer_wall_radius_m": 0.03611636210419498,
+          "centre_shift_radial_m": -0.0006210937500000003,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.01,
+          "grasp_local_m": [
+            -0.05538878564707401,
+            3.5405158996586185e-05,
+            0.024290000796318052
+          ],
+          "wall_thickness_m": 0.003303139823033513,
+          "contact_joint_position_m": 0.0017939453125000002,
+          "source_wall_midpoint_local_m": [
+            -0.05593077783457401,
+            3.540515899658625e-05,
+            0.024290000796318052
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0037939453125000002,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0037939453125000002,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.02146628499031067,
+            3.540515899658203e-05
+          ],
+          "inner_wall_radius_m": 0.03281292293274658,
+          "outer_wall_radius_m": 0.036116062755780096,
+          "centre_shift_radial_m": -0.0005419921875000002,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.01,
+          "grasp_local_m": [
+            -0.05539171533457401,
+            3.5405158996586185e-05,
+            0.024290000796318052
+          ],
+          "wall_thickness_m": 0.003303139823033513,
+          "contact_joint_position_m": 0.0017871093750000003,
+          "source_wall_midpoint_local_m": [
+            -0.05593077783457401,
+            3.540515899658625e-05,
+            0.024290000796318052
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.003787109375,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.003787109375,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.02146628499031067,
+            3.540515899658203e-05
+          ],
+          "inner_wall_radius_m": 0.03281292293274658,
+          "outer_wall_radius_m": 0.036116062755780096,
+          "centre_shift_radial_m": -0.0005390625000000003,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        }
+      ],
+      "rejected": []
+    },
+    "8": {
+      "profiles": [
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.02,
+          "grasp_local_m": [
+            -0.05476548194388187,
+            5.642324686050916e-05,
+            0.014290000796318054
+          ],
+          "wall_thickness_m": 0.003572172972037352,
+          "contact_joint_position_m": 0.0038378906249999993,
+          "source_wall_midpoint_local_m": [
+            -0.05352134131888187,
+            5.642324686050901e-05,
+            0.014290000796318054
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.005837890625,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.005837890625,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.013867653906345367,
+            5.642324686050415e-05
+          ],
+          "inner_wall_radius_m": 0.03786760092651783,
+          "outer_wall_radius_m": 0.04143977389855518,
+          "centre_shift_radial_m": 0.0012441406249999996,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.02,
+          "grasp_local_m": [
+            -0.05476255225638187,
+            5.642324686050916e-05,
+            0.014290000796318054
+          ],
+          "wall_thickness_m": 0.003572172972037352,
+          "contact_joint_position_m": 0.0038369140624999994,
+          "source_wall_midpoint_local_m": [
+            -0.05352134131888187,
+            5.642324686050901e-05,
+            0.014290000796318054
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0058369140624999994,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0058369140624999994,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.013867653906345367,
+            5.642324686050415e-05
+          ],
+          "inner_wall_radius_m": 0.03786760092651783,
+          "outer_wall_radius_m": 0.04143977389855518,
+          "centre_shift_radial_m": 0.0012412109375,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.015,
+          "grasp_local_m": [
+            -0.055481864160205556,
+            5.6423246860509246e-05,
+            0.019290000796318055
+          ],
+          "wall_thickness_m": 0.0029979996515926005,
+          "contact_joint_position_m": 0.0038896484374999997,
+          "source_wall_midpoint_local_m": [
+            -0.054137137597705554,
+            5.6423246860509084e-05,
+            0.019290000796318055
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0058896484375,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0058896484375,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.013867653906345367,
+            5.642324686050415e-05
+          ],
+          "inner_wall_radius_m": 0.038770483865563886,
+          "outer_wall_radius_m": 0.041768483517156486,
+          "centre_shift_radial_m": 0.0013447265624999998,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.015,
+          "grasp_local_m": [
+            -0.05547795791020555,
+            5.6423246860509246e-05,
+            0.019290000796318055
+          ],
+          "wall_thickness_m": 0.0029979996515926005,
+          "contact_joint_position_m": 0.0038896484374999997,
+          "source_wall_midpoint_local_m": [
+            -0.054137137597705554,
+            5.6423246860509084e-05,
+            0.019290000796318055
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0058896484375,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0058896484375,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.013867653906345367,
+            5.642324686050415e-05
+          ],
+          "inner_wall_radius_m": 0.038770483865563886,
+          "outer_wall_radius_m": 0.041768483517156486,
+          "centre_shift_radial_m": 0.0013408203125000002,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.01,
+          "grasp_local_m": [
+            -0.05619556730990775,
+            5.6423246860509334e-05,
+            0.024290000796318052
+          ],
+          "wall_thickness_m": 0.002630803911286554,
+          "contact_joint_position_m": 0.0037001953125000006,
+          "source_wall_midpoint_local_m": [
+            -0.05559302824740775,
+            5.642324686050926e-05,
+            0.024290000796318052
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.005700195312500001,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.005700195312500001,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.013867653906345367,
+            5.642324686050415e-05
+          ],
+          "inner_wall_radius_m": 0.0404099723854191,
+          "outer_wall_radius_m": 0.043040776296705656,
+          "centre_shift_radial_m": 0.0006025390625000002,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.01,
+          "grasp_local_m": [
+            -0.05619556730990775,
+            5.6423246860509334e-05,
+            0.024290000796318052
+          ],
+          "wall_thickness_m": 0.002630803911286554,
+          "contact_joint_position_m": 0.0036962890625,
+          "source_wall_midpoint_local_m": [
+            -0.05559302824740775,
+            5.642324686050926e-05,
+            0.024290000796318052
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0056962890625,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0056962890625,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.013867653906345367,
+            5.642324686050415e-05
+          ],
+          "inner_wall_radius_m": 0.0404099723854191,
+          "outer_wall_radius_m": 0.043040776296705656,
+          "centre_shift_radial_m": 0.0006025390625,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        }
+      ],
+      "rejected": []
+    },
+    "9": {
+      "profiles": [
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.01,
+          "grasp_local_m": [
+            -0.03885213465600992,
+            3.726035356521942e-05,
+            0.02810000419616699
+          ],
+          "wall_thickness_m": 0.0023438715193904933,
+          "contact_joint_position_m": 0.0018056640624999998,
+          "source_wall_midpoint_local_m": [
+            -0.03974373621850992,
+            3.726035356521953e-05,
+            0.02810000419616699
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.0038056640625,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.0038056640625,
+          "finger_sign": 1,
+          "body_center_xy_m": [
+            -0.011481951922178268,
+            3.7260353565216064e-05
+          ],
+          "inner_wall_radius_m": 0.027089848536636405,
+          "outer_wall_radius_m": 0.0294337200560269,
+          "centre_shift_radial_m": -0.0008916015624999998,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        },
+        {
+          "angle_rad": 3.141592653589793,
+          "depth_below_rim_m": 0.01,
+          "grasp_local_m": [
+            -0.03885115809350992,
+            3.726035356521942e-05,
+            0.02810000419616699
+          ],
+          "wall_thickness_m": 0.0023438715193904933,
+          "contact_joint_position_m": 0.0018027343749999999,
+          "source_wall_midpoint_local_m": [
+            -0.03974373621850992,
+            3.726035356521953e-05,
+            0.02810000419616699
+          ],
+          "pregrasp_command_m": 0.044,
+          "release_command_m": 0.003802734375,
+          "fully_open_descent_checked": true,
+          "minimum_sampled_opening_m": 0.003802734375,
+          "finger_sign": -1,
+          "body_center_xy_m": [
+            -0.011481951922178268,
+            3.7260353565216064e-05
+          ],
+          "inner_wall_radius_m": 0.027089848536636405,
+          "outer_wall_radius_m": 0.0294337200560269,
+          "centre_shift_radial_m": -0.0008925781249999999,
+          "minimum_entry_clearance_m": 0.0005,
+          "bilateral_contact_bracket_m": 0.0001,
+          "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+          "slice_spacing_m": 0.00075,
+          "grasp_mode": "single_wall_open_descent_v7"
+        }
+      ],
+      "rejected": [
+        {
+          "depth_m": 0.02,
+          "sign": 1,
+          "reason": "Fully open descent would intersect the cup; reject rather than close above rim"
+        },
+        {
+          "depth_m": 0.02,
+          "sign": -1,
+          "reason": "Fully open descent would intersect the cup; reject rather than close above rim"
+        },
+        {
+          "depth_m": 0.015,
+          "sign": 1,
+          "reason": "Fully open descent would intersect the cup; reject rather than close above rim"
+        },
+        {
+          "depth_m": 0.015,
+          "sign": -1,
+          "reason": "Fully open descent would intersect the cup; reject rather than close above rim"
+        }
+      ]
+    }
+  }
+}

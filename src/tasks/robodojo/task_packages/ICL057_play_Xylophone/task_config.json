@@ -1,0 +1,55 @@
+{
+  "task": "ICL057_play_Xylophone",
+  "official_task": "play_Xylophone",
+  "scene_interface": "shared_runtime.official_scene.create_official_scene",
+  "scene_profile": "shared_runtime.official_scene.DEFAULT_SCENE_PROFILE",
+  "planner": "shared_runtime.native_curobo.NativeCuroboBackend",
+  "planner_fallback": null,
+  "recording": "shared_runtime.native_recording.NativeRecording",
+  "validation": "shared_runtime.five_camera_dataset.validate_dataset",
+  "camera_count": 5,
+  "camera_names": [
+    "cam_head",
+    "cam_left_wrist",
+    "cam_right_wrist",
+    "cam_left_front",
+    "cam_right_front"
+  ],
+  "trajectory_files": [
+    "joint.parquet",
+    "ee_pose.parquet",
+    "ee_delta.parquet"
+  ],
+  "depth_file": "depth.parquet",
+  "semantics": "eight physical downward strikes from left to right in the shared head view, with lift between keys",
+  "integration_report": "reports/human_layout_integration_validation.json",
+  "expert_controller_status": "first_full_physical_episode_validated",
+  "default_layout": "layout/ep_000.json",
+  "layout_index": "layout/index.json",
+  "integration_entrypoint": "tools/check_integration.py",
+  "expert_entrypoint": "tools/check_integration.py --mode expert --layout-episode N --render-gpu GPU",
+  "first_success": "reports/integration_20261103_131426/result.json",
+  "published_dataset": "${XICLBENCH_TASK_PACKAGES}/ICL057_play_Xylophone/clean",
+  "motion_profile": "fast_v1",
+  "batch_status": "reports/latest_batch.json",
+  "hard": {
+    "enabled_by_default": false,
+    "entrypoint": "tools/check_integration.py --hard --hard-episode-index N --hard-batch-seed SEED",
+    "batch_entrypoint": "tools/collect_hard.py --hard",
+    "documentation": "HARD.md",
+    "layout_index": "layout/hard/index.json",
+    "appearance_interface": "shared_runtime.hard_scene.apply_hard_scene",
+    "lighting_interface": "shared_runtime.hard_lighting.build_hard_lighting_schedule",
+    "clutter_policy": "saved_reference_layouts_no_additional_random_clutter",
+    "camera_profile": "shared_runtime.official_scene.DEFAULT_SCENE_PROFILE",
+    "recording": "shared_runtime.native_recording.NativeRecording",
+    "validation": "tools.hard_interface.validate_episode",
+    "accepted_slots": 75,
+    "lighting_quota": {
+      "native": 37,
+      "red": 13,
+      "green": 13,
+      "blue": 12
+    }
+  }
+}

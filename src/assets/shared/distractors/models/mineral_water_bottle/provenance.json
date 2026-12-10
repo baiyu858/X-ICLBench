@@ -1,0 +1,7 @@
+{
+  "source": "${XICLBENCH_TASK_PACKAGES}/ICL060_put_bottles_into_dustbin/assets/usd/bottle_left.usda",
+  "source_sha256": "d446bfd3b441332b038ff84fd84d15d045691bc18ba999a16a2786ed44d6b114",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "Existing neutral PET water bottle variant; no mineral-water brand reconstruction"
+}

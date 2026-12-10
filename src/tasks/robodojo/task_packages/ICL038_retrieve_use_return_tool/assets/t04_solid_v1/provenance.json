@@ -1,0 +1,54 @@
+{
+  "source_directory": "/autodl-fs/data/kangning/icl053_hard033_recollect_20261116/code",
+  "recovered_from": "/data0/kangning/_icl053_missing_recovery_20261116/recollect033/unpacked/audit033/provenance.tar.gz",
+  "archive_sha256": "90e62e51f6d077a804c56a03ba01c96ae4789d6d1b3de49438f513a25dc50c19",
+  "style": "coffee_white_contrast",
+  "scale_xyz": [
+    0.22,
+    0.22,
+    0.16
+  ],
+  "files": {
+    "tools/icl053_scene_config.py": {
+      "archive_member": "code/scene_config.py",
+      "sha256": "029fa806c36c7fb87abeffb575d7af083c9228c76dc435aa2643f765f5408420",
+      "frozen_hash_verified": true
+    },
+    "tools/cabinet_appearance.py": {
+      "archive_member": "code/cabinet_appearance.py",
+      "sha256": "066a4d7d57ce5d094de95535235885899eb25d627c5829e5027cbc6ac72b376e",
+      "frozen_hash_verified": true
+    },
+    "assets/t04_solid_v1/cabinet_plain_gray.jpg": {
+      "archive_member": "code/assets/t04_solid_v1/cabinet_plain_gray.jpg",
+      "sha256": "ee98030d907e2995f81033cdb1e1ca37485e1a20c587cc696261a4aaf458f17e",
+      "frozen_hash_verified": true
+    },
+    "assets/t04_solid_v1/object.usd": {
+      "archive_member": "code/assets/t04_solid_v1/object.usd",
+      "sha256": "9ad2f1c6ca5042fa0274ee6b95fb3ca13c33c6994fa898dcca098d1354307632",
+      "frozen_hash_verified": true
+    },
+    "assets/t04_solid_v1/configuration/object_base.usd": {
+      "archive_member": "code/assets/t04_solid_v1/configuration/object_base.usd",
+      "sha256": "fca0205e76f8371b3ce8a2fca89936e00e99ef908d1074b6d6d4fad1fee8b3e1",
+      "frozen_hash_verified": true
+    },
+    "assets/t04_solid_v1/configuration/object_physics.usd": {
+      "archive_member": "code/assets/t04_solid_v1/configuration/object_physics.usd",
+      "sha256": "319d764fb879c98040bd5be4dee91fb8845ca4f87fba8d8999dc5cd5214e9aa6",
+      "frozen_hash_verified": true
+    },
+    "assets/t04_solid_v1/configuration/object_robot.usd": {
+      "archive_member": "code/assets/t04_solid_v1/configuration/object_robot.usd",
+      "sha256": "c464be2b94f580d72de8ad602dd638c951037db4ac5a864c0059068308bbc864",
+      "frozen_hash_verified": true
+    },
+    "assets/t04_solid_v1/configuration/object_sensor.usd": {
+      "archive_member": "code/assets/t04_solid_v1/configuration/object_sensor.usd",
+      "sha256": "e0e0da3f6143544f97cb93176aadc027be750ba90ccd8b4bc4a70fdf4420d290",
+      "frozen_hash_verified": true
+    }
+  },
+  "task_motion_code_copied": false
+}

@@ -1,0 +1,13 @@
+{
+  "template_and_robot_layout_equal_t12": true,
+  "randomized_scenes_checked": 20,
+  "same_seed_reproducible": true,
+  "all_four_backgrounds_sampled": true,
+  "unique_cup_colors": 20,
+  "unique_cup_positions": 20,
+  "unique_pen_positions": 20,
+  "rigid_body_and_collision_schemas_present": true,
+  "physx_interaction": "not_run_no_NVIDIA_driver",
+  "expert_executor": "implemented_pending_GPU_physical_acceptance",
+  "endpoint_IK_rejection_sampling": "enabled"
+}

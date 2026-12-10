@@ -1,0 +1,73 @@
+{
+  "schema": "t11_task_assets_v1",
+  "task": "plug_in_charger",
+  "embodiment": "arx_x5",
+  "shared_assets": "../../../shared_runtime/assets/manifest.json",
+  "objects": [
+    {
+      "role": "charger",
+      "model_index": 0,
+      "path": "objects/charger/00000/description.json",
+      "official_relative_path": "Object/RoboDojo/Rigid/charger/00000/description.json",
+      "sha256": "fae5bd96e6997b6e89a0da22edd3740291f4318526bc1563a9c77ce739bc9bf0",
+      "official_sha256": "fae5bd96e6997b6e89a0da22edd3740291f4318526bc1563a9c77ce739bc9bf0",
+      "identical_to_official": true
+    },
+    {
+      "role": "charger",
+      "model_index": 0,
+      "path": "objects/charger/00000/metadata.json",
+      "official_relative_path": "Object/RoboDojo/Rigid/charger/00000/metadata.json",
+      "sha256": "3a462763b4f0922067d5df8fcdb78b26bb566afb1af7cc831d7e27af16dbd59f",
+      "official_sha256": "3a462763b4f0922067d5df8fcdb78b26bb566afb1af7cc831d7e27af16dbd59f",
+      "identical_to_official": true
+    },
+    {
+      "role": "charger",
+      "model_index": 0,
+      "path": "objects/charger/00000/object.usdz",
+      "official_relative_path": "Object/RoboDojo/Rigid/charger/00000/object.usdz",
+      "sha256": "50532876b868d0cc5a0add9c35be0aa8b72f89e02e06e04a6fd021de95b1ecd0",
+      "official_sha256": "50532876b868d0cc5a0add9c35be0aa8b72f89e02e06e04a6fd021de95b1ecd0",
+      "identical_to_official": true
+    },
+    {
+      "role": "socket",
+      "model_index": 0,
+      "path": "objects/socket/00000/metadata.json",
+      "official_relative_path": "Object/RoboDojo/Rigid/socket/00000/metadata.json",
+      "sha256": "7b9afc3bc8aa2d46844447a33f4cc623a80618970aaa599e074f6b0f145d14ba",
+      "official_sha256": "7b9afc3bc8aa2d46844447a33f4cc623a80618970aaa599e074f6b0f145d14ba",
+      "identical_to_official": true
+    },
+    {
+      "role": "socket",
+      "model_index": 0,
+      "path": "objects/socket/00000/object.usdz",
+      "official_relative_path": "Object/RoboDojo/Rigid/socket/00000/object.usdz",
+      "sha256": "3539a25ac55c7379d35ac547734fc7a6b573e14615e55fae89a11d2176e78e92",
+      "official_sha256": "3539a25ac55c7379d35ac547734fc7a6b573e14615e55fae89a11d2176e78e92",
+      "identical_to_official": true
+    }
+  ],
+  "runtime_object_source": "official library via the native LayoutManager; local objects are identical task-only mirrors for geometry/collision checks",
+  "layouts": {
+    "manifest": "official_layouts/manifest.json",
+    "count": 165,
+    "meaning": "task-specific charger/socket/fixture saved poses for the X5 embodiment; not robot meshes",
+    "verification": "all 165 files match the retained original import manifest SHA256"
+  },
+  "derived_geometry": {
+    "path": "geometry/charger_socket.json",
+    "sha256": "2b518bb0a3df48afaf6c41aec887fed480b10184f9f90de13ee6f7776a5e484e",
+    "kind": "task-specific measured geometry and insertion constraints; not an upstream asset"
+  },
+  "route_reference": "default_route_reference.json",
+  "runtime_overrides": [
+    "shared head camera and table visual color",
+    "T11 compound rigid-body hierarchy",
+    "T11 collision offsets and SDF resolution",
+    "T11 solver iteration counts"
+  ],
+  "verification_scope": "Object file identity with the current configured official asset library; this does not assert identical runtime physics or a new GPU execution."
+}

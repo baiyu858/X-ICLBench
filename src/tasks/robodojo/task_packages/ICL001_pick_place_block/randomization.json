@@ -1,0 +1,34 @@
+{
+  "positions": {
+    "enabled": true,
+    "object_xy_m": [
+      0.045,
+      0.035
+    ],
+    "plate_xy_m": [
+      0.025,
+      0.025
+    ],
+    "mirror_sides": true,
+    "max_attempts": 64,
+    "clearance_m": 0.025
+  },
+  "layout": {
+    "enabled": false
+  },
+  "object_colors": {
+    "enabled": false
+  },
+  "tablecloth": {
+    "enabled": true,
+    "patterns": [
+      "khaki"
+    ],
+    "fixed_color_rgb": [
+      0.352332,
+      0.250585,
+      0.149786
+    ],
+    "color_source": "shared_runtime/official_environment.py:CLEAN_TABLE_COLOR_RGB"
+  }
+}

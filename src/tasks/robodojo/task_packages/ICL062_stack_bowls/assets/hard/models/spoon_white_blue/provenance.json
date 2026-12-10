@@ -1,0 +1,11 @@
+{
+  "selection": "raw:objaverse/spoon/011/textured.obj",
+  "path": "${XICLBENCH_DATA_ROOT}/textured.obj",
+  "sha256": "40227b6830420d8d2be720838df0525d2c5b0d51aba4a52955d391439737e3e4",
+  "kind": "existing_complete_mesh",
+  "semantic_substitute": true,
+  "exact_real_reconstruction": false,
+  "semantic_category": "spoon_white_blue",
+  "label_zh": "spoon_white_blue",
+  "user_confirmed_category": false
+}

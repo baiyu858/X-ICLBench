@@ -1,0 +1,16 @@
+{
+  "robodojo": {
+    "repository": "https://github.com/RoboDojo-Benchmark/RoboDojo.git",
+    "commit": "2184bf8844ea9d205382c4aefa3a694311418251"
+  },
+  "python": "3.11",
+  "isaac_sim": "5.1.0",
+  "official_assets": {
+    "repository": "RoboDojo-Benchmark/RoboDojo",
+    "revision": "7289160159f99f9a65d3dc56921b053e14676326"
+  },
+  "native_submodules": {
+    "IsaacLab": "afca7b09d60d8beb9c1cb28b43066499940b969b",
+    "curobo": "895c6517243f8cb091c73c018c8167192d39599a"
+  }
+}

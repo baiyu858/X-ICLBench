@@ -1,0 +1,34 @@
+{
+  "schema": "ego2sim.task_asset_manifest.v1",
+  "task_name": "pick_place_object_twin",
+  "registry": "../registry.json",
+  "bindings": {
+    "robot": "robot.dual_x5.v1",
+    "workspace": "workspace.table.default.v1",
+    "surface": "surface.tablecloth.v1",
+    "target_container": "container.green_plate.v1"
+  },
+  "semantic_asset_map": {
+    "dual_x5": "robot.dual_x5.v1",
+    "table": "workspace.table.default.v1",
+    "tablecloth": "surface.tablecloth.v1",
+    "green plate": "container.green_plate.v1",
+    "red block": "object.block.red.v1",
+    "green block": "object.block.green.v1",
+    "blue block": "object.block.blue.v1",
+    "yellow block": "object.block.yellow.v1",
+    "pear": "object.fruit.pear.v1",
+    "peach": "object.fruit.peach.v1",
+    "mandarin": "object.fruit.mandarin.v1",
+    "grapes": "object.fruit.grapes.v1",
+    "mango": "object.fruit.mango.v1"
+  },
+  "conditional_overrides": [
+    {
+      "when": {"raised": true, "support_object": "yellow block"},
+      "asset_id": "object.block.yellow.v1",
+      "overrides": {"body_mode": "static", "task_role": "support"},
+      "reason": "The height variant places the red target block on a fixed yellow support block."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "source": "assets/t04_solid_v1/object.usd",
+  "runtime_overlay": "assets/usd/three_drawer_cabinet_coffee_white_contrast.usda",
+  "appearance": "coffee_white_contrast; apply_cabinet_appearance on loaded root prim",
+  "original_assets_modified": false,
+  "source_directory_dependencies_preserved": true,
+  "scale_xyz": [
+    0.22,
+    0.22,
+    0.16
+  ],
+  "physical_overlay": "existing ICL038 stable masses; source geometry and joints preserved"
+}

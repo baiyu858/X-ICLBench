@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "semantic_name": "mango",
+      "asset_id": "object.fruit.mango.v1",
+      "archive": "mango/mango.zip",
+      "sha256": "eb490baf3bb248d33b748e2e41e864314996015719516e7646cab44d631cd0f6",
+      "source_model": "mango/source/scene.gltf",
+      "license": "mango/source/license.txt",
+      "status": "external_source_available_requires_usd_conversion",
+      "runtime_category": "ego2sim_fruit_mango"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "task": "ICL012_insert_tubes",
+  "bundle_version": 1,
+  "assets": [
+    {
+      "asset_id": "humanego_t12_rack_1x6_two_level_v2",
+      "role": "rack",
+      "usd": "assets/rack/object.usd"
+    },
+    {
+      "asset_id": "humanego_t12_tube_red_v1",
+      "role": "tube_red",
+      "usd": "assets/tube_red/object.usd"
+    },
+    {
+      "asset_id": "humanego_t12_tube_yellow_v1",
+      "role": "tube_yellow",
+      "usd": "assets/tube_yellow/object.usd"
+    },
+    {
+      "asset_id": "humanego_t12_tube_green_v1",
+      "role": "tube_green",
+      "usd": "assets/tube_green/object.usd"
+    }
+  ],
+  "fit": {
+    "tube_length_m": 0.15,
+    "visual_max_diameter_m": 0.02,
+    "collision_envelope_max_diameter_m": 0.020391820675756657,
+    "hole_diameter_m": 0.026,
+    "minimum_polygon_hole_diameter_m": 0.02596868186133448,
+    "contact_offset_each_m": 0.0002,
+    "remaining_radial_clearance_m": 0.0023884305927889113,
+    "nominal_insertion_depth_m": 0.1,
+    "nominal_exposed_length_m": 0.04999999999999999,
+    "conservative_zero_offset_tilt_budget_degrees": 1.3682097961480235,
+    "interpretation": "Geometry budget only: lateral offset and tilt consume the SAME clearance; not PhysX/robot success"
+  },
+  "validation": {
+    "source_visual_enclosed_by_collision": true,
+    "matched_hole_clearance": "passed_geometric_bound",
+    "usd_parse": "not_run",
+    "physx_insertion": "not_run",
+    "robot_grasp_insertion": "not_run",
+    "rtx": "not_run"
+  }
+}

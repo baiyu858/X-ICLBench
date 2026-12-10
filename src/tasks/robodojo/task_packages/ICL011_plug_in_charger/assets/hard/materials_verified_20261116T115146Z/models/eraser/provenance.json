@@ -1,0 +1,8 @@
+{
+  "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/materials_verified_20261116T115146Z/raw_sources/eraser.usdz",
+  "source_sha256": "09c76e00975966c76f1c3fb369bfef79ee78765db44f01885b033b528aa6b2de",
+  "import_method": "original_usd_material_graph_package_v2",
+  "color_override": null,
+  "source_note": "existing repository asset",
+  "recipe_sha256": "01b0192f9b47602077cda35bc61d5c1996b8886f76501d626987e686cb71bab1"
+}

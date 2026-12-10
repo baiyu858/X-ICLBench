@@ -1,0 +1,40 @@
+{
+  "schema": "t15_official_asset_manifest_v1",
+  "source_task": "fill_pen_holder",
+  "asset_root_resolver": "shared_runtime.asset_paths.asset_root",
+  "assets": [
+    {
+      "category": "pen",
+      "model_indices": [
+        0,
+        1,
+        4
+      ],
+      "role": "two targets from the original saved layout"
+    },
+    {
+      "category": "pen_holder",
+      "model_indices": [
+        0
+      ],
+      "role": "one shared dynamic holder"
+    },
+    {
+      "category": "oil_pen",
+      "model_indices": [
+        0,
+        1
+      ],
+      "role": "two interactive official distractors"
+    }
+  ],
+  "visual_assets": "direct references loaded by the official SceneManager; no copied robot, room, table or camera assets",
+  "object_scale": "unchanged official unit scale",
+  "collision_override": {
+    "pen_holder": "seven dynamic convex pieces derived from original inner/outer hexagonal rings and 12mm floor; original visual mesh preserved; lattice side windows conservatively closed",
+    "pen_and_oil_pen": "original collision geometry and masses retained; contactOffset=0.2mm, restOffset=0"
+  },
+  "geometry_descriptors": "geometry/official_geometry.json",
+  "source_verification": "official USD and metadata SHA256 must match geometry descriptors before launching physics",
+  "historical_bundle": "t15_usd_bundle is retained only for provenance of old single-pen data"
+}

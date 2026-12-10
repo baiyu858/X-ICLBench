@@ -1,0 +1,16 @@
+{
+  "path": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/cube_blue/object.usda",
+  "sha256": "ae0f9cd136bf2741f6163eebb8a8d2de3b37dca242e4f8b921179823fc9e680f",
+  "original_provenance": {
+    "selection": "primitive:box",
+    "path": null,
+    "sha256": null,
+    "kind": "complete_procedural_geometry",
+    "semantic_substitute": true,
+    "exact_real_reconstruction": false,
+    "semantic_category": "cube_blue",
+    "label_zh": "cube_blue",
+    "user_confirmed_category": false
+  },
+  "conversion": "Removed collision geometry and physics; retained complete visual mesh and materials"
+}

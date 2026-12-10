@@ -1,0 +1,9 @@
+{
+  "source_kind": "complete_procedural_geometry",
+  "semantic_category": "backpack",
+  "label_zh": "黑色双肩包",
+  "description": "Rounded black fabric backpack with two separate curved shoulder straps, back pad, front pocket, zipper pulls and lower strap buckles",
+  "dimensions_policy": "22 cm wide, 28 cm tall; depth includes curved shoulder straps",
+  "physics": "visual_only_no_collisions",
+  "replaces": "Official Clutter/bag/00000 satchel; replaced at user request"
+}

@@ -1,0 +1,7 @@
+{
+  "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/pencil_case/00000/object.usdz",
+  "source_sha256": "c65989300d7060ec87e1f6fb1c35a506add6ed3f4a3d57190eb79a5d152913df",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "existing repository asset"
+}

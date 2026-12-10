@@ -1,0 +1,102 @@
+{
+  "source_url": "https://sketchfab.com/3d-models/test-tube-c0dd417a4f5444c9a2bcf1dc2eb084c7",
+  "author": "YouniqueĪdeaStudio",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "archive_sha256": "67a1e56bc8372ff7745bdd7120da9b18654eb6c4c592871a887fa290919ac43c",
+  "selected_mesh": "tube_Material.009_0",
+  "removed_meshes": [
+    "CAPAC_Material_0",
+    "CAPAC.001_Material.001_0"
+  ],
+  "source_material": {
+    "alphaMode": "BLEND",
+    "doubleSided": true,
+    "extensions": {
+      "KHR_materials_clearcoat": {
+        "clearcoatFactor": 1.0,
+        "clearcoatRoughnessFactor": 0.04
+      },
+      "KHR_materials_transmission": {
+        "transmissionFactor": 0.884477040551072
+      }
+    },
+    "name": "Material.009",
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.0,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "metallicFactor": 0.0,
+      "roughnessFactor": 0.0
+    }
+  },
+  "length_scale": 1.1800753455629047,
+  "additional_radial_scale": 0.8890428180500953,
+  "diameter_at_uniform_150mm_length_m": 0.022496104342719127,
+  "modifications": [
+    "Removed the two cap meshes",
+    "Baked scene transforms; Z-up, bottom-tip origin",
+    "Scaled longitudinal length; reduced cross-section independently",
+    "Replaced transmission material by tinted UsdPreviewSurface approximation",
+    "Added a conservative convex external collision proxy"
+  ],
+  "asset_id": "humanego_t12_tube_red_v1",
+  "color": "red",
+  "units": "m",
+  "up_axis": "Z",
+  "default_prim": "Tube",
+  "origin": "bottom_tip",
+  "tip_local_m": [
+    0,
+    0,
+    0
+  ],
+  "mouth_local_m": [
+    0,
+    0,
+    0.15
+  ],
+  "axis_local": [
+    0,
+    0,
+    1
+  ],
+  "dimensions_m": [
+    0.02,
+    0.02,
+    0.15
+  ],
+  "visual_vertices": 6912,
+  "visual_triangles": 13820,
+  "collision_vertices": 192,
+  "collision_triangles": 380,
+  "physics": {
+    "type": "dynamic",
+    "collision": "convex_outer_envelope",
+    "mass_kg": 0.02,
+    "mass_status": "estimate_pending_measurement",
+    "static_friction": 0.6,
+    "dynamic_friction": 0.5,
+    "friction_status": "estimate_pending_physx_calibration",
+    "contact_offset_m": 0.0002,
+    "rest_offset_m": 0
+  },
+  "fit": {
+    "tube_length_m": 0.15,
+    "visual_max_diameter_m": 0.02,
+    "collision_envelope_max_diameter_m": 0.020391820675756657,
+    "hole_diameter_m": 0.026,
+    "minimum_polygon_hole_diameter_m": 0.02596868186133448,
+    "contact_offset_each_m": 0.0002,
+    "remaining_radial_clearance_m": 0.0023884305927889113,
+    "nominal_insertion_depth_m": 0.1,
+    "nominal_exposed_length_m": 0.04999999999999999,
+    "conservative_zero_offset_tilt_budget_degrees": 1.3682097961480235,
+    "interpretation": "Geometry budget only: lateral offset and tilt consume the SAME clearance; not PhysX/robot success"
+  },
+  "validation_status": "geometry_only_pending_ssh_physx_and_rtx",
+  "usd_sha256": "1a5b3ac1feea8bd8b9fd1bd11f84d21be47fb6de605f4b953412d5c44af28c93"
+}

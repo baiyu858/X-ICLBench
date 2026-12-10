@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "policy": "task15_episode9to11_train50_eval25_shared_v2",
+  "task_id": "ICL011_plug_in_charger",
+  "seed": 0,
+  "pool_size": 15,
+  "catalog_sha256": "60781fe913e17d2f6260c7f92725bfb9698d8519e2c6bfa98899a8f563ba5fb1",
+  "pools": {
+    "train": [
+      "button_green",
+      "eraser",
+      "headphones",
+      "mineral_water_bottle",
+      "mug_rack",
+      "onion",
+      "pear",
+      "plate_blue",
+      "plate_pale_green",
+      "potato",
+      "remote_control",
+      "screw",
+      "tape_roll",
+      "tissue_box",
+      "wood_block"
+    ],
+    "eval": [
+      "ballpoint_pen",
+      "bowl_blue",
+      "calculator",
+      "coaster",
+      "globe",
+      "keyboard",
+      "onion",
+      "plate_blue",
+      "potato",
+      "red_food_tongs",
+      "rubiks_cube",
+      "shampoo",
+      "stapler",
+      "table_tennis_paddle",
+      "wood_block"
+    ]
+  },
+  "excluded_asset_ids": [
+    "plug",
+    "socket"
+  ],
+  "episode_ranges": {
+    "train": [
+      0,
+      49
+    ],
+    "eval": [
+      50,
+      74
+    ]
+  },
+  "pool_sha256": "b59a7f7df765e3e1381002bc104cd2381d9da69cccea1945bad4adb28ede9a08"
+}

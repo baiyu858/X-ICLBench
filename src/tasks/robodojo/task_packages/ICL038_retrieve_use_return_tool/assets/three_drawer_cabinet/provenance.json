@@ -1,0 +1,47 @@
+{
+  "source_directory": "/data0/kangning/workspace/franka_validation_kn/native_tasks/assets/t04_solid_v1",
+  "source_entrypoint": "/data0/kangning/workspace/franka_validation_kn/native_tasks/assets/t04_solid_v1/object.usd",
+  "source_files_sha256": {
+    "object.usd": "7fe8b65b96558cf1c6710cd9332ea653f75c58f62f4da66f353753163d683278",
+    "cabinet_plain_gray.jpg": "ee98030d907e2995f81033cdb1e1ca37485e1a20c587cc696261a4aaf458f17e",
+    "material_fix.json": "bc323b70e7cdfcc31296fe51f892982098cef274a35e1ba11ebb961590eee9db",
+    "configuration/object_physics.usd": "9e10084d3d3c87eda0a69681d9dbc22ec04380a7131ef4c1eebbf4fd4dbb03ff",
+    "configuration/object_robot.usd": "c464be2b94f580d72de8ad602dd638c951037db4ac5a864c0059068308bbc864",
+    "configuration/object_base.usd": "7dbc154472453f6a0f1e1504bc9e546ebeb8b075a3624169ae7fedf26e9862e0",
+    "configuration/object_sensor.usd": "e0e0da3f6143544f97cb93176aadc027be750ba90ccd8b4bc4a70fdf4420d290"
+  },
+  "modifications": "USD asset dependencies changed to package-local relative paths only; geometry, physics, joints, variants and materials preserved.",
+  "path_rewrites": [
+    {
+      "layer": "assets/three_drawer_cabinet/configuration/object_base.usd",
+      "old": "${XICLBENCH_DATA_ROOT}/franka_validation_kn/native_tasks/assets/t04_solid_v1/cabinet_plain_gray.jpg",
+      "new": "../cabinet_plain_gray.jpg"
+    },
+    {
+      "layer": "assets/three_drawer_cabinet/configuration/object_physics.usd",
+      "old": "${XICLBENCH_DATA_ROOT}/franka_validation_kn/native_tasks/assets/t04_solid_v1/configuration/object_base.usd",
+      "new": "object_base.usd"
+    },
+    {
+      "layer": "assets/three_drawer_cabinet/object.usd",
+      "old": "${XICLBENCH_DATA_ROOT}/franka_validation_kn/native_tasks/assets/t04_solid_v1/configuration/object_robot.usd",
+      "new": "configuration/object_robot.usd"
+    },
+    {
+      "layer": "assets/three_drawer_cabinet/object.usd",
+      "old": "${XICLBENCH_DATA_ROOT}/franka_validation_kn/native_tasks/assets/t04_solid_v1/configuration/object_sensor.usd",
+      "new": "configuration/object_sensor.usd"
+    },
+    {
+      "layer": "assets/three_drawer_cabinet/object.usd",
+      "old": "${XICLBENCH_DATA_ROOT}/franka_validation_kn/native_tasks/assets/t04_solid_v1/configuration/object_physics.usd",
+      "new": "configuration/object_physics.usd"
+    },
+    {
+      "layer": "assets/three_drawer_cabinet/object.usd",
+      "old": "${XICLBENCH_DATA_ROOT}/franka_validation_kn/native_tasks/assets/t04_solid_v1/configuration/object_base.usd",
+      "new": "configuration/object_base.usd"
+    }
+  ],
+  "historical_metadata": "material_fix.json is an unchanged source record; its absolute paths are historical, not runtime dependencies."
+}

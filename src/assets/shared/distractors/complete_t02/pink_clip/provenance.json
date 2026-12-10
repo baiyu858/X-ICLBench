@@ -1,0 +1,11 @@
+{
+  "selection": "primitive:pink_test_tube",
+  "path": null,
+  "sha256": null,
+  "kind": "complete_procedural_geometry",
+  "semantic_substitute": true,
+  "exact_real_reconstruction": false,
+  "semantic_category": "pink_test_tube",
+  "label_zh": "粉红色试管",
+  "user_confirmed_category": true
+}

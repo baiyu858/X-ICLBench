@@ -1,0 +1,7 @@
+{
+  "source": "${XICLBENCH_TASK_PACKAGES}/ICL002_hanging_mug/assets/t02_usd_bundle/assets/cup_holder/00000/object.usdz",
+  "source_sha256": "8a5aab5c880d741c34030104e3f52ebf0fd68e4680d286f973b5cb6654f1e77c",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "existing repository asset; glTF MDL baseColor texture preserved"
+}

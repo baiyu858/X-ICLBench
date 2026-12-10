@@ -1,0 +1,319 @@
+{
+  "task": "ICL002_hanging_mug",
+  "bundle_version": 1,
+  "source_task": "hang_mugs",
+  "source_code_commit": "2184bf8844ea9d205382c4aefa3a694311418251",
+  "assets": [
+    {
+      "asset_id": "robodojo_mug_00000",
+      "role": "mug",
+      "object_type": "Rigid",
+      "category_idx": 0,
+      "usd": "assets/mug/00000/object.usdz",
+      "metadata": "assets/mug/00000/metadata.json",
+      "description": "assets/mug/00000/description.json",
+      "source": "Assets/Object/RoboDojo/Rigid/mug/00000",
+      "files": [
+        {
+          "path": "assets/mug/00000/description.json",
+          "size_bytes": 6723,
+          "sha256": "2b0dcd466e9fcf979905a9d3fae48f1a61d6f1e8647f27d8b361cf25e43629c0"
+        },
+        {
+          "path": "assets/mug/00000/metadata.json",
+          "size_bytes": 4646,
+          "sha256": "2cc169f5c8e93e8ed373500cf4b48814fdcf535e38cfb18f020603e32455eef0"
+        },
+        {
+          "path": "assets/mug/00000/object.usdz",
+          "size_bytes": 9231530,
+          "sha256": "899efbe9d6720e73dc3e2d1d572e0a3c3478094519067c44a489461fed1a1696"
+        }
+      ]
+    },
+    {
+      "asset_id": "robodojo_mug_00001",
+      "role": "mug",
+      "object_type": "Rigid",
+      "category_idx": 1,
+      "usd": "assets/mug/00001/object.usdz",
+      "metadata": "assets/mug/00001/metadata.json",
+      "description": "assets/mug/00001/description.json",
+      "source": "Assets/Object/RoboDojo/Rigid/mug/00001",
+      "files": [
+        {
+          "path": "assets/mug/00001/description.json",
+          "size_bytes": 6974,
+          "sha256": "6e5502b19bb2db69aaa059375af117d8387633dcc9dac762cdb24f1b0f8277a5"
+        },
+        {
+          "path": "assets/mug/00001/metadata.json",
+          "size_bytes": 4678,
+          "sha256": "a1f285e2de5397833de86a986102dd7e85c613b5307dbe2286f014712ffb40c0"
+        },
+        {
+          "path": "assets/mug/00001/object.usdz",
+          "size_bytes": 29406290,
+          "sha256": "d512527b12dafaa5cbe4ee2aa289a1b47e05deeafb9fc96d82256d4651513783"
+        }
+      ]
+    },
+    {
+      "asset_id": "robodojo_mug_00002",
+      "role": "mug",
+      "object_type": "Rigid",
+      "category_idx": 2,
+      "usd": "assets/mug/00002/object.usdz",
+      "metadata": "assets/mug/00002/metadata.json",
+      "description": "assets/mug/00002/description.json",
+      "source": "Assets/Object/RoboDojo/Rigid/mug/00002",
+      "files": [
+        {
+          "path": "assets/mug/00002/description.json",
+          "size_bytes": 7157,
+          "sha256": "63ffe2e22a2b509c72dee9984bb5592fb0fec38c4b06cac3561e0ba65d39dbb0"
+        },
+        {
+          "path": "assets/mug/00002/metadata.json",
+          "size_bytes": 4673,
+          "sha256": "d1e9be0d3630e0cbe6c011defd474e270b8ec828be7b169f038ad3cd4b86b1ee"
+        },
+        {
+          "path": "assets/mug/00002/object.usdz",
+          "size_bytes": 34477526,
+          "sha256": "902852aeb65d6d99beb3273192a83fb97d59bb2190d5abed6c9f8af9fc3839ef"
+        }
+      ]
+    },
+    {
+      "asset_id": "robodojo_mug_00003",
+      "role": "mug",
+      "object_type": "Rigid",
+      "category_idx": 3,
+      "usd": "assets/mug/00003/object.usdz",
+      "metadata": "assets/mug/00003/metadata.json",
+      "description": "assets/mug/00003/description.json",
+      "source": "Assets/Object/RoboDojo/Rigid/mug/00003",
+      "files": [
+        {
+          "path": "assets/mug/00003/description.json",
+          "size_bytes": 6766,
+          "sha256": "8db32d0a2c7820dc71bdf5e3ea6e986e51f64a644e40dc3654de6a6c86cd020c"
+        },
+        {
+          "path": "assets/mug/00003/metadata.json",
+          "size_bytes": 4662,
+          "sha256": "3c7c793b922c681cdeaab8267e33400fd93e9c999baab59108c9520f16c5cb0a"
+        },
+        {
+          "path": "assets/mug/00003/object.usdz",
+          "size_bytes": 29695156,
+          "sha256": "3373a5cf2ebd5dd16acc080122b6f0be7f2573ef06721cafb4f6a51a24b7945a"
+        }
+      ]
+    },
+    {
+      "asset_id": "robodojo_mug_00004",
+      "role": "mug",
+      "object_type": "Rigid",
+      "category_idx": 4,
+      "usd": "assets/mug/00004/object.usdz",
+      "metadata": "assets/mug/00004/metadata.json",
+      "description": "assets/mug/00004/description.json",
+      "source": "Assets/Object/RoboDojo/Rigid/mug/00004",
+      "files": [
+        {
+          "path": "assets/mug/00004/description.json",
+          "size_bytes": 7108,
+          "sha256": "8caac01ad356a866aace8c8357874086717237755315a889c1069357bbb3ffb6"
+        },
+        {
+          "path": "assets/mug/00004/metadata.json",
+          "size_bytes": 4683,
+          "sha256": "b04c5a6e35a697018cbd488a6fcf72e0cd7523ac00004f3e564e0e5d4aa836a3"
+        },
+        {
+          "path": "assets/mug/00004/object.usdz",
+          "size_bytes": 21796992,
+          "sha256": "c3958e636da2af31932b1d8616ea3e7c9a2fcdc4acbfab007326dd9e72b1f050"
+        }
+      ]
+    },
+    {
+      "asset_id": "robodojo_mug_00005",
+      "role": "mug",
+      "object_type": "Rigid",
+      "category_idx": 5,
+      "usd": "assets/mug/00005/object.usdz",
+      "metadata": "assets/mug/00005/metadata.json",
+      "description": "assets/mug/00005/description.json",
+      "source": "Assets/Object/RoboDojo/Rigid/mug/00005",
+      "files": [
+        {
+          "path": "assets/mug/00005/description.json",
+          "size_bytes": 7706,
+          "sha256": "f0ebafea4a971a199f9ded0db12b0964b85de0ec2c1776a26e27760296994f90"
+        },
+        {
+          "path": "assets/mug/00005/metadata.json",
+          "size_bytes": 4687,
+          "sha256": "af8164c080fa8413e1a42821a909381c6ef22050a1eaa8bfc0b92b037bef5d0f"
+        },
+        {
+          "path": "assets/mug/00005/object.usdz",
+          "size_bytes": 19974487,
+          "sha256": "9422cb6be8bc238b4c3a07142a1d72ed76407cbe6ea1ac10421fa1c8e315f814"
+        }
+      ]
+    },
+    {
+      "asset_id": "robodojo_mug_00006",
+      "role": "mug",
+      "object_type": "Rigid",
+      "category_idx": 6,
+      "usd": "assets/mug/00006/object.usdz",
+      "metadata": "assets/mug/00006/metadata.json",
+      "description": "assets/mug/00006/description.json",
+      "source": "Assets/Object/RoboDojo/Rigid/mug/00006",
+      "files": [
+        {
+          "path": "assets/mug/00006/description.json",
+          "size_bytes": 7913,
+          "sha256": "b2ef10c8484bd54a3ff5793f586f3cdfaaf18898b0b0198385338746e9cb7dc3"
+        },
+        {
+          "path": "assets/mug/00006/metadata.json",
+          "size_bytes": 4671,
+          "sha256": "ea3b6613741a9b8ef2c32f970fe69c93d16fee576180d0a92790eb3684ca8378"
+        },
+        {
+          "path": "assets/mug/00006/object.usdz",
+          "size_bytes": 32506747,
+          "sha256": "5825e05cd89ddf10e81f1f2c517fa6b16cc2eb8763439376b2387d3acc2c2bb7"
+        }
+      ]
+    },
+    {
+      "asset_id": "robodojo_mug_00007",
+      "role": "mug",
+      "object_type": "Rigid",
+      "category_idx": 7,
+      "usd": "assets/mug/00007/object.usdz",
+      "metadata": "assets/mug/00007/metadata.json",
+      "description": "assets/mug/00007/description.json",
+      "source": "Assets/Object/RoboDojo/Rigid/mug/00007",
+      "files": [
+        {
+          "path": "assets/mug/00007/description.json",
+          "size_bytes": 6734,
+          "sha256": "bd086573bba1fd3cb160ea82a78e34687e28626835b9ee915e83ae2b9dae8b52"
+        },
+        {
+          "path": "assets/mug/00007/metadata.json",
+          "size_bytes": 4644,
+          "sha256": "56c4ccd99056761ac5bc1017294d216fbc7d28c69db39561d3252912fb20ec1c"
+        },
+        {
+          "path": "assets/mug/00007/object.usdz",
+          "size_bytes": 8694248,
+          "sha256": "294f55ff25f16cbc0a506dfff0341a1edc813be5f3e20c37a4ea621aeefc0073"
+        }
+      ]
+    },
+    {
+      "asset_id": "robodojo_mug_00008",
+      "role": "mug",
+      "object_type": "Rigid",
+      "category_idx": 8,
+      "usd": "assets/mug/00008/object.usdz",
+      "metadata": "assets/mug/00008/metadata.json",
+      "description": "assets/mug/00008/description.json",
+      "source": "Assets/Object/RoboDojo/Rigid/mug/00008",
+      "files": [
+        {
+          "path": "assets/mug/00008/description.json",
+          "size_bytes": 7767,
+          "sha256": "f5a77f8a16b4ee726ce58c012dd40704f9db02f78385b9bbbc1a2a007796f277"
+        },
+        {
+          "path": "assets/mug/00008/metadata.json",
+          "size_bytes": 4695,
+          "sha256": "b03015142a220d1a15c87477f49be911aada48f68617428837075a5026833580"
+        },
+        {
+          "path": "assets/mug/00008/object.usdz",
+          "size_bytes": 26872786,
+          "sha256": "b552d000d0f3abd1e9336d5df3041e52e9ae44e1f8445783e087fdb606d6de00"
+        }
+      ]
+    },
+    {
+      "asset_id": "robodojo_mug_00009",
+      "role": "mug",
+      "object_type": "Rigid",
+      "category_idx": 9,
+      "usd": "assets/mug/00009/object.usdz",
+      "metadata": "assets/mug/00009/metadata.json",
+      "description": "assets/mug/00009/description.json",
+      "source": "Assets/Object/RoboDojo/Rigid/mug/00009",
+      "files": [
+        {
+          "path": "assets/mug/00009/description.json",
+          "size_bytes": 7255,
+          "sha256": "876bb38285d46eeb773d7ffa0096225cdc5c31166d85bcde794e836e8efd1c8a"
+        },
+        {
+          "path": "assets/mug/00009/metadata.json",
+          "size_bytes": 4663,
+          "sha256": "8e5b30b8908d9de36ce1251478180d749bd1d99093a8a852376624904ece8660"
+        },
+        {
+          "path": "assets/mug/00009/object.usdz",
+          "size_bytes": 17613669,
+          "sha256": "259705cfcd723f2186b8ff16d1b88179836de18d736122fa4b8109b671bfb8a3"
+        }
+      ]
+    },
+    {
+      "asset_id": "robodojo_cup_holder_00000",
+      "role": "cup_holder",
+      "object_type": "Geometry",
+      "category_idx": 0,
+      "usd": "assets/cup_holder/00000/object.usdz",
+      "metadata": "assets/cup_holder/00000/metadata.json",
+      "description": "assets/cup_holder/00000/description.json",
+      "source": "Assets/Object/RoboDojo/Geometry/cup_holder/00000",
+      "files": [
+        {
+          "path": "assets/cup_holder/00000/description.json",
+          "size_bytes": 6787,
+          "sha256": "a57709afdfcc551542feb5e8e49131fabc6bba98be3b5e352451b1b393023ca5"
+        },
+        {
+          "path": "assets/cup_holder/00000/metadata.json",
+          "size_bytes": 5887,
+          "sha256": "0d8361d4d4b30c9b1c23401b5f56aaa87d27ad72efd3318cfff603fbb8d14efa"
+        },
+        {
+          "path": "assets/cup_holder/00000/object.usdz",
+          "size_bytes": 1118796,
+          "sha256": "8a5aab5c880d741c34030104e3f52ebf0fd68e4680d286f973b5cb6654f1e77c"
+        }
+      ]
+    }
+  ],
+  "source_assets_are_copied": true,
+  "validation": {
+    "byte_copy": "sha256 recorded",
+    "usd_composition": "passed",
+    "physical_hanging": "not_run"
+  },
+  "runtime_dependencies": [
+    {
+      "asset": "gltf/pbr.mdl",
+      "provider": "Isaac Sim Kit MDL core",
+      "search_path": "kit/mdl/core/mdl"
+    }
+  ],
+  "generated_geometry_catalog": "geometry_catalog.json"
+}

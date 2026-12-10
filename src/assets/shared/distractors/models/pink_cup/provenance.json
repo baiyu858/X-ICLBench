@@ -1,0 +1,7 @@
+{
+  "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/purple_tumbler/object.usda",
+  "source_sha256": "08369ca775a9cf2f184c35ee20047a7c4373ab0dffc7ab095080df44f60913e4",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "Existing repository procedural semantic mesh"
+}

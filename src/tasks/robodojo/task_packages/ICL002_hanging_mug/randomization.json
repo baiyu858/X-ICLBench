@@ -1,0 +1,24 @@
+{
+  "layout": {
+    "mode": "official_saved_layouts",
+    "manifest": "assets/official_layouts/eligible_manifest.json",
+    "selection": "uniform_choice_from_85_validated_layouts_without_runtime_resampling",
+    "adaptation": "common_xy_translation_to_shared_work_mat",
+    "mat_margin_m": 0.005,
+    "target_mug_selection": "deterministic_nearest_to_highest_hook_xy",
+    "eligible_layout_count": 85,
+    "excluded_layout_count": 5
+  },
+  "object_colors": {
+    "enabled": false
+  },
+  "tablecloth": {
+    "enabled": false,
+    "patterns": [
+      "white",
+      "black",
+      "khaki",
+      "wood"
+    ]
+  }
+}

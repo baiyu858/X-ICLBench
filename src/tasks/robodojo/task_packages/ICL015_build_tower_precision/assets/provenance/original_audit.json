@@ -1,0 +1,135 @@
+{
+  "scope": "Offline USD composition and metadata audit; simulation and physical stacking not yet validated",
+  "official_task_count": 8,
+  "human_task_count": 6,
+  "human_structure": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "recolored_assets": [
+    {
+      "name": "support_a",
+      "role": "second_layer",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/cube/00000/object.usdz",
+      "source_sha256": "a1e271a77bb8d364038845aefbebf753c04f36a7f9fd8bc0a7d589a25097d2b7",
+      "wrapper": "${XICLBENCH_DATA_ROOT}/SimateBeta/diagnostics/human_tower_structure_20261102/asset_reuse/support_a.usda",
+      "color_rgb": [
+        0.72,
+        0.08,
+        0.2
+      ],
+      "dimensions_m": [
+        0.035,
+        0.035,
+        0.035
+      ],
+      "mesh_count": 2,
+      "geometry_scale_changed": false,
+      "physics_changed": false,
+      "material_bound": true
+    },
+    {
+      "name": "support_b",
+      "role": "second_layer",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/cube/00000/object.usdz",
+      "source_sha256": "a1e271a77bb8d364038845aefbebf753c04f36a7f9fd8bc0a7d589a25097d2b7",
+      "wrapper": "${XICLBENCH_DATA_ROOT}/SimateBeta/diagnostics/human_tower_structure_20261102/asset_reuse/support_b.usda",
+      "color_rgb": [
+        0.4,
+        0.65,
+        0.2
+      ],
+      "dimensions_m": [
+        0.035,
+        0.035,
+        0.035
+      ],
+      "mesh_count": 2,
+      "geometry_scale_changed": false,
+      "physics_changed": false,
+      "material_bound": true
+    },
+    {
+      "name": "beam",
+      "role": "third_layer",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/block/00001/object.usdz",
+      "source_sha256": "9e71af43eaa1afcf63198dfc5653f11472fae47d498264b065aa269aa26be611",
+      "wrapper": "${XICLBENCH_DATA_ROOT}/SimateBeta/diagnostics/human_tower_structure_20261102/asset_reuse/beam.usda",
+      "color_rgb": [
+        0.97,
+        0.76,
+        0.06
+      ],
+      "dimensions_m": [
+        0.0966,
+        0.0504,
+        0.014
+      ],
+      "mesh_count": 1,
+      "geometry_scale_changed": false,
+      "physics_changed": false,
+      "material_bound": true
+    },
+    {
+      "name": "top",
+      "role": "fourth_layer",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/cube/00000/object.usdz",
+      "source_sha256": "a1e271a77bb8d364038845aefbebf753c04f36a7f9fd8bc0a7d589a25097d2b7",
+      "wrapper": "${XICLBENCH_DATA_ROOT}/SimateBeta/diagnostics/human_tower_structure_20261102/asset_reuse/top.usda",
+      "color_rgb": [
+        0.02,
+        0.52,
+        0.58
+      ],
+      "dimensions_m": [
+        0.035,
+        0.035,
+        0.035
+      ],
+      "mesh_count": 2,
+      "geometry_scale_changed": false,
+      "physics_changed": false,
+      "material_bound": true
+    }
+  ],
+  "arch_bases": {
+    "count": 2,
+    "status": "no_matching_asset_confirmed",
+    "searched_categories": [
+      "block",
+      "cube",
+      "small_cube",
+      "stackingblocks",
+      "brick",
+      "wooden_toy",
+      "toy"
+    ],
+    "additional_search": {
+      "checked_at": "2026-11-02T14:58:11.020444",
+      "local_cache": "${ROBODOJO_ASSET_ROOT}",
+      "local_cache_regular_file_count": 0,
+      "active_assets_resolves_to": "${ROBODOJO_ASSET_ROOT}",
+      "external_root": "${XICLBENCH_DATA_ROOT}/2.0-2025-10-13",
+      "external_meshes_visually_checked": {
+        "004_fluted-block": 2,
+        "086_woodenblock": 5,
+        "108_block": 7
+      },
+      "matching_arch_found": false,
+      "sapien_block1_block2": "points_info.json only; no mesh files",
+      "limitation": "No matching arch found in named categories and inventory; not a geometric classification of every unrelated external model"
+    },
+    "replacement": {
+      "status": "new_geometry_built_with_existing_material",
+      "variants": [
+        "arch_red.usda",
+        "arch_blue.usda",
+        "arch_green.usda"
+      ],
+      "audit": "arch_audit.json",
+      "dynamic_validation": false
+    }
+  }
+}

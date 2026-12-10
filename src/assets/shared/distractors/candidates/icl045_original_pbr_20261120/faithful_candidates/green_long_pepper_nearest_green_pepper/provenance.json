@@ -1,0 +1,12 @@
+{
+  "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/pepper/00001/object.usdz",
+  "source_sha256": "56bf99e71201c9e56f013dd63452b990a58aacef27dac43bb66c722dfd6dfe8d",
+  "import_method": "source_shader_graph_and_face_material_preserved_v1",
+  "fidelity": {
+    "policy": "source_material_graph_fidelity_v1",
+    "passed": true,
+    "source_signature_sha256": "595354cc0d76e4b80d85a4c97a47bde85b7d61e17d2b24b4ea7d97a453ecdb18",
+    "source_shader_graphs_preserved": true,
+    "real_render_approved": false
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "task": "ICL013_insert_key_turn",
+  "entry": "tools/run_expert.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "hard_entry": "tools/run_expert.py",
+  "legacy_name": "T13_insert_key_turn"
+}

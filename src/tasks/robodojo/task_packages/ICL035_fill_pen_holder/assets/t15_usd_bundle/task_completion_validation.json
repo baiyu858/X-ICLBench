@@ -1,0 +1,37 @@
+{
+  "contract": {
+    "success": true,
+    "failure_reasons": [],
+    "contract_version": "t15_task_completion_v3",
+    "quality_metrics": {
+      "measured_lift_m": 0.0,
+      "returned_to_parking": false,
+      "cup_translation_from_initial_m": 6.232419577094988e-08,
+      "maximum_cup_tilt_deg": 0.6356934141838277,
+      "maximum_pen_tilt_deg": 37.2472826993699,
+      "minimum_insertion_depth_m": 0.09415489215802963,
+      "motion": {
+        "pen": {
+          "position_span_m": 2.4724895564117383e-07,
+          "median_speed_m_s": 0.00011264388376730494,
+          "maximum_angular_speed_rad_s": 0.03387877345085144
+        },
+        "cup": {
+          "position_span_m": 1.260951537379438e-07,
+          "median_speed_m_s": 1.889755185402464e-05,
+          "maximum_angular_speed_rad_s": 0.004512951709330082
+        }
+      }
+    },
+    "maximum_wall_penetration_m": -0.00023207422189169824,
+    "wall_penetration_tolerance_m": 0.002,
+    "stable_window_s": 0.5
+  },
+  "recorded_success_replay": "passed",
+  "not_released_rejected": true,
+  "outside_cup_rejected": true,
+  "wall_penetration_rejected": true,
+  "unsettled_rejected": true,
+  "historical_episode_unchanged": true,
+  "new_physics_run": "not_run"
+}

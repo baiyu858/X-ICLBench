@@ -1,0 +1,12 @@
+{
+  "source": "${XICLBENCH_TASK_PACKAGES}/ICL045_press_by_number_memory/reports/inventory_conversion_v8/onion/converted.usda",
+  "source_sha256": "40ef95f200a51673c60be800a109deac6561a95a2f18222102d6eb00cc551515",
+  "import_method": "source_shader_graph_and_face_material_preserved_v1",
+  "fidelity": {
+    "policy": "source_material_graph_fidelity_v1",
+    "passed": true,
+    "source_signature_sha256": "0530734c783ff597495017ffabab0fd6e529299137d2d89c070b3702257db3a1",
+    "source_shader_graphs_preserved": true,
+    "real_render_approved": false
+  }
+}

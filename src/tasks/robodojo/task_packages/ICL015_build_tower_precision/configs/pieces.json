@@ -1,0 +1,92 @@
+[
+  {
+    "id": "arch_red",
+    "asset": "assets/models/arch_red.usda",
+    "orientation_wxyz": [
+      -0.7044659120287432,
+      0.7044659120287432,
+      0.06105553856539992,
+      -0.06105553856539992
+    ],
+    "position_xyz_m": [
+      -0.34,
+      -0.16,
+      0.0
+    ]
+  },
+  {
+    "id": "support_a",
+    "asset": "assets/models/support_a.usda",
+    "orientation_wxyz": [
+      0.9998016963052901,
+      -7.497786651878191e-18,
+      4.570544046176051e-19,
+      -0.019914016798839765
+    ],
+    "position_xyz_m": [
+      -0.11,
+      -0.17,
+      0.0
+    ]
+  },
+  {
+    "id": "arch_blue",
+    "asset": "assets/models/arch_blue.usda",
+    "orientation_wxyz": [
+      -0.6977635725790894,
+      0.6977635725790894,
+      0.11456874260314585,
+      -0.11456874260314585
+    ],
+    "position_xyz_m": [
+      -0.31,
+      -0.04,
+      0.0
+    ]
+  },
+  {
+    "id": "top",
+    "asset": "assets/models/top_prism.usda",
+    "orientation_wxyz": [
+      0.9758209774519374,
+      -6.793356711735397e-18,
+      -2.2967047376961668e-18,
+      -0.21857131551222703
+    ],
+    "position_xyz_m": [
+      0.19,
+      -0.04,
+      0.0
+    ]
+  },
+  {
+    "id": "support_b",
+    "asset": "assets/models/support_b.usda",
+    "orientation_wxyz": [
+      0.996821195094412,
+      -7.375396511210918e-18,
+      -3.8323248226448336e-19,
+      -0.07967123075833629
+    ],
+    "position_xyz_m": [
+      -0.1,
+      -0.06,
+      0.0
+    ]
+  },
+  {
+    "id": "beam",
+    "asset": "assets/models/beam.usda",
+    "orientation_wxyz": [
+      0.9670889013770422,
+      -6.571510844413146e-18,
+      -2.7810633125130313e-18,
+      -0.25443870938468754
+    ],
+    "position_xyz_m": [
+      0.08,
+      -0.11,
+      0.0
+    ]
+  }
+]

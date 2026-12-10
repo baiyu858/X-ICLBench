@@ -1,0 +1,7 @@
+{
+  "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/comb/00000/object.usdz",
+  "source_sha256": "a3891ae5dd1d5f4e9c0605a24b6320e45bf07ba171cbc8e66dce2b505ec7f929",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "existing repository asset; glTF MDL baseColor texture preserved"
+}

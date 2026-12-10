@@ -1,0 +1,7 @@
+{
+  "source": "${XICLBENCH_TASK_PACKAGES}/ICL014_fasten_screws/assets/fasten_screws_usd_bundle/assets/factory_nut/00000/object.usdz",
+  "source_sha256": "081a57cdc19d11717cbdb7dcbd88697c0d9df7d7d0e95383289ef7f0a0e4d450",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "existing repository asset"
+}

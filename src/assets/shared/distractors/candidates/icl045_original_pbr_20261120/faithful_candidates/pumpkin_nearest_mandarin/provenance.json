@@ -1,0 +1,12 @@
+{
+  "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/ego2sim_fruit_mandarin/00000/object.usd",
+  "source_sha256": "90e63eaaf40be2a8edb0d953122674514d4967a81fb8b030bc5b75f18ed512a7",
+  "import_method": "source_shader_graph_and_face_material_preserved_v1",
+  "fidelity": {
+    "policy": "source_material_graph_fidelity_v1",
+    "passed": true,
+    "source_signature_sha256": "2b29bb322e8c92f45905e202ab01f68323b084d61c967dbdce133256ff7b0a0d",
+    "source_shader_graphs_preserved": true,
+    "real_render_approved": false
+  }
+}

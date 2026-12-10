@@ -1,0 +1,40 @@
+{
+  "source_episode": "historical:baselines/WLA/robodojo/task_packages/ICL011_plug_in_charger/reports/expert/episode_20261016_153712_593327",
+  "source_reported_success": true,
+  "source_environment": "adapted",
+  "policy": "socket first; prefer reference grasps and task-space stages; solve again for current mounts",
+  "source_mount_center_m": [
+    0.0,
+    -0.38,
+    0.765
+  ],
+  "socket_transfer": {
+    "arm": 1,
+    "grasp_sign": -1,
+    "target_position_m": [
+      0.0,
+      -0.02,
+      0.7642354700225406
+    ],
+    "target_quaternion_wxyz": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "charger": {
+    "arm": 0,
+    "socket_pair": "socket/2",
+    "grasp_sign": -1,
+    "flip": 0
+  },
+  "lift_height_m": 0.12000005960464477,
+  "clearance_height_m": 0.96,
+  "source_artifact_sha256": {
+    "expert_plan.json": "4abb70de42d136c7f4ca158c282e0a78a10b9c4b06d108b5d5b2fb95dadb2c4c",
+    "expert_plan_after_socket_transfer.json": "c079086637db6ca00aa4a0161b8cda3c8617915d865be4abf011dee35c43e6ff",
+    "result.json": "1f7cf7a825ae50a5bf4edc33e523d604f4e27690045ec4166b81018add5b7612"
+  },
+  "schema": "t11_task_space_route_v1"
+}

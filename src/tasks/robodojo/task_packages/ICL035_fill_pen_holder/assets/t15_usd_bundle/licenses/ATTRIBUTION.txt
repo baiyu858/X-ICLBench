@@ -1,0 +1,1 @@
+Models copied from local RoboDojo/Assets/Object/RoboDojo/Rigid/{cup,pen}/00001. Original USDZ and metadata retained under each asset/source/. No new license is asserted; consult upstream asset distribution terms.

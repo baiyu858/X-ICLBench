@@ -1,0 +1,417 @@
+{
+  "plans": [
+    {
+      "arm": 0,
+      "hook": 5,
+      "grasp_local_m": [
+        -0.0515637333396952,
+        5.269164924395683e-05,
+        0.03401893183880295
+      ],
+      "robot_base_position_m": [
+        -0.3,
+        -0.45,
+        0.765
+      ],
+      "handle_half_thickness_y_m": 0.0,
+      "lift_height_m": 0.09,
+      "hook_twist_degrees": 0.0,
+      "orientation_strategy": "legacy_hook_alignment",
+      "tool_rotation_in_object": [
+        [
+          0.0,
+          1.0,
+          -1.2246467991473532e-16
+        ],
+        [
+          0.0,
+          -1.2246467991473532e-16,
+          -1.0
+        ],
+        [
+          -1.0,
+          -0.0,
+          -0.0
+        ]
+      ],
+      "rim_angle_rad": 3.141592653589793,
+      "hook_axis_world": [
+        0.44744042593751643,
+        -0.8120757140847026,
+        0.374606593415912
+      ],
+      "hole_clearance_m": 0.00953547653836862,
+      "waypoints": [
+        {
+          "phase": "enter_frame",
+          "ee_position_m": [
+            -0.0644908845618668,
+            -0.12719433666950486,
+            1.0490198194055986
+          ],
+          "ee_quaternion_wxyz": [
+            0.5739659360015604,
+            -0.41311892583722803,
+            0.5739342092204813,
+            0.41291086315500153
+          ],
+          "grip_m": 0.044,
+          "cartesian": false
+        },
+        {
+          "phase": "approach_body",
+          "ee_position_m": [
+            -0.0644908845618668,
+            -0.12719433666950486,
+            0.9990198194055987
+          ],
+          "ee_quaternion_wxyz": [
+            0.5739659360015604,
+            -0.41311892583722803,
+            0.5739342092204813,
+            0.41291086315500153
+          ],
+          "grip_m": 0.044,
+          "cartesian": true
+        },
+        {
+          "phase": "lift",
+          "object_position_m": [
+            -0.11340583860874176,
+            -0.1110345795750618,
+            0.9039872550964355
+          ],
+          "object_quaternion_wxyz": [
+            0.16093517811490604,
+            -0.00011989473165280555,
+            8.816795057362921e-05,
+            0.9869649671071357
+          ],
+          "ee_position_m": [
+            -0.0644908845618668,
+            -0.12719433666950486,
+            1.0890198194055987
+          ],
+          "ee_quaternion_wxyz": [
+            0.5739659360015604,
+            -0.41311892583722803,
+            0.5739342092204813,
+            0.41291086315500153
+          ],
+          "grip_m": 0.0,
+          "cartesian": true
+        },
+        {
+          "phase": "orient_handle",
+          "object_position_m": [
+            -0.11340583860874176,
+            -0.1110345795750618,
+            0.9839872550964355
+          ],
+          "object_quaternion_wxyz": [
+            -0.6386113934755417,
+            -0.04226883999380558,
+            0.7058422948262438,
+            -0.30360416354725245
+          ],
+          "ee_position_m": [
+            -0.2660478458071931,
+            -0.21739443585182153,
+            0.9362498594322517
+          ],
+          "ee_quaternion_wxyz": [
+            0.8028945059276161,
+            0.5415591823741694,
+            0.139321051095178,
+            0.20655195244588007
+          ],
+          "grip_m": 0.0,
+          "cartesian": true,
+          "control_policy": {
+            "mode": "hook_alignment",
+            "position_tolerance_m": 0.015,
+            "angle_tolerance_deg": 12.0,
+            "position_feature": "handle_hole_center",
+            "orientation_feature": "handle_plane_normal",
+            "twist_soft_band_deg": 30.0
+          }
+        },
+        {
+          "phase": "clear_rack",
+          "object_position_m": [
+            0.005368159212262483,
+            -0.09744776758985,
+            1.1253936643510876
+          ],
+          "object_quaternion_wxyz": [
+            -0.6386113934755417,
+            -0.04226883999380558,
+            0.7058422948262438,
+            -0.30360416354725245
+          ],
+          "ee_position_m": [
+            -0.1472738479861888,
+            -0.20380762386660972,
+            1.0776562686869038
+          ],
+          "ee_quaternion_wxyz": [
+            0.8028945059276161,
+            0.5415591823741694,
+            0.139321051095178,
+            0.20655195244588007
+          ],
+          "grip_m": 0.0,
+          "cartesian": true,
+          "control_policy": {
+            "mode": "transport",
+            "position_tolerance_m": 0.02,
+            "angle_tolerance_deg": 30.0,
+            "position_feature": "grasp_point",
+            "orientation_feature": "coarse_cup_orientation"
+          }
+        },
+        {
+          "phase": "move_in_front_of_hook",
+          "object_position_m": [
+            0.12414215703326673,
+            -0.08386095560463822,
+            1.0653936643510875
+          ],
+          "object_quaternion_wxyz": [
+            -0.6386113934755417,
+            -0.04226883999380558,
+            0.7058422948262438,
+            -0.30360416354725245
+          ],
+          "ee_position_m": [
+            -0.028499850165184568,
+            -0.19022081188139794,
+            1.0176562686869035
+          ],
+          "ee_quaternion_wxyz": [
+            0.8028945059276161,
+            0.5415591823741694,
+            0.139321051095178,
+            0.20655195244588007
+          ],
+          "grip_m": 0.0,
+          "cartesian": true,
+          "control_policy": {
+            "mode": "hook_alignment",
+            "position_tolerance_m": 0.015,
+            "angle_tolerance_deg": 12.0,
+            "position_feature": "handle_hole_center",
+            "orientation_feature": "handle_plane_normal",
+            "twist_soft_band_deg": 30.0
+          }
+        },
+        {
+          "phase": "align_peg",
+          "object_position_m": [
+            0.1151933485145164,
+            -0.06761944132294416,
+            1.0579015324827692
+          ],
+          "object_quaternion_wxyz": [
+            -0.6386113934755417,
+            -0.04226883999380558,
+            0.7058422948262438,
+            -0.30360416354725245
+          ],
+          "ee_position_m": [
+            -0.03744865868393489,
+            -0.17397929759970387,
+            1.0101641368185852
+          ],
+          "ee_quaternion_wxyz": [
+            0.8028945059276161,
+            0.5415591823741694,
+            0.139321051095178,
+            0.20655195244588007
+          ],
+          "grip_m": 0.0,
+          "cartesian": true,
+          "control_policy": {
+            "mode": "hook_alignment",
+            "position_tolerance_m": 0.008,
+            "angle_tolerance_deg": 8.0,
+            "position_feature": "handle_hole_center",
+            "orientation_feature": "handle_plane_normal",
+            "twist_soft_band_deg": 30.0
+          }
+        },
+        {
+          "phase": "thread_handle",
+          "object_position_m": [
+            0.08109918398258674,
+            -0.005740716461694095,
+            1.0293571764293192
+          ],
+          "object_quaternion_wxyz": [
+            -0.6386113934755417,
+            -0.04226883999380558,
+            0.7058422948262438,
+            -0.30360416354725245
+          ],
+          "ee_position_m": [
+            -0.07154282321586455,
+            -0.11210057273845381,
+            0.9816197807651355
+          ],
+          "ee_quaternion_wxyz": [
+            0.8028945059276161,
+            0.5415591823741694,
+            0.139321051095178,
+            0.20655195244588007
+          ],
+          "grip_m": 0.0,
+          "cartesian": true,
+          "control_policy": {
+            "mode": "hook_alignment",
+            "position_tolerance_m": 0.003,
+            "angle_tolerance_deg": 3.0,
+            "position_feature": "handle_hole_center",
+            "orientation_feature": "handle_plane_normal",
+            "twist_soft_band_deg": 30.0
+          }
+        },
+        {
+          "phase": "seat_handle",
+          "object_position_m": [
+            0.08318454051405379,
+            -0.009525504997204707,
+            1.0186616688282097
+          ],
+          "object_quaternion_wxyz": [
+            -0.6386113934755417,
+            -0.04226883999380558,
+            0.7058422948262438,
+            -0.30360416354725245
+          ],
+          "ee_position_m": [
+            -0.0694574666843975,
+            -0.11588536127396443,
+            0.970924273164026
+          ],
+          "ee_quaternion_wxyz": [
+            0.8028945059276161,
+            0.5415591823741694,
+            0.139321051095178,
+            0.20655195244588007
+          ],
+          "grip_m": 0.0,
+          "cartesian": true,
+          "control_policy": {
+            "mode": "hook_alignment",
+            "position_tolerance_m": 0.003,
+            "angle_tolerance_deg": 3.0,
+            "position_feature": "handle_hole_center",
+            "orientation_feature": "handle_plane_normal",
+            "twist_soft_band_deg": 30.0
+          }
+        }
+      ],
+      "grasp_profile": {
+        "angle_rad": 3.141592653589793,
+        "depth_below_rim_m": 0.015,
+        "grasp_local_m": [
+          -0.0515637333396952,
+          5.269164924395683e-05,
+          0.03401893183880295
+        ],
+        "wall_thickness_m": 0.0034476462852595507,
+        "contact_joint_position_m": 0.0020869140624999996,
+        "source_wall_midpoint_local_m": [
+          -0.0523303349021952,
+          5.269164924395692e-05,
+          0.03401893183880295
+        ],
+        "pregrasp_command_m": 0.044,
+        "release_command_m": 0.0040869140625,
+        "fully_open_descent_checked": true,
+        "minimum_sampled_opening_m": 0.0040869140625,
+        "finger_sign": -1,
+        "body_center_xy_m": [
+          -0.01576182661187645,
+          5.2691649243952444e-05
+        ],
+        "inner_wall_radius_m": 0.03484468514768898,
+        "outer_wall_radius_m": 0.03829233143294853,
+        "centre_shift_radial_m": -0.0007666015624999999,
+        "minimum_entry_clearance_m": 0.0005,
+        "bilateral_contact_bracket_m": 0.0001,
+        "check": "sampled finite STL finger slabs plus conservative vertical sweep projections",
+        "slice_spacing_m": 0.00075,
+        "grasp_mode": "single_wall_open_descent_v7",
+        "scaled_mesh_verified": true,
+        "model_scale": [
+          1.1879982271285427,
+          1.1879982271285427,
+          1.286585995802448
+        ],
+        "scaled_profile_version": "scaled_mesh_open_descent_v1",
+        "sampling_revision": 2
+      },
+      "grasp_mode": "top_down_wall_pinch_v1",
+      "gripper": {
+        "closed_command_m": 0.0,
+        "stiffness_n_m": 6000.0,
+        "pregrasp_command_m": 0.044,
+        "release_command_m": 0.044,
+        "grasp_mode": "top_down_wall_pinch_v1",
+        "damping_n_s_m": 100.0,
+        "max_force_n": 20.0,
+        "target_preload_per_finger_n": 7.3575,
+        "closure_tracking_compensation_m": 0.0015,
+        "design_friction_coefficient": 0.5
+      },
+      "route_variant": 13,
+      "nominal_hook_endpoint_reachability": {
+        "reachable": true,
+        "feasible_goal_families": [
+          {
+            "normal_sign": 1,
+            "twist_deg": 0.0,
+            "hook_axis_twist_deg": -0.0
+          },
+          {
+            "normal_sign": 1,
+            "twist_deg": 30.0,
+            "hook_axis_twist_deg": -30.0
+          },
+          {
+            "normal_sign": 1,
+            "twist_deg": -30.0,
+            "hook_axis_twist_deg": 30.0
+          },
+          {
+            "normal_sign": -1,
+            "twist_deg": 180.0,
+            "hook_axis_twist_deg": 180.0
+          }
+        ],
+        "check": "native_endpoint_ik_ranking_only_not_carried_path_certification",
+        "arm": 0,
+        "angle_rad": 3.141592653589793,
+        "sign": -1,
+        "depth_below_rim_m": 0.015,
+        "grasp_mode": "top_down_wall_pinch_v1"
+      },
+      "pregrasp_hover_height_m": 0.05,
+      "pregrasp_wrist_margin_rad": 2.8342575573921205,
+      "online_curobo_phases": [
+        "lift",
+        "orient_handle",
+        "clear_rack",
+        "move_in_front_of_hook",
+        "align_peg",
+        "thread_handle",
+        "seat_handle"
+      ],
+      "nominal_feature_path": "shared_with_measured_execution",
+      "mug": "mug0",
+      "category_idx": 4,
+      "candidate_variant": 0
+    }
+  ]
+}

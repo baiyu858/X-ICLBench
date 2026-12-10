@@ -1,0 +1,7 @@
+{
+  "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/distractors/models/toaster/with_two_slices.usdc",
+  "source_sha256": "7b7aa03bc5189dd5cac4ab67a3e68ca410e6ae17d19f7a370e4293d58e354575",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "existing repository asset"
+}

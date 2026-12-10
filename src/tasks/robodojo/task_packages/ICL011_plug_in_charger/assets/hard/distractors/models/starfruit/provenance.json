@@ -1,0 +1,16 @@
+{
+  "path": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/yellow_ridged_fruit/object.usda",
+  "sha256": "ece5baf8898f299416158eb39aa6c93bf66da0e744d6cdd03bc992114688614b",
+  "original_provenance": {
+    "selection": "primitive:five_ridged_starfruit",
+    "path": null,
+    "sha256": null,
+    "kind": "complete_procedural_geometry",
+    "semantic_substitute": true,
+    "exact_real_reconstruction": false,
+    "semantic_category": "starfruit",
+    "label_zh": "杨桃",
+    "user_confirmed_category": true
+  },
+  "conversion": "Removed collision geometry and physics; retained complete visual mesh and materials"
+}

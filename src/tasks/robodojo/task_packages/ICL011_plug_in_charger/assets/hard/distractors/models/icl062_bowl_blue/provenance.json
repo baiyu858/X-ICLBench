@@ -1,0 +1,14 @@
+{
+  "path": "${XICLBENCH_TASK_PACKAGES}/ICL062_stack_bowls/assets/usd/bowl_blue.usda",
+  "sha256": "9f21493fb2665490e2c289f612cdc7fe8c26781c1a78b53f14e68a2868934d7f",
+  "source_dependencies": {
+    "${XICLBENCH_TASK_PACKAGES}/ICL062_stack_bowls/assets/sources/bowl/00007/object.usdz": "bbc09f450a687e5dbc46ec6e8fe4a3217b0f593facea011ea2b576d47b835ff3",
+    "${XICLBENCH_TASK_PACKAGES}/ICL062_stack_bowls/assets/usd/bowl_blue.usda": "9f21493fb2665490e2c289f612cdc7fe8c26781c1a78b53f14e68a2868934d7f"
+  },
+  "source_kind": "existing_complete_mesh",
+  "semantic_category": "bowl",
+  "source_task": "ICL062_stack_bowls",
+  "official_source": "Rigid/bowl/00007",
+  "color_variant": "blue",
+  "conversion": "Baked actual ICL062 blue wrapper geometry, scale and pastel material into self-contained visual-only USD; normalized bottom-center origin; removed physics and collision geometry"
+}

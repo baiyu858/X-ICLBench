@@ -1,0 +1,11 @@
+{
+  "selection": "primitive:long_green_chili",
+  "path": null,
+  "sha256": null,
+  "kind": "complete_procedural_geometry",
+  "semantic_substitute": true,
+  "exact_real_reconstruction": false,
+  "semantic_category": "long_green_chili",
+  "label_zh": "长青椒",
+  "user_confirmed_category": true
+}

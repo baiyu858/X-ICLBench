@@ -1,0 +1,13 @@
+{
+  "source_episode": "episode_20261014_212219_145082",
+  "historical_result_unchanged": true,
+  "re_evaluated_contract": {
+    "success": true,
+    "failure_reasons": [],
+    "contract_version": "t15_physical_put_pen_in_cup_v2",
+    "maximum_wall_penetration_m": -0.00023207422189169824,
+    "wall_penetration_tolerance_m": 0.001
+  },
+  "deliberate_wall_penetration_rejected": true,
+  "new_physics_run": "not_run"
+}

@@ -1,0 +1,615 @@
+[
+  {
+    "model_index": 1,
+    "caption": {
+      "color": [
+        "deep teal green interior",
+        "matte charcoal gray exterior",
+        "thin brown rim"
+      ],
+      "material": [
+        "ceramic",
+        "glazed stoneware",
+        "textured finish"
+      ],
+      "size": [
+        "small bowl",
+        "fits in one hand",
+        "about 4 inches diameter"
+      ],
+      "name": [
+        "tea bowl",
+        "matcha bowl",
+        "chawan"
+      ],
+      "shape": [
+        "wide open mouth",
+        "rounded deep body",
+        "slightly flared rim",
+        "flat footed base"
+      ],
+      "function": [
+        "holding hot tea",
+        "whisking matcha",
+        "serving small portions"
+      ]
+    },
+    "extents_m": [
+      0.11,
+      0.11,
+      0.06
+    ],
+    "physics": {
+      "mass": 0.32,
+      "friction": 0.55
+    },
+    "official_stack_bowls_candidate": true,
+    "selected": false,
+    "bundled": false
+  },
+  {
+    "model_index": 2,
+    "caption": {
+      "color": [
+        "deep teal glaze",
+        "matte black base",
+        "rusty brown rim"
+      ],
+      "material": [
+        "ceramic",
+        "glazed stoneware",
+        "hand-thrown clay"
+      ],
+      "size": [
+        "small bowl",
+        "fits in one hand",
+        "about 4 inches across"
+      ],
+      "name": [
+        "tea bowl",
+        "chawan",
+        "Japanese ceramic bowl"
+      ],
+      "shape": [
+        "wide open mouth",
+        "rounded deep body",
+        "slightly flared rim",
+        "flat footed base"
+      ],
+      "function": [
+        "holding matcha tea",
+        "ceremonial tea preparation",
+        "serving small portions"
+      ]
+    },
+    "extents_m": [
+      0.14,
+      0.14,
+      0.06
+    ],
+    "physics": {
+      "mass": 0.32,
+      "friction": 0.55
+    },
+    "official_stack_bowls_candidate": true,
+    "selected": false,
+    "bundled": false
+  },
+  {
+    "model_index": 3,
+    "caption": {
+      "color": [
+        "matte black",
+        "deep black",
+        "uniform black"
+      ],
+      "material": [
+        "ceramic",
+        "smooth ceramic",
+        "non-reflective ceramic"
+      ],
+      "size": [
+        "small bowl",
+        "single-serving size",
+        "compact"
+      ],
+      "name": [
+        "black bowl",
+        "ceramic bowl",
+        "simple bowl"
+      ],
+      "shape": [
+        "round shallow bowl",
+        "wide rim",
+        "gentle curve inward"
+      ],
+      "function": [
+        "holding food",
+        "serving snacks",
+        "holding small items"
+      ]
+    },
+    "extents_m": [
+      0.14,
+      0.14,
+      0.06
+    ],
+    "physics": {
+      "mass": 0.25,
+      "friction": 0.3
+    },
+    "official_stack_bowls_candidate": true,
+    "selected": false,
+    "bundled": true
+  },
+  {
+    "model_index": 5,
+    "caption": {
+      "color": [
+        "deep forest green",
+        "glossy black interior",
+        "reflective silver rim"
+      ],
+      "material": [
+        "glazed ceramic",
+        "smooth vitrified surface",
+        "shiny enamel finish"
+      ],
+      "size": [
+        "medium bowl",
+        "fits in two hands",
+        "about 6 inches across"
+      ],
+      "name": [
+        "green glazed bowl",
+        "ceramic serving bowl",
+        "dark green salad bowl"
+      ],
+      "shape": [
+        "wide shallow dome",
+        "flared rim",
+        "rounded base with foot ring"
+      ],
+      "function": [
+        "holding food",
+        "serving salads or fruit",
+        "table centerpiece"
+      ]
+    },
+    "extents_m": [
+      0.16,
+      0.16,
+      0.06
+    ],
+    "physics": {
+      "mass": 0.35,
+      "friction": 0.25
+    },
+    "official_stack_bowls_candidate": true,
+    "selected": false,
+    "bundled": false
+  },
+  {
+    "model_index": 7,
+    "caption": {
+      "color": [
+        "matte black",
+        "deep black",
+        "non-reflective black"
+      ],
+      "material": [
+        "ceramic",
+        "glazed stoneware",
+        "smooth fired clay"
+      ],
+      "size": [
+        "medium bowl",
+        "hand-sized",
+        "about 6 inches across"
+      ],
+      "name": [
+        "black bowl",
+        "serving bowl",
+        "minimalist bowl"
+      ],
+      "shape": [
+        "shallow dome",
+        "wide rim",
+        "rounded interior"
+      ],
+      "function": [
+        "holding food",
+        "serving salads or snacks",
+        "displaying fruit"
+      ]
+    },
+    "extents_m": [
+      0.16,
+      0.16,
+      0.06
+    ],
+    "physics": {
+      "mass": 0.35,
+      "friction": 0.25
+    },
+    "official_stack_bowls_candidate": true,
+    "selected": true,
+    "bundled": true
+  },
+  {
+    "model_index": 8,
+    "caption": {
+      "color": [
+        "matte black",
+        "deep black",
+        "non-reflective black"
+      ],
+      "material": [
+        "ceramic",
+        "glazed stoneware",
+        "smooth fired clay"
+      ],
+      "size": [
+        "medium bowl",
+        "hand-sized",
+        "about 6 inches across"
+      ],
+      "name": [
+        "black bowl",
+        "serving bowl",
+        "minimalist bowl"
+      ],
+      "shape": [
+        "wide shallow oval",
+        "low curved rim",
+        "rounded base"
+      ],
+      "function": [
+        "holding food",
+        "serving salads or snacks",
+        "displaying fruit"
+      ]
+    },
+    "extents_m": [
+      0.16,
+      0.16,
+      0.06
+    ],
+    "physics": {
+      "mass": 0.35,
+      "friction": 0.25
+    },
+    "official_stack_bowls_candidate": true,
+    "selected": false,
+    "bundled": false
+  },
+  {
+    "model_index": 9,
+    "caption": {
+      "color": [
+        "matte black",
+        "deep black",
+        "non-reflective black"
+      ],
+      "material": [
+        "ceramic",
+        "smooth ceramic",
+        "glossy-finished ceramic"
+      ],
+      "size": [
+        "small bowl",
+        "hand-sized",
+        "about 6 inches across"
+      ],
+      "name": [
+        "black bowl",
+        "ceramic bowl",
+        "serving bowl"
+      ],
+      "shape": [
+        "wide shallow bowl",
+        "rounded rim",
+        "concave interior"
+      ],
+      "function": [
+        "holding food",
+        "serving snacks",
+        "displaying small items"
+      ]
+    },
+    "extents_m": [
+      0.12,
+      0.12,
+      0.05
+    ],
+    "physics": {
+      "mass": 0.25,
+      "friction": 0.3
+    },
+    "official_stack_bowls_candidate": true,
+    "selected": false,
+    "bundled": false
+  },
+  {
+    "model_index": 10,
+    "caption": {
+      "color": [
+        "matte charcoal gray",
+        "dark gray interior",
+        "light gray highlights"
+      ],
+      "material": [
+        "ceramic",
+        "glossy glazed finish",
+        "smooth non-porous surface"
+      ],
+      "size": [
+        "small bowl",
+        "single-serving",
+        "fits in one hand"
+      ],
+      "name": [
+        "gray ceramic bowl",
+        "modern serving bowl",
+        "minimalist bowl"
+      ],
+      "shape": [
+        "wide shallow dome",
+        "flared rim",
+        "slightly raised base ring"
+      ],
+      "function": [
+        "holding food",
+        "serving snacks",
+        "presenting small portions"
+      ]
+    },
+    "extents_m": [
+      0.12,
+      0.12,
+      0.05
+    ],
+    "physics": {
+      "mass": 0.22,
+      "friction": 0.25
+    },
+    "official_stack_bowls_candidate": true,
+    "selected": false,
+    "bundled": false
+  },
+  {
+    "model_index": 11,
+    "caption": {
+      "color": [
+        "matte black",
+        "deep black",
+        "non-reflective black"
+      ],
+      "material": [
+        "ceramic",
+        "smooth ceramic",
+        "glossy-finished ceramic"
+      ],
+      "size": [
+        "small bowl",
+        "hand-sized",
+        "single-serving"
+      ],
+      "name": [
+        "black bowl",
+        "ceramic bowl",
+        "simple bowl"
+      ],
+      "shape": [
+        "shallow round bowl",
+        "wide rim",
+        "gentle curve inward"
+      ],
+      "function": [
+        "holding food",
+        "serving snacks",
+        "holding small items"
+      ]
+    },
+    "extents_m": [
+      0.18,
+      0.18,
+      0.08
+    ],
+    "physics": {
+      "mass": 0.25,
+      "friction": 0.3
+    },
+    "official_stack_bowls_candidate": false,
+    "selected": false,
+    "bundled": false
+  },
+  {
+    "model_index": 12,
+    "caption": {
+      "color": [
+        "olive green interior",
+        "dark charcoal gray exterior",
+        "glossy two-tone finish"
+      ],
+      "material": [
+        "ceramic",
+        "glazed porcelain",
+        "smooth reflective surface"
+      ],
+      "size": [
+        "medium bowl",
+        "fits in one hand",
+        "about 6 inches across"
+      ],
+      "name": [
+        "serving bowl",
+        "ceramic mixing bowl",
+        "dinner bowl"
+      ],
+      "shape": [
+        "wide shallow curve",
+        "rounded rim",
+        "slightly flared opening"
+      ],
+      "function": [
+        "holding salad",
+        "serving rice or noodles",
+        "mixing ingredients"
+      ]
+    },
+    "extents_m": [
+      0.16,
+      0.16,
+      0.06
+    ],
+    "physics": {
+      "mass": 0.22,
+      "friction": 0.25
+    },
+    "official_stack_bowls_candidate": false,
+    "selected": false,
+    "bundled": false
+  },
+  {
+    "model_index": 13,
+    "caption": {
+      "color": [
+        "glossy black",
+        "reflective silver rim",
+        "dark interior"
+      ],
+      "material": [
+        "ceramic",
+        "glazed porcelain",
+        "smooth shiny surface"
+      ],
+      "size": [
+        "medium bowl",
+        "fits in two hands",
+        "about 6 inches across"
+      ],
+      "name": [
+        "black serving bowl",
+        "glossy black bowl",
+        "ceramic soup bowl"
+      ],
+      "shape": [
+        "wide shallow curve",
+        "rounded rim",
+        "slightly flared opening"
+      ],
+      "function": [
+        "holding food",
+        "serving soup or rice",
+        "presenting dishes"
+      ]
+    },
+    "extents_m": [
+      0.16,
+      0.16,
+      0.06
+    ],
+    "physics": {
+      "mass": 0.25,
+      "friction": 0.15
+    },
+    "official_stack_bowls_candidate": false,
+    "selected": false,
+    "bundled": false
+  },
+  {
+    "model_index": 14,
+    "caption": {
+      "color": [
+        "matte charcoal gray",
+        "glossy dark gray",
+        "light gray interior"
+      ],
+      "material": [
+        "ceramic",
+        "glazed porcelain",
+        "smooth reflective surface"
+      ],
+      "size": [
+        "medium bowl",
+        "fits in two hands",
+        "about 6 inches across"
+      ],
+      "name": [
+        "soup bowl",
+        "eating bowl",
+        "gray ceramic bowl"
+      ],
+      "shape": [
+        "wide shallow dome",
+        "rounded rim",
+        "slightly flared opening"
+      ],
+      "function": [
+        "holding soup or rice",
+        "serving food",
+        "eating from directly"
+      ]
+    },
+    "extents_m": [
+      0.16,
+      0.16,
+      0.06
+    ],
+    "physics": {
+      "mass": 0.22,
+      "friction": 0.18
+    },
+    "official_stack_bowls_candidate": false,
+    "selected": false,
+    "bundled": false
+  },
+  {
+    "model_index": 15,
+    "caption": {
+      "color": [
+        "deep forest green interior",
+        "shiny silver exterior",
+        "metallic gray rim"
+      ],
+      "material": [
+        "glazed ceramic",
+        "high-gloss finish",
+        "reflective surface"
+      ],
+      "size": [
+        "medium bowl",
+        "fits in two hands",
+        "about 6 inches across"
+      ],
+      "name": [
+        "green ceramic bowl",
+        "serving bowl",
+        "dinner bowl"
+      ],
+      "shape": [
+        "wide shallow dome",
+        "rounded rim",
+        "slightly flared opening"
+      ],
+      "function": [
+        "holding food",
+        "serving salads or rice",
+        "tabletop presentation"
+      ]
+    },
+    "extents_m": [
+      0.16,
+      0.16,
+      0.06
+    ],
+    "physics": {
+      "mass": 0.35,
+      "friction": 0.25
+    },
+    "official_stack_bowls_candidate": false,
+    "selected": false,
+    "bundled": false
+  }
+]

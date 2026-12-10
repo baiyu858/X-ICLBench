@@ -1,0 +1,9 @@
+{
+  "units": "m",
+  "up_axis": "Z",
+  "scene_template_source": "../../scene_template/tabletop.usda",
+  "support_surface_z_m": 0.765,
+  "placement_status": "static_preview_only_not_validated_layout",
+  "cup_height_m": 0.12,
+  "pen_length_m": 0.15
+}

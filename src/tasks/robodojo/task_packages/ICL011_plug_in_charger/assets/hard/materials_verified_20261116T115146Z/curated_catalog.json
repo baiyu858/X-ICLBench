@@ -1,0 +1,999 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "id": "eraser",
+      "label_zh": "\u6a61\u76ae",
+      "kind": "usd",
+      "path": "models/eraser/object.usda",
+      "size_m": [
+        0.021999537410211916,
+        0.015291149644818397,
+        0.045
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "d7e391d1e3d228e5adadcf8d0c0539ae43d68a755877a1dcfd4c81ab276f37d9",
+      "dependencies": {
+        "models/eraser/source.usdz": "09c76e00975966c76f1c3fb369bfef79ee78765db44f01885b033b528aa6b2de"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "eraser"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/materials_verified_20261116T115146Z/raw_sources/eraser.usdz",
+        "source_sha256": "09c76e00975966c76f1c3fb369bfef79ee78765db44f01885b033b528aa6b2de",
+        "import_method": "original_usd_material_graph_package_v2",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "01b0192f9b47602077cda35bc61d5c1996b8886f76501d626987e686cb71bab1",
+        "ultimate_source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/eraser/00000/object.usdz",
+        "previous_intermediate_source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/distractors/models/eraser/object.usdc"
+      },
+      "runtime_shader_modules": {
+        "gltf/pbr.mdl": {
+          "path": "${XICLBENCH_DATA_ROOT}/pbr.mdl",
+          "sha256": "2c7c14d7bbf7cacea990f90e8ecc92700d8a7fe9805e44970096796e2be88b78"
+        }
+      }
+    },
+    {
+      "id": "tissue_box",
+      "label_zh": "\u7eb8\u5dfe\u76d2",
+      "kind": "usd",
+      "path": "models/tissue_box/object.usdc",
+      "size_m": [
+        0.18,
+        0.1041703484752541,
+        0.0973503049228271
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "e1651ea964734e3612c28ef888eabe2f23dacb79e38e9ec9645de38ae6a18398",
+      "dependencies": {
+        "models/tissue_box/texture_000.png": "cd2a9a71b99effc28cf03b3592307be0cbf62767829988a20820eaea5d39b09b",
+        "models/tissue_box/metallicRoughnessTexture_000.png": "02f1bc30b5cf94feb88d084b0e2cd6328dda4395b703ffcdd6cd4f487ac77d4d",
+        "models/tissue_box/normalTexture_000.png": "b908f611fcb0db22b2d61c87024ee3bb293da30289c44f049c442498424e3140"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "tissue_box"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+        "source_sha256": "92cf401b009bda8b6e1cedea624036aedde4b25ea6f55add0b49a7c1ec272e21",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset"
+      },
+      "runtime_shader_modules": {}
+    },
+    {
+      "id": "coaster",
+      "label_zh": "\u676f\u57ab",
+      "kind": "usd",
+      "path": "models/coaster/object.usdc",
+      "size_m": [
+        0.095,
+        0.095,
+        0.006
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "f97f777d60f889525562df7c49decd943bc7d968d30907fddfd3516329f6bb5a",
+      "dependencies": {
+        "models/coaster/texture_000.png": "9b1b13803e79d4fc9ab3349b304aaa3a149bd716c3ec21b3d2bad6f70f6b78c3",
+        "models/coaster/metallicRoughnessTexture_000.png": "f898c1d2eb01a18d94069c51ed4009eb52c7a3f0d74cfee083ddcf02beead7a7",
+        "models/coaster/normalTexture_000.png": "3c1a8b27682c8143cd00356647ac79ba0a3b54cf567f23177c06f768447d78e2"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "coaster"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+        "source_sha256": "982bb9441fa9296c183b952004069161a833a5031ec67e3229114dc430b4a382",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset"
+      },
+      "runtime_shader_modules": {}
+    },
+    {
+      "id": "red_food_tongs",
+      "label_zh": "\u7ea2\u8272\u98df\u54c1\u5939",
+      "kind": "usd",
+      "path": "models/red_food_tongs/object.usda",
+      "size_m": [
+        0.2,
+        0.05,
+        0.011999999925494198
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "298e13a45715836db773814a4efb88df53fac85b57222b8b27666e7319e86215",
+      "dependencies": {
+        "models/red_food_tongs/source.usdz": "78692a4bb1a931c3e7560e8684d7b09aad008789def2387f29bef735e45f3b17"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "red_food_tongs"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/red_tongs/object.usda",
+        "source_sha256": "ce37348372680b38824e116d96069d74d2c71cf4d31d70c5d5c6b0c6dc9b01b2",
+        "import_method": "original_usd_material_graph_package_v2",
+        "color_override": null,
+        "source_note": "Existing repository procedural semantic mesh",
+        "recipe_sha256": "df88072b2c596c23b3a8b823abf696cf628df7e6a4a923cd56b75a49b5900f8a"
+      },
+      "runtime_shader_modules": {}
+    },
+    {
+      "id": "pear",
+      "label_zh": "\u68a8",
+      "kind": "usd",
+      "path": "models/pear/object.usda",
+      "size_m": [
+        0.05878912569896689,
+        0.05817403483131475,
+        0.09000000000000001
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "f8ff74f7d435541e0eec46609d567b0dcca0b2fce9472610162667bbeb105620",
+      "dependencies": {
+        "models/pear/source.usdz": "92ce5cd8d81d03843100b8d759c7c4890529065eb8d72c8918ce27170b5d0a64"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "pear"
+      ],
+      "provenance": {
+        "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/ego2sim_fruit_pear/00000/object.usd",
+        "source_sha256": "2fedd73e195c6e0e2aaf2018403138b3b3481f4f9d7de3514b252f3b057fa156",
+        "import_method": "original_usd_material_graph_package_v2",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "70209a30d075e15c2dbc495bdea18e83ce5e4d31b0503d01638aef12344ac20b"
+      },
+      "runtime_shader_modules": {}
+    },
+    {
+      "id": "onion",
+      "label_zh": "\u6d0b\u8471",
+      "kind": "usd",
+      "path": "models/onion/object.usda",
+      "size_m": [
+        0.06818181956725673,
+        0.06818181956725673,
+        0.075
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "ae75e3d358f3b7fff48ed2c13d7e026b806ad532062cdab00edcce995b1425e5",
+      "dependencies": {
+        "models/onion/source.usdz": "26b28d8861951a5ca74a8966bf8c53bf89308a514467702f334cd32a1b387afc"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "onion"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/purple_onion_like/object.usda",
+        "source_sha256": "071916f0738a1122fc180bf9055ffbf61d40bd2931846acf6eb61d05c14528d0",
+        "import_method": "original_usd_material_graph_package_v2",
+        "color_override": null,
+        "source_note": "Existing repository procedural semantic mesh",
+        "recipe_sha256": "e60a523a42bab45d0a1f03094db4e7f51140170d29159a1cff2f72db508a6bfe"
+      },
+      "runtime_shader_modules": {}
+    },
+    {
+      "id": "potato",
+      "label_zh": "\u571f\u8c46",
+      "kind": "usd",
+      "path": "models/potato/object.usdc",
+      "size_m": [
+        0.09,
+        0.0627857540386565,
+        0.05807867187476964
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "a14ad6b204cafcc5450d35eb75ec2a392357de72b969c974703b2570176d5bee",
+      "dependencies": {
+        "models/potato/texture_000.png": "9b74d94f9fddb1f2860e7987828ed98fbbf8f14f87c7664fd9571819230860e9",
+        "models/potato/metallicRoughnessTexture_000.png": "9c87eaaa6235bc8adc6794870dd25e39a78b6faf5f40983f1ba237426fa57b0a",
+        "models/potato/normalTexture_000.png": "b65d0bfe1f0ca7333e336d69d0a2296a354fb06a380e27c47f5a84f3dc195059"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "potato"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+        "source_sha256": "9c89039d7b5e060a76a6a029797c4b97a4f2518ecd3324d3a6c838218e07ab35",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset"
+      },
+      "runtime_shader_modules": {}
+    },
+    {
+      "id": "headphones",
+      "label_zh": "\u8033\u673a",
+      "kind": "usd",
+      "path": "models/headphones/object.usda",
+      "size_m": [
+        0.18811490375091688,
+        0.08455211714338998,
+        0.2
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "cf91ba8aecc7529f1d5ea0cf3cd36df584469ab3f0d8d90c1f0c4691a32701b4",
+      "dependencies": {
+        "models/headphones/source.usdz": "fad0b9fc4ae315ae298e9b529c3b2f22deee89aa8707f49c07fb1f26402676a5"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "headphones"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/materials_verified_20261116T115146Z/raw_sources/headphones.usdz",
+        "source_sha256": "fad0b9fc4ae315ae298e9b529c3b2f22deee89aa8707f49c07fb1f26402676a5",
+        "import_method": "original_usd_material_graph_package_v2",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "43fd0e0a687e73c69cec1f7b93a20e49ea95e28de119c1b6d9887980255a6783",
+        "ultimate_source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/headphones/00000/object.usdz",
+        "previous_intermediate_source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/distractors/models/headphones/object.usdc"
+      },
+      "runtime_shader_modules": {
+        "gltf/pbr.mdl": {
+          "path": "${XICLBENCH_DATA_ROOT}/pbr.mdl",
+          "sha256": "2c7c14d7bbf7cacea990f90e8ecc92700d8a7fe9805e44970096796e2be88b78"
+        }
+      }
+    },
+    {
+      "id": "square_block_1",
+      "label_zh": "\u65b9\u5f62\u7269\u57571\uff0825mm\uff09",
+      "kind": "usd",
+      "path": "models/square_block_1/object.usda",
+      "size_m": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "8249ed1a3b993efc254614b3548ea2fb666b0f330f62317fbf6becd72e0a7c6c",
+      "dependencies": {
+        "models/square_block_1/source.usdz": "62390b0bcd9d5185151fc9d77d1785b1d494a2bfb79baa7cb958364786fda2a7"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "square_block_1"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/cube_wood_small/object.usda",
+        "source_sha256": "d10b1db81841c2419f0910b6e2e0d2b5ea18a71dd95c152ec26185031ab9cdc5",
+        "import_method": "original_usd_material_graph_package_v2",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "7b2409b0123c27925bd8d49a6d7c262979d2ffab8becb5e54cb46a8e890b1481"
+      },
+      "runtime_shader_modules": {}
+    },
+    {
+      "id": "button_red",
+      "label_zh": "\u7ea2\u8272\u6309\u94ae",
+      "kind": "usd",
+      "path": "models/button_red/object.usda",
+      "size_m": [
+        0.08,
+        0.08,
+        0.025
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "d0102a9e404cb581c8eae5f32db423d522c9a6faffba9c1255628d1daaa4c214",
+      "dependencies": {
+        "models/button_red/source.usdz": "fa78b3e37f621ba5a79f0b2c2dcfca8e385c6573dba34a4a2abd8d251debf613"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "button_red"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/button_green/object.usda",
+        "source_sha256": "a7ed3e6d9044fc3423a691e31526e9ac4d6e74d502d74a2a9d0e56c87e184b3a",
+        "import_method": "original_usd_material_graph_package_v2",
+        "color_override": null,
+        "source_note": "Existing layered button mesh; requested color variant",
+        "recipe_sha256": "d31556d1c12af551dceac34c96428912685590563d8424cdaf032b250ff1fe8f",
+        "declared_task_color_variant": {
+          "color_rgb": [
+            0.85,
+            0.03,
+            0.03
+          ],
+          "changed_shaders": [
+            "/Asset/Normalize/Source/Looks/Material_2/Surface"
+          ],
+          "texture_and_pbr_graphs_preserved": true
+        }
+      },
+      "runtime_shader_modules": {}
+    },
+    {
+      "id": "plug",
+      "label_zh": "\u63d2\u5934",
+      "kind": "usd",
+      "path": "models/plug/object.usda",
+      "size_m": [
+        0.05659972601140529,
+        0.085,
+        0.03639102420540889
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "cf80d6f553b9a7d5cc9bae254cb1c1e73b675b4e35843ce1b7e4230c6573c76d",
+      "dependencies": {
+        "models/plug/source.usdz": "50532876b868d0cc5a0add9c35be0aa8b72f89e02e06e04a6fd021de95b1ecd0"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "plug"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/objects/charger/00000/object.usdz",
+        "source_sha256": "50532876b868d0cc5a0add9c35be0aa8b72f89e02e06e04a6fd021de95b1ecd0",
+        "import_method": "original_usd_material_graph_package_v2",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "421ae25b03defc1709b0c88566e9414e9029b2ff7f363d5a552ca001bb3b3e84"
+      },
+      "runtime_shader_modules": {}
+    },
+    {
+      "id": "socket",
+      "label_zh": "\u63d2\u5ea7",
+      "kind": "usd",
+      "path": "models/socket/object.usda",
+      "size_m": [
+        0.085,
+        0.019644714101997265,
+        0.01124985484873508
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "d3b4cd2436284fce379b943cd3721a42224a1343f275c8b18ea79ff55f5acff4",
+      "dependencies": {
+        "models/socket/source.usdz": "3539a25ac55c7379d35ac547734fc7a6b573e14615e55fae89a11d2176e78e92"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "socket"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/objects/socket/00000/object.usdz",
+        "source_sha256": "3539a25ac55c7379d35ac547734fc7a6b573e14615e55fae89a11d2176e78e92",
+        "import_method": "original_usd_material_graph_package_v2",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "d60e6921a768085a2e4160565a2b5c16b4b7507309b394f1611136969a96b37f"
+      },
+      "runtime_shader_modules": {}
+    },
+    {
+      "id": "bowl_green",
+      "label_zh": "\u7eff\u7897",
+      "kind": "usd",
+      "path": "models/bowl_green/object.usda",
+      "size_m": [
+        0.15,
+        0.15,
+        0.06
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "6514042f7a2913176952795c96865e54d0c2331fbc711f8b8c5c3e2927afc6d8",
+      "dependencies": {
+        "models/bowl_green/source.usdz": "4e7da2d9610b09ad3187424109f6e1802793083bd00cffe16783948b900d04f8"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "bowl_green"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/materials_verified_20261116T115146Z/raw_sources/bowl_green.usdz",
+        "source_sha256": "4e7da2d9610b09ad3187424109f6e1802793083bd00cffe16783948b900d04f8",
+        "import_method": "original_usd_material_graph_package_v2",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "c32ce60f7f35ac209a722bd8ed44651f532395a7e3b08e0de11069841d07e2bc",
+        "ultimate_source": "${XICLBENCH_TASK_PACKAGES}/ICL062_stack_bowls/assets/usd/bowl_blue.usda",
+        "previous_intermediate_source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/distractors/models/icl062_bowl_blue/object.usdc",
+        "declared_task_color_variant": {
+          "color_rgb": [
+            0.2,
+            0.7,
+            0.3
+          ],
+          "changed_shaders": [
+            "/Asset/Normalize/Source/_materials/model/Image_Texture",
+            "/Asset/Normalize/Source/Looks/Pastel/Surface"
+          ],
+          "texture_and_pbr_graphs_preserved": true
+        }
+      },
+      "runtime_shader_modules": {}
+    },
+    {
+      "id": "plate_purple",
+      "label_zh": "\u7d2b\u76d8\u5b50",
+      "kind": "usd",
+      "path": "models/plate_purple/object.usdc",
+      "size_m": [
+        0.15,
+        0.15,
+        0.015
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "24126196143b8ced8e78df88d0ffda7ff30d58c8ee45422f1ca3b84864353abb",
+      "dependencies": {
+        "models/plate_purple/texture_000.png": "4f51f407fedae6d5c917a287f324c52f68100a1251b9f42f23e1410b66b9fe71",
+        "models/plate_purple/metallicRoughnessTexture_000.png": "ac5cd2f2b844d5b8b3e097ed61b29e20d8fbc06d166f3112f607f39f9e4f513a",
+        "models/plate_purple/normalTexture_000.png": "7c5134f2550035d933f478c3fb91302b55ffa705aba9e4052f58596171abc01a"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "plate_purple"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/materials_verified_20261116T115146Z/raw_sources/plate.glb",
+        "source_sha256": "784d656ca6eb066dec5bd9f5b57899365ebf90f760142b5827c79ec390721a4f",
+        "import_method": "ultimate_glb_full_pbr_with_declared_color_variant",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "67d2634457b2ad93933dfea2025318b651c9d42dac7297b16fc2b8231019852f",
+        "declared_task_color_variant": {
+          "color_rgb": [
+            0.55,
+            0.2,
+            0.8
+          ],
+          "changed_shaders": [
+            "/Asset/Looks/Material_0/Texture"
+          ],
+          "texture_and_pbr_graphs_preserved": true
+        }
+      },
+      "runtime_shader_modules": {}
+    },
+    {
+      "id": "plate_blue",
+      "label_zh": "\u84dd\u76d8\u5b50",
+      "kind": "usd",
+      "path": "models/plate_blue/object.usdc",
+      "size_m": [
+        0.15,
+        0.15,
+        0.015
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "0828280b1922cefabe55d933d4ba507ac875381779b75a64bff06e1263528d71",
+      "dependencies": {
+        "models/plate_blue/texture_000.png": "4f51f407fedae6d5c917a287f324c52f68100a1251b9f42f23e1410b66b9fe71",
+        "models/plate_blue/metallicRoughnessTexture_000.png": "ac5cd2f2b844d5b8b3e097ed61b29e20d8fbc06d166f3112f607f39f9e4f513a",
+        "models/plate_blue/normalTexture_000.png": "7c5134f2550035d933f478c3fb91302b55ffa705aba9e4052f58596171abc01a"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "plate_blue"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/materials_verified_20261116T115146Z/raw_sources/plate.glb",
+        "source_sha256": "784d656ca6eb066dec5bd9f5b57899365ebf90f760142b5827c79ec390721a4f",
+        "import_method": "ultimate_glb_full_pbr_with_declared_color_variant",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "e645b82563c8533fedf62bd14378b65b07096b1856c2f071c15e0c9036d15cce",
+        "declared_task_color_variant": {
+          "color_rgb": [
+            0.1,
+            0.45,
+            0.9
+          ],
+          "changed_shaders": [
+            "/Asset/Looks/Material_0/Texture"
+          ],
+          "texture_and_pbr_graphs_preserved": true
+        }
+      },
+      "runtime_shader_modules": {}
+    },
+    {
+      "id": "calculator",
+      "label_zh": "\u8ba1\u7b97\u5668",
+      "kind": "usd",
+      "path": "models/calculator/object.usdc",
+      "size_m": [
+        0.08878817686449139,
+        0.18,
+        0.03720892687172374
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "8839c66361528ae08822749fcb79a8e0b24475b6d4dc56794c3ea78e592bfac1",
+      "dependencies": {
+        "models/calculator/texture_000.png": "fc9f2d7de79ff89f2b310b993bc6e0fc8ace9a20d6023c8a47217a8f1676f715",
+        "models/calculator/metallicRoughnessTexture_000.png": "7409ee423d8b22416d66290d20bb0b557481c9635f2afbeef58a4735fd0ce7e7",
+        "models/calculator/normalTexture_000.png": "9f56dedc34e63a122d278e5db19c512d4baae7a12638cb807ef7db3536e45b2b"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "calculator"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_DATA_ROOT}/base4.glb",
+        "source_sha256": "7bfb858ca9c0c76a818fe3325096edef769a245083be72c4513ac3eeda4177e7",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "Visually checked handheld calculator variant with LCD"
+      },
+      "runtime_shader_modules": {}
+    },
+    {
+      "id": "stapler",
+      "label_zh": "\u8ba2\u4e66\u673a",
+      "kind": "usd",
+      "path": "models/stapler/object.usdc",
+      "size_m": [
+        0.029104896027985674,
+        0.13,
+        0.06280288343928407
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "8be3983f9d3c70ad7abfda96bcd334a7ae9c4b73edd2cfc37384a5f42c6023bb",
+      "dependencies": {
+        "models/stapler/texture_000.png": "11fc7e68aa9fe24e59884400f2bc17d2fbf34a9d523ed94f10e6dbbb66f26837",
+        "models/stapler/metallicRoughnessTexture_000.png": "a3e866b4884fd7032ffd97c10347274641880225f803f10005a60fe71d19bccb",
+        "models/stapler/normalTexture_000.png": "6c0627fd0d2eb1a76d35fcedcf2af4cd0e3c85ea689d7b0ad82b9cf02fabfb61"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "stapler"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+        "source_sha256": "92f7f99b39160e18a6037263283f5f4d30e815822257e0d7e5a397f9afd4ce7c",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset"
+      },
+      "runtime_shader_modules": {}
+    },
+    {
+      "id": "rubiks_cube",
+      "label_zh": "\u9b54\u65b9",
+      "kind": "usd",
+      "path": "models/rubiks_cube/object.usdc",
+      "size_m": [
+        0.05064529540083346,
+        0.06,
+        0.05278265189953051
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "fc03a90006682dd161ba392026ad4048784b5a7bb71c65c0373b3547604e4b01",
+      "dependencies": {
+        "models/rubiks_cube/texture_000.png": "b63c2ef00757fea9573952ff04308f52c0c6a46842a520c02fc2f2ae3fd34851",
+        "models/rubiks_cube/metallicRoughnessTexture_000.png": "80499d26ba07b80c9840f01646de5ea09716144619eddedc65396fb6c6dd3732",
+        "models/rubiks_cube/normalTexture_000.png": "d150e2e7c4fe9ded1288ceec9c0d8cdbd75ac9f7f69b1f87a0349fb5fb90a435"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "rubiks_cube"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+        "source_sha256": "bae57f36990f3287887c7889f01b680ed579250e6915147ce9bb885e1db1c98f",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset"
+      },
+      "runtime_shader_modules": {}
+    },
+    {
+      "id": "keyboard",
+      "label_zh": "\u952e\u76d8",
+      "kind": "usd",
+      "path": "models/keyboard/object.usdc",
+      "size_m": [
+        0.3,
+        0.09924597226060046,
+        0.031188468783978844
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "4ed1ccb60400d827234dd8b98ae50c394ddb705fb064244819013292316d9767",
+      "dependencies": {
+        "models/keyboard/texture_000.png": "97ec874e39a2393034648086adda26d7e6fe056b718046ff64812b1439c467ce",
+        "models/keyboard/metallicRoughnessTexture_000.png": "a882fd0558a0bad9ed039cc590ff7049a0dd9dd9aa6182dac10b57644364d133",
+        "models/keyboard/normalTexture_000.png": "cf773024b51cbab16c20636a3ce67abc85ee50f3866209641a3e7b7738049627"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "keyboard"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+        "source_sha256": "65bd6037630ac09d8afbfe459dee304c75ff7fe2b804927af9840b6db24a31bc",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset"
+      },
+      "runtime_shader_modules": {}
+    },
+    {
+      "id": "shampoo",
+      "label_zh": "\u6d17\u53d1\u6c34\u74f6",
+      "kind": "usd",
+      "path": "models/shampoo/object.usdc",
+      "size_m": [
+        0.0746567926820553,
+        0.04591473415279069,
+        0.18999999999999997
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "bf5a8982663ab1d7cb61f2f828a709eae092a1599dbc61213c1caf8f25b74fa5",
+      "dependencies": {
+        "models/shampoo/texture_000.png": "e542f6405b075af707ca4c591c75e363318f75eb6a7b2744e40342ce910ba08a",
+        "models/shampoo/metallicRoughnessTexture_000.png": "959489bbd8f235b9212c8a0f40f7793d7b55104bfc666a1b7f307767c621467b",
+        "models/shampoo/normalTexture_000.png": "bb2c824a63e025b72c22e496a21592da3c4659af642e27d19da7fc8e74abd301"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "shampoo"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_DATA_ROOT}/base1.glb",
+        "source_sha256": "6fc3ee36638c9f54e6cbab40bcc9379918c6c8065522b3d43301e41062c1f99a",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset"
+      },
+      "runtime_shader_modules": {}
+    },
+    {
+      "id": "globe",
+      "label_zh": "\u5730\u7403\u4eea",
+      "kind": "usd",
+      "path": "models/globe/object.usdc",
+      "size_m": [
+        0.13081207446512252,
+        0.1433839346330258,
+        0.2
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "3976f62a6ae89d4ff0cb5523ea107c02bec884bab90ff4d2b34652b7bb86926f",
+      "dependencies": {
+        "models/globe/texture_000.png": "bd7e617fb1415e2fe2473941e97deb136b520a3d544d1e319a7f7014e5421537",
+        "models/globe/metallicRoughnessTexture_000.png": "7820c771197efbf47f3ef793420b3733b5e915c93c0fd092a56deff1ad5a9e54",
+        "models/globe/normalTexture_000.png": "cc743702e5ed2fea555136ae1efda416b19612c3e2f8a23d52a3d76817f31a19"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "globe"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_DATA_ROOT}/base2.glb",
+        "source_sha256": "b2d137c342c11750166b401248337a5a461686345d9198d57dfbf2644a5cb1c2",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset"
+      },
+      "runtime_shader_modules": {}
+    },
+    {
+      "id": "ballpoint_pen",
+      "label_zh": "\u5706\u73e0\u7b14",
+      "kind": "usd",
+      "path": "models/ballpoint_pen/object.usda",
+      "size_m": [
+        0.013324136791210906,
+        0.01235861901340755,
+        0.14
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "1082247bf8d54d2a469c48464da6009c69b77474ab8abbcc888f435ba9425e70",
+      "dependencies": {
+        "models/ballpoint_pen/source.usdz": "41e4041e99bf385d7279935e02761e0d4ecc61f526377b38d990da3fe6eaced5"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "ballpoint_pen"
+      ],
+      "provenance": {
+        "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/pen/00001/object.usdz",
+        "source_sha256": "41e4041e99bf385d7279935e02761e0d4ecc61f526377b38d990da3fe6eaced5",
+        "import_method": "original_usd_material_graph_package_v2",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "77866f4981a6142c395434d23b828120edf207a97761163db0634fd34467fe0b"
+      },
+      "runtime_shader_modules": {}
+    },
+    {
+      "id": "tape_roll",
+      "label_zh": "\u80f6\u5e26\u5377",
+      "kind": "usd",
+      "path": "models/tape_roll/object.usda",
+      "size_m": [
+        0.065,
+        0.0649999798213444,
+        0.028092242067498847
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "b9dc4d17f063153f12d3c9e789f0278260b57bdba9d4a3f03e9feb2ac366272b",
+      "dependencies": {
+        "models/tape_roll/source.usdz": "a2c23459e19f53a9503d9e761c24a6b677be482928bbac3d0d9b0584997b7b83"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "tape_roll"
+      ],
+      "provenance": {
+        "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/tape_roll/00000/object.usdz",
+        "source_sha256": "a2c23459e19f53a9503d9e761c24a6b677be482928bbac3d0d9b0584997b7b83",
+        "import_method": "original_usd_material_graph_package_v2",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "bbf952002e1705f9d700f81fe7d71c9f4b2246da7fa97c14722d07193dcc00f8"
+      },
+      "runtime_shader_modules": {}
+    },
+    {
+      "id": "remote_control",
+      "label_zh": "\u9065\u63a7\u5668",
+      "kind": "usd",
+      "path": "models/remote_control/object.usda",
+      "size_m": [
+        0.03428172354068379,
+        0.16,
+        0.0236087524979396
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "4f837d30da7df1f31f01b6ea9f3910db754d1ff72dbfc5c978cbac51e9d43b08",
+      "dependencies": {
+        "models/remote_control/source.usdz": "9a9d29d189ce8c249767dd23a57990ab09b72a7998963039ccc8299470c4464b"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "remote_control"
+      ],
+      "provenance": {
+        "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/remote/00000/object.usdz",
+        "source_sha256": "9a9d29d189ce8c249767dd23a57990ab09b72a7998963039ccc8299470c4464b",
+        "import_method": "original_usd_material_graph_package_v2",
+        "color_override": null,
+        "source_note": "existing repository asset; glTF MDL baseColor texture preserved",
+        "recipe_sha256": "5bd3b0efc5f787abeb61fc71ad7558eca527c2f5d17198c4d2ed89125ecb0cf1"
+      },
+      "runtime_shader_modules": {
+        "gltf/pbr.mdl": {
+          "path": "${XICLBENCH_DATA_ROOT}/pbr.mdl",
+          "sha256": "2c7c14d7bbf7cacea990f90e8ecc92700d8a7fe9805e44970096796e2be88b78"
+        }
+      }
+    },
+    {
+      "id": "mineral_water_bottle",
+      "label_zh": "\u77ff\u6cc9\u6c34\u74f6",
+      "kind": "usd",
+      "path": "models/mineral_water_bottle/object.usda",
+      "size_m": [
+        0.06363636723160357,
+        0.06363636723160357,
+        0.2
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "08d970207b1e1349653aa02c5e85085742dfed7b46e82e390387b285c0740400",
+      "dependencies": {
+        "models/mineral_water_bottle/source.usdz": "fec2193e0d35035440727001293b27dfdbef10feb715dde46811ef29d4e3f19e"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "mineral_water_bottle"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_TASK_PACKAGES}/ICL060_put_bottles_into_dustbin/assets/usd/bottle_left.usda",
+        "source_sha256": "d446bfd3b441332b038ff84fd84d15d045691bc18ba999a16a2786ed44d6b114",
+        "import_method": "original_usd_material_graph_package_v2",
+        "color_override": null,
+        "source_note": "Existing neutral PET water bottle variant; no mineral-water brand reconstruction",
+        "recipe_sha256": "a4559b2246ae537e0232545b6707f0c555157ef87f3f903070c3d153e6edb354"
+      },
+      "runtime_shader_modules": {}
+    },
+    {
+      "id": "screw",
+      "label_zh": "\u87ba\u4e1d",
+      "kind": "usd",
+      "path": "models/screw/object.usda",
+      "size_m": [
+        0.027428569157918383,
+        0.03165714104062042,
+        0.04
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "3099342f2b79bf60bf1a81d996712c77aa0127caa23776e3ad3da7e0d553db66",
+      "dependencies": {
+        "models/screw/source.usdz": "c58fafd54d9c583431fb0094f185d5d4f93f6aa3f05975d15d00a2e2fced757d"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "screw"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_TASK_PACKAGES}/ICL014_fasten_screws/assets/fasten_screws_usd_bundle/assets/factory_bolt/00000/object.usdz",
+        "source_sha256": "c58fafd54d9c583431fb0094f185d5d4f93f6aa3f05975d15d00a2e2fced757d",
+        "import_method": "original_usd_material_graph_package_v2",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "bd384819ea8146b82dd82f51714bc7f0d998dbbfcdaa05dbf32f10ebb985adf4",
+        "missing_metal_parameters_repaired": {
+          "metallic": 1.0,
+          "roughness": 0.25
+        }
+      },
+      "runtime_shader_modules": {
+        "OmniPBR.mdl": {
+          "path": "${XICLBENCH_DATA_ROOT}/OmniPBR.mdl",
+          "sha256": "685a82c18b381f1cd29831490e4c356e61dbeac2d86803babc115cd6a4a845db"
+        }
+      }
+    },
+    {
+      "id": "mug_rack",
+      "label_zh": "\u9a6c\u514b\u676f\u67b6",
+      "kind": "usd",
+      "path": "models/mug_rack/object.usda",
+      "size_m": [
+        0.12440095849647398,
+        0.12440101999988382,
+        0.24
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "8196bf26a2692aa9338551d2afd95aefa0f2a471f6abc74ffec4d5880d663ff9",
+      "dependencies": {
+        "models/mug_rack/source.usdz": "8a5aab5c880d741c34030104e3f52ebf0fd68e4680d286f973b5cb6654f1e77c"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "mug_rack"
+      ],
+      "provenance": {
+        "source": "${XICLBENCH_TASK_PACKAGES}/ICL002_hanging_mug/assets/t02_usd_bundle/assets/cup_holder/00000/object.usdz",
+        "source_sha256": "8a5aab5c880d741c34030104e3f52ebf0fd68e4680d286f973b5cb6654f1e77c",
+        "import_method": "original_usd_material_graph_package_v2",
+        "color_override": null,
+        "source_note": "existing repository asset; glTF MDL baseColor texture preserved",
+        "recipe_sha256": "a9dde29e73e28701d3ed5fd39988263151ef7596f5ca17fc3a5f864d4b08d056"
+      },
+      "runtime_shader_modules": {
+        "gltf/pbr.mdl": {
+          "path": "${XICLBENCH_DATA_ROOT}/pbr.mdl",
+          "sha256": "2c7c14d7bbf7cacea990f90e8ecc92700d8a7fe9805e44970096796e2be88b78"
+        }
+      }
+    },
+    {
+      "id": "table_tennis_paddle",
+      "label_zh": "\u4e52\u4e53\u7403\u62cd",
+      "kind": "usd",
+      "path": "models/table_tennis_paddle/object.usda",
+      "size_m": [
+        0.14702718549339522,
+        0.25,
+        0.023933764180220446
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "e313c6ef276a3b3ff0bbd945af0ec75df80bb8a1f174e86e11329ef2689cd165",
+      "dependencies": {
+        "models/table_tennis_paddle/source.usdz": "b21ad22e34a080d4852a33e320b4742486e9cc2c82e20dbe901de7a69b13108c"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "table_tennis_paddle"
+      ],
+      "provenance": {
+        "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/racket/00002/object.usdz",
+        "source_sha256": "b21ad22e34a080d4852a33e320b4742486e9cc2c82e20dbe901de7a69b13108c",
+        "import_method": "original_usd_material_graph_package_v2",
+        "color_override": null,
+        "source_note": "Visually checked round table-tennis paddle with short handle",
+        "recipe_sha256": "4e2ecd7e7ab42618f383a325a21261bbc3ff98865a0b9df5a9bdb2ed328a5f34"
+      },
+      "runtime_shader_modules": {
+        "gltf/pbr.mdl": {
+          "path": "${XICLBENCH_DATA_ROOT}/pbr.mdl",
+          "sha256": "2c7c14d7bbf7cacea990f90e8ecc92700d8a7fe9805e44970096796e2be88b78"
+        }
+      }
+    }
+  ]
+}

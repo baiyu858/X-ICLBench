@@ -1,0 +1,66 @@
+{
+  "eraser_scale": [
+    0.08,
+    0.08,
+    0.08
+  ],
+  "eraser_size_xyz_m": [
+    0.1547930097579956,
+    0.08105559825897217,
+    0.05925046741962433
+  ],
+  "eraser_mass_kg": 0.12,
+  "glb_to_z_up": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0
+    ]
+  ],
+  "collision_bottom_center_offset_m": [
+    2.634525299076429e-06,
+    -1.451969146727683e-06,
+    -0.057857484817504884
+  ],
+  "eraser_working_face": {
+    "source_axis": "+Y",
+    "runtime_normal_local": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "appearance": "black face",
+    "backing": "gray source -Y face",
+    "visual_and_collision_rotated_together": true
+  },
+  "eraser_collision": "source collision mesh convex hull; native convexHull cooking",
+  "cabinet_overlay_changes": [
+    "dummy base broken visual reference cleared",
+    "preserve complete ICL053 t04_solid_v1 directory; bind coffee_white_contrast on load",
+    "explicit stable body masses"
+  ],
+  "cabinet_profile": {
+    "source": "assets/t04_solid_v1/object.usd",
+    "runtime_overlay": "assets/usd/three_drawer_cabinet_coffee_white_contrast.usda",
+    "appearance": "coffee_white_contrast; apply_cabinet_appearance on loaded root prim",
+    "original_assets_modified": false,
+    "source_directory_dependencies_preserved": true,
+    "scale_xyz": [
+      0.22,
+      0.22,
+      0.16
+    ],
+    "physical_overlay": "existing ICL038 stable masses; source geometry and joints preserved"
+  },
+  "original_assets_modified": false
+}

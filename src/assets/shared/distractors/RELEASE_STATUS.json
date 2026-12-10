@@ -1,0 +1,17 @@
+{
+  "status": "published",
+  "release_id": "hard_clutter_20261116_material_color_rest_v1",
+  "library": "${XICLBENCH_SHARED_ASSETS}/distractors/unified",
+  "catalog": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/catalog.json",
+  "catalog_sha256": "4bef30931db8b095b4dea19e30317b4a0ad4e7da1ff75151135ca585228fa09d",
+  "release_record": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/release.json",
+  "canonical_assets": 80,
+  "certified_variants": 108,
+  "candidates_are_historical_only": true,
+  "existing_task_quality_holds_preserved": true,
+  "revision": "zyserver_eraser_headphones_source_material_repair_20261117",
+  "material_repaired_assets": [
+    "eraser",
+    "headphones"
+  ]
+}

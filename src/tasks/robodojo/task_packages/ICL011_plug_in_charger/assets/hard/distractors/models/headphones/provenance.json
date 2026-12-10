@@ -1,0 +1,10 @@
+{
+  "path": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/headphones/00000/object.usdz",
+  "sha256": "fad0b9fc4ae315ae298e9b529c3b2f22deee89aa8707f49c07fb1f26402676a5",
+  "source_kind": "existing_complete_mesh",
+  "semantic_category": "headphones",
+  "label_zh": "头戴式耳机",
+  "conversion": "Extracted complete visible source meshes; baked transforms; normalized bottom-center origin; preserved base color and UV textures using UsdPreviewSurface; omitted source physics and MDL shaders",
+  "replaces": "Backpack slot removed at user request",
+  "scale_factor": 1.0
+}

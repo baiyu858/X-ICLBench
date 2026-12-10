@@ -1,0 +1,46 @@
+{
+  "version": "icl060_successful_clean_metric_sizes_v1",
+  "source": "${XICLBENCH_TASK_PACKAGES}/ICL060_put_bottles_into_dustbin/clean",
+  "reference_layouts_sha256": "0f6166b62339f5bd37311ec5280cdb5d35e2b9ceb20c81ab088195d29d11aa76",
+  "reference_episode_count": 75,
+  "scale_xyz": {
+    "bottle0": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "bottle1": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "dustbin": [
+      0.88,
+      0.88,
+      0.75
+    ]
+  },
+  "nominal_dimensions_m": {
+    "bottle0": [
+      0.07,
+      0.07,
+      0.22
+    ],
+    "bottle1": [
+      0.07,
+      0.07,
+      0.22
+    ],
+    "dustbin": [
+      0.22,
+      0.22,
+      0.165
+    ]
+  },
+  "task_asset_sha256": {
+    "bottle0": "d446bfd3b441332b038ff84fd84d15d045691bc18ba999a16a2786ed44d6b114",
+    "bottle1": "b70ebadd689ffb4241ac73358810ada187659264827e4d9ebb67a28e0a8562c2",
+    "dustbin": "c9b69117a2f512ad85727eb23745ffcabfbccb4e196f3ae607520e0e89d4201e"
+  },
+  "policy": "instance scales come from executed successful Clean layouts; image observations cannot override metric size"
+}

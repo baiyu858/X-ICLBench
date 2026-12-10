@@ -1,0 +1,16 @@
+{
+  "path": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/cube_pink/object.usda",
+  "sha256": "0026cf39192ea6609039e64bb70a4b88b8492159d055ed3920fb9c9522ebd05e",
+  "original_provenance": {
+    "selection": "primitive:box",
+    "path": null,
+    "sha256": null,
+    "kind": "complete_procedural_geometry",
+    "semantic_substitute": true,
+    "exact_real_reconstruction": false,
+    "semantic_category": "cube_pink",
+    "label_zh": "cube_pink",
+    "user_confirmed_category": false
+  },
+  "conversion": "Removed collision geometry and physics; retained complete visual mesh and materials"
+}

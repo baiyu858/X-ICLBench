@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "split": "clean",
+  "layout": {
+    "enabled": false,
+    "source": "layout/clean/ep_{episode_id:03d}.json",
+    "selection": "explicit_real_episode_id_default_0",
+    "jitter_xy_m": 0.0,
+    "per_episode_recentering": false
+  },
+  "table_color": {
+    "source": "shared_runtime.official_scene.DEFAULT_SCENE_PROFILE",
+    "mode": "fixed"
+  },
+  "table_appearance": {
+    "enabled": false
+  },
+  "object_appearance": {
+    "enabled": false,
+    "source": "per_real_episode_color_to_approved_geometry_variant"
+  },
+  "lighting": {
+    "enabled": false
+  },
+  "distractors": {
+    "enabled": false
+  }
+}

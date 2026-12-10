@@ -1,0 +1,16 @@
+{
+  "path": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/cube_coral/object.usda",
+  "sha256": "c98c4d1d002a58e257badf69cbedf2bcaaaf6bc0ebc22295ed4cd2b8348f1a1e",
+  "original_provenance": {
+    "selection": "primitive:box",
+    "path": null,
+    "sha256": null,
+    "kind": "complete_procedural_geometry",
+    "semantic_substitute": true,
+    "exact_real_reconstruction": false,
+    "semantic_category": "cube_coral",
+    "label_zh": "cube_coral",
+    "user_confirmed_category": false
+  },
+  "conversion": "Removed collision geometry and physics; retained complete visual mesh and materials"
+}

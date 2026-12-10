@@ -1,0 +1,54 @@
+{
+  "version": "transparent_open_key_groove_v1",
+  "source_key_pose": {
+    "position_m": [
+      0,
+      0,
+      0
+    ],
+    "quaternion_wxyz": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "position_m": [
+    0,
+    0,
+    0.0
+  ],
+  "quaternion_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "key_position_m": [
+    0,
+    0,
+    0.05934673720598221
+  ],
+  "key_quaternion_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "table_z_m": 0.0,
+  "local_low_m": [
+    -0.009999999776482582,
+    -0.005000001285225153,
+    -0.05284673720598221
+  ],
+  "local_high_m": [
+    0.012710362672805786,
+    0.005000001285225153,
+    0.010000000707805157
+  ],
+  "floor_height_m": 0.006,
+  "groove_depth_m": 0.008,
+  "clearance_per_side_m": 0.0006,
+  "key_is_dynamic": true,
+  "pose_override": "reset_only_upright_key; original XY retained"
+}

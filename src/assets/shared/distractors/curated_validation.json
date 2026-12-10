@@ -1,0 +1,768 @@
+{
+  "catalog_sha256": "2df47d1ad459f4e9b5fc725b72b09e935f19e1fd26a5013e662ff809d8437f55",
+  "asset_count": 84,
+  "checks": [
+    "USD dependencies and checksums",
+    "metre/Z-up/bottom-center",
+    "actual geometry bounds",
+    "visual only; no physics/lights/cameras"
+  ],
+  "assets": [
+    {
+      "id": "alarm_clock",
+      "status": "passed",
+      "size_m": [
+        0.12,
+        0.03735422269302702,
+        0.07720453881950089
+      ]
+    },
+    {
+      "id": "badminton_racket",
+      "status": "passed",
+      "size_m": [
+        0.11752522420550308,
+        0.02054408401955649,
+        0.4
+      ]
+    },
+    {
+      "id": "ballpoint_pen",
+      "status": "passed",
+      "size_m": [
+        0.013324136791210906,
+        0.01235861901340755,
+        0.14
+      ]
+    },
+    {
+      "id": "banana",
+      "status": "passed",
+      "size_m": [
+        0.109890106424089,
+        0.18,
+        0.03705974148473177
+      ]
+    },
+    {
+      "id": "bowl_blue",
+      "status": "passed",
+      "size_m": [
+        0.15,
+        0.15,
+        0.06
+      ]
+    },
+    {
+      "id": "bowl_green",
+      "status": "passed",
+      "size_m": [
+        0.15,
+        0.15,
+        0.06
+      ]
+    },
+    {
+      "id": "bowl_pink",
+      "status": "passed",
+      "size_m": [
+        0.15,
+        0.15,
+        0.06
+      ]
+    },
+    {
+      "id": "building_block_blue",
+      "status": "passed",
+      "size_m": [
+        0.06,
+        0.06,
+        0.06
+      ]
+    },
+    {
+      "id": "building_block_green",
+      "status": "passed",
+      "size_m": [
+        0.06,
+        0.06,
+        0.06
+      ]
+    },
+    {
+      "id": "building_block_red",
+      "status": "passed",
+      "size_m": [
+        0.06,
+        0.06,
+        0.06
+      ]
+    },
+    {
+      "id": "building_block_yellow",
+      "status": "passed",
+      "size_m": [
+        0.06,
+        0.06,
+        0.06
+      ]
+    },
+    {
+      "id": "button_blue",
+      "status": "passed",
+      "size_m": [
+        0.08,
+        0.08,
+        0.025
+      ]
+    },
+    {
+      "id": "button_green",
+      "status": "passed",
+      "size_m": [
+        0.08,
+        0.08,
+        0.025
+      ]
+    },
+    {
+      "id": "button_red",
+      "status": "passed",
+      "size_m": [
+        0.08,
+        0.08,
+        0.025
+      ]
+    },
+    {
+      "id": "button_yellow",
+      "status": "passed",
+      "size_m": [
+        0.08,
+        0.08,
+        0.025
+      ]
+    },
+    {
+      "id": "calculator",
+      "status": "passed",
+      "size_m": [
+        0.08878817686449139,
+        0.18,
+        0.03720892687172374
+      ]
+    },
+    {
+      "id": "camera",
+      "status": "passed",
+      "size_m": [
+        0.09887541704364025,
+        0.0810691617224169,
+        0.11999999999999998
+      ]
+    },
+    {
+      "id": "ceramic_cup",
+      "status": "passed",
+      "size_m": [
+        0.12,
+        0.09514494824979482,
+        0.06152471739086398
+      ]
+    },
+    {
+      "id": "cereal_box",
+      "status": "passed",
+      "size_m": [
+        0.14314050844077278,
+        0.10433049002647923,
+        0.22
+      ]
+    },
+    {
+      "id": "coaster",
+      "status": "passed",
+      "size_m": [
+        0.095,
+        0.095,
+        0.006
+      ]
+    },
+    {
+      "id": "comb",
+      "status": "passed",
+      "size_m": [
+        0.05298106101389807,
+        0.16,
+        0.02360243539281111
+      ]
+    },
+    {
+      "id": "desk_lamp",
+      "status": "passed",
+      "size_m": [
+        0.06153251879348685,
+        0.1539485915726306,
+        0.17
+      ]
+    },
+    {
+      "id": "eggplant",
+      "status": "passed",
+      "size_m": [
+        0.06883767545073163,
+        0.16,
+        0.10991945537714669
+      ]
+    },
+    {
+      "id": "eraser",
+      "status": "passed",
+      "size_m": [
+        0.021999537410211916,
+        0.015291149644818397,
+        0.045
+      ]
+    },
+    {
+      "id": "gamepad",
+      "status": "passed",
+      "size_m": [
+        0.16,
+        0.05560142194538259,
+        0.10438503754021501
+      ]
+    },
+    {
+      "id": "globe",
+      "status": "passed",
+      "size_m": [
+        0.13081207446512252,
+        0.1433839346330258,
+        0.2
+      ]
+    },
+    {
+      "id": "green_pepper",
+      "status": "passed",
+      "size_m": [
+        0.075,
+        0.075,
+        0.075
+      ]
+    },
+    {
+      "id": "headphones",
+      "status": "passed",
+      "size_m": [
+        0.18811490375091688,
+        0.08455211714338998,
+        0.2
+      ]
+    },
+    {
+      "id": "kettle",
+      "status": "passed",
+      "size_m": [
+        0.19753302073895826,
+        0.21999999999999997,
+        0.19439156565780266
+      ]
+    },
+    {
+      "id": "key",
+      "status": "passed",
+      "size_m": [
+        0.02529527266205858,
+        0.011138210242380058,
+        0.07
+      ]
+    },
+    {
+      "id": "keyboard",
+      "status": "passed",
+      "size_m": [
+        0.3,
+        0.09924597226060046,
+        0.031188468783978844
+      ]
+    },
+    {
+      "id": "laptop",
+      "status": "passed",
+      "size_m": [
+        0.32,
+        0.3076917963598751,
+        0.17899914114885487
+      ]
+    },
+    {
+      "id": "mandarin",
+      "status": "passed",
+      "size_m": [
+        0.065,
+        0.065,
+        0.05500000171936482
+      ]
+    },
+    {
+      "id": "mango",
+      "status": "passed",
+      "size_m": [
+        0.1,
+        0.06499999664723878,
+        0.05499999888241293
+      ]
+    },
+    {
+      "id": "milk_carton",
+      "status": "passed",
+      "size_m": [
+        0.08858933249439795,
+        0.08416533161572612,
+        0.16
+      ]
+    },
+    {
+      "id": "mineral_water_bottle",
+      "status": "passed",
+      "size_m": [
+        0.06363636723160357,
+        0.06363636723160357,
+        0.2
+      ]
+    },
+    {
+      "id": "mini_fan",
+      "status": "passed",
+      "size_m": [
+        0.12224931902643799,
+        0.2,
+        0.11522930251848182
+      ]
+    },
+    {
+      "id": "mouse",
+      "status": "passed",
+      "size_m": [
+        0.04886518894110471,
+        0.1,
+        0.02906047552160236
+      ]
+    },
+    {
+      "id": "mug_rack",
+      "status": "passed",
+      "size_m": [
+        0.12440095849647398,
+        0.12440101999988382,
+        0.24
+      ]
+    },
+    {
+      "id": "notebook",
+      "status": "passed",
+      "size_m": [
+        0.16,
+        0.12,
+        0.018
+      ]
+    },
+    {
+      "id": "nut",
+      "status": "passed",
+      "size_m": [
+        0.03469879948461016,
+        0.04,
+        0.018795184657085958
+      ]
+    },
+    {
+      "id": "onion",
+      "status": "passed",
+      "size_m": [
+        0.06818181956725673,
+        0.06818181956725673,
+        0.075
+      ]
+    },
+    {
+      "id": "padlock",
+      "status": "passed",
+      "size_m": [
+        0.0694189211414204,
+        0.09,
+        0.035712176901456304
+      ]
+    },
+    {
+      "id": "peach",
+      "status": "passed",
+      "size_m": [
+        0.065,
+        0.065,
+        0.060000000859682406
+      ]
+    },
+    {
+      "id": "pear",
+      "status": "passed",
+      "size_m": [
+        0.05878912569896689,
+        0.05817403483131475,
+        0.09000000000000001
+      ]
+    },
+    {
+      "id": "pen",
+      "status": "passed",
+      "size_m": [
+        0.14,
+        0.01434535195441319,
+        0.017444655991930565
+      ]
+    },
+    {
+      "id": "pencil_case",
+      "status": "passed",
+      "size_m": [
+        0.2,
+        0.07617791647899105,
+        0.029830243600120567
+      ]
+    },
+    {
+      "id": "perfume",
+      "status": "passed",
+      "size_m": [
+        0.08280418660747427,
+        0.03347120544665633,
+        0.12
+      ]
+    },
+    {
+      "id": "phone",
+      "status": "passed",
+      "size_m": [
+        0.0731462418052307,
+        0.15,
+        0.013520587044799217
+      ]
+    },
+    {
+      "id": "pink_cup",
+      "status": "passed",
+      "size_m": [
+        0.07000000186264518,
+        0.07000000186264518,
+        0.12
+      ]
+    },
+    {
+      "id": "plate_blue",
+      "status": "passed",
+      "size_m": [
+        0.15,
+        0.15,
+        0.015
+      ]
+    },
+    {
+      "id": "plate_green",
+      "status": "passed",
+      "size_m": [
+        0.15,
+        0.15,
+        0.015
+      ]
+    },
+    {
+      "id": "plate_pink",
+      "status": "passed",
+      "size_m": [
+        0.15,
+        0.15,
+        0.015
+      ]
+    },
+    {
+      "id": "plate_purple",
+      "status": "passed",
+      "size_m": [
+        0.15,
+        0.15,
+        0.015
+      ]
+    },
+    {
+      "id": "plug",
+      "status": "passed",
+      "size_m": [
+        0.05659972601140529,
+        0.085,
+        0.03639102420540889
+      ]
+    },
+    {
+      "id": "potato",
+      "status": "passed",
+      "size_m": [
+        0.09,
+        0.0627857540386565,
+        0.05807867187476964
+      ]
+    },
+    {
+      "id": "pumpkin",
+      "status": "passed",
+      "size_m": [
+        0.09,
+        0.09,
+        0.0692307728017577
+      ]
+    },
+    {
+      "id": "red_food_tongs",
+      "status": "passed",
+      "size_m": [
+        0.2,
+        0.05,
+        0.011999999925494198
+      ]
+    },
+    {
+      "id": "remote_control",
+      "status": "passed",
+      "size_m": [
+        0.03428172354068379,
+        0.16,
+        0.0236087524979396
+      ]
+    },
+    {
+      "id": "rubiks_cube",
+      "status": "passed",
+      "size_m": [
+        0.05064529540083346,
+        0.06,
+        0.05278265189953051
+      ]
+    },
+    {
+      "id": "scissors",
+      "status": "passed",
+      "size_m": [
+        0.05491501319705633,
+        0.009796724655965495,
+        0.15999999999999998
+      ]
+    },
+    {
+      "id": "screw",
+      "status": "passed",
+      "size_m": [
+        0.027428569157918383,
+        0.03165714104062042,
+        0.04
+      ]
+    },
+    {
+      "id": "screwdriver",
+      "status": "passed",
+      "size_m": [
+        0.027458332405100285,
+        0.027280449599588582,
+        0.18
+      ]
+    },
+    {
+      "id": "sealed_water_bottle",
+      "status": "passed",
+      "size_m": [
+        0.08437983951769888,
+        0.08164907649063427,
+        0.2
+      ]
+    },
+    {
+      "id": "shampoo",
+      "status": "passed",
+      "size_m": [
+        0.0746567926820553,
+        0.04591473415279069,
+        0.18999999999999997
+      ]
+    },
+    {
+      "id": "small_speaker",
+      "status": "passed",
+      "size_m": [
+        0.14,
+        0.13958675241160903,
+        0.13961048930066117
+      ]
+    },
+    {
+      "id": "socket",
+      "status": "passed",
+      "size_m": [
+        0.085,
+        0.019644714101997265,
+        0.01124985484873508
+      ]
+    },
+    {
+      "id": "square_block_1",
+      "status": "passed",
+      "size_m": [
+        0.025,
+        0.025,
+        0.025
+      ]
+    },
+    {
+      "id": "square_block_2",
+      "status": "passed",
+      "size_m": [
+        0.035,
+        0.035,
+        0.035
+      ]
+    },
+    {
+      "id": "square_block_3",
+      "status": "passed",
+      "size_m": [
+        0.045,
+        0.045,
+        0.045
+      ]
+    },
+    {
+      "id": "square_block_4",
+      "status": "passed",
+      "size_m": [
+        0.055,
+        0.055,
+        0.055
+      ]
+    },
+    {
+      "id": "square_block_5",
+      "status": "passed",
+      "size_m": [
+        0.065,
+        0.065,
+        0.065
+      ]
+    },
+    {
+      "id": "stapler",
+      "status": "passed",
+      "size_m": [
+        0.029104896027985674,
+        0.13,
+        0.06280288343928407
+      ]
+    },
+    {
+      "id": "starfruit",
+      "status": "passed",
+      "size_m": [
+        0.09,
+        0.054999997516473234,
+        0.049999998758236616
+      ]
+    },
+    {
+      "id": "table_tennis_paddle",
+      "status": "passed",
+      "size_m": [
+        0.14702718549339522,
+        0.25,
+        0.023933764180220446
+      ]
+    },
+    {
+      "id": "tape_roll",
+      "status": "passed",
+      "size_m": [
+        0.065,
+        0.0649999798213444,
+        0.028092242067498847
+      ]
+    },
+    {
+      "id": "tissue_box",
+      "status": "passed",
+      "size_m": [
+        0.18,
+        0.1041703484752541,
+        0.0973503049228271
+      ]
+    },
+    {
+      "id": "toaster",
+      "status": "passed",
+      "size_m": [
+        0.23,
+        0.15771416389723508,
+        0.22773929584786415
+      ]
+    },
+    {
+      "id": "toy_airplane",
+      "status": "passed",
+      "size_m": [
+        0.22,
+        0.2027486544393334,
+        0.12324949574426741
+      ]
+    },
+    {
+      "id": "toy_car",
+      "status": "passed",
+      "size_m": [
+        0.13,
+        0.08706762920505548,
+        0.05511383734621928
+      ]
+    },
+    {
+      "id": "trophy",
+      "status": "passed",
+      "size_m": [
+        0.1775799682822995,
+        0.10477355924961004,
+        0.22
+      ]
+    },
+    {
+      "id": "xylophone",
+      "status": "passed",
+      "size_m": [
+        0.28,
+        0.14133333106268023,
+        0.01533333308765926
+      ]
+    },
+    {
+      "id": "earbud_case",
+      "status": "passed",
+      "size_m": [
+        0.06883897503845406,
+        0.05758081052172901,
+        0.1
+      ]
+    },
+    {
+      "id": "glasses",
+      "status": "passed",
+      "size_m": [
+        0.14410257320969305,
+        0.15,
+        0.0418097396829695
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "source_directory": "${XICLBENCH_DATA_ROOT}/117_whiteboard-eraser",
+  "dataset": "RoboTwin-OD",
+  "version": "2.0-2025-10-13",
+  "source_record": "dataset=RoboTwin-OD\nversion=2.0-2025-10-13\ndownloaded_at=2026-08-30T20:44:26+08:00\nsource=https://huggingface.co/datasets/TianxingChen/RoboTwin2.0\narchive=objects.zip\nlicense=mixed_per_asset\n",
+  "license_note": "Original local source record says mixed_per_asset; no new license is asserted.",
+  "modifications": "None. Visual, collision and point metadata copied byte-for-byte.",
+  "source_files_sha256": {
+    "points_info.json": "0d732cdd93d577f3bb7e0ea6251561e36da67d407c0fabfdb54bc75339670cd2",
+    "model_data0.json": "e1a08c2ab85cf6134b1cb65600d16b969929628ba1735ab2ed2dccd1108e65cc",
+    "visual/base0.glb": "e833d4f786fa24dda67011dbfc4ef31e223376f8955733db25393bb2542119d9",
+    "collision/base0.glb": "b24c72ebb4633e65b70ae9fbca5c62a1502de12aff4d65393e67482926775242"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/materials_verified_20261116T115146Z/raw_sources/headphones.usdz",
+  "source_sha256": "fad0b9fc4ae315ae298e9b529c3b2f22deee89aa8707f49c07fb1f26402676a5",
+  "import_method": "original_usd_material_graph_package_v2",
+  "color_override": null,
+  "source_note": "existing repository asset",
+  "recipe_sha256": "43fd0e0a687e73c69cec1f7b93a20e49ea95e28de119c1b6d9887980255a6783"
+}

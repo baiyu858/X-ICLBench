@@ -1,0 +1,508 @@
+{
+  "schema_version": 1,
+  "description": "T11 Hard complete visual-only distractor catalog: 13 assets. Each episode selects 2-5 unique assets and randomizes poses via shared_runtime.",
+  "assets": [
+    {
+      "id": "t11_starfruit",
+      "label_zh": "杨桃",
+      "kind": "usd",
+      "path": "models/starfruit/object.usda",
+      "size_m": [
+        0.09,
+        0.055,
+        0.05
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "d91934c9a2e224adc6581113f26084a1a87afc0f6b52d87d8ad73d75a57c2eeb",
+      "dependencies": {},
+      "tags": [
+        "t11",
+        "hard",
+        "visual_only",
+        "starfruit"
+      ],
+      "provenance": {
+        "path": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/yellow_ridged_fruit/object.usda",
+        "sha256": "ece5baf8898f299416158eb39aa6c93bf66da0e744d6cdd03bc992114688614b",
+        "original_provenance": {
+          "selection": "primitive:five_ridged_starfruit",
+          "path": null,
+          "sha256": null,
+          "kind": "complete_procedural_geometry",
+          "semantic_substitute": true,
+          "exact_real_reconstruction": false,
+          "semantic_category": "starfruit",
+          "label_zh": "杨桃",
+          "user_confirmed_category": true
+        },
+        "conversion": "Removed collision geometry and physics; retained complete visual mesh and materials"
+      }
+    },
+    {
+      "id": "t11_block_blue",
+      "label_zh": "蓝色物块",
+      "kind": "usd",
+      "path": "models/block_blue/object.usda",
+      "size_m": [
+        0.065,
+        0.065,
+        0.065
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "f5ed8fba7cf8bc10a1bc3de59a01a6f952658cd2b14c0a9298b843f3c46eb502",
+      "dependencies": {},
+      "tags": [
+        "t11",
+        "hard",
+        "visual_only",
+        "block_blue"
+      ],
+      "provenance": {
+        "path": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/cube_blue/object.usda",
+        "sha256": "ae0f9cd136bf2741f6163eebb8a8d2de3b37dca242e4f8b921179823fc9e680f",
+        "original_provenance": {
+          "selection": "primitive:box",
+          "path": null,
+          "sha256": null,
+          "kind": "complete_procedural_geometry",
+          "semantic_substitute": true,
+          "exact_real_reconstruction": false,
+          "semantic_category": "cube_blue",
+          "label_zh": "cube_blue",
+          "user_confirmed_category": false
+        },
+        "conversion": "Removed collision geometry and physics; retained complete visual mesh and materials"
+      }
+    },
+    {
+      "id": "t11_block_coral",
+      "label_zh": "珊瑚色物块",
+      "kind": "usd",
+      "path": "models/block_coral/object.usda",
+      "size_m": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "3664da572780eb58896301868e7ce123bb927160294887ba26f5b22f9428ebc7",
+      "dependencies": {},
+      "tags": [
+        "t11",
+        "hard",
+        "visual_only",
+        "block_coral"
+      ],
+      "provenance": {
+        "path": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/cube_coral/object.usda",
+        "sha256": "c98c4d1d002a58e257badf69cbedf2bcaaaf6bc0ebc22295ed4cd2b8348f1a1e",
+        "original_provenance": {
+          "selection": "primitive:box",
+          "path": null,
+          "sha256": null,
+          "kind": "complete_procedural_geometry",
+          "semantic_substitute": true,
+          "exact_real_reconstruction": false,
+          "semantic_category": "cube_coral",
+          "label_zh": "cube_coral",
+          "user_confirmed_category": false
+        },
+        "conversion": "Removed collision geometry and physics; retained complete visual mesh and materials"
+      }
+    },
+    {
+      "id": "t11_block_pink",
+      "label_zh": "粉色物块",
+      "kind": "usd",
+      "path": "models/block_pink/object.usda",
+      "size_m": [
+        0.065,
+        0.065,
+        0.065
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "379345868f8f3769c3ad4c9da3ff31b98f2a92e608e2945b8557b30c70fab980",
+      "dependencies": {},
+      "tags": [
+        "t11",
+        "hard",
+        "visual_only",
+        "block_pink"
+      ],
+      "provenance": {
+        "path": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/cube_pink/object.usda",
+        "sha256": "0026cf39192ea6609039e64bb70a4b88b8492159d055ed3920fb9c9522ebd05e",
+        "original_provenance": {
+          "selection": "primitive:box",
+          "path": null,
+          "sha256": null,
+          "kind": "complete_procedural_geometry",
+          "semantic_substitute": true,
+          "exact_real_reconstruction": false,
+          "semantic_category": "cube_pink",
+          "label_zh": "cube_pink",
+          "user_confirmed_category": false
+        },
+        "conversion": "Removed collision geometry and physics; retained complete visual mesh and materials"
+      }
+    },
+    {
+      "id": "t11_green_button",
+      "label_zh": "绿色按钮",
+      "kind": "usd",
+      "path": "models/green_button/object.usda",
+      "size_m": [
+        0.08,
+        0.08,
+        0.025
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "1c73e63e439427c6c41f95755b0649790a61e2c2b9fc4486e0c1f0e017b98e23",
+      "dependencies": {},
+      "tags": [
+        "t11",
+        "hard",
+        "visual_only",
+        "green_button"
+      ],
+      "provenance": {
+        "path": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/button_green/object.usda",
+        "sha256": "a7ed3e6d9044fc3423a691e31526e9ac4d6e74d502d74a2a9d0e56c87e184b3a",
+        "original_provenance": {
+          "selection": "primitive:layered_button",
+          "path": null,
+          "sha256": null,
+          "kind": "complete_procedural_geometry",
+          "semantic_substitute": true,
+          "exact_real_reconstruction": false,
+          "semantic_category": "button_green",
+          "label_zh": "button_green",
+          "user_confirmed_category": false
+        },
+        "conversion": "Removed collision geometry and physics; retained complete visual mesh and materials"
+      }
+    },
+    {
+      "id": "t11_toaster",
+      "label_zh": "吐司机（插入两片面包）",
+      "kind": "usd",
+      "path": "models/toaster/with_two_slices.usdc",
+      "size_m": [
+        0.22668403387069702,
+        0.15544036030769348,
+        0.22445592284202576
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "7b7aa03bc5189dd5cac4ab67a3e68ca410e6ae17d19f7a370e4293d58e354575",
+      "dependencies": {
+        "models/toaster/textured.usdc": "d89aef7789d8b4654ed56a5f5cb1c837d71537596f78a446a20ae5900e7c156e",
+        "models/toaster/toast_base_color_000.png": "4c49f06a18f6426b4f9f278c5414493588aea89ee10e2fa3fd6e1e37a7a5377a"
+      },
+      "tags": [
+        "t11",
+        "hard",
+        "visual_only",
+        "toaster"
+      ],
+      "provenance": {
+        "path": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Articulation/toaster/00000/object.usdz",
+        "sha256": "0d80971f2a3d310e2fc65bc6ad624bab9866303099038ecbef91fe37b02e8e82",
+        "conversion": "Extracted complete visible rest-pose meshes, baked transforms, preserved source base-color textures/UVs using UsdPreviewSurface; omitted physics/joints/collision meshes and source MDL shaders; normalized bottom-center origin",
+        "scale_factor": 1.0,
+        "source_kind": "existing_complete_mesh",
+        "bread": {
+          "path": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/bread/00000/object.usdz",
+          "sha256": "e3a1e5796c033de3c1b29e28e1a13e03e2e60725884d9a071326cd9397f33839",
+          "selection": "RoboDojo/Rigid/bread/00000",
+          "note": "Two existing complete textured slices, rotated upright, scale 0.9, placed in the two slots",
+          "slice_bottom_z_m": 0.12,
+          "slice_centers_y_m": [
+            -0.027,
+            0.027
+          ]
+        }
+      }
+    },
+    {
+      "id": "t11_banana",
+      "label_zh": "香蕉",
+      "kind": "usd",
+      "path": "models/banana/object.usdc",
+      "size_m": [
+        0.10989010742685504,
+        0.17999999999999997,
+        0.037059743229082016
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "19e2ca035aebc95d0d7f735f9fcdea00d7b6a58f33d69531e764d15f8e3e79a3",
+      "dependencies": {
+        "models/banana/texture_000.png": "c4afcf46fef1c38045a76d00da42db5385f8094e9a0b34475fb889442c330e28"
+      },
+      "tags": [
+        "t11",
+        "hard",
+        "visual_only",
+        "banana"
+      ],
+      "provenance": {
+        "path": "${XICLBENCH_DATA_ROOT}/franka_validation_kn/native_tasks/assets/icl053_hard_fruits/sources/banana/textured.obj",
+        "sha256": "6f9bc2218bf6ff483e8397c664ddb6c25603a37d9ffb7f4127ea66ee99e61619",
+        "conversion": "Extracted complete visible meshes in world rest pose; baked transforms, normalized bottom-center origin; omitted physics/joints/collision meshes",
+        "scale_factor": 1.0087028641557436,
+        "source_kind": "existing_complete_mesh",
+        "attribution": "YCB Object and Model Set, Calli et al., CC BY 4.0",
+        "source_url": "https://ycb-benchmarks.s3.amazonaws.com/data/google/011_banana_google_16k.tgz",
+        "source_dependencies": {
+          "${XICLBENCH_DATA_ROOT}/franka_validation_kn/native_tasks/assets/icl053_hard_fruits/sources/banana/textured.mtl": "a779e1d8a29bdbc18ee724b7faa2e1e53591cbc2ee451ff38c64df7222c3f31e",
+          "${XICLBENCH_DATA_ROOT}/franka_validation_kn/native_tasks/assets/icl053_hard_fruits/sources/banana/texture_map.png": "a5d70629ee8cff461e25f5c0aa87651746e3c9e405674dc6a20446f824d9d97a"
+        }
+      }
+    },
+    {
+      "id": "t11_headphones",
+      "label_zh": "头戴式耳机",
+      "kind": "usd",
+      "path": "models/headphones/object.usdc",
+      "size_m": [
+        0.19329698383808136,
+        0.08688131347298622,
+        0.2055094763636589
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "4c06da05ac86c343b903d36b1c88527be5b2a0a8df72e5baf82b6df71c608b70",
+      "dependencies": {},
+      "tags": [
+        "t11",
+        "hard",
+        "visual_only",
+        "headphones"
+      ],
+      "provenance": {
+        "path": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/headphones/00000/object.usdz",
+        "sha256": "fad0b9fc4ae315ae298e9b529c3b2f22deee89aa8707f49c07fb1f26402676a5",
+        "source_kind": "existing_complete_mesh",
+        "semantic_category": "headphones",
+        "label_zh": "头戴式耳机",
+        "conversion": "Extracted complete visible source meshes; baked transforms; normalized bottom-center origin; preserved base color and UV textures using UsdPreviewSurface; omitted source physics and MDL shaders",
+        "replaces": "Backpack slot removed at user request",
+        "scale_factor": 1.0
+      }
+    },
+    {
+      "id": "t11_peach",
+      "label_zh": "桃子",
+      "kind": "usd",
+      "path": "models/peach/object.usda",
+      "size_m": [
+        0.065,
+        0.065,
+        0.06
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "913c06356e2b91474bb2c07eabef23cfae4b1454529199b257b9106b64cc4340",
+      "dependencies": {
+        "models/peach/texture_000.png": "329959a8a54589be867efa6ad912f7338ccbf729f43dba8eff4f3c5cc0888c31"
+      },
+      "tags": [
+        "t11",
+        "hard",
+        "visual_only",
+        "peach"
+      ],
+      "provenance": {
+        "path": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/peach/object.usda",
+        "sha256": "be0dfe58e090c856e9218d939683837e7b6ca4c30b216fe957b8fb0bfbe25505",
+        "original_provenance": {
+          "selection": "official:Rigid/ego2sim_fruit_peach/00000",
+          "path": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/ego2sim_fruit_peach/00000/object.usd",
+          "sha256": "1e6837a2f4de26bd0e0ddaf3d3146e2a069dcb5fd2626fae35ed78bf866b6c47",
+          "kind": "existing_complete_mesh",
+          "semantic_substitute": true,
+          "exact_real_reconstruction": false,
+          "semantic_category": "peach",
+          "label_zh": "peach",
+          "user_confirmed_category": false
+        },
+        "source_kind": "existing_complete_mesh",
+        "semantic_category": "peach",
+        "conversion": "Retained complete visual mesh, original texture and normalized dimensions; removed collision geometry and physics"
+      }
+    },
+    {
+      "id": "t11_icl062_bowl_blue",
+      "label_zh": "ICL062 蓝色浅碗",
+      "kind": "usd",
+      "path": "models/icl062_bowl_blue/object.usdc",
+      "size_m": [
+        0.14999999664723873,
+        0.14999999664723873,
+        0.06000000052154064
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "561b393078169cda08ec918414f4e04aed936154f27e4125b51ecd2c6c3fcef6",
+      "dependencies": {},
+      "tags": [
+        "t11",
+        "hard",
+        "visual_only",
+        "bowl",
+        "icl062"
+      ],
+      "provenance": {
+        "path": "${XICLBENCH_TASK_PACKAGES}/ICL062_stack_bowls/assets/usd/bowl_blue.usda",
+        "sha256": "9f21493fb2665490e2c289f612cdc7fe8c26781c1a78b53f14e68a2868934d7f",
+        "source_dependencies": {
+          "${XICLBENCH_TASK_PACKAGES}/ICL062_stack_bowls/assets/sources/bowl/00007/object.usdz": "bbc09f450a687e5dbc46ec6e8fe4a3217b0f593facea011ea2b576d47b835ff3",
+          "${XICLBENCH_TASK_PACKAGES}/ICL062_stack_bowls/assets/usd/bowl_blue.usda": "9f21493fb2665490e2c289f612cdc7fe8c26781c1a78b53f14e68a2868934d7f"
+        },
+        "source_kind": "existing_complete_mesh",
+        "semantic_category": "bowl",
+        "source_task": "ICL062_stack_bowls",
+        "official_source": "Rigid/bowl/00007",
+        "color_variant": "blue",
+        "conversion": "Baked actual ICL062 blue wrapper geometry, scale and pastel material into self-contained visual-only USD; normalized bottom-center origin; removed physics and collision geometry"
+      }
+    },
+    {
+      "id": "t11_eraser",
+      "label_zh": "橡皮",
+      "kind": "usd",
+      "path": "models/eraser/object.usdc",
+      "size_m": [
+        0.020639708265662193,
+        0.014345977455377579,
+        0.0422184716026095
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "e67ab9025fe8a7540afb58fc9ad7cf0fc5a0695e4909b7d554bffec1565199eb",
+      "dependencies": {},
+      "tags": [
+        "t11",
+        "hard",
+        "visual_only",
+        "eraser"
+      ],
+      "provenance": {
+        "path": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/eraser/00000/object.usdz",
+        "sha256": "09c76e00975966c76f1c3fb369bfef79ee78765db44f01885b033b528aa6b2de",
+        "source_kind": "existing_complete_mesh",
+        "selection_seed": 20261104,
+        "selection_pool": [
+          "comb",
+          "calculator",
+          "toy_car",
+          "can",
+          "book",
+          "eraser"
+        ],
+        "semantic_category": "eraser",
+        "scale_factor": 1.0,
+        "conversion": "Complete visible meshes and diffuse textures; baked transforms, metre Z-up bottom-center origin; no collisions or physics; maximum nominal extent 18 cm"
+      }
+    },
+    {
+      "id": "t11_calculator",
+      "label_zh": "计算器",
+      "kind": "usd",
+      "path": "models/calculator/object.usdc",
+      "size_m": [
+        0.13860529574609168,
+        0.18,
+        0.026136705421860824
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "cf3219e030c4453b3effaeaa592dd663b77ad107d65111da0bd104a157049d77",
+      "dependencies": {
+        "models/calculator/base_color_000.png": "8b635d7f9217a13a5e845af69c29dc239ce9b77e6e3d4162dd9e132a492cc882"
+      },
+      "tags": [
+        "t11",
+        "hard",
+        "visual_only",
+        "calculator"
+      ],
+      "provenance": {
+        "path": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/calculator/00000/object.usdz",
+        "sha256": "463b1eec268159d04b2f8bda85efd81d063f079767260d2ac2681e51db197c46",
+        "source_kind": "existing_complete_mesh",
+        "selection_seed": 20261104,
+        "selection_pool": [
+          "comb",
+          "calculator",
+          "toy_car",
+          "can",
+          "book",
+          "eraser"
+        ],
+        "semantic_category": "calculator",
+        "scale_factor": 0.8998848004591353,
+        "conversion": "Complete visible meshes and diffuse textures; baked transforms, metre Z-up bottom-center origin; no collisions or physics; maximum nominal extent 18 cm"
+      }
+    },
+    {
+      "id": "t11_toy_car",
+      "label_zh": "玩具车",
+      "kind": "usd",
+      "path": "models/toy_car/object.usdc",
+      "size_m": [
+        0.12941072136163712,
+        0.08667295426130295,
+        0.054864007979631424
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "dc55dec4168a55e610731e94dca8ecf9bfecd0d6af4429f7fc6d229799281dda",
+      "dependencies": {
+        "models/toy_car/base_color_000.png": "231ae57e3012e640fc140eeec3e00064d41089ab919ea8fa6cc5a2beb2b8a891"
+      },
+      "tags": [
+        "t11",
+        "hard",
+        "visual_only",
+        "toy_car"
+      ],
+      "provenance": {
+        "path": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/toy_car/00000/object.usdz",
+        "sha256": "841d963dba06b8d8216f2c0586939587faaadc7fa5013e297acc8db09c677f9f",
+        "source_kind": "existing_complete_mesh",
+        "selection_seed": 20261104,
+        "selection_pool": [
+          "comb",
+          "calculator",
+          "toy_car",
+          "can",
+          "book",
+          "eraser"
+        ],
+        "semantic_category": "toy_car",
+        "scale_factor": 1.0,
+        "conversion": "Complete visible meshes and diffuse textures; baked transforms, metre Z-up bottom-center origin; no collisions or physics; maximum nominal extent 18 cm"
+      }
+    }
+  ]
+}

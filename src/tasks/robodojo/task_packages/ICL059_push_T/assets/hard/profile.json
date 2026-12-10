@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "scene_policy": "shared_hard_scene_v5_icl053_room_lighting",
+  "lighting_profile": "icl053_dome1000_preserve_room_v3",
+  "placement_policy": "camera_visible_metric_v2",
+  "clutter_pool": "assets/hard/clutter_pool.json",
+  "minimum_motion_clearance_m": 0.04,
+  "scene_seed_attempts": 40,
+  "quantity_policy": "adaptive_visual_coverage_v1",
+  "catalog": "${ROBODOJO_CLUTTER_CATALOG}",
+  "catalog_sha256": "60781fe913e17d2f6260c7f92725bfb9698d8519e2c6bfa98899a8f563ba5fb1",
+  "minimum_visual_coverage_fraction": 0.18
+}

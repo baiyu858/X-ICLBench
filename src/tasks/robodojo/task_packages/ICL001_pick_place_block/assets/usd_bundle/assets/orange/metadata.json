@@ -1,0 +1,81 @@
+{
+  "name": "orange",
+  "source_manifest": "../../../sources/manifest.json",
+  "source_nodes_baked": true,
+  "source_center_z_up": [
+    0.0,
+    -0.0005665123462677002,
+    0.9537065029144285
+  ],
+  "uniform_scale": 0.039320272940788256,
+  "units": "m",
+  "up_axis": "Z",
+  "origin": "visual_AABB_center",
+  "visual_extents_m": [
+    0.07118856769834017,
+    0.07104280777398762,
+    0.075
+  ],
+  "size_basis": "user_confirmed_2026-10-14; uniform scaling preserving source proportions",
+  "collision_basis": "convex hull per original collision GLB part",
+  "collision_hull_count": 1,
+  "mass_kg": 0.1934239016869761,
+  "collision_approximation_metrics": [
+    {
+      "part": 0,
+      "vertices": 162,
+      "faces": 320,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.0010098338782143779
+    }
+  ],
+  "mass_basis": "sum of convex hull volumes * assumed density; overlapping parts can overestimate mass",
+  "density_kg_m3": 950.0,
+  "static_friction": 0.6,
+  "dynamic_friction": 0.5,
+  "restitution": 0.05,
+  "physics_parameter_status": "engineering_initial_values_pending_physics_calibration",
+  "material_bindings": [
+    {
+      "mesh": "/Fruit/Visual/mesh_0",
+      "material": "/Fruit/Looks/material_0",
+      "channels": [
+        "roughness=G",
+        "metallic=B",
+        "normal=raw_RGB*2-1"
+      ]
+    }
+  ],
+  "usd_version": [
+    0,
+    24,
+    5
+  ],
+  "gpu_preview": "not_run_no_available_NVIDIA_driver",
+  "provenance": {
+    "name": "orange",
+    "source": "RoboTwin-OD",
+    "version": "2.0-2025-10-13",
+    "source_url": "https://huggingface.co/datasets/TianxingChen/RoboTwin2.0",
+    "original_category": "103_fruit",
+    "original_model_id": 2,
+    "license_status": "unconfirmed_per_asset; local licenses directory is empty",
+    "files": [
+      {
+        "original": "raw/objects/103_fruit/visual/base2.glb",
+        "copy": "sources/orange/visual.glb",
+        "sha256": "33bf95c1b27cae1e8315af552a708e090436637914c715f974c1fe9ff23f2515"
+      },
+      {
+        "original": "raw/objects/103_fruit/collision/base2.glb",
+        "copy": "sources/orange/collision.glb",
+        "sha256": "1a41b2c57cdfb7d229984de21ba0f41dc7932ca34f9234cacb61968a1fc03473"
+      },
+      {
+        "original": "raw/objects/103_fruit/model_data2.json",
+        "copy": "sources/orange/model_data2.json",
+        "sha256": "22cfa583958a20cedd8afb0552b22f4a77f0563e8f6712e77b63760484dc363a"
+      }
+    ]
+  }
+}

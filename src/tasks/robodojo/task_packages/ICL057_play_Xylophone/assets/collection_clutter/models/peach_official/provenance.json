@@ -1,0 +1,6 @@
+{
+  "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/ego2sim_fruit_peach/00000/object.usd",
+  "source_sha256": "1e6837a2f4de26bd0e0ddaf3d3146e2a069dcb5fd2626fae35ed78bf866b6c47",
+  "import_method": "official_usd_with_original_pbr_textures_and_collision_hulls",
+  "source_note": "RoboDojo official asset copied through zyserver reverse tunnel"
+}

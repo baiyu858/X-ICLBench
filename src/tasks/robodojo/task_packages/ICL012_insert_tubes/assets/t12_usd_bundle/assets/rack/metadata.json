@@ -1,0 +1,167 @@
+{
+  "asset_id": "humanego_t12_rack_1x6_two_level_v2",
+  "source": "original_parametric_geometry_not_converted_third_party_mesh",
+  "units": "m",
+  "up_axis": "Z",
+  "default_prim": "Rack",
+  "origin": "center_xy_bottom_z",
+  "parameters": {
+    "width_m": 0.25,
+    "depth_m": 0.05,
+    "hole_diameter_m": 0.026,
+    "insertion_depth_m": 0.1,
+    "wall_m": 0.007,
+    "top_thickness_m": 0.006,
+    "base_thickness_m": 0.008,
+    "recess_depth_m": 0.002,
+    "segments": 64
+  },
+  "dimensions_m": [
+    0.25,
+    0.05,
+    0.10600000000000001
+  ],
+  "physics": {
+    "type": "static",
+    "collision": "triangle_mesh_none",
+    "visual_and_collision_geometry_identical": true,
+    "contact_offset_m": 0.0002,
+    "rest_offset_m": 0
+  },
+  "validation_status": "geometry_only_pending_ssh_physx_and_rtx",
+  "hole_diameter_status": "matched_to_selected_reduced_20mm_tube",
+  "holes": [
+    {
+      "id": "hole_0",
+      "entrance_center_local_m": [
+        -0.09833333333333333,
+        0,
+        0.10600000000000001
+      ],
+      "axis_local": [
+        0,
+        0,
+        -1
+      ],
+      "diameter_m": 0.026,
+      "minimum_polygon_diameter_m": 0.02596868186133448,
+      "bottom_support_local_m": [
+        -0.09833333333333333,
+        0,
+        0.006
+      ],
+      "nominal_tip_insertion_depth_m": 0.1
+    },
+    {
+      "id": "hole_1",
+      "entrance_center_local_m": [
+        -0.059,
+        0,
+        0.10600000000000001
+      ],
+      "axis_local": [
+        0,
+        0,
+        -1
+      ],
+      "diameter_m": 0.026,
+      "minimum_polygon_diameter_m": 0.02596868186133448,
+      "bottom_support_local_m": [
+        -0.059,
+        0,
+        0.006
+      ],
+      "nominal_tip_insertion_depth_m": 0.1
+    },
+    {
+      "id": "hole_2",
+      "entrance_center_local_m": [
+        -0.019666666666666666,
+        0,
+        0.10600000000000001
+      ],
+      "axis_local": [
+        0,
+        0,
+        -1
+      ],
+      "diameter_m": 0.026,
+      "minimum_polygon_diameter_m": 0.02596868186133448,
+      "bottom_support_local_m": [
+        -0.019666666666666666,
+        0,
+        0.006
+      ],
+      "nominal_tip_insertion_depth_m": 0.1
+    },
+    {
+      "id": "hole_3",
+      "entrance_center_local_m": [
+        0.019666666666666666,
+        0,
+        0.10600000000000001
+      ],
+      "axis_local": [
+        0,
+        0,
+        -1
+      ],
+      "diameter_m": 0.026,
+      "minimum_polygon_diameter_m": 0.02596868186133448,
+      "bottom_support_local_m": [
+        0.019666666666666666,
+        0,
+        0.006
+      ],
+      "nominal_tip_insertion_depth_m": 0.1
+    },
+    {
+      "id": "hole_4",
+      "entrance_center_local_m": [
+        0.059,
+        0,
+        0.10600000000000001
+      ],
+      "axis_local": [
+        0,
+        0,
+        -1
+      ],
+      "diameter_m": 0.026,
+      "minimum_polygon_diameter_m": 0.02596868186133448,
+      "bottom_support_local_m": [
+        0.059,
+        0,
+        0.006
+      ],
+      "nominal_tip_insertion_depth_m": 0.1
+    },
+    {
+      "id": "hole_5",
+      "entrance_center_local_m": [
+        0.09833333333333333,
+        0,
+        0.10600000000000001
+      ],
+      "axis_local": [
+        0,
+        0,
+        -1
+      ],
+      "diameter_m": 0.026,
+      "minimum_polygon_diameter_m": 0.02596868186133448,
+      "bottom_support_local_m": [
+        0.09833333333333333,
+        0,
+        0.006
+      ],
+      "nominal_tip_insertion_depth_m": 0.1
+    }
+  ],
+  "notes": [
+    "Support depth is measured to the bowl center; actual tube seating depends on tip shape.",
+    "Do not enable dynamic RigidBodyAPI or replace the whole rack with a convex hull.",
+    "This package is not yet registered or installed as a RoboDojo task."
+  ],
+  "usd_sha256": "e00ffafa9a0ee7ba9093f7ea22f494a8d76a53b8690a8fbebe3345488bec042f"
+}

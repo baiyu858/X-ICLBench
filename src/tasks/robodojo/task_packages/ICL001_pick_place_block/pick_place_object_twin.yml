@@ -1,0 +1,155 @@
+# RoboDojo-native scene declaration for P00_platform_pick_place.
+#
+# The plate and colored blocks use frozen RoboDojo-native assets.  Category
+# The repository-owned tablecloth USD is installed with this task.  Remaining
+# fruit categories prefixed with ``ego2sim_`` still require SSH-side assets.
+# Exact per-episode positions and the dynamic target/distractor labels are
+# supplied by the generated saved layouts.  The positions below are a stable
+# fallback scene used while developing or regenerating those layouts.
+
+Geometry:
+  - common:
+      xlim: [0.00, 0.00]
+      ylim: [-0.05, -0.05]
+      rotate_rand: false
+      relative_plane: "Table"
+    category:
+      - name: "ego2sim_tablecloth"
+        index: [0]
+    select_mode:
+      nums: 1
+      mode: "unique"
+      label: ["tablecloth"]
+
+Rigid:
+  - common:
+      xlim: [0.00, 0.00]
+      ylim: [-0.13, -0.13]
+      rotate_rand: false
+      relative_plane: "Table"
+    category:
+      - name: "bowl"
+        index: [15]
+    select_mode:
+      nums: 1
+      mode: "unique"
+      label: ["green_plate"]
+
+  - common: &left_front_object
+      xlim: [-0.25, -0.25]
+      ylim: [-0.20, -0.20]
+      rotate_rand: false
+      relative_plane: "Table"
+      margin: 0.01
+      scale: [2.604167, 2.604167, 2.604167]
+      visual:
+        color: [0.95, 0.035, 0.025]
+    category:
+      - name: "small_cube"
+        index: [0]
+    select_mode:
+      nums: 1
+      mode: "unique"
+      label: ["target"]
+
+  - common:
+      <<: *left_front_object
+      xlim: [-0.13, -0.13]
+      ylim: [-0.22, -0.22]
+      visual:
+        color: [0.04, 0.78, 0.16]
+    category:
+      - name: "small_cube"
+        index: [0]
+    select_mode:
+      nums: 1
+      mode: "unique"
+      label: ["distractor_0"]
+
+  - common:
+      <<: *left_front_object
+      xlim: [-0.25, -0.25]
+      ylim: [-0.08, -0.08]
+      visual:
+        color: [0.035, 0.32, 0.95]
+    category:
+      - name: "small_cube"
+        index: [0]
+    select_mode:
+      nums: 1
+      mode: "unique"
+      label: ["distractor_1"]
+
+  - common:
+      <<: *left_front_object
+      xlim: [-0.13, -0.13]
+      ylim: [-0.06, -0.06]
+      visual:
+        color: [1.0, 0.76, 0.02]
+    category:
+      - name: "small_cube"
+        index: [0]
+    select_mode:
+      nums: 1
+      mode: "unique"
+      label: ["distractor_2"]
+
+  - common:
+      <<: *left_front_object
+      xlim: [-0.20, -0.20]
+      ylim: [0.05, 0.05]
+    category:
+      - name: "ego2sim_fruit_pear"
+        index: [0]
+    select_mode:
+      nums: 1
+      mode: "unique"
+      label: ["distractor_3"]
+
+  - common:
+      <<: *left_front_object
+      xlim: [0.20, 0.20]
+      ylim: [0.05, 0.05]
+    category:
+      - name: "ego2sim_fruit_peach"
+        index: [0]
+    select_mode:
+      nums: 1
+      mode: "unique"
+      label: ["distractor_4"]
+
+  - common:
+      <<: *left_front_object
+      xlim: [0.13, 0.13]
+      ylim: [-0.06, -0.06]
+    category:
+      - name: "ego2sim_fruit_mandarin"
+        index: [0]
+    select_mode:
+      nums: 1
+      mode: "unique"
+      label: ["distractor_5"]
+
+  - common:
+      <<: *left_front_object
+      xlim: [0.25, 0.25]
+      ylim: [-0.08, -0.08]
+    category:
+      - name: "ego2sim_fruit_grapes"
+        index: [0]
+    select_mode:
+      nums: 1
+      mode: "unique"
+      label: ["distractor_6"]
+
+  - common:
+      <<: *left_front_object
+      xlim: [0.13, 0.13]
+      ylim: [-0.22, -0.22]
+    category:
+      - name: "ego2sim_fruit_mango"
+        index: [0]
+    select_mode:
+      nums: 1
+      mode: "unique"
+      label: ["distractor_7"]

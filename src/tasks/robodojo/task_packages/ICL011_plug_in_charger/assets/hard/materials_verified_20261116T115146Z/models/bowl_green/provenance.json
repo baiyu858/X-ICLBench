@@ -1,0 +1,8 @@
+{
+  "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/materials_verified_20261116T115146Z/raw_sources/bowl_green.usdz",
+  "source_sha256": "4e7da2d9610b09ad3187424109f6e1802793083bd00cffe16783948b900d04f8",
+  "import_method": "original_usd_material_graph_package_v2",
+  "color_override": null,
+  "source_note": "existing repository asset",
+  "recipe_sha256": "c32ce60f7f35ac209a722bd8ed44651f532395a7e3b08e0de11069841d07e2bc"
+}

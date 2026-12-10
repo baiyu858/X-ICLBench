@@ -1,0 +1,7 @@
+{
+  "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/cube_wood_small/object.usda",
+  "source_sha256": "d10b1db81841c2419f0910b6e2e0d2b5ea18a71dd95c152ec26185031ab9cdc5",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "existing repository asset"
+}

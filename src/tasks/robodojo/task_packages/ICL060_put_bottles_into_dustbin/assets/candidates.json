@@ -1,0 +1,195 @@
+{
+  "official_bottle_candidates": [
+    {
+      "index": 0,
+      "name": [
+        "Coca-Cola",
+        "Coke",
+        "Chinese Coca-Cola bottle"
+      ],
+      "color": [
+        "red label",
+        "dark brown liquid",
+        "silver-gray plastic",
+        "maroon cap"
+      ],
+      "extents_m": [
+        0.063,
+        0.063,
+        0.245
+      ],
+      "selected": true
+    },
+    {
+      "index": 2,
+      "name": [
+        "Snow Beer",
+        "Xue Bi",
+        "green Snow soda bottle"
+      ],
+      "color": [
+        "vibrant green bottle",
+        "white Chinese characters",
+        "silver reflective highlights"
+      ],
+      "extents_m": [
+        0.063,
+        0.063,
+        0.245
+      ],
+      "selected": false
+    },
+    {
+      "index": 5,
+      "name": [
+        "finger cap",
+        "thumb sleeve",
+        "protective tip cover"
+      ],
+      "color": [
+        "matte black",
+        "uniform dark"
+      ],
+      "extents_m": [
+        0.0625,
+        0.0625,
+        0.174
+      ],
+      "selected": false
+    },
+    {
+      "index": 22,
+      "name": [
+        "IKEA water bottle",
+        "reusable drink bottle",
+        "pink IKEA bottle"
+      ],
+      "color": [
+        "vibrant pink",
+        "deep magenta",
+        "black lid"
+      ],
+      "extents_m": [
+        0.07,
+        0.07,
+        0.24
+      ],
+      "selected": false
+    },
+    {
+      "index": 25,
+      "name": [
+        "Dongfang Shuye",
+        "Oriental Tree Leaf drink",
+        "herbal tea bottle"
+      ],
+      "color": [
+        "pale yellow liquid",
+        "green neck band",
+        "white label with green text and blue butterfly",
+        "silver cap"
+      ],
+      "extents_m": [
+        0.064,
+        0.064,
+        0.204
+      ],
+      "selected": false
+    },
+    {
+      "index": 41,
+      "name": [
+        "NFC juice bottle",
+        "cold-pressed juice",
+        "NFC orange juice"
+      ],
+      "color": [
+        "amber liquid",
+        "silver cap",
+        "black label with white text"
+      ],
+      "extents_m": [
+        0.053,
+        0.053,
+        0.185
+      ],
+      "selected": false
+    },
+    {
+      "index": 50,
+      "name": [
+        "cap",
+        "cylinder cap",
+        "end cap"
+      ],
+      "color": [
+        "matte gray",
+        "uniform dark gray"
+      ],
+      "extents_m": [
+        0.055,
+        0.055,
+        0.19
+      ],
+      "selected": false
+    },
+    {
+      "index": 55,
+      "name": [
+        "water bottle",
+        "squeeze bottle",
+        "sport bottle"
+      ],
+      "color": [
+        "matte gray",
+        "dark charcoal",
+        "light gray"
+      ],
+      "extents_m": [
+        0.08,
+        0.08,
+        0.225
+      ],
+      "selected": false
+    },
+    {
+      "index": 59,
+      "name": [
+        "water bottle",
+        "sports bottle",
+        "reusable bottle"
+      ],
+      "color": [
+        "matte gray",
+        "light gray",
+        "dark gray"
+      ],
+      "extents_m": [
+        0.055,
+        0.055,
+        0.17
+      ],
+      "selected": false
+    },
+    {
+      "index": 60,
+      "name": [
+        "cap",
+        "cylindrical cap",
+        "snap-on cap"
+      ],
+      "color": [
+        "medium gray",
+        "matte gray",
+        "uniform gray"
+      ],
+      "extents_m": [
+        0.055,
+        0.055,
+        0.19
+      ],
+      "selected": false
+    }
+  ],
+  "dustbin_candidate": "Geometry/dustbin/00000"
+}

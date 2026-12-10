@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "policy": "task15_episode9to11_train50_eval25_shared_v2",
+  "task_id": "ICL060_put_bottles_into_dustbin",
+  "seed": 0,
+  "pool_size": 15,
+  "catalog_sha256": "2df47d1ad459f4e9b5fc725b72b09e935f19e1fd26a5013e662ff809d8437f55",
+  "pools": {
+    "train": [
+      "ballpoint_pen",
+      "bowl_blue",
+      "button_blue",
+      "mug_rack",
+      "onion",
+      "padlock",
+      "pear",
+      "pink_cup",
+      "plate_purple",
+      "remote_control",
+      "screw",
+      "socket",
+      "square_block_3",
+      "starfruit",
+      "tape_roll"
+    ],
+    "eval": [
+      "bowl_pink",
+      "earbud_case",
+      "eraser",
+      "green_pepper",
+      "mug_rack",
+      "peach",
+      "pen",
+      "perfume",
+      "plate_blue",
+      "plate_pink",
+      "square_block_2",
+      "stapler",
+      "toaster",
+      "toy_car",
+      "xylophone"
+    ]
+  },
+  "excluded_asset_ids": [
+    "mineral_water_bottle",
+    "sealed_water_bottle"
+  ],
+  "episode_ranges": {
+    "train": [
+      0,
+      49
+    ],
+    "eval": [
+      50,
+      74
+    ]
+  },
+  "pool_sha256": "7141d7f208b816ddcdfb0db2301031a5b3c3c73567b2517b207afeec391a17b1"
+}

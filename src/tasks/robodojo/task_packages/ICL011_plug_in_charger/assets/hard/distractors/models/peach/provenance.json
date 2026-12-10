@@ -1,0 +1,18 @@
+{
+  "path": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/peach/object.usda",
+  "sha256": "be0dfe58e090c856e9218d939683837e7b6ca4c30b216fe957b8fb0bfbe25505",
+  "original_provenance": {
+    "selection": "official:Rigid/ego2sim_fruit_peach/00000",
+    "path": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/ego2sim_fruit_peach/00000/object.usd",
+    "sha256": "1e6837a2f4de26bd0e0ddaf3d3146e2a069dcb5fd2626fae35ed78bf866b6c47",
+    "kind": "existing_complete_mesh",
+    "semantic_substitute": true,
+    "exact_real_reconstruction": false,
+    "semantic_category": "peach",
+    "label_zh": "peach",
+    "user_confirmed_category": false
+  },
+  "source_kind": "existing_complete_mesh",
+  "semantic_category": "peach",
+  "conversion": "Retained complete visual mesh, original texture and normalized dimensions; removed collision geometry and physics"
+}

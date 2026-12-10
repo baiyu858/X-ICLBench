@@ -1,0 +1,17 @@
+{
+  "path": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/eraser/00000/object.usdz",
+  "sha256": "09c76e00975966c76f1c3fb369bfef79ee78765db44f01885b033b528aa6b2de",
+  "source_kind": "existing_complete_mesh",
+  "selection_seed": 20261104,
+  "selection_pool": [
+    "comb",
+    "calculator",
+    "toy_car",
+    "can",
+    "book",
+    "eraser"
+  ],
+  "semantic_category": "eraser",
+  "scale_factor": 1.0,
+  "conversion": "Complete visible meshes and diffuse textures; baked transforms, metre Z-up bottom-center origin; no collisions or physics; maximum nominal extent 18 cm"
+}

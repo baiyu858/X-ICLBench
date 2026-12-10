@@ -1,0 +1,11 @@
+{
+  "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/plate_pale_green/object.usda",
+  "source_sha256": "784d656ca6eb066dec5bd9f5b57899365ebf90f760142b5827c79ec390721a4f",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": [
+    0.1,
+    0.45,
+    0.9
+  ],
+  "source_note": "existing repository asset"
+}

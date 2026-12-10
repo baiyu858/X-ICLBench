@@ -1,0 +1,34 @@
+{
+  "task": "T15",
+  "target_count": 2,
+  "source_task": "fill_pen_holder",
+  "environment": "official",
+  "planner": "cuRobo",
+  "offline_tests": {
+    "passed": 12,
+    "failed": 0,
+    "includes": [
+      "actual USD compound collider composition and dynamic body preservation",
+      "open center and supported floor",
+      "two-pen fit and completion contract",
+      "floor and shaft-wall penetration rejection",
+      "arm reassignment when pickup branch cannot reach holder",
+      "oriented pen planning proxies",
+      "exact-seed collection and three-camera acceptance wiring"
+    ]
+  },
+  "official_layout_audit": {
+    "count": 165,
+    "ordinary_pens_per_layout": 2,
+    "unit_scale_violations": 0,
+    "pen_model_occurrences": {
+      "00000": 118,
+      "00001": 105,
+      "00004": 107
+    }
+  },
+  "prepare_only": "passed with original official layout, external assets and the shared camera profile",
+  "gpu_physics_probe": "not_run_NVIDIA_driver_unavailable",
+  "gpu_expert_execution": "not_run_NVIDIA_driver_unavailable",
+  "new_two_pen_successful_demonstrations_validated": 0
+}

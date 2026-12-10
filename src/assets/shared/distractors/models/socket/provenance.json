@@ -1,0 +1,7 @@
+{
+  "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/objects/socket/00000/object.usdz",
+  "source_sha256": "3539a25ac55c7379d35ac547734fc7a6b573e14615e55fae89a11d2176e78e92",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "existing repository asset"
+}

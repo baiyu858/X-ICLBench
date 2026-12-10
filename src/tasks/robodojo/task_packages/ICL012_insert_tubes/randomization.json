@@ -1,0 +1,31 @@
+{
+  "positions": {
+    "enabled": true,
+    "tube_xy_m": [
+      0.05,
+      0.045
+    ],
+    "rack_xy_m": [
+      0.03,
+      0.02
+    ]
+  },
+  "object_colors": {
+    "enabled": false
+  },
+  "tablecloth": {
+    "enabled": false,
+    "patterns": [
+      "white",
+      "black",
+      "khaki",
+      "wood"
+    ]
+  },
+  "layout": {
+    "enabled": true,
+    "max_attempts": 3,
+    "shuffle_tubes": true,
+    "shuffle_holes": true
+  }
+}

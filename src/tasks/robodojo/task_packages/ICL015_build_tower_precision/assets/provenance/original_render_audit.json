@@ -1,0 +1,15 @@
+{
+  "renderer": "Isaac Sim RTX RayTracedLighting",
+  "gpu": 4,
+  "image": "arch_sim_render.png",
+  "resolution": [
+    1400,
+    900
+  ],
+  "assets": [
+    "arch_red.usda",
+    "arch_blue.usda"
+  ],
+  "physics_simulated": false,
+  "image_generated_by_model": false
+}

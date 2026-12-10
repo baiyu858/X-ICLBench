@@ -1,0 +1,40 @@
+{
+  "assets": [
+    {
+      "category": "t",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/t/00000",
+      "source_sha256": "98bae9ae3dddf67e58004695930c09f3d36f715dfa2bf5d65d1ed2b7179fa493",
+      "asset": "assets/t/00000/object.usda",
+      "sha256": "7c9b3cd777a734cf095027367152cd2d175d647cb2dd8e48cd94fd1f058d3cac",
+      "color_rgb": [
+        0.16,
+        0.52,
+        0.12
+      ],
+      "geometry_and_physics": "unchanged",
+      "upstream_description_is_original": true
+    },
+    {
+      "category": "t_cushion",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Geometry/t_cushion/00000",
+      "source_sha256": "4823fa3cfaf1a41cd26dd29deca0f5549da20f1211284d5d944618701a2115bf",
+      "asset": "assets/t_cushion/00000/object.usda",
+      "sha256": "25c396ceaf9e3dd43a6a71180f2e876318f41445057e2b113a520be6275ca666",
+      "color_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "geometry_and_physics": "unchanged",
+      "upstream_description_is_original": true
+    },
+    {
+      "category": "camera_stand",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Geometry/camera_stand/00000",
+      "asset": "assets/camera_stand/00000/object.usd",
+      "sha256": "6c4b9ec4cd325f6e47d862b87e7dddbe9adc5e9a5aa0f04224c47d0f16a600a8",
+      "geometry_and_physics": "unchanged"
+    }
+  ],
+  "shared_scene_assets": "Room, table, ground and HDR use the official RoboDojo asset library; see assets/official_layout_template.json."
+}

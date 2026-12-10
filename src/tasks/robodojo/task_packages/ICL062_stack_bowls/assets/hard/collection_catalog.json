@@ -1,0 +1,639 @@
+{
+  "schema_version": 1,
+  "policy": "icl062_shared_materials_clutter_train50_eval25_v2",
+  "assets": [
+    {
+      "id": "mango_red_yellow",
+      "label_zh": "芒果",
+      "kind": "usd",
+      "path": "collection_models/mango_red_yellow.usda",
+      "size_m": [
+        0.10823007569746806,
+        0.0833789448911676,
+        0.0514786983252558
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "0e8206dc7d3e134755f4b87604ec87169c502044b941d2433fde9f5004a2eb6f",
+      "dependencies": {
+        "models/mango_red_yellow/model.usdc": "347a725159ba695cb36871721847840e9e50a66fcccb04d4aecc9c232144e4e1",
+        "models/mango_red_yellow/object.usda": "4eedc2210e12ce05377ed2cdda651fb200f4fbd074f487bb742856689e89679b",
+        "models/mango_red_yellow/texture_000.png": "bd3f421fec41858f1476bccfbc94f91592ba48877f5b48363876eb0837dea442",
+        "models/mango_red_yellow/provenance.json": "834f1c1adaf1ba65172b822534c5d4c811cb9c80e079bacd9dd5d91f78b3f03d",
+        "collection_models/mango_red_yellow.usda": "0e8206dc7d3e134755f4b87604ec87169c502044b941d2433fde9f5004a2eb6f"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "peach",
+      "label_zh": "桃子",
+      "kind": "usd",
+      "path": "collection_models/peach.usda",
+      "size_m": [
+        0.09066087375378623,
+        0.08118507882679671,
+        0.06756522757464795
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "40e6020ea95f13b9debb1151cbf2e6d29e3e8ccb066ce2ea73df11643c39e91b",
+      "dependencies": {
+        "models/peach/model.usdc": "b8226b1b866fda7782d958b8ddbb1dcc1be80c32f8cac53669ed8d7b06a50e18",
+        "models/peach/object.usda": "be0dfe58e090c856e9218d939683837e7b6ca4c30b216fe957b8fb0bfbe25505",
+        "models/peach/texture_000.png": "329959a8a54589be867efa6ad912f7338ccbf729f43dba8eff4f3c5cc0888c31",
+        "models/peach/provenance.json": "6a2e047ceecf9cc8a960512ca94689ec83211b9742846b073e95e03d03227f2e",
+        "collection_models/peach.usda": "40e6020ea95f13b9debb1151cbf2e6d29e3e8ccb066ce2ea73df11643c39e91b"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "cube_pink",
+      "label_zh": "粉色物块",
+      "kind": "usd",
+      "path": "collection_models/cube_pink.usda",
+      "size_m": [
+        0.08268428839580623,
+        0.08268428839580623,
+        0.08268428839580623
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "6047a1843229fa2ca20a64ba6d32fc4046e7af806ea540661ab4642ce6caabeb",
+      "dependencies": {
+        "models/cube_pink/model.usdc": "6461ec3087337f794b882781c6c5e5f27c50d9c665089ae79b59350246f5f0f9",
+        "models/cube_pink/object.usda": "0026cf39192ea6609039e64bb70a4b88b8492159d055ed3920fb9c9522ebd05e",
+        "models/cube_pink/provenance.json": "35f31c64143382076acad2e0c62140d1b8c650e1092eb87a99433964876179eb",
+        "collection_models/cube_pink.usda": "6047a1843229fa2ca20a64ba6d32fc4046e7af806ea540661ab4642ce6caabeb"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "green_long_pepper",
+      "label_zh": "长青椒",
+      "kind": "usd",
+      "path": "collection_models/green_long_pepper.usda",
+      "size_m": [
+        0.16,
+        0.035,
+        0.03
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "4dd230b9a0288cfc20289569dcedce0653c26521f63f54fd62e19d9508a4064f",
+      "dependencies": {
+        "models/green_long_pepper/model.usdc": "1ac21a06c186bcdd5b1a137d08aab2f3fe21ed767666b9a106fafe71739f169c",
+        "models/green_long_pepper/object.usda": "0dd9f2bdd998abbe42df6ee3a9b3fd672e4fd2655f1361be7d50ca433809a2f9",
+        "models/green_long_pepper/provenance.json": "c2a3cd49a9cd515399a46bf601d6729b34bb1614b181578316ebdba98f4539eb",
+        "collection_models/green_long_pepper.usda": "4dd230b9a0288cfc20289569dcedce0653c26521f63f54fd62e19d9508a4064f"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "button_yellow",
+      "label_zh": "黄色按钮",
+      "kind": "usd",
+      "path": "collection_models/button_yellow.usda",
+      "size_m": [
+        0.0774498642328107,
+        0.0774498642328107,
+        0.03487715920961947
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "fc060eed5f8459588fe5675ce74a5ee16bba1eae2d0248953b86b4d921923689",
+      "dependencies": {
+        "models/button_yellow/real_lens.png": "d5281c43eb2eed534ac04433f6206ad80f4667c73d5a1a2abab23f22deb553ea",
+        "models/button_yellow/model.usdc": "1ef420e27db8e657cb6d14affa8b14aeef47b2d5e8e4f3bdb1364175bd6789e1",
+        "models/button_yellow/object.usda": "9189b45c57ccb64fdcdc51e735388b0bdf7b8e9b6e3f835469601bb9d5f50c21",
+        "models/button_yellow/provenance.json": "e89f41ee7cda89d33f55ffa6410735bd23382f315685718d3431353ce54e63ad",
+        "collection_models/button_yellow.usda": "fc060eed5f8459588fe5675ce74a5ee16bba1eae2d0248953b86b4d921923689"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "button_green",
+      "label_zh": "绿色按钮",
+      "kind": "usd",
+      "path": "collection_models/button_green.usda",
+      "size_m": [
+        0.08044783484333433,
+        0.08044783484333433,
+        0.03208983023288228
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "a4ce0a355adc956bd0db4d3f2988d80048d2fa106402c6ca3c142287fc406d90",
+      "dependencies": {
+        "models/button_green/real_lens.png": "bccd6bdf7d9f05ef9fd37b36be23a41bd54ba0f5ec8784039cbf945b88643c1e",
+        "models/button_green/model.usdc": "6cefe9f4e78d3a08eb1cd17f3339cf76b12b36e88fcb18ec3cc2108e912e0dde",
+        "models/button_green/object.usda": "a7ed3e6d9044fc3423a691e31526e9ac4d6e74d502d74a2a9d0e56c87e184b3a",
+        "models/button_green/provenance.json": "b7ea0220e3767b5791cbaad11a52f6649b7a7491b68bbc289af9de5c0f4e957a",
+        "collection_models/button_green.usda": "a4ce0a355adc956bd0db4d3f2988d80048d2fa106402c6ca3c142287fc406d90"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "yellow_ridged_fruit",
+      "label_zh": "杨桃",
+      "kind": "usd",
+      "path": "collection_models/yellow_ridged_fruit.usda",
+      "size_m": [
+        0.0960814700820391,
+        0.07838314463139368,
+        0.05672023802045911
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "5e5b4f95e964d56894458da14dbff56a8fc30923449c637d90081e23778800e5",
+      "dependencies": {
+        "models/yellow_ridged_fruit/model.usdc": "bd2e56f9a6c80dad10bf4962dbc4f0931bc878d40f75a94f29a64188a5365b5b",
+        "models/yellow_ridged_fruit/object.usda": "ece5baf8898f299416158eb39aa6c93bf66da0e744d6cdd03bc992114688614b",
+        "models/yellow_ridged_fruit/provenance.json": "4d3686d5c03b53a8e826755d65b7dc2eab88924eafa770901ef69e5be7249e1f",
+        "collection_models/yellow_ridged_fruit.usda": "5e5b4f95e964d56894458da14dbff56a8fc30923449c637d90081e23778800e5"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "carrot",
+      "label_zh": "胡萝卜",
+      "kind": "usd",
+      "path": "collection_models/carrot.usda",
+      "size_m": [
+        0.17,
+        0.045,
+        0.035
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "14ccf1b3413e3f8e1f4e7419370795cfe2b200bc1db0f8c524487681d58b02a3",
+      "dependencies": {
+        "models/carrot/model.usdc": "dfc801c5d67f17e9863fc4002a78d2f76eedf3067166e4932b7054e0292b7bad",
+        "models/carrot/object.usda": "3a35e8cea9c2dcfcc9c1c2000d5ddd8e7bf929131c68cdfa0246c4ab21a638b9",
+        "models/carrot/texture_000.png": "9064bd2633011dd31815bce1bb2707ccfabda6fc976c6615c1c3b5064337570d",
+        "models/carrot/provenance.json": "2f09c2a5f739ba6397edb01b8b1132193b65a023c96e2055089f39d47fcca5c5",
+        "collection_models/carrot.usda": "14ccf1b3413e3f8e1f4e7419370795cfe2b200bc1db0f8c524487681d58b02a3"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "lemon",
+      "label_zh": "柠檬",
+      "kind": "usd",
+      "path": "collection_models/lemon.usda",
+      "size_m": [
+        0.08938778570546042,
+        0.06846211969570726,
+        0.056025180064265045
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "4a406c43b8806ac098c5537268107ec7d2bb56834a4a00d8776c2ffb6caa47ad",
+      "dependencies": {
+        "models/lemon/model.usdc": "62e5c3748c7d24d19fcb5ae13af8ccb4d5e99e311e336a116ac3b3bf29439925",
+        "models/lemon/object.usda": "240eb4492bbffca0e62ff25718a911a3e39e87d09a7e583d02397d38d778f085",
+        "models/lemon/provenance.json": "3a1732276c74058736b99ab0f5e69b7a5287b355a7c5ed9eae6e1f19e5c5e644",
+        "collection_models/lemon.usda": "4a406c43b8806ac098c5537268107ec7d2bb56834a4a00d8776c2ffb6caa47ad"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "button_blue",
+      "label_zh": "蓝色按钮",
+      "kind": "usd",
+      "path": "collection_models/button_blue.usda",
+      "size_m": [
+        0.0828507957476941,
+        0.0828507957476941,
+        0.031770350883896646
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "a17d2df5f75adc9cb5e38704b0161837dd462aaf7081a48d01a62b4153ccc1f5",
+      "dependencies": {
+        "models/button_blue/real_lens.png": "3b182459d2529a5ae149165e9d096cc5e25056de7edc96034a0b7f21b457024b",
+        "models/button_blue/model.usdc": "022cbe3a31207cec42731d6596da176b3fdf5eb9ab55ee5184b8ad660e1289cd",
+        "models/button_blue/object.usda": "68d5cb656f6533c52ae670d30770a26de548bc982d83259e4b5b3f8b475c4665",
+        "models/button_blue/provenance.json": "84836cae142ce1c0df1e2b4d258e5c3309bfa1794174c14240ae2845bc73de9d",
+        "collection_models/button_blue.usda": "a17d2df5f75adc9cb5e38704b0161837dd462aaf7081a48d01a62b4153ccc1f5"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "green_bell_pepper",
+      "label_zh": "青椒",
+      "kind": "usd",
+      "path": "collection_models/green_bell_pepper.usda",
+      "size_m": [
+        0.09226574502042817,
+        0.07759869040953163,
+        0.06938258349003264
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "1608611e4c571f6204d5007e06aee115dc08987d6a7f2f1ac5ee7fd1acfc275e",
+      "dependencies": {
+        "models/green_bell_pepper/model.usdc": "11a789750143c4968908d3793f3f66f2cc740e0f707226baaf3cab130da86a4f",
+        "models/green_bell_pepper/object.usda": "1973b00c271b49895a03b6df38c8e0ea77a3c5219874664890f9ad8a8f60bf4f",
+        "models/green_bell_pepper/texture_000.png": "a2c5867d6284d6fe8719b22b11350c69351359b5bfa70f9db7df3e236b4b6bd9",
+        "models/green_bell_pepper/provenance.json": "871430d9fee937c1a1bf0464c2245a377034d8cabb31fd708ed730694954d42a",
+        "collection_models/green_bell_pepper.usda": "1608611e4c571f6204d5007e06aee115dc08987d6a7f2f1ac5ee7fd1acfc275e"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "mug_pink",
+      "label_zh": "粉色马克杯",
+      "kind": "usd",
+      "path": "collection_models/mug_pink.usda",
+      "size_m": [
+        0.125,
+        0.1,
+        0.1
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "9db00bbc8883690fbf7dedc012df670bd5ff3aba1f1bc21fe39d73491ec118bb",
+      "dependencies": {
+        "models/mug_pink/object.usdc": "b7678ffc63933b39981bc64912ae03f679d8046515445bdc082a5f431555edc4",
+        "models/mug_pink/model.usdc": "d5848edeea9cbd3fc662f64a6b888b6f832cf7aaac0c67564254004de66ab2b9",
+        "models/mug_pink/texture_000.png": "e21ffcc63d365c73175e8bc549058dfffca20781c33e3aade884ee468de410f4",
+        "models/mug_pink/provenance.json": "1ecfe5bb8d3dad9b10526c0c03d8aa4b2438944fe83a70c57d08b97b6eceeaa0",
+        "collection_models/mug_pink.usda": "9db00bbc8883690fbf7dedc012df670bd5ff3aba1f1bc21fe39d73491ec118bb"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "mandarin",
+      "label_zh": "橙子",
+      "kind": "usd",
+      "path": "collection_models/mandarin.usda",
+      "size_m": [
+        0.07696127776252301,
+        0.07696127776252301,
+        0.05326692360110163
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "d27445910b2ca6be95c87c869365362fbfdede2f80ec175247e7cb0f34ddf9fe",
+      "dependencies": {
+        "models/mandarin/model.usdc": "aabae08c5a4a0f5cf77c5e02506d95f9b27e555f3797b5e91458497e81266d1d",
+        "models/mandarin/object.usda": "57fb98cfb67f1735d73e55d23d37077e40cd1d0cfa5c6e6c62471323a509e1c4",
+        "models/mandarin/provenance.json": "22cc4e6624e18f1b67d4071cb8ea0e13829de5b996dfa14427b76672a2cee25f",
+        "collection_models/mandarin.usda": "d27445910b2ca6be95c87c869365362fbfdede2f80ec175247e7cb0f34ddf9fe"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "spoon_white_blue",
+      "label_zh": "白蓝汤匙",
+      "kind": "usd",
+      "path": "collection_models/spoon_white_blue.usda",
+      "size_m": [
+        0.15,
+        0.035,
+        0.016
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "d33dc3dc5b63ed46e063f6a3c8e30859f4be7ccb19f6ceb3cc5969562507cb38",
+      "dependencies": {
+        "models/spoon_white_blue/model.usdc": "d1710b39a32c5d3e93ea652ebac1019a02a970576be03d5f77dce6bf7f2b1765",
+        "models/spoon_white_blue/object.usda": "2f2373b33477156be308604976059657ea9cc37306f18cda6e617dce3a42f7b8",
+        "models/spoon_white_blue/provenance.json": "0da7d6c82bb2607550cf1d1d6a96622c342373b8246a12ba0419b5f24d94106c",
+        "collection_models/spoon_white_blue.usda": "d33dc3dc5b63ed46e063f6a3c8e30859f4be7ccb19f6ceb3cc5969562507cb38"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "cube_wood_small",
+      "label_zh": "木色小物块",
+      "kind": "usd",
+      "path": "collection_models/cube_wood_small.usda",
+      "size_m": [
+        0.038485677804144754,
+        0.038485677804144754,
+        0.038485677804144754
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "d6c8e9f1fc13eda63309850aeed43a0821ce098764c2ea5ccbdf9abd174100cb",
+      "dependencies": {
+        "models/cube_wood_small/model.usdc": "41a049c9011ab1041e3a52ef78db963b8c3af956fd9cc260b10e39fcf3359f0e",
+        "models/cube_wood_small/object.usda": "d10b1db81841c2419f0910b6e2e0d2b5ea18a71dd95c152ec26185031ab9cdc5",
+        "models/cube_wood_small/provenance.json": "2835517040cf3db59bbda7f9626bb65c567110eac3bc8146582c38af83de537f",
+        "collection_models/cube_wood_small.usda": "d6c8e9f1fc13eda63309850aeed43a0821ce098764c2ea5ccbdf9abd174100cb"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "cube_blue",
+      "label_zh": "蓝色物块",
+      "kind": "usd",
+      "path": "collection_models/cube_blue.usda",
+      "size_m": [
+        0.07098715398716238,
+        0.07098715398716238,
+        0.07098715398716238
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "1f74620224790cc80cee64a1a8fee7763c4a0134c2b847525bd0ce7370416437",
+      "dependencies": {
+        "models/cube_blue/model.usdc": "b20b0b76e770490fd9db52873c5216809b083154fbed4ce705b61311074c17ec",
+        "models/cube_blue/object.usda": "ae0f9cd136bf2741f6163eebb8a8d2de3b37dca242e4f8b921179823fc9e680f",
+        "models/cube_blue/provenance.json": "cbe976b6ea48026e151e1d57b640a076674c98cb5210159c867520f5ad78e67c",
+        "collection_models/cube_blue.usda": "1f74620224790cc80cee64a1a8fee7763c4a0134c2b847525bd0ce7370416437"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "cube_coral",
+      "label_zh": "珊瑚色物块",
+      "kind": "usd",
+      "path": "collection_models/cube_coral.usda",
+      "size_m": [
+        0.05141666915434573,
+        0.05141666915434573,
+        0.05141666915434573
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "3033cbc96bcac4c3ebbe7ae9f2a6d17e8a308e127491599989b98ad170617c5b",
+      "dependencies": {
+        "models/cube_coral/model.usdc": "ee61c2dbd9d6603cdaa89f50196487de7bfe1ff0e541bf114877afbeff1640d4",
+        "models/cube_coral/object.usda": "c98c4d1d002a58e257badf69cbedf2bcaaaf6bc0ebc22295ed4cd2b8348f1a1e",
+        "models/cube_coral/provenance.json": "f8637ea0410b9a88e962fbc934083dfc085f5abcc78d52943643abe15c1f7a9e",
+        "collection_models/cube_coral.usda": "3033cbc96bcac4c3ebbe7ae9f2a6d17e8a308e127491599989b98ad170617c5b"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "pink_clip",
+      "label_zh": "粉色夹状物",
+      "kind": "usd",
+      "path": "collection_models/pink_clip.usda",
+      "size_m": [
+        0.13,
+        0.022,
+        0.018
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "565040562d0c56f8410bc48fbe0da29dfedae76caaf5887bb85f20b1261ebe0b",
+      "dependencies": {
+        "models/pink_clip/model.usdc": "17f6e4b39fc176a5c842a789f9f14d45e1659c8d0b3902ce5b676501c5f446ed",
+        "models/pink_clip/object.usda": "cb768a827a6cd2e45257a0164ae6b9f94373ee83c182377ebcd06e87c6fac538",
+        "models/pink_clip/provenance.json": "d8efdd91ec46876453b3a19d495b4c9e71267cc4ad9a0cfc54fa5828e06f1ee3",
+        "collection_models/pink_clip.usda": "565040562d0c56f8410bc48fbe0da29dfedae76caaf5887bb85f20b1261ebe0b"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "plate_pale_green",
+      "label_zh": "浅绿色盘子",
+      "kind": "usd",
+      "path": "collection_models/plate_pale_green.usda",
+      "size_m": [
+        0.1781129513968464,
+        0.1781129513968464,
+        0.022990676072290217
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "2ae5d5435475a73b8681b8b3854cd8f68f8b9586f72a2db7b8444a226919b5f3",
+      "dependencies": {
+        "models/plate_pale_green/model.usdc": "3697ee6974e37562de286eddb19a9f33fa429cd5a807baa61fb078ba8ce2faf5",
+        "models/plate_pale_green/object.usda": "784d656ca6eb066dec5bd9f5b57899365ebf90f760142b5827c79ec390721a4f",
+        "models/plate_pale_green/provenance.json": "22019d31e84fc6bc7f176f7e6a41004ab7223f767e8bbc152b9b4966d1aac6fa",
+        "collection_models/plate_pale_green.usda": "2ae5d5435475a73b8681b8b3854cd8f68f8b9586f72a2db7b8444a226919b5f3"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "red_tongs",
+      "label_zh": "红色食品夹",
+      "kind": "usd",
+      "path": "collection_models/red_tongs.usda",
+      "size_m": [
+        0.2,
+        0.065,
+        0.014
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "e275ad648bd249e6cea659ec1e2483f807ac4ef40dad8db1cc8e4b4dc45bf32f",
+      "dependencies": {
+        "models/red_tongs/model.usdc": "45995790244de7498a02c1d80633123c07cc6012cef6021332b221d505d20390",
+        "models/red_tongs/object.usda": "ce37348372680b38824e116d96069d74d2c71cf4d31d70c5d5c6b0c6dc9b01b2",
+        "models/red_tongs/provenance.json": "d7e2fa8c097e0bd28480f89b8dbfc75d215b1632e02416dbf66fccaa008353e0",
+        "collection_models/red_tongs.usda": "e275ad648bd249e6cea659ec1e2483f807ac4ef40dad8db1cc8e4b4dc45bf32f"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "cube_magenta_small",
+      "label_zh": "洋红小物块",
+      "kind": "usd",
+      "path": "collection_models/cube_magenta_small.usda",
+      "size_m": [
+        0.02500000037252903,
+        0.02500000037252903,
+        0.02500000037252903
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "4def7acad6eb608d7679497e0d1c476786d9d643ca4de0049602620a6b8c9165",
+      "dependencies": {
+        "models/cube_magenta_small/model.usdc": "e5b2834c6003c92e43f4cc8eb6c63a420b5e6a60a75836522d4ce398e1dbc502",
+        "models/cube_magenta_small/object.usda": "9e136b247ac0a9555026e165287b61141019d7b8a923a801d6fc9e993c2dd744",
+        "models/cube_magenta_small/provenance.json": "b06e375ab9201dd083b4830fa83c342e869d584b934896a7b0bf3d36647223ac",
+        "collection_models/cube_magenta_small.usda": "4def7acad6eb608d7679497e0d1c476786d9d643ca4de0049602620a6b8c9165"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "purple_tumbler",
+      "label_zh": "粉紫色高杯",
+      "kind": "usd",
+      "path": "collection_models/purple_tumbler.usda",
+      "size_m": [
+        0.08,
+        0.08,
+        0.11
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "2fe6cf824353a8a0d287e0434ffc7cb0b6fab617ab1e8fb5c3560fe8dfc0f0aa",
+      "dependencies": {
+        "models/purple_tumbler/model.usdc": "97d7923ddb9efbcbc064e06166fc66d570e79c48d29c408f9e64c1e2395082e1",
+        "models/purple_tumbler/object.usda": "08369ca775a9cf2f184c35ee20047a7c4373ab0dffc7ab095080df44f60913e4",
+        "models/purple_tumbler/provenance.json": "2b99f6d222b04493428a4c41ee40bfaae1320cef54698f1e95f5df88d1d015f5",
+        "collection_models/purple_tumbler.usda": "2fe6cf824353a8a0d287e0434ffc7cb0b6fab617ab1e8fb5c3560fe8dfc0f0aa"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "red_cylindrical_stick",
+      "label_zh": "红色圆棒",
+      "kind": "usd",
+      "path": "collection_models/red_cylindrical_stick.usda",
+      "size_m": [
+        0.10999999940395355,
+        0.02500000037252903,
+        0.02500000037252903
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "2a8cbdc2337da86188933db6b12e22f09e232b111de51a34446abaeb1595dd40",
+      "dependencies": {
+        "models/red_cylindrical_stick/model.usdc": "9856de3bb81b714237a969f646deb2bc279ab6350bcb054407d7e8f34119d9f0",
+        "models/red_cylindrical_stick/object.usda": "31ad64129252337c382697c1b220c68b291e695b83c48f3224df102fbac289c5",
+        "models/red_cylindrical_stick/provenance.json": "5b773b79a734c1cd89c235042fae4a7f7f290f90d7fce758097dbb8d52f67677",
+        "collection_models/red_cylindrical_stick.usda": "2a8cbdc2337da86188933db6b12e22f09e232b111de51a34446abaeb1595dd40"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    },
+    {
+      "id": "orange_lobed_fruit",
+      "label_zh": "橙色分瓣果蔬（南瓜形）",
+      "kind": "usd",
+      "path": "collection_models/orange_lobed_fruit.usda",
+      "size_m": [
+        0.08858791290948087,
+        0.08858791290948087,
+        0.05408253009434446
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "4a5f2eea98f89e8e358243d872854e430713c8b5e830476d1c7eb7f065753863",
+      "dependencies": {
+        "models/orange_lobed_fruit/model.usdc": "95eead2f7d2de22ce6950ad3dd55bb692cd6aa7de7f70f2cdf941e85823e391d",
+        "models/orange_lobed_fruit/object.usda": "15f4f8ce3570daca5f6c721370c472ad05b366d51464b6ddb5c468913c4bc145",
+        "models/orange_lobed_fruit/provenance.json": "cf149bc3c5aeea9ef95117ff66bbbaf2573e386b1c375deb7d40ca54c28ec73c",
+        "collection_models/orange_lobed_fruit.usda": "4a5f2eea98f89e8e358243d872854e430713c8b5e830476d1c7eb7f065753863"
+      },
+      "tags": [
+        "icl062",
+        "hard",
+        "train"
+      ]
+    }
+  ],
+  "source_catalog_sha256": "9c00ea904bdedc739a7527b28ba719ca4d882396a979dcbe5a3fdd7c20f97197"
+}

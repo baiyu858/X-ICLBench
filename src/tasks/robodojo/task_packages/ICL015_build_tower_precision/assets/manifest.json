@@ -1,0 +1,144 @@
+{
+  "task": "ICL015_build_tower_precision",
+  "created_at": "2026-11-02T15:16:40.010226",
+  "human_structure": {
+    "layer_counts": [
+      2,
+      2,
+      1,
+      1
+    ],
+    "active_piece_count": 6,
+    "base_options": [
+      "arch_red",
+      "arch_blue",
+      "arch_green"
+    ],
+    "default_bases": [
+      "arch_red",
+      "arch_blue"
+    ],
+    "note": "Choose two arch bases per six-piece scene; green is an additional color option.",
+    "active_top_asset": "top_prism",
+    "piece_roles": [
+      "two upright arch bases",
+      "one support block per arch",
+      "beam spanning both supports",
+      "triangular prism on beam"
+    ]
+  },
+  "assets": [
+    {
+      "id": "arch_red",
+      "role": "base_option",
+      "path": "assets/models/arch_red.usda",
+      "dimensions_m": [
+        0.07,
+        0.035,
+        0.035
+      ]
+    },
+    {
+      "id": "arch_blue",
+      "role": "base_option",
+      "path": "assets/models/arch_blue.usda",
+      "dimensions_m": [
+        0.07,
+        0.035,
+        0.035
+      ]
+    },
+    {
+      "id": "arch_green",
+      "role": "base_option",
+      "path": "assets/models/arch_green.usda",
+      "dimensions_m": [
+        0.07,
+        0.035,
+        0.035
+      ]
+    },
+    {
+      "id": "support_a",
+      "role": "second_layer",
+      "path": "assets/models/support_a.usda",
+      "dimensions_m": [
+        0.035,
+        0.035,
+        0.035
+      ]
+    },
+    {
+      "id": "support_b",
+      "role": "second_layer",
+      "path": "assets/models/support_b.usda",
+      "dimensions_m": [
+        0.035,
+        0.035,
+        0.035
+      ]
+    },
+    {
+      "id": "beam",
+      "role": "third_layer",
+      "path": "assets/models/beam.usda",
+      "dimensions_m": [
+        0.0966,
+        0.0504,
+        0.014
+      ]
+    },
+    {
+      "id": "top",
+      "role": "legacy_cube_not_used",
+      "path": "assets/models/top.usda",
+      "dimensions_m": [
+        0.035,
+        0.035,
+        0.035
+      ]
+    },
+    {
+      "id": "top_prism",
+      "role": "fourth_layer",
+      "path": "assets/models/top_prism.usda",
+      "dimensions_m": [
+        0.035,
+        0.035,
+        0.035
+      ],
+      "observation": "triangular profile in sessions015 and021; original top cube retained as legacy only",
+      "physical_geometry_measured": false,
+      "active": true
+    }
+  ],
+  "material": {
+    "shader": "UsdPreviewSurface",
+    "roughness": 0.45,
+    "source": "same material configuration as approved recolored blocks"
+  },
+  "validation": {
+    "usd_composition": "passed",
+    "relocation": "passed",
+    "dynamic_stacking": false
+  },
+  "sources": [
+    {
+      "category": "cube",
+      "index": "00000",
+      "path": "assets/source/cube_00000/object.usdz",
+      "sha256": "a1e271a77bb8d364038845aefbebf753c04f36a7f9fd8bc0a7d589a25097d2b7",
+      "runtime_geometry": "assets/source/cube_00000/geometry.usdc",
+      "runtime_changes": "Removed overridden original materials and bindings only; geometry and physics attributes verified equal."
+    },
+    {
+      "category": "block",
+      "index": "00001",
+      "path": "assets/source/block_00001/object.usdz",
+      "sha256": "9e71af43eaa1afcf63198dfc5653f11472fae47d498264b065aa269aa26be611",
+      "runtime_geometry": "assets/source/block_00001/geometry.usdc",
+      "runtime_changes": "Removed overridden original materials and bindings only; geometry and physics attributes verified equal."
+    }
+  ],
+  "provenance_note": "original_*.json files are historical evidence; absolute paths in those records describe original sources, not runtime dependencies."
+}

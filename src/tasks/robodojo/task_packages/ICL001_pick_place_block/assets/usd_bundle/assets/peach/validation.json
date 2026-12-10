@@ -1,0 +1,157 @@
+{
+  "usd_parses": true,
+  "default_prim": "/Fruit",
+  "relative_dependencies_exist": true,
+  "material_bindings_valid": true,
+  "units": "m",
+  "up_axis": "Z",
+  "bounds_m": {
+    "visual": [
+      [
+        -0.03750000149011612,
+        -0.031966716051101685,
+        -0.03362317383289337
+      ],
+      [
+        0.03750000149011612,
+        0.031966716051101685,
+        0.03362317383289337
+      ]
+    ],
+    "collision": [
+      [
+        -0.037663232535123825,
+        -0.03254842385649681,
+        -0.03429439291357994
+      ],
+      [
+        0.03766322135925293,
+        0.03257548436522484,
+        0.034014929085969925
+      ]
+    ]
+  },
+  "dimensions_confirmed": true,
+  "gpu_rtx_preview": "not_run_no_available_NVIDIA_driver",
+  "visual_extents_m": [
+    0.07500000298023224,
+    0.06393343210220337,
+    0.06724634766578674
+  ],
+  "origin_verified": "visual_AABB_center",
+  "closed_convex_collision_parts": [
+    {
+      "prim": "/Fruit/Collision/hull_0",
+      "closed": true,
+      "vertices": 40
+    },
+    {
+      "prim": "/Fruit/Collision/hull_1",
+      "closed": true,
+      "vertices": 37
+    },
+    {
+      "prim": "/Fruit/Collision/hull_2",
+      "closed": true,
+      "vertices": 32
+    },
+    {
+      "prim": "/Fruit/Collision/hull_3",
+      "closed": true,
+      "vertices": 40
+    },
+    {
+      "prim": "/Fruit/Collision/hull_4",
+      "closed": true,
+      "vertices": 67
+    },
+    {
+      "prim": "/Fruit/Collision/hull_5",
+      "closed": true,
+      "vertices": 68
+    },
+    {
+      "prim": "/Fruit/Collision/hull_6",
+      "closed": true,
+      "vertices": 98
+    },
+    {
+      "prim": "/Fruit/Collision/hull_7",
+      "closed": true,
+      "vertices": 98
+    },
+    {
+      "prim": "/Fruit/Collision/hull_8",
+      "closed": true,
+      "vertices": 109
+    },
+    {
+      "prim": "/Fruit/Collision/hull_9",
+      "closed": true,
+      "vertices": 105
+    },
+    {
+      "prim": "/Fruit/Collision/hull_10",
+      "closed": true,
+      "vertices": 23
+    },
+    {
+      "prim": "/Fruit/Collision/hull_11",
+      "closed": true,
+      "vertices": 13
+    },
+    {
+      "prim": "/Fruit/Collision/hull_12",
+      "closed": true,
+      "vertices": 43
+    },
+    {
+      "prim": "/Fruit/Collision/hull_13",
+      "closed": true,
+      "vertices": 32
+    },
+    {
+      "prim": "/Fruit/Collision/hull_14",
+      "closed": true,
+      "vertices": 24
+    },
+    {
+      "prim": "/Fruit/Collision/hull_15",
+      "closed": true,
+      "vertices": 60
+    },
+    {
+      "prim": "/Fruit/Collision/hull_16",
+      "closed": true,
+      "vertices": 19
+    },
+    {
+      "prim": "/Fruit/Collision/hull_17",
+      "closed": true,
+      "vertices": 36
+    },
+    {
+      "prim": "/Fruit/Collision/hull_18",
+      "closed": true,
+      "vertices": 31
+    },
+    {
+      "prim": "/Fruit/Collision/hull_19",
+      "closed": true,
+      "vertices": 16
+    },
+    {
+      "prim": "/Fruit/Collision/hull_20",
+      "closed": true,
+      "vertices": 15
+    },
+    {
+      "prim": "/Fruit/Collision/hull_21",
+      "closed": true,
+      "vertices": 18
+    }
+  ],
+  "static_physics_test": "not_run_no_available_NVIDIA_driver",
+  "physical_calibration": "pending",
+  "overall_status": "cpu_validated_gpu_pending"
+}

@@ -1,0 +1,12 @@
+{
+  "source": "${XICLBENCH_TASK_PACKAGES}/ICL045_press_by_number_memory/reports/inventory_conversion_v8/wood_block/converted.usda",
+  "source_sha256": "37f39137ccdbb02de346ab6b4d937bd44fcd8579f6661007ca89f6559a825062",
+  "import_method": "source_shader_graph_and_face_material_preserved_v1",
+  "fidelity": {
+    "policy": "source_material_graph_fidelity_v1",
+    "passed": true,
+    "source_signature_sha256": "e5a9bc0ccbde63ec9cf203b3a7b84b11c28eb2fea49d2d51d3af42a9fe1221f5",
+    "source_shader_graphs_preserved": true,
+    "real_render_approved": false
+  }
+}

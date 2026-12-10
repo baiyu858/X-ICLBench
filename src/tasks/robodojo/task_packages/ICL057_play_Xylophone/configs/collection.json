@@ -1,0 +1,9 @@
+{
+  "task": "ICL057_play_Xylophone",
+  "entry": "tools/check_integration.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "hard_entry": "tools/check_integration.py"
+}

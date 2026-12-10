@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "policy": "task15_episode9to11_train50_eval25_shared_v2",
+  "task_id": "ICL035_fill_pen_holder",
+  "seed": 0,
+  "pool_size": 15,
+  "catalog_sha256": "60781fe913e17d2f6260c7f92725bfb9698d8519e2c6bfa98899a8f563ba5fb1",
+  "pools": {
+    "train": [
+      "banana",
+      "bowl_blue",
+      "building_block_blue",
+      "button_blue",
+      "ceramic_cup",
+      "eggplant",
+      "eraser",
+      "key",
+      "mineral_water_bottle",
+      "onion",
+      "phone",
+      "plug",
+      "potato",
+      "screw",
+      "tape_roll"
+    ],
+    "eval": [
+      "alarm_clock",
+      "badminton_racket",
+      "building_block_blue",
+      "earbud_case",
+      "eggplant",
+      "eraser",
+      "mandarin",
+      "mini_fan",
+      "nut",
+      "perfume",
+      "potato",
+      "pumpkin",
+      "stapler",
+      "toy_car",
+      "xylophone"
+    ]
+  },
+  "excluded_asset_ids": [
+    "ballpoint_pen",
+    "pen"
+  ],
+  "episode_ranges": {
+    "train": [
+      0,
+      49
+    ],
+    "eval": [
+      50,
+      74
+    ]
+  },
+  "pool_sha256": "4a3899210dd4a0de69d2b806ae15f7ed23cb27b9fab005ba14eb6f4651b9a13c"
+}

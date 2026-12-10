@@ -1,0 +1,7 @@
+{
+  "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/orange_lobed_fruit/object.usda",
+  "source_sha256": "15f4f8ce3570daca5f6c721370c472ad05b366d51464b6ddb5c468913c4bc145",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "Existing repository procedural semantic mesh"
+}

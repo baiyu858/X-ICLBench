@@ -1,0 +1,59 @@
+{
+  "schema": "shared_official_assets_v1",
+  "resolver": "shared_runtime.asset_paths.asset_root",
+  "checked_asset_root": "${ROBODOJO_ASSET_ROOT}",
+  "override_environment_variable": "ROBODOJO_ASSET_ROOT",
+  "robot_resolver": "shared_runtime.asset_paths.robot_asset_paths",
+  "object_resolver": "shared_runtime.asset_paths.official_object_paths",
+  "robots": {
+    "x5": {
+      "usd": {
+        "official_relative_path": "Robots/x5/ARX.usd",
+        "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
+      },
+      "urdf": {
+        "official_relative_path": "Robots/x5/X5A.urdf",
+        "sha256": "7aaa308a1a5b6a213d914db86ba09ddd6252f25cb498ac9a148bfa6c7166a423"
+      },
+      "curobo_source": {
+        "official_relative_path": "Robots/x5/curobo.yml",
+        "sha256": "ec78c0497970b12037df0bdb1d74b57e4ed58677dba0d4b328b86d29a674125a"
+      },
+      "robot_config": {
+        "official_relative_path": "Robots/x5/robot_config.yml",
+        "sha256": "9de4f63b84c0f730623c09af7a2d530d84973981397280b6e4b626b50ba6f1c9"
+      }
+    }
+  },
+  "native_configuration_files": {
+    "env_cfg/arx_x5.yml": {
+      "source_relative_to_robodojo": "env_cfg/arx_x5.yml",
+      "sha256": "7691350159fdeca92fd1b0b2da36913464ccdea3f3251eefb0176aa51db0807f"
+    },
+    "env_cfg/robot/dual_x5.yml": {
+      "source_relative_to_robodojo": "env_cfg/robot/dual_x5.yml",
+      "sha256": "4eefaccc75c5f83443b7bb85ef1de68ee7a3772e27af2b04a5e8d8769ab9baa1"
+    },
+    "env_cfg/camera/camera_config.yml": {
+      "source_relative_to_robodojo": "env_cfg/camera/camera_config.yml",
+      "sha256": "c1752170da855e735beba27fddbf78dad16f2395e4ef8b24e9827a768e616a62"
+    },
+    "env_cfg/scene/default.yml": {
+      "source_relative_to_robodojo": "env_cfg/scene/default.yml",
+      "sha256": "729df024b9707a55449da94f980c1ca116035e09a1284e2fe071f1b38efd061a"
+    }
+  },
+  "policy": "Read shared robot, room, table, camera and fixture assets from the official library; task packages contain no robot copies. Hashes describe the current local official checkout, not an independently verified upstream release.",
+  "clean_visual_defaults": {
+    "table_color_rgb": [0.352332, 0.250585, 0.149786],
+    "table_color_source": "ICL011_plug_in_charger/reports/expert/episode002/result.json:visual_overrides.color_rgb",
+    "table_color_policy": "fixed across Clean episodes; Hard variants must declare overrides",
+    "head_camera_profile": "T14 active DEFAULT_CAMERA_PROFILE",
+    "head_camera_position_m": [0.0, -0.34, 1.515],
+    "head_camera_quaternion_wxyz": [0.9762960071, 0.2164396139, 0.0, 0.0],
+    "head_camera_resolution": [640, 480],
+    "head_camera_focal_length_mm": 16.0,
+    "head_camera_height_above_table_m": 0.75,
+    "wrist_cameras": "official X5 mounts and optics unchanged"
+  }
+}

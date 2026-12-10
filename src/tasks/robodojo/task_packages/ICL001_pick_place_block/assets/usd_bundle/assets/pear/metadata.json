@@ -1,0 +1,116 @@
+{
+  "name": "pear",
+  "source_manifest": "../../../sources/manifest.json",
+  "source_nodes_baked": true,
+  "source_center_z_up": [
+    -9.47713851928711e-06,
+    5.698204040527344e-05,
+    0.9488145112991331
+  ],
+  "uniform_scale": 0.05269733905264491,
+  "units": "m",
+  "up_axis": "Z",
+  "origin": "visual_AABB_center",
+  "visual_extents_m": [
+    0.06532125017573931,
+    0.06463781748819265,
+    0.1
+  ],
+  "size_basis": "user_confirmed_2026-10-14; uniform scaling preserving source proportions",
+  "collision_basis": "convex hull per original collision GLB part",
+  "collision_hull_count": 6,
+  "mass_kg": 0.16128605186360842,
+  "collision_approximation_metrics": [
+    {
+      "part": 0,
+      "vertices": 111,
+      "faces": 218,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.0008906217934844876
+    },
+    {
+      "part": 1,
+      "vertices": 47,
+      "faces": 90,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.0003945007714019934
+    },
+    {
+      "part": 2,
+      "vertices": 88,
+      "faces": 172,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.0007253449737262413
+    },
+    {
+      "part": 3,
+      "vertices": 84,
+      "faces": 164,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.0007256615600941332
+    },
+    {
+      "part": 4,
+      "vertices": 70,
+      "faces": 136,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.00036833937005083684
+    },
+    {
+      "part": 5,
+      "vertices": 95,
+      "faces": 186,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.0006895284120726902
+    }
+  ],
+  "mass_basis": "sum of convex hull volumes * assumed density; overlapping parts can overestimate mass",
+  "density_kg_m3": 950.0,
+  "static_friction": 0.6,
+  "dynamic_friction": 0.5,
+  "restitution": 0.05,
+  "physics_parameter_status": "engineering_initial_values_pending_physics_calibration",
+  "material_bindings": [
+    {
+      "mesh": "/Fruit/Visual/mesh_0",
+      "material": "/Fruit/Looks/material_0",
+      "channels": [
+        "roughness=G",
+        "metallic=B",
+        "normal=raw_RGB*2-1"
+      ]
+    }
+  ],
+  "usd_version": [
+    0,
+    24,
+    5
+  ],
+  "gpu_preview": "not_run_no_available_NVIDIA_driver",
+  "provenance": {
+    "name": "pear",
+    "source": "RoboTwin-OD",
+    "version": "2.0-2025-10-13",
+    "source_url": "https://huggingface.co/datasets/TianxingChen/RoboTwin2.0",
+    "original_category": "103_fruit",
+    "original_model_id": 1,
+    "license_status": "unconfirmed_per_asset; local licenses directory is empty",
+    "files": [
+      {
+        "original": "raw/objects/103_fruit/visual/base1.glb",
+        "copy": "sources/pear/visual.glb",
+        "sha256": "6c60a3aa2d58daf5a2e0ade8386d4e54649d0257f053502ac2abf95cfd58c5c3"
+      },
+      {
+        "original": "raw/objects/103_fruit/collision/base1.glb",
+        "copy": "sources/pear/collision.glb",
+        "sha256": "76d89c455154dcc93572833c17a2466bf8c01807f2ccc9e454ba4c89d7a9a946"
+      },
+      {
+        "original": "raw/objects/103_fruit/model_data1.json",
+        "copy": "sources/pear/model_data1.json",
+        "sha256": "c48fa2b29df7ccf5a623d17cc746e77ba529a088296597493b12ea066e78818e"
+      }
+    ]
+  }
+}

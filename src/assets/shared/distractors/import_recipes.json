@@ -1,0 +1,809 @@
+{
+  "assets": [
+    {
+      "id": "ceramic_cup",
+      "label_zh": "陶瓷杯",
+      "source": "${XICLBENCH_TASK_PACKAGES}/ICL002_hanging_mug/assets/t02_usd_bundle/assets/mug/00000/object.usdz",
+      "split": "train",
+      "max_size_m": 0.12
+    },
+    {
+      "id": "sealed_water_bottle",
+      "label_zh": "封闭水瓶",
+      "source": "${XICLBENCH_DATA_ROOT}/base18.glb",
+      "split": "train",
+      "max_size_m": 0.2,
+      "source_note": "Existing capped reusable water bottle mesh"
+    },
+    {
+      "id": "notebook",
+      "label_zh": "笔记本",
+      "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+      "split": "train",
+      "size_m": [
+        0.16,
+        0.12,
+        0.018
+      ],
+      "source_note": "Existing book mesh used as a paper notebook; not a laptop"
+    },
+    {
+      "id": "ballpoint_pen",
+      "label_zh": "圆珠笔",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/pen/00001/object.usdz",
+      "split": "train",
+      "max_size_m": 0.14
+    },
+    {
+      "id": "eraser",
+      "label_zh": "橡皮",
+      "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/distractors/models/eraser/object.usdc",
+      "split": "train",
+      "max_size_m": 0.045
+    },
+    {
+      "id": "tape_roll",
+      "label_zh": "胶带卷",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/tape_roll/00000/object.usdz",
+      "split": "train",
+      "max_size_m": 0.065
+    },
+    {
+      "id": "tissue_box",
+      "label_zh": "纸巾盒",
+      "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+      "split": "train",
+      "max_size_m": 0.18
+    },
+    {
+      "id": "key",
+      "label_zh": "钥匙",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/key/00000/object.usdz",
+      "split": "train",
+      "max_size_m": 0.07
+    },
+    {
+      "id": "remote_control",
+      "label_zh": "遥控器",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/remote/00000/object.usdz",
+      "split": "train",
+      "max_size_m": 0.16,
+      "source_note": "existing repository asset; glTF MDL baseColor texture preserved"
+    },
+    {
+      "id": "coaster",
+      "label_zh": "杯垫",
+      "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+      "split": "train",
+      "size_m": [
+        0.095,
+        0.095,
+        0.006
+      ]
+    },
+    {
+      "id": "comb",
+      "label_zh": "梳子",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/comb/00000/object.usdz",
+      "split": "train",
+      "max_size_m": 0.16,
+      "source_note": "existing repository asset; glTF MDL baseColor texture preserved"
+    },
+    {
+      "id": "phone",
+      "label_zh": "手机",
+      "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+      "split": "train",
+      "max_size_m": 0.15
+    },
+    {
+      "id": "starfruit",
+      "label_zh": "杨桃",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/yellow_ridged_fruit/object.usda",
+      "split": "train",
+      "max_size_m": 0.09,
+      "source_note": "Existing repository procedural semantic mesh"
+    },
+    {
+      "id": "banana",
+      "label_zh": "香蕉",
+      "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/distractors/models/banana/object.usdc",
+      "split": "train",
+      "max_size_m": 0.18
+    },
+    {
+      "id": "mandarin",
+      "label_zh": "橘子",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/mandarin/object.usda",
+      "split": "train",
+      "max_size_m": 0.065,
+      "source_note": "Existing repository procedural semantic mesh"
+    },
+    {
+      "id": "red_food_tongs",
+      "label_zh": "红色食品夹",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/red_tongs/object.usda",
+      "split": "train",
+      "max_size_m": 0.2,
+      "source_note": "Existing repository procedural semantic mesh"
+    },
+    {
+      "id": "peach",
+      "label_zh": "桃子",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/peach/object.usda",
+      "split": "train",
+      "max_size_m": 0.065,
+      "source_note": "Existing repository procedural semantic mesh"
+    },
+    {
+      "id": "pear",
+      "label_zh": "梨",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/ego2sim_fruit_pear/00000/object.usdz",
+      "split": "train",
+      "max_size_m": 0.09
+    },
+    {
+      "id": "xylophone",
+      "label_zh": "八音琴",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Geometry/xylophone/00000/object.usdz",
+      "split": "train",
+      "max_size_m": 0.28,
+      "source_note": "existing repository asset; glTF MDL baseColor texture preserved"
+    },
+    {
+      "id": "toaster",
+      "label_zh": "吐司机",
+      "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/distractors/models/toaster/with_two_slices.usdc",
+      "split": "train",
+      "max_size_m": 0.23
+    },
+    {
+      "id": "pen",
+      "label_zh": "笔",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/pen/00000/object.usdz",
+      "split": "train",
+      "max_size_m": 0.14
+    },
+    {
+      "id": "pink_cup",
+      "label_zh": "粉色杯子",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/purple_tumbler/object.usda",
+      "split": "train",
+      "max_size_m": 0.12,
+      "source_note": "Existing repository procedural semantic mesh"
+    },
+    {
+      "id": "mango",
+      "label_zh": "芒果",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/mango_red_yellow/object.usda",
+      "split": "train",
+      "max_size_m": 0.1,
+      "source_note": "Existing repository procedural semantic mesh"
+    },
+    {
+      "id": "pumpkin",
+      "label_zh": "南瓜",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/orange_lobed_fruit/object.usda",
+      "split": "train",
+      "max_size_m": 0.09,
+      "source_note": "Existing repository procedural semantic mesh"
+    },
+    {
+      "id": "onion",
+      "label_zh": "洋葱",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/purple_onion_like/object.usda",
+      "split": "train",
+      "max_size_m": 0.075,
+      "source_note": "Existing repository procedural semantic mesh"
+    },
+    {
+      "id": "potato",
+      "label_zh": "土豆",
+      "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+      "split": "train",
+      "max_size_m": 0.09
+    },
+    {
+      "id": "eggplant",
+      "label_zh": "茄子",
+      "source": "${XICLBENCH_DATA_ROOT}/base4.glb",
+      "split": "train",
+      "max_size_m": 0.16
+    },
+    {
+      "id": "green_pepper",
+      "label_zh": "青椒",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/green_bell_pepper/object.usda",
+      "split": "train",
+      "max_size_m": 0.075,
+      "source_note": "Existing repository procedural semantic mesh"
+    },
+    {
+      "id": "headphones",
+      "label_zh": "耳机",
+      "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/distractors/models/headphones/object.usdc",
+      "split": "train",
+      "max_size_m": 0.2
+    },
+    {
+      "id": "square_block_1",
+      "label_zh": "方形物块1（25mm）",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/cube_wood_small/object.usda",
+      "split": "train",
+      "size_m": [
+        0.025,
+        0.025,
+        0.025
+      ]
+    },
+    {
+      "id": "square_block_2",
+      "label_zh": "方形物块2（35mm）",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/cube_wood_small/object.usda",
+      "split": "train",
+      "size_m": [
+        0.035,
+        0.035,
+        0.035
+      ]
+    },
+    {
+      "id": "square_block_3",
+      "label_zh": "方形物块3（45mm）",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/cube_wood_small/object.usda",
+      "split": "train",
+      "size_m": [
+        0.045,
+        0.045,
+        0.045
+      ]
+    },
+    {
+      "id": "square_block_4",
+      "label_zh": "方形物块4（55mm）",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/cube_wood_small/object.usda",
+      "split": "train",
+      "size_m": [
+        0.055,
+        0.055,
+        0.055
+      ]
+    },
+    {
+      "id": "square_block_5",
+      "label_zh": "方形物块5（65mm）",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/cube_wood_small/object.usda",
+      "split": "train",
+      "size_m": [
+        0.065,
+        0.065,
+        0.065
+      ]
+    },
+    {
+      "id": "building_block_red",
+      "label_zh": "红色积木",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/cube_blue/object.usda",
+      "split": "train",
+      "color_rgb": [
+        0.85,
+        0.03,
+        0.03
+      ],
+      "size_m": [
+        0.06,
+        0.06,
+        0.06
+      ],
+      "source_note": "Existing solid toy block mesh; requested color variant"
+    },
+    {
+      "id": "button_red",
+      "label_zh": "红色按钮",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/button_green/object.usda",
+      "split": "train",
+      "size_m": [
+        0.08,
+        0.08,
+        0.025
+      ],
+      "color_rgb": [
+        0.85,
+        0.03,
+        0.03
+      ],
+      "source_note": "Existing layered button mesh; requested color variant"
+    },
+    {
+      "id": "building_block_yellow",
+      "label_zh": "黄色积木",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/cube_blue/object.usda",
+      "split": "train",
+      "color_rgb": [
+        1,
+        0.7,
+        0.02
+      ],
+      "size_m": [
+        0.06,
+        0.06,
+        0.06
+      ],
+      "source_note": "Existing solid toy block mesh; requested color variant"
+    },
+    {
+      "id": "button_yellow",
+      "label_zh": "黄色按钮",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/button_green/object.usda",
+      "split": "train",
+      "size_m": [
+        0.08,
+        0.08,
+        0.025
+      ],
+      "color_rgb": [
+        1,
+        0.7,
+        0.02
+      ],
+      "source_note": "Existing layered button mesh; requested color variant"
+    },
+    {
+      "id": "building_block_blue",
+      "label_zh": "蓝色积木",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/cube_blue/object.usda",
+      "split": "train",
+      "color_rgb": [
+        0.04,
+        0.25,
+        0.85
+      ],
+      "size_m": [
+        0.06,
+        0.06,
+        0.06
+      ],
+      "source_note": "Existing solid toy block mesh; requested color variant"
+    },
+    {
+      "id": "button_blue",
+      "label_zh": "蓝色按钮",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/button_green/object.usda",
+      "split": "train",
+      "size_m": [
+        0.08,
+        0.08,
+        0.025
+      ],
+      "color_rgb": [
+        0.04,
+        0.25,
+        0.85
+      ],
+      "source_note": "Existing layered button mesh; requested color variant"
+    },
+    {
+      "id": "building_block_green",
+      "label_zh": "绿色积木",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/cube_blue/object.usda",
+      "split": "train",
+      "color_rgb": [
+        0.04,
+        0.65,
+        0.16
+      ],
+      "size_m": [
+        0.06,
+        0.06,
+        0.06
+      ],
+      "source_note": "Existing solid toy block mesh; requested color variant"
+    },
+    {
+      "id": "button_green",
+      "label_zh": "绿色按钮",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/button_green/object.usda",
+      "split": "train",
+      "size_m": [
+        0.08,
+        0.08,
+        0.025
+      ],
+      "color_rgb": [
+        0.04,
+        0.65,
+        0.16
+      ],
+      "source_note": "Existing layered button mesh; requested color variant"
+    },
+    {
+      "id": "padlock",
+      "label_zh": "锁头",
+      "source": "${XICLBENCH_TASK_PACKAGES}/ICL013_insert_key_turn/assets/padlock.usda",
+      "split": "train",
+      "max_size_m": 0.09
+    },
+    {
+      "id": "mineral_water_bottle",
+      "label_zh": "矿泉水瓶",
+      "source": "${XICLBENCH_TASK_PACKAGES}/ICL060_put_bottles_into_dustbin/assets/usd/bottle_left.usda",
+      "split": "train",
+      "max_size_m": 0.2,
+      "source_note": "Existing neutral PET water bottle variant; no mineral-water brand reconstruction"
+    },
+    {
+      "id": "screw",
+      "label_zh": "螺丝",
+      "source": "${XICLBENCH_TASK_PACKAGES}/ICL014_fasten_screws/assets/fasten_screws_usd_bundle/assets/factory_bolt/00000/object.usdz",
+      "split": "train",
+      "max_size_m": 0.04
+    },
+    {
+      "id": "nut",
+      "label_zh": "螺母",
+      "source": "${XICLBENCH_TASK_PACKAGES}/ICL014_fasten_screws/assets/fasten_screws_usd_bundle/assets/factory_nut/00000/object.usdz",
+      "split": "train",
+      "max_size_m": 0.04
+    },
+    {
+      "id": "plug",
+      "label_zh": "插头",
+      "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/objects/charger/00000/object.usdz",
+      "split": "train",
+      "max_size_m": 0.085
+    },
+    {
+      "id": "socket",
+      "label_zh": "插座",
+      "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/objects/socket/00000/object.usdz",
+      "split": "train",
+      "max_size_m": 0.085
+    },
+    {
+      "id": "bowl_pink",
+      "label_zh": "粉碗",
+      "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/distractors/models/icl062_bowl_blue/object.usdc",
+      "split": "train",
+      "size_m": [
+        0.15,
+        0.15,
+        0.06
+      ],
+      "color_rgb": [
+        0.95,
+        0.4,
+        0.65
+      ]
+    },
+    {
+      "id": "bowl_blue",
+      "label_zh": "蓝碗",
+      "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/distractors/models/icl062_bowl_blue/object.usdc",
+      "split": "train",
+      "size_m": [
+        0.15,
+        0.15,
+        0.06
+      ],
+      "color_rgb": [
+        0.1,
+        0.45,
+        0.9
+      ]
+    },
+    {
+      "id": "bowl_green",
+      "label_zh": "绿碗",
+      "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/distractors/models/icl062_bowl_blue/object.usdc",
+      "split": "train",
+      "size_m": [
+        0.15,
+        0.15,
+        0.06
+      ],
+      "color_rgb": [
+        0.2,
+        0.7,
+        0.3
+      ]
+    },
+    {
+      "id": "plate_purple",
+      "label_zh": "紫盘子",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/plate_pale_green/object.usda",
+      "split": "train",
+      "size_m": [
+        0.15,
+        0.15,
+        0.015
+      ],
+      "color_rgb": [
+        0.55,
+        0.2,
+        0.8
+      ]
+    },
+    {
+      "id": "plate_pink",
+      "label_zh": "粉盘子",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/plate_pale_green/object.usda",
+      "split": "train",
+      "size_m": [
+        0.15,
+        0.15,
+        0.015
+      ],
+      "color_rgb": [
+        0.95,
+        0.4,
+        0.65
+      ]
+    },
+    {
+      "id": "plate_blue",
+      "label_zh": "蓝盘子",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/plate_pale_green/object.usda",
+      "split": "train",
+      "size_m": [
+        0.15,
+        0.15,
+        0.015
+      ],
+      "color_rgb": [
+        0.1,
+        0.45,
+        0.9
+      ]
+    },
+    {
+      "id": "plate_green",
+      "label_zh": "绿盘子",
+      "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/plate_pale_green/object.usda",
+      "split": "train",
+      "size_m": [
+        0.15,
+        0.15,
+        0.015
+      ],
+      "color_rgb": [
+        0.2,
+        0.7,
+        0.3
+      ]
+    },
+    {
+      "id": "camera",
+      "label_zh": "相机",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/camera/00002/object.usdz",
+      "split": "train",
+      "max_size_m": 0.12,
+      "source_note": "existing repository asset; glTF MDL baseColor texture preserved"
+    },
+    {
+      "id": "mug_rack",
+      "label_zh": "马克杯架",
+      "source": "${XICLBENCH_TASK_PACKAGES}/ICL002_hanging_mug/assets/t02_usd_bundle/assets/cup_holder/00000/object.usdz",
+      "split": "train",
+      "max_size_m": 0.24,
+      "source_note": "existing repository asset; glTF MDL baseColor texture preserved"
+    },
+    {
+      "id": "cereal_box",
+      "label_zh": "麦片盒",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/cereal/00000/object.usdz",
+      "split": "eval",
+      "max_size_m": 0.22,
+      "source_note": "existing repository asset; glTF MDL baseColor texture preserved"
+    },
+    {
+      "id": "badminton_racket",
+      "label_zh": "羽毛球拍",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/racket/00004/object.usdz",
+      "split": "eval",
+      "max_size_m": 0.4
+    },
+    {
+      "id": "table_tennis_paddle",
+      "label_zh": "乒乓球拍",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/racket/00002/object.usdz",
+      "split": "eval",
+      "max_size_m": 0.25,
+      "source_note": "Visually checked round table-tennis paddle with short handle"
+    },
+    {
+      "id": "laptop",
+      "label_zh": "笔记本电脑",
+      "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+      "split": "eval",
+      "max_size_m": 0.32
+    },
+    {
+      "id": "calculator",
+      "label_zh": "计算器",
+      "source": "${XICLBENCH_DATA_ROOT}/base4.glb",
+      "split": "eval",
+      "max_size_m": 0.18,
+      "source_note": "Visually checked handheld calculator variant with LCD"
+    },
+    {
+      "id": "toy_car",
+      "label_zh": "玩具车",
+      "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/distractors/models/toy_car/object.usdc",
+      "split": "eval",
+      "max_size_m": 0.13
+    },
+    {
+      "id": "gamepad",
+      "label_zh": "游戏手柄",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/gamepad/00000/object.usdz",
+      "split": "eval",
+      "max_size_m": 0.16
+    },
+    {
+      "id": "mini_fan",
+      "label_zh": "迷你风扇",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/mini_fan/00000/object.usdz",
+      "split": "eval",
+      "max_size_m": 0.2,
+      "source_note": "existing repository asset; glTF MDL baseColor texture preserved"
+    },
+    {
+      "id": "alarm_clock",
+      "label_zh": "闹钟",
+      "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+      "split": "eval",
+      "max_size_m": 0.12
+    },
+    {
+      "id": "stapler",
+      "label_zh": "订书机",
+      "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+      "split": "eval",
+      "max_size_m": 0.13
+    },
+    {
+      "id": "scissors",
+      "label_zh": "剪刀",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/scissor/00000/object.usdz",
+      "split": "eval",
+      "max_size_m": 0.16
+    },
+    {
+      "id": "screwdriver",
+      "label_zh": "螺丝刀",
+      "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+      "split": "eval",
+      "max_size_m": 0.18
+    },
+    {
+      "id": "desk_lamp",
+      "label_zh": "台灯",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/lamp/00000/object.usdz",
+      "split": "eval",
+      "max_size_m": 0.17
+    },
+    {
+      "id": "pencil_case",
+      "label_zh": "文具盒",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/pencil_case/00000/object.usdz",
+      "split": "eval",
+      "max_size_m": 0.2
+    },
+    {
+      "id": "milk_carton",
+      "label_zh": "牛奶盒",
+      "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+      "split": "eval",
+      "max_size_m": 0.16
+    },
+    {
+      "id": "rubiks_cube",
+      "label_zh": "魔方",
+      "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+      "split": "eval",
+      "max_size_m": 0.06
+    },
+    {
+      "id": "mouse",
+      "label_zh": "鼠标",
+      "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+      "split": "eval",
+      "max_size_m": 0.1
+    },
+    {
+      "id": "keyboard",
+      "label_zh": "键盘",
+      "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+      "split": "eval",
+      "max_size_m": 0.3
+    },
+    {
+      "id": "small_speaker",
+      "label_zh": "小音箱",
+      "source": "${XICLBENCH_DATA_ROOT}/base1.glb",
+      "split": "eval",
+      "max_size_m": 0.14
+    },
+    {
+      "id": "perfume",
+      "label_zh": "香水瓶",
+      "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+      "split": "eval",
+      "max_size_m": 0.12
+    },
+    {
+      "id": "shampoo",
+      "label_zh": "洗发水瓶",
+      "source": "${XICLBENCH_DATA_ROOT}/base1.glb",
+      "split": "eval",
+      "max_size_m": 0.19
+    },
+    {
+      "id": "kettle",
+      "label_zh": "水壶",
+      "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+      "split": "eval",
+      "max_size_m": 0.22
+    },
+    {
+      "id": "globe",
+      "label_zh": "地球仪",
+      "source": "${XICLBENCH_DATA_ROOT}/base2.glb",
+      "split": "eval",
+      "max_size_m": 0.2
+    },
+    {
+      "id": "trophy",
+      "label_zh": "奖杯",
+      "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+      "split": "eval",
+      "max_size_m": 0.22
+    },
+    {
+      "id": "toy_airplane",
+      "label_zh": "玩具飞机",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/toy_plane/00000/object.usdz",
+      "split": "eval",
+      "max_size_m": 0.22
+    },
+    {
+      "id": "earbud_case",
+      "label_zh": "耳机盒",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/earbuds/00000/object.usdz",
+      "split": "train",
+      "max_size_m": 0.1,
+      "source_note": "Visually verified open hinged earbud charging case, not individual earbuds"
+    },
+    {
+      "id": "glasses",
+      "label_zh": "眼镜",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/glasses/00000/object.usdz",
+      "split": "train",
+      "max_size_m": 0.15,
+      "source_note": "User-approved substitution for requested glasses case; existing eyeglasses model, listed as glasses"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "folded_towel",
+      "label_zh": "折叠毛巾",
+      "status": "not_found",
+      "reason": "No verified matching repository model found; excluded from sampling"
+    },
+    {
+      "id": "cleaning_rag",
+      "label_zh": "抹布",
+      "status": "not_found",
+      "reason": "No verified matching repository model found; excluded from sampling"
+    }
+  ],
+  "accepted_substitutions": [
+    {
+      "requested_id": "glasses_case",
+      "requested_label_zh": "眼镜盒",
+      "replacement_id": "glasses",
+      "replacement_label_zh": "眼镜",
+      "user_approved": true
+    }
+  ]
+}

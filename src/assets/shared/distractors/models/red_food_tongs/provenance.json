@@ -1,0 +1,7 @@
+{
+  "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/red_tongs/object.usda",
+  "source_sha256": "ce37348372680b38824e116d96069d74d2c71cf4d31d70c5d5c6b0c6dc9b01b2",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "Existing repository procedural semantic mesh"
+}

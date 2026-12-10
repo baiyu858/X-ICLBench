@@ -1,0 +1,7 @@
+{
+  "source": "${XICLBENCH_DATA_ROOT}/base18.glb",
+  "source_sha256": "c6c2077e1511e8e8d1b364b9d2888ae6a26dff208f7879899cce44678b04c165",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "Existing capped reusable water bottle mesh"
+}

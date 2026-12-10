@@ -1,0 +1,8 @@
+{
+  "assets": [
+    {
+      "id": "padlock",
+      "reason": "Visible procedural primitives absent from old mesh-only support bake; not admitted."
+    }
+  ]
+}

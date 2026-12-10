@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "name": "pear",
+      "source": "RoboTwin-OD",
+      "version": "2.0-2025-10-13",
+      "source_url": "https://huggingface.co/datasets/TianxingChen/RoboTwin2.0",
+      "original_category": "103_fruit",
+      "original_model_id": 1,
+      "license_status": "unconfirmed_per_asset; local licenses directory is empty",
+      "files": [
+        {
+          "original": "raw/objects/103_fruit/visual/base1.glb",
+          "copy": "sources/pear/visual.glb",
+          "sha256": "6c60a3aa2d58daf5a2e0ade8386d4e54649d0257f053502ac2abf95cfd58c5c3"
+        },
+        {
+          "original": "raw/objects/103_fruit/collision/base1.glb",
+          "copy": "sources/pear/collision.glb",
+          "sha256": "76d89c455154dcc93572833c17a2466bf8c01807f2ccc9e454ba4c89d7a9a946"
+        },
+        {
+          "original": "raw/objects/103_fruit/model_data1.json",
+          "copy": "sources/pear/model_data1.json",
+          "sha256": "c48fa2b29df7ccf5a623d17cc746e77ba529a088296597493b12ea066e78818e"
+        }
+      ]
+    },
+    {
+      "name": "orange",
+      "source": "RoboTwin-OD",
+      "version": "2.0-2025-10-13",
+      "source_url": "https://huggingface.co/datasets/TianxingChen/RoboTwin2.0",
+      "original_category": "103_fruit",
+      "original_model_id": 2,
+      "license_status": "unconfirmed_per_asset; local licenses directory is empty",
+      "files": [
+        {
+          "original": "raw/objects/103_fruit/visual/base2.glb",
+          "copy": "sources/orange/visual.glb",
+          "sha256": "33bf95c1b27cae1e8315af552a708e090436637914c715f974c1fe9ff23f2515"
+        },
+        {
+          "original": "raw/objects/103_fruit/collision/base2.glb",
+          "copy": "sources/orange/collision.glb",
+          "sha256": "1a41b2c57cdfb7d229984de21ba0f41dc7932ca34f9234cacb61968a1fc03473"
+        },
+        {
+          "original": "raw/objects/103_fruit/model_data2.json",
+          "copy": "sources/orange/model_data2.json",
+          "sha256": "22cfa583958a20cedd8afb0552b22f4a77f0563e8f6712e77b63760484dc363a"
+        }
+      ]
+    },
+    {
+      "name": "peach",
+      "source": "RoboTwin-OD",
+      "version": "2.0-2025-10-13",
+      "source_url": "https://huggingface.co/datasets/TianxingChen/RoboTwin2.0",
+      "original_category": "103_fruit",
+      "original_model_id": 5,
+      "license_status": "unconfirmed_per_asset; local licenses directory is empty",
+      "files": [
+        {
+          "original": "raw/objects/103_fruit/visual/base5.glb",
+          "copy": "sources/peach/visual.glb",
+          "sha256": "1f616c69de2767d236b1f05666d2a94d1ac36d5002a801c4fdfd6a4a797e669b"
+        },
+        {
+          "original": "raw/objects/103_fruit/collision/base5.glb",
+          "copy": "sources/peach/collision.glb",
+          "sha256": "f44c27ed3f3d5e72f9203406ca4528957ff4019747d40238b824c75ab8a66021"
+        },
+        {
+          "original": "raw/objects/103_fruit/model_data5.json",
+          "copy": "sources/peach/model_data5.json",
+          "sha256": "90d9fd7dbf8af8720502df8d7e942318a9302f40ce588cd14cde19a89997ab09"
+        }
+      ]
+    },
+    {
+      "name": "mango",
+      "source": "user_uploaded_mango.zip",
+      "source_url": "https://sketchfab.com/3d-models/mango-6f2f60baa3434c53b49b60fc1db5d6c4",
+      "author": "bricks3dstudio",
+      "license": "CC-BY-4.0",
+      "license_file": "sources/mango/license.txt",
+      "files": [
+        {
+          "copy": "sources/mango/license.txt",
+          "sha256": "3318013813ad1a77022ef94faaaaa52992fa03d9462509f48d7824e1c94e2f62"
+        },
+        {
+          "copy": "sources/mango/mango.zip",
+          "sha256": "eb490baf3bb248d33b748e2e41e864314996015719516e7646cab44d631cd0f6"
+        },
+        {
+          "copy": "sources/mango/scene.bin",
+          "sha256": "7e973dfb64d67892a530b97acf921fa2b3349c6c56f9243400d35b40d03588eb"
+        },
+        {
+          "copy": "sources/mango/scene.gltf",
+          "sha256": "c43ed86bb40feac822da96c2b103dea5264c9e655ae52fbb3e87af3cdbcdbd5d"
+        },
+        {
+          "copy": "sources/mango/textures/Mango_m_baseColor.png",
+          "sha256": "b9835001f92cb8e2b006eb9f7a9ef512ac6fda637f06a4844f00f23ed8376db6"
+        },
+        {
+          "copy": "sources/mango/textures/Mango_m_metallicRoughness.png",
+          "sha256": "748c4346485709845ce0d2db007777b4b76181dfdcb060ced95d11f0c61025ca"
+        },
+        {
+          "copy": "sources/mango/textures/Mango_m_normal.png",
+          "sha256": "5733aee8c6d3973c6d08d61b61e30ee72af89ecce56239ecd57c86419620208b"
+        }
+      ]
+    },
+    {
+      "name": "tablecloth",
+      "source": "T01 procedural tablecloth USD",
+      "previous_package_directory": "generated/Geometry/ego2sim_tablecloth/00000",
+      "source_format": "USD",
+      "files": [
+        {
+          "copy": "sources/tablecloth/metadata.json",
+          "previous_package_path": "generated/Geometry/ego2sim_tablecloth/00000/metadata.json",
+          "sha256": "54d17d1fbb7834c029554d66c8d3f8858bca0f1da5878f9b4d1761728f3c7a02"
+        },
+        {
+          "copy": "sources/tablecloth/object.usd",
+          "previous_package_path": "generated/Geometry/ego2sim_tablecloth/00000/object.usd",
+          "sha256": "7dfdfcd71ca52a28e93bfa86e6cc796b6bcd2e8a3f03d84c9eeaa2d94a8df7d8"
+        }
+      ],
+      "original_model_id": "00000",
+      "runtime_category": "ego2sim_tablecloth",
+      "license_status": "repository_owned_definition; follows repository license",
+      "status": "legacy_archive_not_used; runtime_tablecloth_from_T12_scene_template"
+    },
+    {
+      "name": "grapes",
+      "source": "RoboDojo/Assets/Object/RoboDojo/Rigid/grapes/00000/object.usdz",
+      "previous_package_directory": "generated/Rigid/ego2sim_fruit_grapes/00000",
+      "source_format": "USD",
+      "files": [
+        {
+          "copy": "sources/grapes/metadata.json",
+          "previous_package_path": "generated/Rigid/ego2sim_fruit_grapes/00000/metadata.json",
+          "sha256": "4b8e553f8345b66e224e0938cbcf96b9f194dead9e2c026bb071c557252fe363"
+        },
+        {
+          "copy": "sources/grapes/native.usdz",
+          "previous_package_path": "generated/Rigid/ego2sim_fruit_grapes/00000/native.usdz",
+          "sha256": "e5703d29e5d59209db436261a354a600bb19d9c0dd5378ca48f0b00d0e8fdbc4"
+        },
+        {
+          "copy": "sources/grapes/object.usd",
+          "previous_package_path": "generated/Rigid/ego2sim_fruit_grapes/00000/object.usd",
+          "sha256": "00fe7857269da0237d9796a9810cc465f73ef27a46f05f6b593b7a0fe4aec3bc"
+        }
+      ],
+      "original_model_id": "00000",
+      "runtime_category": "ego2sim_fruit_grapes",
+      "license_status": "unconfirmed; no per-asset license provided in previous package"
+    }
+  ]
+}

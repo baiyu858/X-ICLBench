@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "asset_count": 8,
+  "assets": [
+    {
+      "id": "arch_red",
+      "meshes": 35,
+      "collision_parts": 34,
+      "unresolved_dependencies": 0
+    },
+    {
+      "id": "arch_blue",
+      "meshes": 35,
+      "collision_parts": 34,
+      "unresolved_dependencies": 0
+    },
+    {
+      "id": "arch_green",
+      "meshes": 35,
+      "collision_parts": 34,
+      "unresolved_dependencies": 0
+    },
+    {
+      "id": "support_a",
+      "meshes": 2,
+      "collision_parts": 2,
+      "unresolved_dependencies": 0
+    },
+    {
+      "id": "support_b",
+      "meshes": 2,
+      "collision_parts": 2,
+      "unresolved_dependencies": 0
+    },
+    {
+      "id": "beam",
+      "meshes": 1,
+      "collision_parts": 2,
+      "unresolved_dependencies": 0
+    },
+    {
+      "id": "top",
+      "meshes": 2,
+      "collision_parts": 2,
+      "unresolved_dependencies": 0
+    },
+    {
+      "id": "top_prism",
+      "meshes": 2,
+      "collision_parts": 1,
+      "unresolved_dependencies": 0
+    }
+  ],
+  "source_hashes_match": true,
+  "all_dependencies_inside_package": true,
+  "relocation_passed": true,
+  "dynamic_stacking_validated": false
+}

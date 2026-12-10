@@ -1,0 +1,12 @@
+{
+  "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/ego2sim_fruit_peach/00000/object.usd",
+  "source_sha256": "1e6837a2f4de26bd0e0ddaf3d3146e2a069dcb5fd2626fae35ed78bf866b6c47",
+  "import_method": "source_shader_graph_and_face_material_preserved_v1",
+  "fidelity": {
+    "policy": "source_material_graph_fidelity_v1",
+    "passed": true,
+    "source_signature_sha256": "117131b61f9cc1992d4c5b01eaf61b0194ce3a6145bdfd9f681302c74a6bb104",
+    "source_shader_graphs_preserved": true,
+    "real_render_approved": false
+  }
+}

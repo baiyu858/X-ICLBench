@@ -1,0 +1,47 @@
+{
+  "task": "T15_put_pen_in_cup",
+  "bundle_version": 1,
+  "assets": [
+    {
+      "asset_id": "robodojo_t15_cup_00001_scaled",
+      "role": "cup",
+      "usd": "assets/cup/object.usd",
+      "source_category": "cup",
+      "source_index": "00001",
+      "source_sha256": "ccee68b7e35e05728db3c4d9b95920b6b7ebe7f22159c9dcbfce63098accf52b",
+      "uniform_scale": 1.6666667384130014,
+      "target_height_or_length_m": 0.12,
+      "measured_extents_m": [
+        0.11999999434749231,
+        0.11999999434749231,
+        0.12000000055630977
+      ],
+      "origin": "bottom_center",
+      "source_physics": "preserved; dynamic interaction not yet validated"
+    },
+    {
+      "asset_id": "robodojo_t15_pen_00001_scaled",
+      "role": "pen",
+      "usd": "assets/pen/object.usd",
+      "source_category": "pen",
+      "source_index": "00001",
+      "source_sha256": "41e4041e99bf385d7279935e02761e0d4ecc61f526377b38d990da3fe6eaced5",
+      "uniform_scale": 1.034482682077275,
+      "target_height_or_length_m": 0.15,
+      "measured_extents_m": [
+        0.014275861336753293,
+        0.01324137796795577,
+        0.150000005138331
+      ],
+      "origin": "bottom_center",
+      "source_physics": "preserved; dynamic interaction not yet validated"
+    }
+  ],
+  "validation": {
+    "usd_parse": "passed",
+    "dimension_check": "passed",
+    "physx_interaction": "not_run",
+    "robot_grasp_insertion": "not_run",
+    "rtx": "not_run"
+  }
+}

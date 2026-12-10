@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "units": "m",
+  "asset_id": "robodojo_t15_cup_00001_scaled",
+  "role": "cup",
+  "usd": "assets/cup/object.usd",
+  "source_category": "cup",
+  "source_index": "00001",
+  "source_sha256": "ccee68b7e35e05728db3c4d9b95920b6b7ebe7f22159c9dcbfce63098accf52b",
+  "uniform_scale": 1.6666667384130014,
+  "target_height_or_length_m": 0.12,
+  "measured_extents_m": [
+    0.11999999434749231,
+    0.11999999434749231,
+    0.12000000055630977
+  ],
+  "origin": "bottom_center",
+  "source_physics": "preserved; dynamic interaction not yet validated",
+  "geometry": {
+    "aligned_bbox": {
+      "min": [
+        -0.05999999717374364,
+        -0.05999999717367738,
+        -2.774776935998702e-10
+      ],
+      "max": [
+        0.059999997173748675,
+        0.059999997173814934,
+        0.12000000027883208
+      ],
+      "extents": [
+        0.11999999434749231,
+        0.11999999434749231,
+        0.12000000055630977
+      ]
+    }
+  },
+  "validation": {
+    "usd_parse": true,
+    "target_dimension": true,
+    "physx_interaction": "not_run"
+  }
+}

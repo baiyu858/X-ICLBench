@@ -1,0 +1,18 @@
+{
+  "recorded_state_replay": [
+    {
+      "episode": "reports/expert/batch_20261015_002029_526107/attempt_000_00",
+      "old_tip_drift_m": 0.020196711656830436,
+      "actual_grasp_point_drift_m": 0.0008954304545855558,
+      "old_alarm_is_false_positive": true
+    },
+    {
+      "episode": "reports/expert/batch_20261015_002025_117598/attempt_000_00",
+      "old_tip_drift_m": 0.020331139526416894,
+      "actual_grasp_point_drift_m": 0.0007891193385820108,
+      "old_alarm_is_false_positive": true
+    }
+  ],
+  "true_translation_21mm_rejected": true,
+  "new_physics_run": "not_run"
+}

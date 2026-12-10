@@ -1,0 +1,11 @@
+{
+  "selection": "primitive:rooted_onion",
+  "path": null,
+  "sha256": null,
+  "kind": "complete_procedural_geometry",
+  "semantic_substitute": true,
+  "exact_real_reconstruction": false,
+  "semantic_category": "onion",
+  "label_zh": "洋葱",
+  "user_confirmed_category": true
+}

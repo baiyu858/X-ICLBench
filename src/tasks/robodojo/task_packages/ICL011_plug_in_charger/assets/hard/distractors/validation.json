@@ -1,0 +1,132 @@
+{
+  "catalog_sha256": "f58851a66aa1fc89ec7cf1e7ead6a849f28a894a2a6d08de6a22ba55b567fcce",
+  "checks": [
+    {
+      "id": "t11_banana",
+      "status": "passed",
+      "size_m": [
+        0.10989010742685504,
+        0.17999999999999997,
+        0.037059743229082016
+      ]
+    },
+    {
+      "id": "t11_block_blue",
+      "status": "passed",
+      "size_m": [
+        0.065,
+        0.065,
+        0.065
+      ]
+    },
+    {
+      "id": "t11_block_coral",
+      "status": "passed",
+      "size_m": [
+        0.05,
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "id": "t11_block_pink",
+      "status": "passed",
+      "size_m": [
+        0.065,
+        0.065,
+        0.065
+      ]
+    },
+    {
+      "id": "t11_calculator",
+      "status": "passed",
+      "size_m": [
+        0.13860529574609168,
+        0.18,
+        0.026136705421860824
+      ]
+    },
+    {
+      "id": "t11_eraser",
+      "status": "passed",
+      "size_m": [
+        0.020639708265662193,
+        0.014345977455377579,
+        0.0422184716026095
+      ]
+    },
+    {
+      "id": "t11_green_button",
+      "status": "passed",
+      "size_m": [
+        0.08,
+        0.08,
+        0.025
+      ]
+    },
+    {
+      "id": "t11_headphones",
+      "status": "passed",
+      "size_m": [
+        0.19329698383808136,
+        0.08688131347298622,
+        0.2055094763636589
+      ]
+    },
+    {
+      "id": "t11_icl062_bowl_blue",
+      "status": "passed",
+      "size_m": [
+        0.14999999664723873,
+        0.14999999664723873,
+        0.06000000052154064
+      ]
+    },
+    {
+      "id": "t11_peach",
+      "status": "passed",
+      "size_m": [
+        0.065,
+        0.065,
+        0.06
+      ]
+    },
+    {
+      "id": "t11_starfruit",
+      "status": "passed",
+      "size_m": [
+        0.09,
+        0.055,
+        0.05
+      ]
+    },
+    {
+      "id": "t11_toaster",
+      "status": "passed",
+      "size_m": [
+        0.22668403387069702,
+        0.15544036030769348,
+        0.22445592284202576
+      ]
+    },
+    {
+      "id": "t11_toy_car",
+      "status": "passed",
+      "size_m": [
+        0.12941072136163712,
+        0.08667295426130295,
+        0.054864007979631424
+      ]
+    }
+  ],
+  "checks_performed": [
+    "catalog schema and unique IDs",
+    "model and texture SHA256",
+    "composed USD dependencies",
+    "default prim, metre units, Z up",
+    "bottom-center pivot and actual bounds within 2 mm",
+    "no physics, collisions, lights, cameras or instances"
+  ],
+  "gpu_render_validated": false,
+  "task_collection_validated": false
+}

@@ -1,0 +1,7 @@
+{
+  "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/remote/00000/object.usdz",
+  "source_sha256": "9a9d29d189ce8c249767dd23a57990ab09b72a7998963039ccc8299470c4464b",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "existing repository asset; glTF MDL baseColor texture preserved"
+}

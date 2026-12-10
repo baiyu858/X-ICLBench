@@ -1,0 +1,7 @@
+{
+  "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/069_vagetable/visual/base4.glb",
+  "source_sha256": "66cd980c16514e0e5d6624dda6d84771bb2adc93149051367209fdf0576ecc45",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "existing repository asset"
+}

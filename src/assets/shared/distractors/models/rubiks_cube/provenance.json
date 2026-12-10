@@ -1,0 +1,7 @@
+{
+  "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+  "source_sha256": "bae57f36990f3287887c7889f01b680ed579250e6915147ce9bb885e1db1c98f",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "existing repository asset"
+}

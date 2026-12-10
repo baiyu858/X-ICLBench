@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "policy": "task15_episode9to11_train50_eval25_shared_v2",
+  "task_id": "ICL014_fasten_screws",
+  "seed": 0,
+  "pool_size": 15,
+  "catalog_sha256": "60781fe913e17d2f6260c7f92725bfb9698d8519e2c6bfa98899a8f563ba5fb1",
+  "pools": {
+    "train": [
+      "button_blue",
+      "button_green",
+      "button_yellow",
+      "coaster",
+      "cube_coral",
+      "cube_magenta_small",
+      "eraser",
+      "key",
+      "lemon",
+      "mandarin",
+      "peach",
+      "socket",
+      "strawberry",
+      "tape_roll",
+      "wood_block"
+    ],
+    "eval": [
+      "alarm_clock",
+      "cube_coral",
+      "cube_magenta_small",
+      "eraser",
+      "key",
+      "lemon",
+      "mandarin",
+      "mouse",
+      "perfume",
+      "rubiks_cube",
+      "scissors",
+      "socket",
+      "strawberry",
+      "tape_roll",
+      "wood_block"
+    ]
+  },
+  "excluded_asset_ids": [
+    "nut",
+    "screw",
+    "screwdriver"
+  ],
+  "episode_ranges": {
+    "train": [
+      0,
+      49
+    ],
+    "eval": [
+      50,
+      74
+    ]
+  },
+  "pool_sha256": "08423ea04bdd8c9175124fee6c5918636bed150e97725c4840d652f7df1398a4"
+}

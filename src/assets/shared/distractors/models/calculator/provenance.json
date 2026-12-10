@@ -1,0 +1,7 @@
+{
+  "source": "${XICLBENCH_DATA_ROOT}/base4.glb",
+  "source_sha256": "7bfb858ca9c0c76a818fe3325096edef769a245083be72c4513ac3eeda4177e7",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "Visually checked handheld calculator variant with LCD"
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "source_manifest": "../sources/manifest.json",
+  "assets": {
+    "pear": {
+      "object_usd": "assets/pear/object.usd",
+      "metadata": "assets/pear/metadata.json",
+      "validation": "assets/pear/validation.json",
+      "status": "cpu_validated_gpu_pending",
+      "files_sha256": {
+        "assets/pear/metadata.json": "5c9d824b03d4d1e3d87ce596ea1d834628ef061e798da41c78ac2ec1eb3f99ff",
+        "assets/pear/object.usd": "2fedd73e195c6e0e2aaf2018403138b3b3481f4f9d7de3514b252f3b057fa156",
+        "assets/pear/textures/image_0.png": "8ccbd691fdad18b413c59fd776ae3d0f98cb868e792cf58ab0674fc83e5dc66a",
+        "assets/pear/textures/image_1.png": "a7ae7328cd4e67bd5eb0c8eff9f3bd80b7bbfeb98bee140add2eb9424643f5ae",
+        "assets/pear/textures/image_2.png": "96e2110d5711b809852cf2816da89820829c36b47e3856a5c3676a234b10f418",
+        "assets/pear/validation.json": "6d4d18845d4d15808a927280683f40fea04f37b0e6b6adfcb9ba6ca03d3ceeb8"
+      }
+    },
+    "orange": {
+      "object_usd": "assets/orange/object.usd",
+      "metadata": "assets/orange/metadata.json",
+      "validation": "assets/orange/validation.json",
+      "status": "cpu_validated_gpu_pending",
+      "files_sha256": {
+        "assets/orange/metadata.json": "60769cf0992851d3d554b9398470e637d14c6c3bbe79b2008230dbeb91afd52a",
+        "assets/orange/object.usd": "90e63eaaf40be2a8edb0d953122674514d4967a81fb8b030bc5b75f18ed512a7",
+        "assets/orange/textures/image_0.png": "df6f2fa8f83dd8c73c1d987b2fc23a459d0e5f67d03bb87d3bb36a3dc84816b8",
+        "assets/orange/textures/image_1.png": "9affad128f5478c7552947da1ad7e32d080437bbf6c2771c73f60152e4271b9f",
+        "assets/orange/textures/image_2.png": "694be21acb0d4d6c0bc7ee0827dc0bf6f120be1f0ac5478ab972aa7c514c55d4",
+        "assets/orange/validation.json": "ff07cc6c86a3be8115551f03550a3ba505bf19ab93bfed2bde838bb168a622ef"
+      }
+    },
+    "peach": {
+      "object_usd": "assets/peach/object.usd",
+      "metadata": "assets/peach/metadata.json",
+      "validation": "assets/peach/validation.json",
+      "status": "cpu_validated_gpu_pending",
+      "files_sha256": {
+        "assets/peach/metadata.json": "902671e6d22fdfdfa86f4fc5bac7fc9eed906fe7a688af322e8363ae39402abd",
+        "assets/peach/object.usd": "1e6837a2f4de26bd0e0ddaf3d3146e2a069dcb5fd2626fae35ed78bf866b6c47",
+        "assets/peach/textures/image_0.png": "9103fb04164f49256a75c0048a5896071d03896555388b6e2cd8a7009653bb7b",
+        "assets/peach/textures/image_1.png": "329959a8a54589be867efa6ad912f7338ccbf729f43dba8eff4f3c5cc0888c31",
+        "assets/peach/textures/image_2.png": "19c3eb075b584c8d63c8b7a86e3ad4eb54cfee8d678964d47999c50337d2a962",
+        "assets/peach/validation.json": "ba4dccb0e5950a7795937fd283c978990b468f60e67cbd20368a491cb427a4cc"
+      }
+    },
+    "mango": {
+      "object_usd": "assets/mango/object.usd",
+      "metadata": "assets/mango/metadata.json",
+      "validation": "assets/mango/validation.json",
+      "status": "cpu_validated_gpu_pending",
+      "files_sha256": {
+        "assets/mango/metadata.json": "0dc1148af0a5ffe6dbf4f80a58523d85adc702074f88458543e5f5cc682646da",
+        "assets/mango/object.usd": "5f90740dcba15b8cf0f4979282e2c8e757beafb48f8d867aa5597d9891d2f94b",
+        "assets/mango/textures/image_0.png": "bd3f421fec41858f1476bccfbc94f91592ba48877f5b48363876eb0837dea442",
+        "assets/mango/textures/image_1.png": "cb346f4efa835c798f58b76fa71973bd8a86739d81682048166665a6998aa4e9",
+        "assets/mango/textures/image_2.png": "4ec04c95ee45e64f9d7a4b41b51f840f757186c1ffd8510e7a153187567069e8",
+        "assets/mango/validation.json": "19b113978a63a653227993d9e18c202b1acb739332148d570a3b9168c234a0ef"
+      }
+    }
+  }
+}

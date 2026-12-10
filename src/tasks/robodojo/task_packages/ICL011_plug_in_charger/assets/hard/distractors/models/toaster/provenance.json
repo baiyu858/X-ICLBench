@@ -1,0 +1,18 @@
+{
+  "path": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Articulation/toaster/00000/object.usdz",
+  "sha256": "0d80971f2a3d310e2fc65bc6ad624bab9866303099038ecbef91fe37b02e8e82",
+  "conversion": "Extracted complete visible rest-pose meshes, baked transforms, preserved source base-color textures/UVs using UsdPreviewSurface; omitted physics/joints/collision meshes and source MDL shaders; normalized bottom-center origin",
+  "scale_factor": 1.0,
+  "source_kind": "existing_complete_mesh",
+  "bread": {
+    "path": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/bread/00000/object.usdz",
+    "sha256": "e3a1e5796c033de3c1b29e28e1a13e03e2e60725884d9a071326cd9397f33839",
+    "selection": "RoboDojo/Rigid/bread/00000",
+    "note": "Two existing complete textured slices, rotated upright, scale 0.9, placed in the two slots",
+    "slice_bottom_z_m": 0.12,
+    "slice_centers_y_m": [
+      -0.027,
+      0.027
+    ]
+  }
+}

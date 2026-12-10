@@ -1,0 +1,72 @@
+{
+  "task_id": "ICL038",
+  "task_name": "retrieve_use_return_tool",
+  "status": "cabinet_08_reduced_partial_validation_failed_extraction",
+  "description_zh": "打开三层柜的第二层抽屉，取出板擦，擦除桌面白/黑板上的字，将板擦归位并关闭抽屉。",
+  "assets": [
+    {
+      "id": "three_drawer_cabinet",
+      "format": "USD",
+      "path": "assets/t04_solid_v1/object.usd",
+      "runtime_overlay": "assets/usd/three_drawer_cabinet_coffee_white_contrast.usda",
+      "meters_per_unit": 1,
+      "up_axis": "Z",
+      "prismatic_joint_count": 3,
+      "provenance": "assets/t04_solid_v1/provenance.json",
+      "scale_xyz": [
+        0.352,
+        0.352,
+        0.256
+      ],
+      "appearance_style": "coffee_white_contrast",
+      "appearance_function": "tools/cabinet_appearance.py:apply_cabinet_appearance",
+      "appearance_resolver": "tools/icl053_scene_config.py:resolve_cabinet",
+      "validation_report": "reports/expert_v88_cabinet_08_reduced",
+      "legacy_asset_preserved_at": "assets/three_drawer_cabinet/object.usd",
+      "linear_scale_relative_to_icl053_hard033": 1.6
+    },
+    {
+      "id": "whiteboard_eraser",
+      "format": "GLB",
+      "runtime_usd": "assets/usd/whiteboard_eraser.usda",
+      "visual": "assets/whiteboard_eraser/visual/base0.glb",
+      "collision": "assets/whiteboard_eraser/collision/base0.glb",
+      "model_metadata": "assets/whiteboard_eraser/model_data0.json",
+      "points_metadata": "assets/whiteboard_eraser/points_info.json",
+      "recommended_scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "scaled_extents_from_metadata_m": [
+        0.15480490979460124,
+        0.05926558761819777,
+        0.08107614014774725
+      ],
+      "provenance": "assets/whiteboard_eraser/provenance.json",
+      "usd_conversion_done": true,
+      "runtime_uniform_scale": 0.65,
+      "runtime_effective_size_xyz_m": [
+        0.10061545634269715,
+        0.05268613886833191,
+        0.03851280382275581
+      ],
+      "runtime_orientation_wxyz": [
+        1.0,
+        0,
+        0,
+        0
+      ],
+      "working_face": "source +Y black face mapped with collision to runtime -Z; down in drawer; gray backing up"
+    }
+  ],
+  "not_included": [
+    "multi_seed_or_hard_collection_validation"
+  ],
+  "validation_report": "asset_validation.json",
+  "historical_complete_pilot": "reports/expert_v53_coffee_complete",
+  "current_complete_pilot": null,
+  "previous_size_complete_pilot": "reports/expert_v68_black_face_40s",
+  "batch_collection_started": false,
+  "current_validation_report": "reports/expert_v88_cabinet_08_reduced/result.json"
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "policy": "task15_episode9to11_train50_eval25_shared_v2",
+  "task_id": "ICL005_beat_block_hammer",
+  "seed": 0,
+  "pool_size": 15,
+  "catalog_sha256": "2df47d1ad459f4e9b5fc725b72b09e935f19e1fd26a5013e662ff809d8437f55",
+  "pools": {
+    "train": [
+      "ballpoint_pen",
+      "banana",
+      "bowl_green",
+      "button_green",
+      "ceramic_cup",
+      "green_pepper",
+      "mineral_water_bottle",
+      "onion",
+      "plate_blue",
+      "plate_purple",
+      "plug",
+      "remote_control",
+      "tape_roll",
+      "tissue_box",
+      "toaster"
+    ],
+    "eval": [
+      "banana",
+      "bowl_blue",
+      "bowl_pink",
+      "button_blue",
+      "cereal_box",
+      "glasses",
+      "mineral_water_bottle",
+      "mini_fan",
+      "mouse",
+      "notebook",
+      "pen",
+      "perfume",
+      "potato",
+      "shampoo",
+      "toaster"
+    ]
+  },
+  "excluded_asset_ids": [
+    "building_block_blue",
+    "building_block_green",
+    "building_block_red",
+    "building_block_yellow",
+    "square_block_1",
+    "square_block_2",
+    "square_block_3",
+    "square_block_4",
+    "square_block_5"
+  ],
+  "episode_ranges": {
+    "train": [
+      0,
+      49
+    ],
+    "eval": [
+      50,
+      74
+    ]
+  },
+  "pool_sha256": "c19314e51eec5014b6bd1188a8204d9a2a126aa88a549b8433409c1c33ae78f4"
+}

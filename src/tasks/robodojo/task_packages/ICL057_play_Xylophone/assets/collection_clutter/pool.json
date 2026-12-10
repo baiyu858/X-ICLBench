@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "policy": "task15_episode9to11_train50_eval25_shared_v2",
+  "task_id": "ICL057_play_Xylophone",
+  "seed": 42,
+  "pool_size": 15,
+  "catalog_sha256": "9c2ae5c374d89e61ce8b1eaa33f441109e3eb03782ca9f52308f642603b2a167",
+  "pools": {
+    "train": [
+      "building_block_blue",
+      "building_block_red",
+      "button_green",
+      "button_yellow",
+      "eraser",
+      "key",
+      "mandarin",
+      "nut",
+      "onion",
+      "peach",
+      "pear",
+      "screw",
+      "square_block_1",
+      "square_block_2",
+      "square_block_3"
+    ],
+    "eval": [
+      "building_block_red",
+      "button_blue",
+      "eraser",
+      "key",
+      "mandarin",
+      "mouse",
+      "nut",
+      "perfume",
+      "rubiks_cube",
+      "screw",
+      "square_block_1",
+      "square_block_2",
+      "square_block_3",
+      "stapler",
+      "toy_car"
+    ]
+  },
+  "excluded_asset_ids": [],
+  "episode_ranges": {
+    "train": [
+      0,
+      49
+    ],
+    "eval": [
+      50,
+      74
+    ]
+  },
+  "pool_sha256": "ab8714312f7c88f1861c9ffe220a2524d1058ebf9d0a8d3b41e0e986ffc021bb"
+}

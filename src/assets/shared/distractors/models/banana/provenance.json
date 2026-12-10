@@ -1,0 +1,7 @@
+{
+  "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/distractors/models/banana/object.usdc",
+  "source_sha256": "19e2ca035aebc95d0d7f735f9fcdea00d7b6a58f33d69531e764d15f8e3e79a3",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "existing repository asset"
+}

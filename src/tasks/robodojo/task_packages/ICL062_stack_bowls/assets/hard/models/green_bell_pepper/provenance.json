@@ -1,0 +1,11 @@
+{
+  "selection": "official:Rigid/pepper/00001",
+  "path": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/pepper/00001/object.usdz",
+  "sha256": "56bf99e71201c9e56f013dd63452b990a58aacef27dac43bb66c722dfd6dfe8d",
+  "kind": "existing_complete_mesh",
+  "semantic_substitute": true,
+  "exact_real_reconstruction": false,
+  "semantic_category": "green_bell_pepper",
+  "label_zh": "green_bell_pepper",
+  "user_confirmed_category": false
+}

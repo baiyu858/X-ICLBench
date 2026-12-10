@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "policy": "task15_episode9to11_train50_eval25_shared_v2",
+  "task_id": "ICL002_hanging_mug",
+  "seed": 0,
+  "pool_size": 15,
+  "catalog_sha256": "2df47d1ad459f4e9b5fc725b72b09e935f19e1fd26a5013e662ff809d8437f55",
+  "pools": {
+    "train": [
+      "ballpoint_pen",
+      "banana",
+      "button_blue",
+      "eraser",
+      "mandarin",
+      "mineral_water_bottle",
+      "plate_pink",
+      "plate_purple",
+      "plug",
+      "red_food_tongs",
+      "remote_control",
+      "screw",
+      "sealed_water_bottle",
+      "square_block_4",
+      "starfruit"
+    ],
+    "eval": [
+      "banana",
+      "bowl_blue",
+      "bowl_green",
+      "building_block_blue",
+      "eggplant",
+      "glasses",
+      "nut",
+      "peach",
+      "pen",
+      "plate_green",
+      "square_block_4",
+      "starfruit",
+      "table_tennis_paddle",
+      "toaster",
+      "xylophone"
+    ]
+  },
+  "excluded_asset_ids": [
+    "ceramic_cup",
+    "mug_rack",
+    "pink_cup"
+  ],
+  "episode_ranges": {
+    "train": [
+      0,
+      49
+    ],
+    "eval": [
+      50,
+      74
+    ]
+  },
+  "pool_sha256": "dfd215f6ba0a90a0ab3c4331291212ee20c466e73de5210a101654221170eedd"
+}

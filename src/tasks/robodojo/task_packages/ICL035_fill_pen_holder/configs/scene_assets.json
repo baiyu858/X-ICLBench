@@ -1,0 +1,57 @@
+{
+  "assets": {
+    "pen/00001": {
+      "usd": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/pen/00001/object.usdz",
+      "metadata": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/pen/00001/metadata.json",
+      "description": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/pen/00001/description.json"
+    },
+    "cup/00001": {
+      "usd": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/cup/00001/object.usdz",
+      "metadata": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/cup/00001/metadata.json",
+      "description": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/cup/00001/description.json"
+    }
+  },
+  "asset_specs": {
+    "pen/00001": {
+      "usd_sha256": "41e4041e99bf385d7279935e02761e0d4ecc61f526377b38d990da3fe6eaced5",
+      "metadata_sha256": "ba06cdc6765b77f685b781c498afbd6f169683da933bdbde4ac37d67a380d1da",
+      "low_m": [
+        -0.006904459558427334,
+        -0.006765490397810936,
+        -0.07239515334367752
+      ],
+      "high_m": [
+        0.006895540282130241,
+        0.006034508813172579,
+        0.07260485738515854
+      ],
+      "tip_local_m": [
+        -4.459638148546219e-06,
+        -0.0003654907923191786,
+        -0.07239515334367752
+      ],
+      "axis_local": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "cup/00001": {
+      "usd_sha256": "ccee68b7e35e05728db3c4d9b95920b6b7ebe7f22159c9dcbfce63098accf52b",
+      "metadata_sha256": "d7dd85a2bc84ee0d9705776bd83c10c6aca53cd58b5b4e5474397d4bec940a37",
+      "low_m": [
+        -0.03599967062473297,
+        -0.03599109500646591,
+        -0.03591235354542732
+      ],
+      "high_m": [
+        0.0360003225505352,
+        0.03600889816880226,
+        0.03608764335513115
+      ],
+      "rim_z_m": 0.03608764335513115,
+      "floor_z_m": -0.02256377972662449
+    }
+  },
+  "geometry_catalog": "${XICLBENCH_TASK_PACKAGES}/ICL035_fill_pen_holder/assets/geometry/spatial_cup_A_runtime_geometry.json"
+}

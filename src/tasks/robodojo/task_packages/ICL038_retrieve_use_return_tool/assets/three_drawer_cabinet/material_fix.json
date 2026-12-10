@@ -1,0 +1,19 @@
+{
+  "source": "${XICLBENCH_DATA_ROOT}/franka_validation_kn/native_tasks/out/assets_raw_v3/T04",
+  "replacement_texture": "${XICLBENCH_DATA_ROOT}/franka_validation_kn/native_tasks/assets/t04_solid_v1/cabinet_plain_gray.jpg",
+  "rgb": [
+    180,
+    180,
+    180
+  ],
+  "resolved_texture_references": 18,
+  "physics_and_geometry_equal": true,
+  "changes": [
+    {
+      "layer": "${XICLBENCH_DATA_ROOT}/franka_validation_kn/native_tasks/out/assets_raw_v3/T04/configuration/object_base.usd",
+      "old": "./materials/textures/texture_0.jpg",
+      "new": "${XICLBENCH_DATA_ROOT}/franka_validation_kn/native_tasks/assets/t04_solid_v1/cabinet_plain_gray.jpg"
+    }
+  ],
+  "render_validated": false
+}

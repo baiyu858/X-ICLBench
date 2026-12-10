@@ -1,0 +1,10 @@
+{
+  "task": "ICL005_beat_block_hammer",
+  "entry": "tools/run_expert.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "hard_entry": "tools/run_expert.py",
+  "legacy_name": "T05_beat_block_hammer"
+}

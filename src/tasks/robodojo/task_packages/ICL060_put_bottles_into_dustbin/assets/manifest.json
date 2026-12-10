@@ -1,0 +1,88 @@
+{
+  "task_id": "ICL060",
+  "task_name": "put_bottles_into_dustbin",
+  "source_session": "reference/session_000/meta.json",
+  "human_first_frame": "reference/session_000/first_frame.png",
+  "object_count": 3,
+  "objects": [
+    {
+      "source_object_key": "obj1",
+      "name": "bottle_1",
+      "usd": "assets/usd/bottle_left.usda",
+      "source_model": "RoboDojo/Rigid/bottle/00000",
+      "target_extents_m": [
+        0.07,
+        0.07,
+        0.22
+      ],
+      "visual_match": "partial; filled texture removed, light neutral PET, red/white surface label and red cap; clear transparency not achieved in RTX preview"
+    },
+    {
+      "source_object_key": "obj2",
+      "name": "bottle_2",
+      "usd": "assets/usd/bottle_right.usda",
+      "source_model": "RoboDojo/Rigid/bottle/00000",
+      "target_extents_m": [
+        0.07,
+        0.07,
+        0.22
+      ],
+      "visual_match": "partial; filled texture removed, light neutral PET, red surface label and black cap; clear transparency not achieved in RTX preview"
+    },
+    {
+      "source_object_key": "obj3",
+      "name": "dustbin",
+      "usd": "assets/usd/dustbin_cream.usda",
+      "source_model": "RoboDojo/Geometry/dustbin/00000",
+      "target_extents_m": [
+        0.25,
+        0.25,
+        0.22
+      ],
+      "visual_match": "shape matched; warm cream color and shorter 22 cm height for reachable bin entry"
+    }
+  ],
+  "source_files": [
+    {
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/bottle/00000/description.json",
+      "path": "assets/sources/bottle/00000/description.json",
+      "bytes": 7519,
+      "sha256": "9c98ea57af26b90fcf9556ba2e5150cd788ef30e21c6e6ece8ae21eec450bad6"
+    },
+    {
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/bottle/00000/metadata.json",
+      "path": "assets/sources/bottle/00000/metadata.json",
+      "bytes": 4469,
+      "sha256": "97aa47eadb3d1251bb5841c0eb0c467be48d9ac287bdbb58fbbcdbd0948f584c"
+    },
+    {
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/bottle/00000/object.usdz",
+      "path": "assets/sources/bottle/00000/object.usdz",
+      "bytes": 30579391,
+      "sha256": "3a2ea65ba9d44eaab2f1916b8ddf599d9d4a8a62181bc28ed3036062073aac57"
+    },
+    {
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Geometry/dustbin/00000/description.json",
+      "path": "assets/sources/dustbin/00000/description.json",
+      "bytes": 7353,
+      "sha256": "01d418242bbcb0dc22049e0b905f87d38893d29ce33570c0b9aabec38037d0b2"
+    },
+    {
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Geometry/dustbin/00000/metadata.json",
+      "path": "assets/sources/dustbin/00000/metadata.json",
+      "bytes": 3935,
+      "sha256": "41295bf8b6fc831e21f10aac32697c5009dd317ed10fa4629b854c0765de0a5e"
+    },
+    {
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Geometry/dustbin/00000/object.usdz",
+      "path": "assets/sources/dustbin/00000/object.usdz",
+      "bytes": 5915111,
+      "sha256": "74810fdf0cf1f000732cbcdc304676b7294ac606cad364880426430eb2abd0b2"
+    }
+  ],
+  "validation": "reports/asset_validation.json",
+  "candidate_audit": "assets/candidates.json",
+  "size_evidence": "session_000/meta.json object_extents_m",
+  "selection_reason": "Official task config includes Rigid/bottle/00000 and Geometry/dustbin/00000. The local variants retain source geometry and collision while replacing the filled texture and shortening the bin.",
+  "known_difference": "Human session has 2 bottles; official RoboDojo config samples 4. This package follows the human session."
+}

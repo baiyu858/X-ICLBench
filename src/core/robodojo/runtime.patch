@@ -1,0 +1,229 @@
+diff --git a/env/camera_manager/camera_manager.py b/env/camera_manager/camera_manager.py
+index 501b741..b477de4 100644
+--- a/env/camera_manager/camera_manager.py
++++ b/env/camera_manager/camera_manager.py
+@@ -28,6 +28,17 @@ REAL_MAP = {
+     "third_view": THIRD_VIEW,
+     "d435": D435,
+     "large_d435": LARGE_D435,
++    # Match T12's latest native-runtime camera_profile (20261020_185443).
++    # Use the same /10 conversion as shared_runtime.official_environment:
++    # Isaac camera setters multiply these lens lengths by ten in USD.
++    # Policy input camera types remain separate from this capture-only view.
++    "robodojo_t12_capture": {
++        "resolution": (640, 480),
++        "focal_length": 16.0 / 10.0,
++        "horizontal_aperture": 20.955 / 10.0,
++        "vertical_aperture": 15.71625 / 10.0,
++        "clipping_range": (0.03, 10.0),
++    },
+ }
+ 
+ VISUAL_MAP = {
+diff --git a/env/camera_manager/capture/tiled_capture_manager.py b/env/camera_manager/capture/tiled_capture_manager.py
+index 079f3c7..9f49641 100644
+--- a/env/camera_manager/capture/tiled_capture_manager.py
++++ b/env/camera_manager/capture/tiled_capture_manager.py
+@@ -127,7 +127,7 @@ class TiledCaptureManager:
+                 # Pre-allocate warp array on CUDA to reuse memory
+                 import warp as wp
+ 
+-                self._output_buffers[cam_id][annotator_name] = wp.zeros(shape, dtype=spec["dtype"], device="cuda:0")
++                self._output_buffers[cam_id][annotator_name] = wp.zeros(shape, dtype=spec["dtype"], device=self.config.annotator.get("capture_device", "cuda:0"))
+ 
+     def step(self, env_ids: List[int] = None, cam_ids: List[int] = None) -> List[List[List[any]]]:
+         """
+diff --git a/env/planner_manager/curobo_planner.py b/env/planner_manager/curobo_planner.py
+index 311c075..7bfc4c1 100644
+--- a/env/planner_manager/curobo_planner.py
++++ b/env/planner_manager/curobo_planner.py
+@@ -31,6 +31,8 @@ class CuroboPlanner:
+         dt=None,
+         yml_path=None,
+         table_height=0.74,
++        compute_device=None,
++        scene_model=None,
+     ):
+         if yml_path is not None:
+             self.yml_path = yml_path
+@@ -46,6 +48,8 @@ class CuroboPlanner:
+         self.frame_bias = yml_data["planner"]["frame_bias"]
+ 
+         self.robot_cfg, self.scene_model = self._build_robot_and_scene_cfg(yml_data, table_height)
++        if scene_model is not None:
++            self.scene_model = deepcopy(scene_model)
+         cspace_cfg = self.robot_cfg["robot_cfg"]["kinematics"].get("cspace", {})
+         self.cspace_joint_names = list(cspace_cfg.get("joint_names", list(self.active_joints_name)))
+         retract_config = cspace_cfg.get("default_joint_position", None)
+@@ -67,7 +71,7 @@ class CuroboPlanner:
+                 )
+             self._active_to_cspace_idx.append(self.cspace_joint_names.index(joint_name))
+ 
+-        self.device_cfg = DeviceCfg()
++        self.device_cfg = DeviceCfg(device=compute_device) if compute_device is not None else DeviceCfg()
+ 
+         self.use_cuda_graph = True
+ 
+@@ -187,6 +191,33 @@ class CuroboPlanner:
+         res_result = dict()
+         if result is None or not self._is_success(result.success):
+             res_result["status"] = "Fail"
++            def values(value):
++                if value is None:
++                    return None
++                if hasattr(value, 'detach'):
++                    value = value.detach().cpu().numpy()
++                array = np.asarray(value)
++                return array.tolist() if array.size <= 16 else {
++                    'shape': list(array.shape), 'minimum': float(array.min()), 'maximum': float(array.max())}
++            res_result['diagnostics'] = {'result_is_none': result is None}
++            if result is not None:
++                for name in ('success', 'feasible', 'position_error', 'rotation_error', 'cspace_error'):
++                    res_result['diagnostics'][name] = values(getattr(result, name, None))
++                for field in ('metrics', 'interpolated_metrics'):
++                    metrics = getattr(result, field, None)
++                    if metrics is None:
++                        continue
++                    details = {'feasible': values(getattr(metrics, 'feasible', None))}
++                    collection = getattr(metrics, 'costs_and_constraints', None)
++                    if collection is not None:
++                        for group in ('constraints', 'hybrid_costs_constraints'):
++                            terms = getattr(collection, group, None)
++                            if terms is not None:
++                                details[group] = {name: values(value)
++                                    for name, value in zip(terms.names, terms.values)}
++                    res_result['diagnostics'][field] = details
++                for field in ('maximum_trajectory_dt', 'minimum_trajectory_dt'):
++                    res_result['diagnostics'][field] = values(getattr(result, field, None))
+             return res_result
+         else:
+             interpolated = result.get_interpolated_plan()
+@@ -218,9 +249,40 @@ class CuroboPlanner:
+             enable_graph_attempt=0,
+         )
+ 
++        def summary(value):
++            if value is None:
++                return None
++            if hasattr(value, 'detach'):
++                value = value.detach().cpu().numpy()
++            values = np.asarray(value)
++            if values.size <= 16:
++                return values.tolist()
++            return {'shape': list(values.shape), 'minimum': float(values.min()),
++                    'maximum': float(values.max())}
++        self.last_joint_plan_diagnostics = {
++            'start_joint_pos': np.asarray(start_joint_pos).tolist(),
++            'goal_joint_pos': np.asarray(goal_joint_pos).tolist(),
++            'result_is_none': result is None,
++        }
++        if result is not None:
++            for name in ('success', 'feasible', 'cspace_error', 'position_error', 'rotation_error'):
++                self.last_joint_plan_diagnostics[name] = summary(getattr(result, name, None))
++            for field in ('metrics', 'interpolated_metrics'):
++                metrics = getattr(result, field, None)
++                if metrics is not None:
++                    self.last_joint_plan_diagnostics[field] = {'feasible': summary(metrics.feasible)}
++                    collection = getattr(metrics, 'costs_and_constraints', None)
++                    if collection is not None:
++                        for group in ('constraints', 'hybrid_costs_constraints'):
++                            terms = getattr(collection, group, None)
++                            if terms is not None:
++                                self.last_joint_plan_diagnostics[field][group] = {
++                                    name: summary(value) for name, value in zip(terms.names, terms.values)}
++
+         res_result = dict()
+         if result is None or not self._is_success(result.success):
+             res_result["status"] = "Fail"
++            res_result["diagnostics"] = self.last_joint_plan_diagnostics
+             return res_result
+ 
+         interpolated = result.get_interpolated_plan()
+diff --git a/env/robot_manager/robot_manager.py b/env/robot_manager/robot_manager.py
+index 11b552c..6ecdc75 100644
+--- a/env/robot_manager/robot_manager.py
++++ b/env/robot_manager/robot_manager.py
+@@ -31,6 +31,10 @@ class RobotManager:
+         self.num_envs = num_envs
+         self.env_spacing = env_spacing
+         self.robots_cfg = config.get("robots", [])
++        self.support_surface_z_m = float(config.get("support_surface_z_m", 0.74))
++        self.planner_override_path = config.get("planner_override_path", None)
++        self.planner_device = config.get("planner_device", None)
++        self.planner_scene_model = config.get("planner_scene_model", None)
+         self.device = device
+         self.dt = dt
+         self._seeds_per_env: list[int] | None = None
+@@ -544,8 +548,11 @@ class RobotManager:
+                 active_joints_name=robot.arm_joints_name,
+                 all_joints=robot.arm_joints_name,
+                 dt=self.dt,
+-                yml_path=robot.curobo_yml_path,
+-                table_height=0.74 - root_pose[2],
++                yml_path=self.planner_override_path or robot.curobo_yml_path,
++                compute_device=self.planner_device,
++                table_height=self.support_surface_z_m - root_pose[2],
++                scene_model=(OmegaConf.to_container(self.planner_scene_model, resolve=True)
++                             if isinstance(self.planner_scene_model, DictConfig) else self.planner_scene_model),
+             )
+             self.ik_solver[robot.robot_name] = self.planner[robot.robot_name]
+ 
+diff --git a/env/scene_manager/objects/geometry.py b/env/scene_manager/objects/geometry.py
+index e41200f..07adb68 100644
+--- a/env/scene_manager/objects/geometry.py
++++ b/env/scene_manager/objects/geometry.py
+@@ -102,6 +102,7 @@ class GeometryObject(SingleGeometryPrim):
+             contact_filter_prim_paths_expr=contact_filter_prim_paths_expr,
+         )
+         self._remove_rigid_body_if_exists(prim_path)
++        self.color_material_path = None
+         self._current_color = self.visual_config.get("color", None)
+         if self._current_color is not None:
+             self._apply_color_material(self._current_color)
+diff --git a/env/scene_manager/objects/rigid.py b/env/scene_manager/objects/rigid.py
+index 0a2f092..3c239d5 100644
+--- a/env/scene_manager/objects/rigid.py
++++ b/env/scene_manager/objects/rigid.py
+@@ -9,7 +9,7 @@ from isaacsim.core.utils.string import find_unique_string_name
+ import numpy as np
+ from omegaconf import DictConfig
+ import omni.usd
+-from pxr import Gf, Sdf, Usd, UsdGeom
++from pxr import Gf, Sdf, Usd, UsdGeom, UsdShade
+ import torch
+ 
+ from env.scene_manager.layout_manager import LayoutManager
+@@ -98,6 +98,33 @@ class RigidObject(SingleRigidPrim, SingleGeometryPrim):
+         self._default_angular_velocity = [0.0, 0.0, 0.0]
+ 
+         self._setup_physics()
++        self._apply_ego2sim_visual_color()
++
++    def _apply_ego2sim_visual_color(self):
++        """Bind a strong USD Preview Surface material from layout RGB."""
++        color = self.visual_config.get("color")
++        if color is None:
++            return
++        color = [float(value) for value in color]
++        if len(color) != 3:
++            raise ValueError(f"RigidObject visual.color must contain 3 values: {color!r}")
++
++        material_path = f"{self._prim_path}/Looks/ego2sim_color"
++        material = UsdShade.Material.Define(self.stage, material_path)
++        shader = UsdShade.Shader.Define(self.stage, f"{material_path}/Shader")
++        shader.CreateIdAttr("UsdPreviewSurface")
++        shader.CreateInput("diffuseColor", Sdf.ValueTypeNames.Color3f).Set(
++            Gf.Vec3f(*color)
++        )
++        shader.CreateInput("roughness", Sdf.ValueTypeNames.Float).Set(0.45)
++        material.CreateSurfaceOutput().ConnectToSource(
++            shader.ConnectableAPI(), "surface"
++        )
++        root_prim = self.stage.GetPrimAtPath(self._prim_path)
++        UsdShade.MaterialBindingAPI.Apply(root_prim).Bind(
++            material,
++            bindingStrength=UsdShade.Tokens.strongerThanDescendants,
++        )
+ 
+     def _get_object_transform(self, device=None):
+         """

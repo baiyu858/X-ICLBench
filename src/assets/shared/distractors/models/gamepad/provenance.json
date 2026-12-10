@@ -1,0 +1,7 @@
+{
+  "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/gamepad/00000/object.usdz",
+  "source_sha256": "de381ac675a423b23e9b6bdadbec4782bcbe755ff84e0e24b2ea94e1eb9c3b10",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "existing repository asset"
+}

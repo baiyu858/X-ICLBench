@@ -1,0 +1,7 @@
+{
+  "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/lamp/00000/object.usdz",
+  "source_sha256": "ac5b3ded4a49c0447f35ef35c9c9e8f71b0b3f0aa81f6588fd585a1bec7c532d",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "existing repository asset"
+}

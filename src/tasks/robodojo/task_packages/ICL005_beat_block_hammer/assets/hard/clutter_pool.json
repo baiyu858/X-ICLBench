@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "policy": "task15_episode9to11_train50_eval25_shared_v2",
+  "task_id": "ICL005_beat_block_hammer",
+  "seed": 0,
+  "pool_size": 15,
+  "catalog_sha256": "60781fe913e17d2f6260c7f92725bfb9698d8519e2c6bfa98899a8f563ba5fb1",
+  "pools": {
+    "train": [
+      "bowl_blue",
+      "camera",
+      "ceramic_cup",
+      "coaster",
+      "earbud_case",
+      "green_pepper",
+      "mango",
+      "notebook",
+      "onion",
+      "pear",
+      "pink_cup",
+      "plate_pale_green",
+      "pumpkin",
+      "remote_control",
+      "starfruit"
+    ],
+    "eval": [
+      "alarm_clock",
+      "bowl_blue",
+      "camera",
+      "coaster",
+      "mango",
+      "milk_carton",
+      "mouse",
+      "notebook",
+      "perfume",
+      "pink_cup",
+      "remote_control",
+      "rubiks_cube",
+      "shampoo",
+      "stapler",
+      "toy_car"
+    ]
+  },
+  "excluded_asset_ids": [
+    "building_block_blue"
+  ],
+  "episode_ranges": {
+    "train": [
+      0,
+      49
+    ],
+    "eval": [
+      50,
+      74
+    ]
+  },
+  "pool_sha256": "8b58234eb4448e5115b59727f4bf35a3254c689434cc6077649a1bca52203094"
+}

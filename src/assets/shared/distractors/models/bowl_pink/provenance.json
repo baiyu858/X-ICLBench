@@ -1,0 +1,11 @@
+{
+  "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/distractors/models/icl062_bowl_blue/object.usdc",
+  "source_sha256": "561b393078169cda08ec918414f4e04aed936154f27e4125b51ecd2c6c3fcef6",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": [
+    0.95,
+    0.4,
+    0.65
+  ],
+  "source_note": "existing repository asset"
+}

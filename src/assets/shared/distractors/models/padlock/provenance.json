@@ -1,0 +1,7 @@
+{
+  "source": "${XICLBENCH_TASK_PACKAGES}/ICL013_insert_key_turn/assets/padlock.usda",
+  "source_sha256": "a940f1fe33aa609b1bd93b0eb0f9c6d9defe64680ef1d75fadfa362c9001c924",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "existing repository asset"
+}

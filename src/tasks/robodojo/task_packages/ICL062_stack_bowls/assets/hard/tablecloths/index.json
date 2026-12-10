@@ -1,0 +1,200 @@
+{
+  "red_white_check": {
+    "texture": "assets/hard/tablecloths/red_white_check.png",
+    "tile_size_m": [
+      0.24,
+      0.24
+    ],
+    "patch_center_world_m": [
+      0.04161593980622948,
+      -0.3401956394036423,
+      0.7649999999999999
+    ],
+    "source_episode": 0,
+    "source_patch_corners_uv": [
+      [
+        641.5861203278387,
+        610.8740099467257
+      ],
+      [
+        756.9405278486361,
+        611.1280212892127
+      ],
+      [
+        759.8070768559642,
+        690.0591624339082
+      ],
+      [
+        641.3220866252273,
+        690.0580515439011
+      ]
+    ],
+    "real_reference_patch": "assets/hard/tablecloths/red_white_check_real_patch.png",
+    "appearance": "seamless woven pattern/color approximation matched to the real cloth; no object pixels; photographed patch retained separately"
+  },
+  "yellow_white_check": {
+    "texture": "assets/hard/tablecloths/yellow_white_check.png",
+    "tile_size_m": [
+      0.072,
+      0.072
+    ],
+    "patch_center_world_m": [
+      0.04132554227021148,
+      -0.3608437070544825,
+      0.765
+    ],
+    "source_episode": 1,
+    "source_patch_corners_uv": [
+      [
+        641.1747954165093,
+        635.2626882106323
+      ],
+      [
+        757.2642551342515,
+        635.512850130366
+      ],
+      [
+        760.1699706359079,
+        715.6457215141961
+      ],
+      [
+        640.8963001199155,
+        715.7555577129795
+      ]
+    ],
+    "real_reference_patch": "assets/hard/tablecloths/yellow_white_check_real_patch.png",
+    "appearance": "seamless woven pattern/color approximation matched to the real cloth; no object pixels; photographed patch retained separately"
+  },
+  "purple": {
+    "texture": "assets/hard/tablecloths/purple.png",
+    "tile_size_m": [
+      0.1,
+      0.1
+    ],
+    "patch_center_world_m": [
+      -0.12745005415222205,
+      0.24171682356545077,
+      0.765
+    ],
+    "source_episode": 2,
+    "source_patch_corners_uv": [
+      [
+        483.95001241110447,
+        48.30193998154522
+      ],
+      [
+        578.4962336495795,
+        50.45977143674628
+      ],
+      [
+        576.9008331225484,
+        102.19134842770887
+      ],
+      [
+        480.26968642605425,
+        100.16470187035844
+      ]
+    ],
+    "real_reference_patch": "assets/hard/tablecloths/purple_real_patch.png",
+    "appearance": "seamless woven pattern/color approximation matched to the real cloth; no object pixels; photographed patch retained separately"
+  },
+  "gray_white_check": {
+    "texture": "assets/hard/tablecloths/gray_white_check.png",
+    "tile_size_m": [
+      0.144,
+      0.144
+    ],
+    "patch_center_world_m": [
+      -0.026627854320253865,
+      -0.3396838506649494,
+      0.7650000000000002
+    ],
+    "source_episode": 3,
+    "source_patch_corners_uv": [
+      [
+        562.240485217347,
+        610.6651575982016
+      ],
+      [
+        678.3248266296641,
+        611.0059350864393
+      ],
+      [
+        679.0543460570374,
+        690.2166362379567
+      ],
+      [
+        559.8269989675237,
+        690.2296936637746
+      ]
+    ],
+    "real_reference_patch": "assets/hard/tablecloths/gray_white_check_real_patch.png",
+    "appearance": "seamless woven pattern/color approximation matched to the real cloth; no object pixels; photographed patch retained separately"
+  },
+  "orange_yellow": {
+    "texture": "assets/hard/tablecloths/orange_yellow.png",
+    "tile_size_m": [
+      0.1,
+      0.1
+    ],
+    "patch_center_world_m": [
+      -0.07784895811667446,
+      -0.3278400215047705,
+      0.7650000000000001
+    ],
+    "source_episode": 4,
+    "source_patch_corners_uv": [
+      [
+        503.0561742503013,
+        595.920350710656
+      ],
+      [
+        619.1387789531628,
+        596.3524056590245
+      ],
+      [
+        618.2543526500584,
+        674.9790432267203
+      ],
+      [
+        498.95967746006966,
+        674.890266010292
+      ]
+    ],
+    "real_reference_patch": "assets/hard/tablecloths/orange_yellow_real_patch.png",
+    "appearance": "seamless woven pattern/color approximation matched to the real cloth; no object pixels; photographed patch retained separately"
+  },
+  "blue": {
+    "texture": "assets/hard/tablecloths/blue.png",
+    "tile_size_m": [
+      0.1,
+      0.1
+    ],
+    "patch_center_world_m": [
+      -0.018078559469724434,
+      -0.3369038382000451,
+      0.7649999999999999
+    ],
+    "source_episode": 5,
+    "source_patch_corners_uv": [
+      [
+        571.931135766037,
+        610.5860671825207
+      ],
+      [
+        688.3387904603579,
+        610.7886621379861
+      ],
+      [
+        689.2541009662364,
+        690.2184059470109
+      ],
+      [
+        569.9624013457044,
+        690.353160336042
+      ]
+    ],
+    "real_reference_patch": "assets/hard/tablecloths/blue_real_patch.png",
+    "appearance": "seamless woven pattern/color approximation matched to the real cloth; no object pixels; photographed patch retained separately"
+  }
+}

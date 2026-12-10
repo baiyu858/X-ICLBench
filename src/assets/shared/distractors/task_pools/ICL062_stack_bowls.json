@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "policy": "task15_episode9to11_train50_eval25_shared_v2",
+  "task_id": "ICL062_stack_bowls",
+  "seed": 0,
+  "pool_size": 15,
+  "catalog_sha256": "2df47d1ad459f4e9b5fc725b72b09e935f19e1fd26a5013e662ff809d8437f55",
+  "pools": {
+    "train": [
+      "button_green",
+      "camera",
+      "ceramic_cup",
+      "coaster",
+      "eggplant",
+      "eraser",
+      "green_pepper",
+      "mineral_water_bottle",
+      "mug_rack",
+      "nut",
+      "peach",
+      "pen",
+      "socket",
+      "square_block_4",
+      "tissue_box"
+    ],
+    "eval": [
+      "badminton_racket",
+      "ballpoint_pen",
+      "building_block_red",
+      "building_block_yellow",
+      "button_red",
+      "earbud_case",
+      "milk_carton",
+      "mini_fan",
+      "mug_rack",
+      "onion",
+      "potato",
+      "rubiks_cube",
+      "square_block_3",
+      "square_block_5",
+      "trophy"
+    ]
+  },
+  "excluded_asset_ids": [
+    "bowl_blue",
+    "bowl_green",
+    "bowl_pink",
+    "plate_blue",
+    "plate_green",
+    "plate_pink",
+    "plate_purple"
+  ],
+  "episode_ranges": {
+    "train": [
+      0,
+      49
+    ],
+    "eval": [
+      50,
+      74
+    ]
+  },
+  "pool_sha256": "098490e6f87aaf7bf57280e7522917ba385766d1a36503e1a1b79dbaa6b09c40"
+}

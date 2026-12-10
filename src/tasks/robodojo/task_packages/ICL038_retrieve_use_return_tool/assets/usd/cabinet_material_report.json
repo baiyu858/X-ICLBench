@@ -1,0 +1,219 @@
+{
+  "source_original_color_available": false,
+  "cause": "Source textures replaced by uniform RGB180 gray; previous root strong gray binding flattened all parts.",
+  "appearance": "task-local teal body and drawer fronts, neutral interior, brushed metal handles and rails",
+  "original_assets_modified": false,
+  "geometry_physics_joints_modified": false,
+  "palette_linear_rgb": {
+    "Body": [
+      0.055,
+      0.17,
+      0.2
+    ],
+    "DrawerFront": [
+      0.12,
+      0.3,
+      0.34
+    ],
+    "Interior": [
+      0.3,
+      0.35,
+      0.36
+    ],
+    "Hardware": [
+      0.32,
+      0.35,
+      0.38
+    ]
+  },
+  "visual_assignments": [
+    {
+      "path": "/Cabinet/link_0/visuals/visual_0",
+      "material": "Body"
+    },
+    {
+      "path": "/Cabinet/link_0/visuals/visual_1",
+      "material": "Body"
+    },
+    {
+      "path": "/Cabinet/link_0/visuals/visual_2",
+      "material": "Body"
+    },
+    {
+      "path": "/Cabinet/link_0/visuals/visual_3",
+      "material": "Body"
+    },
+    {
+      "path": "/Cabinet/link_0/visuals/visual_4",
+      "material": "Body"
+    },
+    {
+      "path": "/Cabinet/link_0/visuals/visual_5",
+      "material": "Body"
+    },
+    {
+      "path": "/Cabinet/link_0/visuals/visual_6",
+      "material": "Body"
+    },
+    {
+      "path": "/Cabinet/link_0/visuals/visual_7",
+      "material": "Body"
+    },
+    {
+      "path": "/Cabinet/link_0/visuals/visual_8",
+      "material": "Body"
+    },
+    {
+      "path": "/Cabinet/link_0/visuals/visual_9",
+      "material": "Body"
+    },
+    {
+      "path": "/Cabinet/link_0/visuals/visual_10",
+      "material": "Body"
+    },
+    {
+      "path": "/Cabinet/link_1/visuals/visual_0",
+      "material": "DrawerFront"
+    },
+    {
+      "path": "/Cabinet/link_1/visuals/visual_1",
+      "material": "Interior"
+    },
+    {
+      "path": "/Cabinet/link_1/visuals/visual_2",
+      "material": "Interior"
+    },
+    {
+      "path": "/Cabinet/link_1/visuals/visual_3",
+      "material": "Interior"
+    },
+    {
+      "path": "/Cabinet/link_1/visuals/visual_4",
+      "material": "Interior"
+    },
+    {
+      "path": "/Cabinet/link_1/visuals/visual_5",
+      "material": "Interior"
+    },
+    {
+      "path": "/Cabinet/link_1/visuals/visual_6",
+      "material": "Interior"
+    },
+    {
+      "path": "/Cabinet/link_1/visuals/visual_7",
+      "material": "Hardware"
+    },
+    {
+      "path": "/Cabinet/link_1/visuals/visual_8",
+      "material": "Hardware"
+    },
+    {
+      "path": "/Cabinet/link_1/visuals/visual_9",
+      "material": "Hardware"
+    },
+    {
+      "path": "/Cabinet/link_1/visuals/visual_10",
+      "material": "Hardware"
+    },
+    {
+      "path": "/Cabinet/link_1/visuals/visual_11",
+      "material": "Hardware"
+    },
+    {
+      "path": "/Cabinet/link_2/visuals/visual_0",
+      "material": "DrawerFront"
+    },
+    {
+      "path": "/Cabinet/link_2/visuals/visual_1",
+      "material": "Interior"
+    },
+    {
+      "path": "/Cabinet/link_2/visuals/visual_2",
+      "material": "Interior"
+    },
+    {
+      "path": "/Cabinet/link_2/visuals/visual_3",
+      "material": "Interior"
+    },
+    {
+      "path": "/Cabinet/link_2/visuals/visual_4",
+      "material": "Interior"
+    },
+    {
+      "path": "/Cabinet/link_2/visuals/visual_5",
+      "material": "Interior"
+    },
+    {
+      "path": "/Cabinet/link_2/visuals/visual_6",
+      "material": "Interior"
+    },
+    {
+      "path": "/Cabinet/link_2/visuals/visual_7",
+      "material": "Hardware"
+    },
+    {
+      "path": "/Cabinet/link_2/visuals/visual_8",
+      "material": "Hardware"
+    },
+    {
+      "path": "/Cabinet/link_2/visuals/visual_9",
+      "material": "Hardware"
+    },
+    {
+      "path": "/Cabinet/link_2/visuals/visual_10",
+      "material": "Hardware"
+    },
+    {
+      "path": "/Cabinet/link_2/visuals/visual_11",
+      "material": "Hardware"
+    },
+    {
+      "path": "/Cabinet/link_3/visuals/visual_0",
+      "material": "Interior"
+    },
+    {
+      "path": "/Cabinet/link_3/visuals/visual_1",
+      "material": "DrawerFront"
+    },
+    {
+      "path": "/Cabinet/link_3/visuals/visual_2",
+      "material": "Interior"
+    },
+    {
+      "path": "/Cabinet/link_3/visuals/visual_3",
+      "material": "Hardware"
+    },
+    {
+      "path": "/Cabinet/link_3/visuals/visual_4",
+      "material": "Interior"
+    },
+    {
+      "path": "/Cabinet/link_3/visuals/visual_5",
+      "material": "Interior"
+    },
+    {
+      "path": "/Cabinet/link_3/visuals/visual_6",
+      "material": "Interior"
+    },
+    {
+      "path": "/Cabinet/link_3/visuals/visual_7",
+      "material": "Interior"
+    },
+    {
+      "path": "/Cabinet/link_3/visuals/visual_8",
+      "material": "Hardware"
+    },
+    {
+      "path": "/Cabinet/link_3/visuals/visual_9",
+      "material": "Hardware"
+    },
+    {
+      "path": "/Cabinet/link_3/visuals/visual_10",
+      "material": "Hardware"
+    },
+    {
+      "path": "/Cabinet/link_3/visuals/visual_11",
+      "material": "Hardware"
+    }
+  ]
+}

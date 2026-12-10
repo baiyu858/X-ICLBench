@@ -1,0 +1,11 @@
+{
+  "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/cube_blue/object.usda",
+  "source_sha256": "ae0f9cd136bf2741f6163eebb8a8d2de3b37dca242e4f8b921179823fc9e680f",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": [
+    0.04,
+    0.65,
+    0.16
+  ],
+  "source_note": "Existing solid toy block mesh; requested color variant"
+}

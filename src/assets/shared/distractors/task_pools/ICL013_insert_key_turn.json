@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "policy": "task15_episode9to11_train50_eval25_shared_v2",
+  "task_id": "ICL013_insert_key_turn",
+  "seed": 0,
+  "pool_size": 15,
+  "catalog_sha256": "60781fe913e17d2f6260c7f92725bfb9698d8519e2c6bfa98899a8f563ba5fb1",
+  "pools": {
+    "train": [
+      "ballpoint_pen",
+      "banana",
+      "button_yellow",
+      "ceramic_cup",
+      "eraser",
+      "green_pepper",
+      "mandarin",
+      "peach",
+      "plate_blue",
+      "remote_control",
+      "sealed_water_bottle",
+      "socket",
+      "tape_roll",
+      "tissue_box",
+      "xylophone"
+    ],
+    "eval": [
+      "alarm_clock",
+      "badminton_racket",
+      "ballpoint_pen",
+      "banana",
+      "bowl_blue",
+      "comb",
+      "eggplant",
+      "gamepad",
+      "headphones",
+      "mango",
+      "pen",
+      "phone",
+      "starfruit",
+      "toaster",
+      "trophy"
+    ]
+  },
+  "excluded_asset_ids": [
+    "key"
+  ],
+  "episode_ranges": {
+    "train": [
+      0,
+      49
+    ],
+    "eval": [
+      50,
+      74
+    ]
+  },
+  "pool_sha256": "d41b8c5141a7101d33512148a98f76554cec9a4996cd64fd4db1eb3de9a77468"
+}

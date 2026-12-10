@@ -1,0 +1,7 @@
+{
+  "source": "${XICLBENCH_TASK_PACKAGES}/ICL011_plug_in_charger/assets/hard/distractors/models/toy_car/object.usdc",
+  "source_sha256": "dc55dec4168a55e610731e94dca8ecf9bfecd0d6af4429f7fc6d229799281dda",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "existing repository asset"
+}

@@ -1,0 +1,228 @@
+{
+  "name": "peach",
+  "source_manifest": "../../../sources/manifest.json",
+  "source_nodes_baked": true,
+  "source_center_z_up": [
+    0.00022047758102416992,
+    -0.00018399953842163086,
+    0.8488519787788389
+  ],
+  "uniform_scale": 0.03961017248473017,
+  "units": "m",
+  "up_axis": "Z",
+  "origin": "visual_AABB_center",
+  "visual_extents_m": [
+    0.075,
+    0.06393343285001009,
+    0.06724634658686865
+  ],
+  "size_basis": "user_confirmed_2026-10-14; uniform scaling preserving source proportions",
+  "collision_basis": "convex hull per original collision GLB part",
+  "collision_hull_count": 22,
+  "mass_kg": 0.13294714415913647,
+  "collision_approximation_metrics": [
+    {
+      "part": 0,
+      "vertices": 40,
+      "faces": 76,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.00020783960709836596
+    },
+    {
+      "part": 1,
+      "vertices": 37,
+      "faces": 70,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.00024678414672402865
+    },
+    {
+      "part": 2,
+      "vertices": 32,
+      "faces": 60,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.0003733223803493793
+    },
+    {
+      "part": 3,
+      "vertices": 40,
+      "faces": 76,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.00026288653047240595
+    },
+    {
+      "part": 4,
+      "vertices": 67,
+      "faces": 130,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.0003567723538394213
+    },
+    {
+      "part": 5,
+      "vertices": 68,
+      "faces": 132,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.0003867561316533083
+    },
+    {
+      "part": 6,
+      "vertices": 98,
+      "faces": 192,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.000666135837957188
+    },
+    {
+      "part": 7,
+      "vertices": 98,
+      "faces": 192,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.0006650682839574526
+    },
+    {
+      "part": 8,
+      "vertices": 109,
+      "faces": 214,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.0007410218790696657
+    },
+    {
+      "part": 9,
+      "vertices": 105,
+      "faces": 206,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.000741191458370552
+    },
+    {
+      "part": 10,
+      "vertices": 23,
+      "faces": 42,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.00018455082426125854
+    },
+    {
+      "part": 11,
+      "vertices": 13,
+      "faces": 22,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.00024499314065602393
+    },
+    {
+      "part": 12,
+      "vertices": 43,
+      "faces": 82,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.00016886366729807964
+    },
+    {
+      "part": 13,
+      "vertices": 32,
+      "faces": 60,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.0001757535916918733
+    },
+    {
+      "part": 14,
+      "vertices": 24,
+      "faces": 44,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.00022659494490301357
+    },
+    {
+      "part": 15,
+      "vertices": 60,
+      "faces": 116,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.0002085917468876066
+    },
+    {
+      "part": 16,
+      "vertices": 19,
+      "faces": 34,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 8.72156468776017e-05
+    },
+    {
+      "part": 17,
+      "vertices": 36,
+      "faces": 68,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.0002100152764868829
+    },
+    {
+      "part": 18,
+      "vertices": 31,
+      "faces": 58,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.00017426750588554404
+    },
+    {
+      "part": 19,
+      "vertices": 16,
+      "faces": 28,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 1.8480142254696276e-05
+    },
+    {
+      "part": 20,
+      "vertices": 15,
+      "faces": 26,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 2.2192823108771118e-05
+    },
+    {
+      "part": 21,
+      "vertices": 18,
+      "faces": 32,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.00010373045578347326
+    }
+  ],
+  "mass_basis": "sum of convex hull volumes * assumed density; overlapping parts can overestimate mass",
+  "density_kg_m3": 950.0,
+  "static_friction": 0.6,
+  "dynamic_friction": 0.5,
+  "restitution": 0.05,
+  "physics_parameter_status": "engineering_initial_values_pending_physics_calibration",
+  "material_bindings": [
+    {
+      "mesh": "/Fruit/Visual/mesh_0",
+      "material": "/Fruit/Looks/material_0",
+      "channels": [
+        "roughness=G",
+        "metallic=B",
+        "normal=raw_RGB*2-1"
+      ]
+    }
+  ],
+  "usd_version": [
+    0,
+    24,
+    5
+  ],
+  "gpu_preview": "not_run_no_available_NVIDIA_driver",
+  "provenance": {
+    "name": "peach",
+    "source": "RoboTwin-OD",
+    "version": "2.0-2025-10-13",
+    "source_url": "https://huggingface.co/datasets/TianxingChen/RoboTwin2.0",
+    "original_category": "103_fruit",
+    "original_model_id": 5,
+    "license_status": "unconfirmed_per_asset; local licenses directory is empty",
+    "files": [
+      {
+        "original": "raw/objects/103_fruit/visual/base5.glb",
+        "copy": "sources/peach/visual.glb",
+        "sha256": "1f616c69de2767d236b1f05666d2a94d1ac36d5002a801c4fdfd6a4a797e669b"
+      },
+      {
+        "original": "raw/objects/103_fruit/collision/base5.glb",
+        "copy": "sources/peach/collision.glb",
+        "sha256": "f44c27ed3f3d5e72f9203406ca4528957ff4019747d40238b824c75ab8a66021"
+      },
+      {
+        "original": "raw/objects/103_fruit/model_data5.json",
+        "copy": "sources/peach/model_data5.json",
+        "sha256": "90d9fd7dbf8af8720502df8d7e942318a9302f40ce588cd14cde19a89997ab09"
+      }
+    ]
+  }
+}

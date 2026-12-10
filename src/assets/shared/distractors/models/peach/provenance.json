@@ -1,0 +1,7 @@
+{
+  "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/peach/object.usda",
+  "source_sha256": "be0dfe58e090c856e9218d939683837e7b6ca4c30b216fe957b8fb0bfbe25505",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "Existing repository procedural semantic mesh"
+}

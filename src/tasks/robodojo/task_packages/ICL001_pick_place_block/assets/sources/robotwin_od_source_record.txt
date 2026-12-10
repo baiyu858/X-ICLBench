@@ -1,0 +1,6 @@
+dataset=RoboTwin-OD
+version=2.0-2025-10-13
+downloaded_at=2026-08-30T20:44:26+08:00
+source=https://huggingface.co/datasets/TianxingChen/RoboTwin2.0
+archive=objects.zip
+license=mixed_per_asset

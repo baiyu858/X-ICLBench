@@ -1,0 +1,9 @@
+{
+  "task": "ICL060_put_bottles_into_dustbin",
+  "entry": "tools/run_expert.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "hard_entry": "tools/run_expert.py"
+}

@@ -1,0 +1,7 @@
+{
+  "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/mango_red_yellow/object.usda",
+  "source_sha256": "4eedc2210e12ce05377ed2cdda651fb200f4fbd074f487bb742856689e89679b",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "Existing repository procedural semantic mesh"
+}

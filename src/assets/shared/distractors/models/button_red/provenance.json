@@ -1,0 +1,11 @@
+{
+  "source": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/button_green/object.usda",
+  "source_sha256": "a7ed3e6d9044fc3423a691e31526e9ac4d6e74d502d74a2a9d0e56c87e184b3a",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": [
+    0.85,
+    0.03,
+    0.03
+  ],
+  "source_note": "Existing layered button mesh; requested color variant"
+}

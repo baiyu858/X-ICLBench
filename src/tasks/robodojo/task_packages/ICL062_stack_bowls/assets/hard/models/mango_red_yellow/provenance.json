@@ -1,0 +1,11 @@
+{
+  "selection": "official:Rigid/ego2sim_fruit_mango/00000",
+  "path": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/ego2sim_fruit_mango/00000/object.usd",
+  "sha256": "5f90740dcba15b8cf0f4979282e2c8e757beafb48f8d867aa5597d9891d2f94b",
+  "kind": "existing_complete_mesh",
+  "semantic_substitute": true,
+  "exact_real_reconstruction": false,
+  "semantic_category": "mango_red_yellow",
+  "label_zh": "mango_red_yellow",
+  "user_confirmed_category": false
+}

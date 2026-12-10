@@ -1,0 +1,7 @@
+{
+  "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/mini_fan/00000/object.usdz",
+  "source_sha256": "2ba6a0641b7bb131a48fac86a2999688a57688088d081b5ca44d8969f5dd1a71",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "existing repository asset; glTF MDL baseColor texture preserved"
+}

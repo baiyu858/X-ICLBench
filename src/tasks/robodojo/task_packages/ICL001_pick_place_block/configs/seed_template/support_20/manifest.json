@@ -1,0 +1,53 @@
+{
+  "entries": [
+    {
+      "episode_index": 0,
+      "file": "pick_place_object_twin_0.json",
+      "semantic": {
+        "arrangement_id": 0,
+        "calibration_status": "ssh_ik_validated",
+        "cell": "spatial_plain",
+        "cloth_color": "white",
+        "coordinate_mapping": {
+          "robodojo_xy_transform": "support_0_target_y_adjusted_for_dual_x5_top_down_reachability",
+          "source_frame": "benchmark_tabletop",
+          "z_reference": "robodojo_default_table_plus_3mm_tablecloth"
+        },
+        "episode_index": 0,
+        "hand_side": "right",
+        "instruction": "Pick up the red block and place it in the green plate.",
+        "instruction_tags": [],
+        "object_count": 4,
+        "object_vocabulary": [
+          "red block",
+          "green block",
+          "blue block",
+          "yellow block"
+        ],
+        "profile": "support_20",
+        "raised": false,
+        "robodojo_config_name": "arx_x5",
+        "robodojo_robot_config": "dual_x5",
+        "schema": "ego2sim.robodojo_eval_layout.v1",
+        "semantic_layout_id": "spatial:spatial_plain:a00",
+        "suite": "spatial",
+        "support_object": null,
+        "target_container_label": "green_plate",
+        "target_label": "target",
+        "target_object": "red block",
+        "task_name": "pick_place_object_twin",
+        "upstream_commit": "2184bf8844ea9d205382c4aefa3a694311418251"
+      },
+      "semantic_layout_id": "spatial:spatial_plain:a00",
+      "sha256": "d99b0471394c20d0fd364c99acdb004644a9d5bc67ac758a04bc89ed7e08ff4e"
+    }
+  ],
+  "episode_count": 1,
+  "install_target_template": "Assets/Eval_Layout/RoboDojo/arx_x5/<seed>/",
+  "profile": "support_20",
+  "robodojo_config_name": "arx_x5",
+  "robodojo_robot_config": "dual_x5",
+  "schema": "ego2sim.robodojo_eval_layout_manifest.v1",
+  "task_name": "pick_place_object_twin",
+  "upstream_commit": "2184bf8844ea9d205382c4aefa3a694311418251"
+}

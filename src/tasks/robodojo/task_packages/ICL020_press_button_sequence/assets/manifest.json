@@ -1,0 +1,135 @@
+{
+  "schema": "t20_task_assets_v1",
+  "task": "press_button_sequence",
+  "source_task": "RoboDojo/press_by_number",
+  "embodiment": "arx_x5",
+  "shared_assets": "../../../shared_runtime/assets/manifest.json",
+  "objects": [
+    {
+      "role": "red_press_button",
+      "model_index": 2,
+      "path": "objects/spring_button/00002/metadata.json",
+      "official_relative_path": "Object/RoboDojo/Articulation/SpringButton/00002/metadata.json",
+      "sha256": "a1056b0f7d47da98468cd47120d0f108129a44e49a79a6e0992eb3feb2cd3675",
+      "official_sha256": "a1056b0f7d47da98468cd47120d0f108129a44e49a79a6e0992eb3feb2cd3675",
+      "identical_to_official": true
+    },
+    {
+      "role": "red_press_button",
+      "model_index": 2,
+      "path": "objects/spring_button/00002/object.usdz",
+      "official_relative_path": "Object/RoboDojo/Articulation/SpringButton/00002/object.usdz",
+      "sha256": "0b5e0adeeaa15179b3ab14a56a581c960fe118d4917957b6914e3ecdd7a1330d",
+      "official_sha256": "0b5e0adeeaa15179b3ab14a56a581c960fe118d4917957b6914e3ecdd7a1330d",
+      "identical_to_official": true
+    },
+    {
+      "role": "blue_confirm_button",
+      "model_index": 3,
+      "path": "objects/spring_button/00003/metadata.json",
+      "official_relative_path": "Object/RoboDojo/Articulation/SpringButton/00003/metadata.json",
+      "sha256": "a1056b0f7d47da98468cd47120d0f108129a44e49a79a6e0992eb3feb2cd3675",
+      "official_sha256": "a1056b0f7d47da98468cd47120d0f108129a44e49a79a6e0992eb3feb2cd3675",
+      "identical_to_official": true
+    },
+    {
+      "role": "blue_confirm_button",
+      "model_index": 3,
+      "path": "objects/spring_button/00003/object.usdz",
+      "official_relative_path": "Object/RoboDojo/Articulation/SpringButton/00003/object.usdz",
+      "sha256": "4be7c9213bff9aceaa5ea385707aeeb7b982bc63bed891a14ad95812e256aecd",
+      "official_sha256": "4be7c9213bff9aceaa5ea385707aeeb7b982bc63bed891a14ad95812e256aecd",
+      "identical_to_official": true
+    },
+    {
+      "role": "green_variant_of_red_press_button",
+      "model_index": 4,
+      "path": "objects/spring_button/00004/metadata.json",
+      "derived_from": "objects/spring_button/00002/metadata.json",
+      "sha256": "a1056b0f7d47da98468cd47120d0f108129a44e49a79a6e0992eb3feb2cd3675",
+      "identical_to_base_metadata": true
+    },
+    {
+      "role": "green_variant_of_red_press_button",
+      "model_index": 4,
+      "path": "objects/spring_button/00004/object.usdz",
+      "derived_from_official_relative_path": "Object/RoboDojo/Articulation/SpringButton/00002/object.usdz",
+      "base_sha256": "0b5e0adeeaa15179b3ab14a56a581c960fe118d4917957b6914e3ecdd7a1330d",
+      "sha256": "c7a5e5d7955980ca1843e72c371aacaadba77c268af6a5b507670ebc7f10a3df",
+      "identical_to_official": false,
+      "visual_change": {
+        "material": "/root/materials/mat_F399526E5E5D8229/PBRShader.inputs:diffuseColor",
+        "linear_rgb": [
+          0.08,
+          0.55,
+          0.12
+        ]
+      }
+    },
+    {
+      "role": "yellow_variant_of_red_press_button",
+      "model_index": 5,
+      "path": "objects/spring_button/00005/metadata.json",
+      "derived_from": "objects/spring_button/00002/metadata.json",
+      "sha256": "a1056b0f7d47da98468cd47120d0f108129a44e49a79a6e0992eb3feb2cd3675",
+      "identical_to_base_metadata": true
+    },
+    {
+      "role": "yellow_variant_of_red_press_button",
+      "model_index": 5,
+      "path": "objects/spring_button/00005/object.usdz",
+      "derived_from_official_relative_path": "Object/RoboDojo/Articulation/SpringButton/00002/object.usdz",
+      "base_sha256": "0b5e0adeeaa15179b3ab14a56a581c960fe118d4917957b6914e3ecdd7a1330d",
+      "sha256": "fa74862917393b24cfb50857a61c402637d97abe16fe5cec5fab1b5d356e1b27",
+      "identical_to_official": false,
+      "visual_change": {
+        "material": "/root/materials/mat_F399526E5E5D8229/PBRShader.inputs:diffuseColor",
+        "linear_rgb": [
+          0.85,
+          0.7,
+          0.08
+        ]
+      }
+    }
+  ],
+  "button_layout": {
+    "source_layout": "layouts/arx_x5/0/press_by_number_52.json",
+    "official_source_layout": "layouts/arx_x5/0/press_by_number_52.official.json",
+    "button0_model_index": 2,
+    "button1_model_index": 3,
+    "button2_model_index": 5,
+    "button3_model_index": 4,
+    "button_count": 4,
+    "sequence": [
+      "red",
+      "blue",
+      "yellow",
+      "green"
+    ]
+  },
+  "layouts": {
+    "manifest": "layouts/manifest.json",
+    "official_count": 1,
+    "task_variant_count": 1,
+    "verification": "Original official layout retained exactly; T20 layout button0..button3 encode the red, blue, yellow, green sequence. Their positions are scene placements and require cuRobo reachability validation before execution."
+  },
+  "runtime_object_source": "Official library via native RoboDojo LayoutManager; task-local model copies are mirrors for provenance and task-specific geometry work.",
+  "license": "licenses/RoboDojo_LICENSE",
+  "layout_generation": {
+    "implementation": "tools/expert/scene.py::generate_layout",
+    "seeded": true,
+    "xy_bounds_m": {
+      "x": [
+        -0.27,
+        0.27
+      ],
+      "y": [
+        -0.3,
+        0.1
+      ]
+    },
+    "minimum_button_center_spacing_m": 0.125,
+    "curobo_preflight": "All four ordered approach, press, retreat routes and return-to-origin joint route must succeed before execution; otherwise reject and resample.",
+    "maximum_candidates_default": 32
+  }
+}

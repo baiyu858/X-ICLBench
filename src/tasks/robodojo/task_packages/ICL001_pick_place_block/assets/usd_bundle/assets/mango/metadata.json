@@ -1,0 +1,94 @@
+{
+  "name": "mango",
+  "source_manifest": "../../../sources/manifest.json",
+  "source_nodes_baked": true,
+  "source_center_z_up": [
+    0.0006560039373635362,
+    0.00020331501506309566,
+    0.013496418181886856
+  ],
+  "uniform_scale": 2.4339591805487273,
+  "units": "m",
+  "up_axis": "Z",
+  "origin": "visual_AABB_center",
+  "visual_extents_m": [
+    0.10000000000000002,
+    0.07075353951740074,
+    0.06254355939358307
+  ],
+  "size_basis": "user_confirmed_2026-10-14; uniform scaling preserving source proportions",
+  "collision_basis": "closed convex hull of transformed visual mesh",
+  "collision_hull_count": 1,
+  "mass_kg": 0.2078760817484232,
+  "collision_approximation_metrics": [
+    {
+      "part": 0,
+      "vertices": 144,
+      "faces": 284,
+      "closed": true,
+      "max_source_outside_plane_distance_m": 0.0016352149643676164
+    }
+  ],
+  "mass_basis": "sum of convex hull volumes * assumed density; overlapping parts can overestimate mass",
+  "density_kg_m3": 950.0,
+  "static_friction": 0.6,
+  "dynamic_friction": 0.5,
+  "restitution": 0.05,
+  "physics_parameter_status": "engineering_initial_values_pending_physics_calibration",
+  "material_bindings": [
+    {
+      "mesh": "/Fruit/Visual/mesh_0",
+      "material": "/Fruit/Looks/material_0",
+      "channels": [
+        "roughness=G",
+        "metallic=B",
+        "normal=raw_RGB*2-1",
+        "occlusion=R"
+      ]
+    }
+  ],
+  "usd_version": [
+    0,
+    24,
+    5
+  ],
+  "gpu_preview": "not_run_no_available_NVIDIA_driver",
+  "provenance": {
+    "name": "mango",
+    "source": "user_uploaded_mango.zip",
+    "source_url": "https://sketchfab.com/3d-models/mango-6f2f60baa3434c53b49b60fc1db5d6c4",
+    "author": "bricks3dstudio",
+    "license": "CC-BY-4.0",
+    "license_file": "sources/mango/license.txt",
+    "files": [
+      {
+        "copy": "sources/mango/license.txt",
+        "sha256": "3318013813ad1a77022ef94faaaaa52992fa03d9462509f48d7824e1c94e2f62"
+      },
+      {
+        "copy": "sources/mango/mango.zip",
+        "sha256": "eb490baf3bb248d33b748e2e41e864314996015719516e7646cab44d631cd0f6"
+      },
+      {
+        "copy": "sources/mango/scene.bin",
+        "sha256": "7e973dfb64d67892a530b97acf921fa2b3349c6c56f9243400d35b40d03588eb"
+      },
+      {
+        "copy": "sources/mango/scene.gltf",
+        "sha256": "c43ed86bb40feac822da96c2b103dea5264c9e655ae52fbb3e87af3cdbcdbd5d"
+      },
+      {
+        "copy": "sources/mango/textures/Mango_m_baseColor.png",
+        "sha256": "b9835001f92cb8e2b006eb9f7a9ef512ac6fda637f06a4844f00f23ed8376db6"
+      },
+      {
+        "copy": "sources/mango/textures/Mango_m_metallicRoughness.png",
+        "sha256": "748c4346485709845ce0d2db007777b4b76181dfdcb060ced95d11f0c61025ca"
+      },
+      {
+        "copy": "sources/mango/textures/Mango_m_normal.png",
+        "sha256": "5733aee8c6d3973c6d08d61b61e30ee72af89ecce56239ecd57c86419620208b"
+      }
+    ]
+  }
+}

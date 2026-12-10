@@ -1,0 +1,674 @@
+{
+  "schema": "ego2sim.asset_registry.v1",
+  "path_policy": {
+    "committed_paths": "portable_relative_or_logical_uri_only",
+    "runtime_resolution": "caller_supplied_asset_root"
+  },
+  "assets": {
+    "robot.dual_x5.v1": {
+      "asset_id": "robot.dual_x5.v1",
+      "semantic_name": "dual_x5",
+      "category": "robot",
+      "version": 1,
+      "lifecycle": {
+        "definition_status": "robodojo_native_config",
+        "calibration_status": "pending_ssh_sim"
+      },
+      "source": {
+        "reference": "RoboDojo env_cfg/robot/dual_x5.yml",
+        "license_status": "upstream_managed"
+      },
+      "realization": {
+        "kind": "robodojo_native_robot_config",
+        "uri": null,
+        "builder": "env_cfg/robot/dual_x5.yml"
+      },
+      "geometry": {
+        "units": "m",
+        "up_axis": "z",
+        "default_orientation_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bounds_m": null
+      },
+      "physics": {
+        "body_mode": "articulation",
+        "runtime_parameters": null,
+        "reference_parameters": null
+      },
+      "affordances": {
+        "left_ee_link": null,
+        "right_ee_link": null
+      }
+    },
+    "workspace.table.default.v1": {
+      "asset_id": "workspace.table.default.v1",
+      "semantic_name": "table",
+      "category": "workspace",
+      "version": 1,
+      "lifecycle": {
+        "definition_status": "source_reference_only",
+        "calibration_status": "pending_ssh_sim"
+      },
+      "source": {
+        "reference": "RoboTwin Task-1 workspace table",
+        "license_status": "unresolved"
+      },
+      "realization": {
+        "kind": "usd_or_robodojo_builtin",
+        "uri": null,
+        "builder": null
+      },
+      "geometry": {
+        "units": "m",
+        "up_axis": "z",
+        "default_orientation_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bounds_m": null
+      },
+      "physics": {
+        "body_mode": "static",
+        "runtime_parameters": null,
+        "reference_parameters": {
+          "robotwin_tabletop_z_m": 0.74
+        }
+      },
+      "affordances": {
+        "support_surface": "tabletop"
+      }
+    },
+    "surface.tablecloth.v1": {
+      "asset_id": "surface.tablecloth.v1",
+      "semantic_name": "tablecloth",
+      "category": "surface",
+      "version": 1,
+      "lifecycle": {
+        "definition_status": "repository_owned_usd",
+        "calibration_status": "pending_ssh_sim"
+      },
+      "source": {
+        "reference": "assets/sources/tablecloth/object.usd",
+        "license_status": "repository_owned_definition"
+      },
+      "realization": {
+        "kind": "usd_geometry",
+        "uri": "robodojo://Geometry/ego2sim_tablecloth/00000",
+        "builder": null
+      },
+      "geometry": {
+        "units": "m",
+        "up_axis": "z",
+        "default_orientation_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bounds_m": [
+          1.12,
+          0.64,
+          0.003
+        ],
+        "visual_variants": [
+          "white",
+          "black",
+          "brown"
+        ]
+      },
+      "physics": {
+        "body_mode": "static",
+        "runtime_parameters": null,
+        "reference_parameters": null
+      },
+      "affordances": {
+        "support_surface": "tablecloth_top"
+      }
+    },
+    "container.green_plate.v1": {
+      "asset_id": "container.green_plate.v1",
+      "semantic_name": "green plate",
+      "category": "container",
+      "version": 1,
+      "lifecycle": {
+        "definition_status": "robodojo_native_asset",
+        "calibration_status": "pending_ssh_sim"
+      },
+      "source": {
+        "reference": "RoboDojo Assets/Object/RoboDojo/Rigid/bowl/00015",
+        "license_status": "upstream_managed"
+      },
+      "realization": {
+        "kind": "robodojo_native_asset",
+        "uri": "robodojo://Rigid/bowl/00015",
+        "builder": null
+      },
+      "geometry": {
+        "units": "m",
+        "up_axis": "z",
+        "default_orientation_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bounds_m": [
+          0.16,
+          0.16,
+          0.06
+        ],
+        "robodojo_category": "bowl",
+        "robodojo_category_idx": 15
+      },
+      "physics": {
+        "body_mode": "dynamic",
+        "runtime_parameters": null,
+        "reference_parameters": null
+      },
+      "affordances": {
+        "container_region": {
+          "shape": "horizontal_radius",
+          "radius_m": 0.085,
+          "vertical_bounds_m": null
+        }
+      }
+    },
+    "object.block.red.v1": {
+      "asset_id": "object.block.red.v1",
+      "semantic_name": "red block",
+      "category": "manipulable_object",
+      "version": 1,
+      "lifecycle": {
+        "definition_status": "robodojo_native_asset",
+        "calibration_status": "pending_ssh_sim"
+      },
+      "source": {
+        "reference": "RoboDojo Assets/Object/RoboDojo/Rigid/small_cube/00000",
+        "license_status": "upstream_managed"
+      },
+      "realization": {
+        "kind": "robodojo_native_asset",
+        "uri": "robodojo://Rigid/small_cube/00000",
+        "builder": null
+      },
+      "geometry": {
+        "units": "m",
+        "up_axis": "z",
+        "default_orientation_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bounds_m": [
+          0.05,
+          0.05,
+          0.05
+        ],
+        "native_bounds_m": [
+          0.0192,
+          0.0192,
+          0.0192
+        ],
+        "scale": [
+          2.604167,
+          2.604167,
+          2.604167
+        ],
+        "robodojo_category": "small_cube",
+        "robodojo_category_idx": 0,
+        "base_color_rgb": [
+          0.95,
+          0.035,
+          0.025
+        ]
+      },
+      "physics": {
+        "body_mode": "dynamic",
+        "runtime_parameters": null,
+        "reference_parameters": {
+          "mass_kg": 0.03
+        }
+      },
+      "affordances": {
+        "graspable": true,
+        "support_surface": "top_face"
+      }
+    },
+    "object.block.green.v1": {
+      "asset_id": "object.block.green.v1",
+      "semantic_name": "green block",
+      "category": "manipulable_object",
+      "version": 1,
+      "lifecycle": {
+        "definition_status": "robodojo_native_asset",
+        "calibration_status": "pending_ssh_sim"
+      },
+      "source": {
+        "reference": "RoboDojo Assets/Object/RoboDojo/Rigid/small_cube/00000",
+        "license_status": "upstream_managed"
+      },
+      "realization": {
+        "kind": "robodojo_native_asset",
+        "uri": "robodojo://Rigid/small_cube/00000",
+        "builder": null
+      },
+      "geometry": {
+        "units": "m",
+        "up_axis": "z",
+        "default_orientation_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bounds_m": [
+          0.05,
+          0.05,
+          0.05
+        ],
+        "native_bounds_m": [
+          0.0192,
+          0.0192,
+          0.0192
+        ],
+        "scale": [
+          2.604167,
+          2.604167,
+          2.604167
+        ],
+        "robodojo_category": "small_cube",
+        "robodojo_category_idx": 0,
+        "base_color_rgb": [
+          0.04,
+          0.78,
+          0.16
+        ]
+      },
+      "physics": {
+        "body_mode": "dynamic",
+        "runtime_parameters": null,
+        "reference_parameters": {
+          "mass_kg": 0.03
+        }
+      },
+      "affordances": {
+        "graspable": true,
+        "support_surface": "top_face"
+      }
+    },
+    "object.block.blue.v1": {
+      "asset_id": "object.block.blue.v1",
+      "semantic_name": "blue block",
+      "category": "manipulable_object",
+      "version": 1,
+      "lifecycle": {
+        "definition_status": "robodojo_native_asset",
+        "calibration_status": "pending_ssh_sim"
+      },
+      "source": {
+        "reference": "RoboDojo Assets/Object/RoboDojo/Rigid/small_cube/00000",
+        "license_status": "upstream_managed"
+      },
+      "realization": {
+        "kind": "robodojo_native_asset",
+        "uri": "robodojo://Rigid/small_cube/00000",
+        "builder": null
+      },
+      "geometry": {
+        "units": "m",
+        "up_axis": "z",
+        "default_orientation_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bounds_m": [
+          0.05,
+          0.05,
+          0.05
+        ],
+        "native_bounds_m": [
+          0.0192,
+          0.0192,
+          0.0192
+        ],
+        "scale": [
+          2.604167,
+          2.604167,
+          2.604167
+        ],
+        "robodojo_category": "small_cube",
+        "robodojo_category_idx": 0,
+        "base_color_rgb": [
+          0.035,
+          0.32,
+          0.95
+        ]
+      },
+      "physics": {
+        "body_mode": "dynamic",
+        "runtime_parameters": null,
+        "reference_parameters": {
+          "mass_kg": 0.03
+        }
+      },
+      "affordances": {
+        "graspable": true,
+        "support_surface": "top_face"
+      }
+    },
+    "object.block.yellow.v1": {
+      "asset_id": "object.block.yellow.v1",
+      "semantic_name": "yellow block",
+      "category": "manipulable_object",
+      "version": 1,
+      "lifecycle": {
+        "definition_status": "robodojo_native_asset",
+        "calibration_status": "pending_ssh_sim"
+      },
+      "source": {
+        "reference": "RoboDojo Assets/Object/RoboDojo/Rigid/small_cube/00000",
+        "license_status": "upstream_managed"
+      },
+      "realization": {
+        "kind": "robodojo_native_asset",
+        "uri": "robodojo://Rigid/small_cube/00000",
+        "builder": null
+      },
+      "geometry": {
+        "units": "m",
+        "up_axis": "z",
+        "default_orientation_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bounds_m": [
+          0.05,
+          0.05,
+          0.05
+        ],
+        "native_bounds_m": [
+          0.0192,
+          0.0192,
+          0.0192
+        ],
+        "scale": [
+          2.604167,
+          2.604167,
+          2.604167
+        ],
+        "robodojo_category": "small_cube",
+        "robodojo_category_idx": 0,
+        "base_color_rgb": [
+          1.0,
+          0.76,
+          0.02
+        ]
+      },
+      "physics": {
+        "body_mode": "dynamic",
+        "runtime_parameters": null,
+        "reference_parameters": {
+          "mass_kg": 0.03
+        }
+      },
+      "affordances": {
+        "graspable": true,
+        "support_surface": "top_face"
+      }
+    },
+    "object.fruit.pear.v1": {
+      "asset_id": "object.fruit.pear.v1",
+      "semantic_name": "pear",
+      "category": "manipulable_object",
+      "version": 1,
+      "lifecycle": {
+        "definition_status": "procedural_source_requires_usd_port",
+        "calibration_status": "pending_ssh_sim"
+      },
+      "source": {
+        "reference": "robotwin/procedural_t01_fruits.py refined_parametric_v2",
+        "license_status": "repository_owned_definition",
+        "external_asset_manifest": "sources/manifest.json",
+        "external_source_model": "sources/pear/visual.glb"
+      },
+      "realization": {
+        "kind": "usd_rigid_object",
+        "uri": null,
+        "builder": null
+      },
+      "geometry": {
+        "units": "m",
+        "up_axis": "z",
+        "default_orientation_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bounds_m": [
+          0.082,
+          0.06,
+          0.06
+        ]
+      },
+      "physics": {
+        "body_mode": "dynamic",
+        "runtime_parameters": null,
+        "reference_parameters": {
+          "mass_kg": 0.035,
+          "linear_damping": 0.25,
+          "angular_damping": 0.35,
+          "collision_proxy": "box"
+        }
+      },
+      "affordances": {
+        "graspable": true
+      }
+    },
+    "object.fruit.peach.v1": {
+      "asset_id": "object.fruit.peach.v1",
+      "semantic_name": "peach",
+      "category": "manipulable_object",
+      "version": 1,
+      "lifecycle": {
+        "definition_status": "procedural_source_requires_usd_port",
+        "calibration_status": "pending_ssh_sim"
+      },
+      "source": {
+        "reference": "robotwin/procedural_t01_fruits.py refined_parametric_v2",
+        "license_status": "repository_owned_definition",
+        "external_asset_manifest": "sources/manifest.json",
+        "external_source_model": "sources/peach/visual.glb"
+      },
+      "realization": {
+        "kind": "usd_rigid_object",
+        "uri": null,
+        "builder": null
+      },
+      "geometry": {
+        "units": "m",
+        "up_axis": "z",
+        "default_orientation_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bounds_m": [
+          0.062,
+          0.06,
+          0.06
+        ]
+      },
+      "physics": {
+        "body_mode": "dynamic",
+        "runtime_parameters": null,
+        "reference_parameters": {
+          "mass_kg": 0.035,
+          "linear_damping": 0.25,
+          "angular_damping": 0.35,
+          "collision_proxy": "box"
+        }
+      },
+      "affordances": {
+        "graspable": true
+      }
+    },
+    "object.fruit.mandarin.v1": {
+      "asset_id": "object.fruit.mandarin.v1",
+      "semantic_name": "mandarin",
+      "category": "manipulable_object",
+      "version": 1,
+      "lifecycle": {
+        "definition_status": "procedural_source_requires_usd_port",
+        "calibration_status": "pending_ssh_sim"
+      },
+      "source": {
+        "reference": "robotwin/procedural_t01_fruits.py refined_parametric_v2",
+        "license_status": "repository_owned_definition"
+      },
+      "realization": {
+        "kind": "usd_rigid_object",
+        "uri": null,
+        "builder": null
+      },
+      "geometry": {
+        "units": "m",
+        "up_axis": "z",
+        "default_orientation_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bounds_m": [
+          0.06,
+          0.06,
+          0.05
+        ]
+      },
+      "physics": {
+        "body_mode": "dynamic",
+        "runtime_parameters": null,
+        "reference_parameters": {
+          "mass_kg": 0.035,
+          "linear_damping": 0.25,
+          "angular_damping": 0.35,
+          "collision_proxy": "box"
+        }
+      },
+      "affordances": {
+        "graspable": true
+      }
+    },
+    "object.fruit.grapes.v1": {
+      "asset_id": "object.fruit.grapes.v1",
+      "semantic_name": "grapes",
+      "category": "manipulable_object",
+      "version": 1,
+      "lifecycle": {
+        "definition_status": "bundled_robodojo_native_asset",
+        "calibration_status": "pending_physical_pick_place"
+      },
+      "source": {
+        "reference": "RoboDojo Assets/Object/RoboDojo/Rigid/grapes/00000",
+        "license_status": "upstream_managed"
+      },
+      "realization": {
+        "kind": "usd_rigid_object",
+        "uri": "robodojo://Rigid/ego2sim_fruit_grapes/00000",
+        "builder": "tools/import_t1_grapes.py"
+      },
+      "geometry": {
+        "units": "m",
+        "up_axis": "z",
+        "default_orientation_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bounds_m": [
+          0.062,
+          0.056,
+          0.076
+        ],
+        "robodojo_category": "ego2sim_fruit_grapes",
+        "robodojo_category_idx": 0
+      },
+      "physics": {
+        "body_mode": "dynamic",
+        "runtime_parameters": null,
+        "reference_parameters": {
+          "mass_kg": 0.035,
+          "linear_damping": 0.25,
+          "angular_damping": 0.35,
+          "collision_proxy": "convexHull"
+        }
+      },
+      "affordances": {
+        "graspable": true
+      }
+    },
+    "object.fruit.mango.v1": {
+      "asset_id": "object.fruit.mango.v1",
+      "semantic_name": "mango",
+      "category": "manipulable_object",
+      "version": 1,
+      "lifecycle": {
+        "definition_status": "procedural_source_requires_usd_port",
+        "calibration_status": "pending_ssh_sim"
+      },
+      "source": {
+        "reference": "robotwin/procedural_t01_fruits.py refined_parametric_v2",
+        "license_status": "repository_owned_definition",
+        "external_asset_manifest": "sources/manifest.json",
+        "external_source_model": "sources/mango/scene.gltf"
+      },
+      "realization": {
+        "kind": "usd_rigid_object",
+        "uri": null,
+        "builder": null
+      },
+      "geometry": {
+        "units": "m",
+        "up_axis": "z",
+        "default_orientation_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bounds_m": [
+          0.086,
+          0.056,
+          0.054
+        ]
+      },
+      "physics": {
+        "body_mode": "dynamic",
+        "runtime_parameters": null,
+        "reference_parameters": {
+          "mass_kg": 0.035,
+          "linear_damping": 0.25,
+          "angular_damping": 0.35,
+          "collision_proxy": "box"
+        }
+      },
+      "affordances": {
+        "graspable": true
+      }
+    }
+  }
+}

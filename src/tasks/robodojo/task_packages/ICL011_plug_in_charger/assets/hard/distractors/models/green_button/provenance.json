@@ -1,0 +1,16 @@
+{
+  "path": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/button_green/object.usda",
+  "sha256": "a7ed3e6d9044fc3423a691e31526e9ac4d6e74d502d74a2a9d0e56c87e184b3a",
+  "original_provenance": {
+    "selection": "primitive:layered_button",
+    "path": null,
+    "sha256": null,
+    "kind": "complete_procedural_geometry",
+    "semantic_substitute": true,
+    "exact_real_reconstruction": false,
+    "semantic_category": "button_green",
+    "label_zh": "button_green",
+    "user_confirmed_category": false
+  },
+  "conversion": "Removed collision geometry and physics; retained complete visual mesh and materials"
+}

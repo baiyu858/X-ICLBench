@@ -1,0 +1,10 @@
+{
+  "task": "ICL012_insert_tubes",
+  "entry": "tools/run_t12_bimanual.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "hard_entry": "tools/run_t12_bimanual.py",
+  "legacy_name": "T12_insert_tubes"
+}

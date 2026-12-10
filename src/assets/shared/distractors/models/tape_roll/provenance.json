@@ -1,0 +1,7 @@
+{
+  "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/tape_roll/00000/object.usdz",
+  "source_sha256": "a2c23459e19f53a9503d9e761c24a6b677be482928bbac3d0d9b0584997b7b83",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "existing repository asset"
+}

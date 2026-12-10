@@ -1,0 +1,262 @@
+{
+  "schema": "ego2sim.scene_config.v1",
+  "semantic_schema": "ego2sim.t01_pick_place_twin.v1",
+  "task_name": "pick_place_object_twin",
+  "coordinate_frame": {
+    "name": "benchmark_tabletop",
+    "units": "m",
+    "handedness": "right_handed",
+    "origin": "workspace_reference_on_tabletop",
+    "x_axis": "negative_left_arm_side_positive_right_arm_side",
+    "z_axis": "up",
+    "backend_transform": "deferred"
+  },
+  "instruction": {
+    "template": "{tags}Pick up the {target_object} and place it in the green plate.",
+    "target_container": "green plate"
+  },
+  "objects": {
+    "blocks": [
+      "red block",
+      "green block",
+      "blue block",
+      "yellow block"
+    ],
+    "fruits": [
+      "pear",
+      "peach",
+      "mandarin",
+      "grapes",
+      "mango"
+    ]
+  },
+  "layout": {
+    "slot_xy": [
+      [
+        -0.25,
+        -0.2
+      ],
+      [
+        -0.13,
+        -0.22
+      ],
+      [
+        -0.25,
+        -0.08
+      ],
+      [
+        -0.13,
+        -0.06
+      ],
+      [
+        -0.2,
+        0.05
+      ],
+      [
+        0.2,
+        0.05
+      ],
+      [
+        0.13,
+        -0.06
+      ],
+      [
+        0.25,
+        -0.08
+      ],
+      [
+        0.13,
+        -0.22
+      ],
+      [
+        0.25,
+        -0.2
+      ]
+    ],
+    "left_slots": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "right_slots": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "plate_xy": [
+      [
+        0.0,
+        -0.13
+      ],
+      [
+        0.03,
+        -0.12
+      ],
+      [
+        -0.03,
+        -0.12
+      ],
+      [
+        0.0,
+        -0.1
+      ]
+    ],
+    "cloth_colors": [
+      "white",
+      "black",
+      "brown"
+    ],
+    "raised_relation": {
+      "target_object": "red block",
+      "support_object": "yellow block",
+      "relation": "stacked_on"
+    }
+  },
+  "spatial_cells": [
+    {
+      "id": "spatial_plain",
+      "hand_side": null,
+      "cloth_color": "white",
+      "instruction_tags": [],
+      "raised": false
+    },
+    {
+      "id": "spatial_left",
+      "hand_side": "left",
+      "cloth_color": "white",
+      "instruction_tags": [
+        "left"
+      ],
+      "raised": false
+    },
+    {
+      "id": "spatial_left_black",
+      "hand_side": "left",
+      "cloth_color": "black",
+      "instruction_tags": [
+        "left",
+        "black tablecloth"
+      ],
+      "raised": false
+    },
+    {
+      "id": "spatial_right_brown",
+      "hand_side": "right",
+      "cloth_color": "brown",
+      "instruction_tags": [
+        "right",
+        "brown tablecloth"
+      ],
+      "raised": false
+    },
+    {
+      "id": "spatial_right_black",
+      "hand_side": "right",
+      "cloth_color": "black",
+      "instruction_tags": [
+        "right",
+        "black tablecloth"
+      ],
+      "raised": false
+    },
+    {
+      "id": "spatial_left_brown",
+      "hand_side": "left",
+      "cloth_color": "brown",
+      "instruction_tags": [
+        "left",
+        "brown tablecloth"
+      ],
+      "raised": false
+    },
+    {
+      "id": "spatial_left_height",
+      "hand_side": "left",
+      "cloth_color": "white",
+      "instruction_tags": [
+        "left",
+        "height"
+      ],
+      "raised": true
+    }
+  ],
+  "object_cells": [
+    {
+      "id": "object_right_mandarin",
+      "hand_side": "right",
+      "target_object": "mandarin"
+    },
+    {
+      "id": "object_left_peach",
+      "hand_side": "left",
+      "target_object": "peach"
+    },
+    {
+      "id": "object_right_green_block",
+      "hand_side": "right",
+      "target_object": "green block"
+    },
+    {
+      "id": "object_right_yellow_block",
+      "hand_side": "right",
+      "target_object": "yellow block"
+    },
+    {
+      "id": "object_right_pear",
+      "hand_side": "right",
+      "target_object": "pear"
+    },
+    {
+      "id": "object_right_blue_block",
+      "hand_side": "right",
+      "target_object": "blue block"
+    },
+    {
+      "id": "object_left_yellow_block",
+      "hand_side": "left",
+      "target_object": "yellow block"
+    }
+  ],
+  "profiles": {
+    "support_20": 20,
+    "spatial_eval_60": 60,
+    "object_eval_56": 56,
+    "all_eval_100": 100
+  },
+  "split": {
+    "support_arrangement_ids": [
+      0,
+      1
+    ],
+    "evaluation_arrangement_id_min": 2
+  },
+  "success": {
+    "predicate": "object_in_container",
+    "input_source": "simulator_ground_truth_state",
+    "horizontal_radius_m": 0.085,
+    "target_above_support_surface": true,
+    "reject_wrong_object_inside_container": true,
+    "target_linear_speed_max_mps": 0.08,
+    "target_angular_speed_max_radps": 0.8,
+    "both_grippers_open": true,
+    "required_consecutive_steps": 1
+  },
+  "deferred_backend_bindings": [
+    "robot_embodiment",
+    "controller",
+    "action_space",
+    "asset_usd_paths",
+    "physics_materials"
+  ],
+  "runtime_scene": {
+    "template": null,
+    "camera_profile": "../../shared_runtime/camera_profile.py",
+    "robot_layout": "RoboDojo/env_cfg/robot/dual_x5.yml",
+    "support_surface_z_m": 0.765,
+    "legacy_saved_layout_support_surface_z_m": 0.768
+  }
+}

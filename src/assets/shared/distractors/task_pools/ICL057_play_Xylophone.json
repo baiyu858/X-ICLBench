@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "policy": "task15_episode9to11_train50_eval25_shared_v2",
+  "task_id": "ICL057_play_Xylophone",
+  "seed": 0,
+  "pool_size": 15,
+  "catalog_sha256": "2df47d1ad459f4e9b5fc725b72b09e935f19e1fd26a5013e662ff809d8437f55",
+  "pools": {
+    "train": [
+      "banana",
+      "button_green",
+      "camera",
+      "coaster",
+      "eggplant",
+      "eraser",
+      "mineral_water_bottle",
+      "pink_cup",
+      "plate_blue",
+      "plate_pink",
+      "potato",
+      "red_food_tongs",
+      "remote_control",
+      "square_block_3",
+      "tape_roll"
+    ],
+    "eval": [
+      "bowl_blue",
+      "camera",
+      "gamepad",
+      "key",
+      "keyboard",
+      "laptop",
+      "mandarin",
+      "notebook",
+      "pink_cup",
+      "plug",
+      "remote_control",
+      "screwdriver",
+      "square_block_5",
+      "table_tennis_paddle",
+      "trophy"
+    ]
+  },
+  "excluded_asset_ids": [
+    "xylophone"
+  ],
+  "episode_ranges": {
+    "train": [
+      0,
+      49
+    ],
+    "eval": [
+      50,
+      74
+    ]
+  },
+  "pool_sha256": "ff564fe64ae6b8effca2152b5c1537c2aa95a151700b5d1a3e0eda0c4d0af873"
+}

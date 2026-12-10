@@ -1,0 +1,37 @@
+{
+  "schema": "ego2sim.robodojo_upstream.v1",
+  "repository": "https://github.com/RoboDojo-Benchmark/RoboDojo.git",
+  "branch": "main",
+  "commit": "2184bf8844ea9d205382c4aefa3a694311418251",
+  "pinned_on": "2026-08-22",
+  "runtime_reference": {
+    "isaac_sim": "5.1.0",
+    "source": "Dockerfile"
+  },
+  "verified_interfaces": {
+    "task_base": {
+      "path": "env/environment/task_env.py",
+      "import": "env.environment.task_env.TaskEnv"
+    },
+    "task_registry": {
+      "path": "task/RoboDojo/task_registry.py",
+      "loader": "load_task_class",
+      "naming_contract": "task module, exported class, and YAML basename equal runtime task name"
+    },
+    "task_example": "task/RoboDojo/tasks/general_pickup.py",
+    "task_config_dir": "task/RoboDojo/config",
+    "step_input": "List[ControlSeq]"
+  },
+  "observed_robot_support": {
+    "robot_classes": ["x5", "franka"],
+    "robot_configs": ["dual_x5", "dual_x5_and_franka_competition"],
+    "aloha_available": false
+  },
+  "selected_runtime": {
+    "config_name": "arx_x5",
+    "robot_config": "dual_x5",
+    "control_family": "ee",
+    "selection_status": "frozen"
+  },
+  "usage": "The SSH RoboDojo checkout must match this commit before installing or validating the Ego2Sim task overlay."
+}

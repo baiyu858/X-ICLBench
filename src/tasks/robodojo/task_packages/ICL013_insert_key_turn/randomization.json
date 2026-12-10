@@ -1,0 +1,11 @@
+{
+  "layout": {
+    "mode": "official_saved_layouts",
+    "source": "asset_root(repo)/Eval_Layout/RoboDojo/arx_x5",
+    "selection": "seed modulo sorted insert_key layouts",
+    "pose_adaptation": "replace static slot at its saved origin with dynamic padlock; rotate body reference -60deg around slot-local Z"
+  },
+  "table_visual": "shared_runtime.official_scene.DEFAULT_SCENE_PROFILE fixed T11 episode002 RGB (0.352332, 0.250585, 0.149786) for Clean; Hard groups must declare an explicit override",
+  "physics_randomization": false,
+  "mechanism": "fixed v2 thresholds; no mass or joint randomization"
+}

@@ -1,0 +1,11 @@
+{
+  "selection": "primitive:box",
+  "path": null,
+  "sha256": null,
+  "kind": "complete_procedural_geometry",
+  "semantic_substitute": true,
+  "exact_real_reconstruction": false,
+  "semantic_category": "cube_magenta_small",
+  "label_zh": "cube_magenta_small",
+  "user_confirmed_category": false
+}

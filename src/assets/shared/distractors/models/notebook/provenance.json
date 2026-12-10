@@ -1,0 +1,7 @@
+{
+  "source": "${XICLBENCH_DATA_ROOT}/base0.glb",
+  "source_sha256": "5af1fb5c6e73081ddbf4bdffde1e0f2c17360f0eb88e975bd016b693ac48dfde",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "Existing book mesh used as a paper notebook; not a laptop"
+}

@@ -1,0 +1,450 @@
+{
+  "catalog_sha256": "2df47d1ad459f4e9b5fc725b72b09e935f19e1fd26a5013e662ff809d8437f55",
+  "task_count": 17,
+  "status": "passed",
+  "scope": "CPU sampling on synthetic 3m x 2m table; not per-task scene/physics validation",
+  "tasks": [
+    {
+      "task_id": "ICL004_put_object_cabinet",
+      "status": "passed",
+      "boundary_episodes": [
+        {
+          "episode_index": 0,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 49,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 50,
+          "split": "eval",
+          "count": 10
+        },
+        {
+          "episode_index": 74,
+          "split": "eval",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "task_id": "ICL015_build_tower_precision",
+      "status": "passed",
+      "boundary_episodes": [
+        {
+          "episode_index": 0,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 49,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 50,
+          "split": "eval",
+          "count": 10
+        },
+        {
+          "episode_index": 74,
+          "split": "eval",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "task_id": "ICL057_play_Xylophone",
+      "status": "passed",
+      "boundary_episodes": [
+        {
+          "episode_index": 0,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 49,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 50,
+          "split": "eval",
+          "count": 10
+        },
+        {
+          "episode_index": 74,
+          "split": "eval",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "task_id": "ICL059_push_T",
+      "status": "passed",
+      "boundary_episodes": [
+        {
+          "episode_index": 0,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 49,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 50,
+          "split": "eval",
+          "count": 10
+        },
+        {
+          "episode_index": 74,
+          "split": "eval",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "task_id": "ICL060_put_bottles_into_dustbin",
+      "status": "passed",
+      "boundary_episodes": [
+        {
+          "episode_index": 0,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 49,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 50,
+          "split": "eval",
+          "count": 10
+        },
+        {
+          "episode_index": 74,
+          "split": "eval",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "task_id": "ICL062_stack_bowls",
+      "status": "passed",
+      "boundary_episodes": [
+        {
+          "episode_index": 0,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 49,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 50,
+          "split": "eval",
+          "count": 10
+        },
+        {
+          "episode_index": 74,
+          "split": "eval",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "task_id": "ICL001_pick_place_block",
+      "status": "passed",
+      "boundary_episodes": [
+        {
+          "episode_index": 0,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 49,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 50,
+          "split": "eval",
+          "count": 10
+        },
+        {
+          "episode_index": 74,
+          "split": "eval",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "task_id": "ICL002_hanging_mug",
+      "status": "passed",
+      "boundary_episodes": [
+        {
+          "episode_index": 0,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 49,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 50,
+          "split": "eval",
+          "count": 10
+        },
+        {
+          "episode_index": 74,
+          "split": "eval",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "task_id": "ICL005_beat_block_hammer",
+      "status": "passed",
+      "boundary_episodes": [
+        {
+          "episode_index": 0,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 49,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 50,
+          "split": "eval",
+          "count": 10
+        },
+        {
+          "episode_index": 74,
+          "split": "eval",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "task_id": "ICL011_plug_in_charger",
+      "status": "passed",
+      "boundary_episodes": [
+        {
+          "episode_index": 0,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 49,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 50,
+          "split": "eval",
+          "count": 10
+        },
+        {
+          "episode_index": 74,
+          "split": "eval",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "task_id": "ICL012_insert_tubes",
+      "status": "passed",
+      "boundary_episodes": [
+        {
+          "episode_index": 0,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 49,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 50,
+          "split": "eval",
+          "count": 10
+        },
+        {
+          "episode_index": 74,
+          "split": "eval",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "task_id": "ICL013_insert_key",
+      "status": "passed",
+      "boundary_episodes": [
+        {
+          "episode_index": 0,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 49,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 50,
+          "split": "eval",
+          "count": 10
+        },
+        {
+          "episode_index": 74,
+          "split": "eval",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "task_id": "ICL013_insert_key_turn",
+      "status": "passed",
+      "boundary_episodes": [
+        {
+          "episode_index": 0,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 49,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 50,
+          "split": "eval",
+          "count": 10
+        },
+        {
+          "episode_index": 74,
+          "split": "eval",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "task_id": "ICL014_fasten_screws",
+      "status": "passed",
+      "boundary_episodes": [
+        {
+          "episode_index": 0,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 49,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 50,
+          "split": "eval",
+          "count": 10
+        },
+        {
+          "episode_index": 74,
+          "split": "eval",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "task_id": "ICL035_fill_pen_holder",
+      "status": "passed",
+      "boundary_episodes": [
+        {
+          "episode_index": 0,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 49,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 50,
+          "split": "eval",
+          "count": 10
+        },
+        {
+          "episode_index": 74,
+          "split": "eval",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "task_id": "ICL020_press_button_sequence",
+      "status": "passed",
+      "boundary_episodes": [
+        {
+          "episode_index": 0,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 49,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 50,
+          "split": "eval",
+          "count": 10
+        },
+        {
+          "episode_index": 74,
+          "split": "eval",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "task_id": "ICL032_sort_blocks_size",
+      "status": "passed",
+      "boundary_episodes": [
+        {
+          "episode_index": 0,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 49,
+          "split": "train",
+          "count": 11
+        },
+        {
+          "episode_index": 50,
+          "split": "eval",
+          "count": 10
+        },
+        {
+          "episode_index": 74,
+          "split": "eval",
+          "count": 10
+        }
+      ]
+    }
+  ]
+}

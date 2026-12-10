@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "policy": "task15_episode9to11_train50_eval25_shared_v2",
+  "task_id": "ICL015_build_tower_precision",
+  "seed": 0,
+  "pool_size": 15,
+  "catalog_sha256": "60781fe913e17d2f6260c7f92725bfb9698d8519e2c6bfa98899a8f563ba5fb1",
+  "pools": {
+    "train": [
+      "button_blue",
+      "button_green",
+      "button_yellow",
+      "coaster",
+      "eraser",
+      "key",
+      "lemon",
+      "mandarin",
+      "nut",
+      "peach",
+      "screw",
+      "socket",
+      "starfruit",
+      "strawberry",
+      "tape_roll"
+    ],
+    "eval": [
+      "alarm_clock",
+      "button_green",
+      "eraser",
+      "key",
+      "lemon",
+      "mandarin",
+      "mouse",
+      "nut",
+      "perfume",
+      "scissors",
+      "screw",
+      "socket",
+      "stapler",
+      "strawberry",
+      "tape_roll"
+    ]
+  },
+  "excluded_asset_ids": [
+    "building_block_blue",
+    "cube_coral",
+    "cube_magenta_small",
+    "cube_pink",
+    "rubiks_cube",
+    "wood_block"
+  ],
+  "episode_ranges": {
+    "train": [
+      0,
+      49
+    ],
+    "eval": [
+      50,
+      74
+    ]
+  },
+  "pool_sha256": "bffdbd16a40fd3219f1000e686f1c104f6d596c6a2babd89595e58608ac52c8e"
+}

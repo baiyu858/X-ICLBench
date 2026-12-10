@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "assets": {
+    "pear": {
+      "size_confirmed": true,
+      "size_axis": "z",
+      "target_size_m": 0.1,
+      "size_basis": "user_confirmed_2026-10-14; uniform scaling preserving source proportions",
+      "density_kg_m3": 950.0
+    },
+    "orange": {
+      "size_confirmed": true,
+      "size_axis": "z",
+      "target_size_m": 0.075,
+      "size_basis": "user_confirmed_2026-10-14; uniform scaling preserving source proportions",
+      "density_kg_m3": 950.0
+    },
+    "peach": {
+      "size_confirmed": true,
+      "size_axis": "x",
+      "target_size_m": 0.075,
+      "size_basis": "user_confirmed_2026-10-14; uniform scaling preserving source proportions",
+      "density_kg_m3": 950.0
+    },
+    "mango": {
+      "size_confirmed": true,
+      "size_axis": "x",
+      "target_size_m": 0.1,
+      "size_basis": "user_confirmed_2026-10-14; uniform scaling preserving source proportions",
+      "density_kg_m3": 950.0
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "usd_parses": true,
+  "default_prim": "/Fruit",
+  "relative_dependencies_exist": true,
+  "material_bindings_valid": true,
+  "units": "m",
+  "up_axis": "Z",
+  "bounds_m": {
+    "visual": [
+      [
+        -0.05000000074505806,
+        -0.03537676855921745,
+        -0.03127177804708481
+      ],
+      [
+        0.05000000074505806,
+        0.03537676855921745,
+        0.03127177804708481
+      ]
+    ],
+    "collision": [
+      [
+        -0.05000000074505806,
+        -0.03537676855921745,
+        -0.03127177804708481
+      ],
+      [
+        0.05000000074505806,
+        0.03537676855921745,
+        0.03127177804708481
+      ]
+    ]
+  },
+  "dimensions_confirmed": true,
+  "gpu_rtx_preview": "not_run_no_available_NVIDIA_driver",
+  "visual_extents_m": [
+    0.10000000149011612,
+    0.0707535371184349,
+    0.06254355609416962
+  ],
+  "origin_verified": "visual_AABB_center",
+  "closed_convex_collision_parts": [
+    {
+      "prim": "/Fruit/Collision/hull_0",
+      "closed": true,
+      "vertices": 144
+    }
+  ],
+  "static_physics_test": "not_run_no_available_NVIDIA_driver",
+  "physical_calibration": "pending",
+  "overall_status": "cpu_validated_gpu_pending"
+}

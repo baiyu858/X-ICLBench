@@ -1,0 +1,450 @@
+{
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "sealed_water_bottle",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "notebook",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "eraser",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "tissue_box",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "key",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "coaster",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "phone",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "starfruit",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "starfruit",
+    "variant_id": "pose_01"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "banana",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "mandarin",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "mandarin",
+    "variant_id": "pose_01"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "red_food_tongs",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "red_food_tongs",
+    "variant_id": "pose_01"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "peach",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "peach",
+    "variant_id": "pose_01"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "pear",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "toaster",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "pink_cup",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "pink_cup",
+    "variant_id": "pose_01"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "mango",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "mango",
+    "variant_id": "pose_01"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "pumpkin",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "pumpkin",
+    "variant_id": "pose_01"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "onion",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "onion",
+    "variant_id": "pose_01"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "potato",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "eggplant",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "green_pepper",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "green_pepper",
+    "variant_id": "pose_01"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "headphones",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "wood_block",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "wood_block",
+    "variant_id": "pose_01"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "wood_block",
+    "variant_id": "pose_02"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "wood_block",
+    "variant_id": "pose_03"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "wood_block",
+    "variant_id": "pose_04"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "wood_block",
+    "variant_id": "pose_05"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "building_block_blue",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "building_block_blue",
+    "variant_id": "pose_01"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "building_block_blue",
+    "variant_id": "pose_02"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "building_block_blue",
+    "variant_id": "pose_03"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "building_block_blue",
+    "variant_id": "pose_04"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "button_green",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "button_green",
+    "variant_id": "pose_01"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "button_green",
+    "variant_id": "pose_02"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "button_green",
+    "variant_id": "pose_03"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "button_green",
+    "variant_id": "pose_04"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "plug",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "socket",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "bowl_blue",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "bowl_blue",
+    "variant_id": "pose_01"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "bowl_blue",
+    "variant_id": "pose_02"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "plate_pale_green",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "plate_pale_green",
+    "variant_id": "pose_01"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "plate_pale_green",
+    "variant_id": "pose_02"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "plate_pale_green",
+    "variant_id": "pose_03"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "plate_pale_green",
+    "variant_id": "pose_04"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "laptop",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "calculator",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "toy_car",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "alarm_clock",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "stapler",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "screwdriver",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "milk_carton",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "rubiks_cube",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "mouse",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "keyboard",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "small_speaker",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "perfume",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "shampoo",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "kettle",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "globe",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "trophy",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "ceramic_cup",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "ballpoint_pen",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "tape_roll",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "remote_control",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "comb",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "xylophone",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "pen",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "mineral_water_bottle",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "screw",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "nut",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "camera",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "mug_rack",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "cereal_box",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "badminton_racket",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "table_tennis_paddle",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "gamepad",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "mini_fan",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "scissors",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "desk_lamp",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "pencil_case",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "toy_airplane",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "earbud_case",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "glasses",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "cube_pink",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "carrot",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "green_long_pepper",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "button_yellow",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "lemon",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "button_blue",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "cube_magenta_small",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "spoon_white_blue",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "strawberry",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "pink_clip",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/physical_rest.usdc": {
+    "asset_id": "cube_coral",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/tools/unified_release_20261116/corrected_source_references/plate_blue_pose_00.usdc": {
+    "asset_id": "plate_blue",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_SHARED_ASSETS}/distractors/unified/repairs/zyserver_eraser_headphones_20261117/faithful_candidates/eraser/object.usdc": {
+    "asset_id": "eraser",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/object.usdz": {
+    "asset_id": "eraser",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_SHARED_ASSETS}/distractors/unified/repairs/zyserver_eraser_headphones_20261117/faithful_candidates/headphones/object.usdc": {
+    "asset_id": "headphones",
+    "variant_id": "pose_00"
+  },
+  "${XICLBENCH_DATA_ROOT}/object.usdz": {
+    "asset_id": "headphones",
+    "variant_id": "pose_00"
+  }
+}

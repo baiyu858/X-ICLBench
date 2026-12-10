@@ -1,0 +1,163 @@
+{
+  "objects": [
+    {
+      "instance_id": "mug0",
+      "asset_id": "official_mug_00007",
+      "role": "target",
+      "asset_path": "${XICLBENCH_TASK_PACKAGES}/ICL002_hanging_mug/assets/hard_cup_visual_repair/mug/00007/object.usda",
+      "representation": "official_native_mug_original_size",
+      "pixel_bbox_xyxy": [
+        790,
+        355,
+        973,
+        531
+      ],
+      "position_uncertainty_m": 0.02,
+      "yaw_ambiguity_deg": 20,
+      "physics_validation_required": true,
+      "position_m": [
+        0.17643423538933597,
+        -0.03734451222457263,
+        0.8061480009555817
+      ],
+      "quaternion_wxyz": [
+        0.6240695790884637,
+        0.0,
+        0.0,
+        0.7813687736634654
+      ],
+      "scale_xyz": [
+        1.0,
+        1.0,
+        1.2
+      ],
+      "yaw_deg": 102.77214085776924,
+      "measurement": {
+        "method": "calibrated_rim_radius_height_and_visible_handle",
+        "rim_center_uv": [
+          881.5,
+          450.5
+        ],
+        "rim_radius_px": 71.5,
+        "rim_radius_m": 0.05973778227734031,
+        "rim_height_m": 0.08594470508356955,
+        "rim_detector": "RGB_rim_circle",
+        "handle_center_uv": [
+          925.0,
+          368.0
+        ],
+        "handle_direction_status": "observed_outside_rim",
+        "anisotropic_scaling": true
+      },
+      "fit": {
+        "method": "rim_handle_pose_observed_to_native_surface_check",
+        "observed_samples": 1502,
+        "trimmed_80pct_rmse_m": 0.006001584623238142,
+        "median_surface_error_m": 0.006151175910561916,
+        "p90_surface_error_m": 0.017704851542003165,
+        "full_6d_pose_calibrated": false
+      },
+      "reference_asset_path": "${XICLBENCH_TASK_PACKAGES}/ICL002_hanging_mug/assets/t02_usd_bundle/assets/mug/00008/object.usdz",
+      "random_addition": false,
+      "hard_size_override": {
+        "reason": "restore_official_native_size",
+        "previous_scale_xyz": [
+          1.2857585430285963,
+          1.2857585430285963,
+          1.2532036709859962
+        ],
+        "previous_position_m": [
+          0.19554023684828806,
+          -0.06962742773543162,
+          0.807972350207511
+        ],
+        "source_measurement_is_historical": true
+      },
+      "official_default_orientation": {
+        "quaternion_wxyz": [
+          0.6240695790884637,
+          0.0,
+          0.0,
+          0.7813687736634654
+        ],
+        "source": "${XICLBENCH_TASK_PACKAGES}/ICL002_hanging_mug/assets/official_layouts/arx_x5/0/hang_mugs_0.json",
+        "label": "mug2"
+      },
+      "category_idx": 7,
+      "replacement_provenance": {
+        "asset_id": "mug_wide_pink_handle",
+        "category_idx": 8,
+        "scale_xyz": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "position_m": [
+          0.19554023684828806,
+          -0.06962742773543162,
+          0.7992899970710278
+        ],
+        "reason": "user_requested_replace_tapered_wide_cup_keep_printed_cylinder"
+      },
+      "height_change_provenance": {
+        "source_layout": "${XICLBENCH_TASK_PACKAGES}/ICL002_hanging_mug/layout/hard_official_mug7_replace_wide_20261110/layouts/session_049.json",
+        "previous_scale_xyz": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "height_multiplier": 1.2
+      },
+      "visual_material_repair": {
+        "source_asset": "${XICLBENCH_TASK_PACKAGES}/ICL002_hanging_mug/assets/t02_usd_bundle/assets/mug/00007/object.usdz",
+        "material": "ceramic",
+        "geometry_unchanged": true,
+        "scale_unchanged": true,
+        "mass_and_collision_unchanged": true
+      }
+    },
+    {
+      "instance_id": "cup_holder",
+      "asset_id": "wooden_mug_rack",
+      "role": "fixture",
+      "asset_path": "${XICLBENCH_TASK_PACKAGES}/ICL002_hanging_mug/assets/t02_usd_bundle/assets/cup_holder/00000/object.usdz",
+      "representation": "native_functional_mesh_fitted_to_observed_depth",
+      "pixel_bbox_xyxy": [
+        458,
+        127,
+        689,
+        434
+      ],
+      "position_uncertainty_m": 0.02,
+      "yaw_ambiguity_deg": 180,
+      "physics_validation_required": true,
+      "position_m": [
+        -0.10874843869267559,
+        -0.041791771586649505,
+        0.9191450109522818
+      ],
+      "quaternion_wxyz": [
+        0.25631803910553186,
+        0.0,
+        0.0,
+        -0.9665925009170592
+      ],
+      "scale_xyz": [
+        0.8836414064424812,
+        0.8836414064424812,
+        0.8836414064424812
+      ],
+      "yaw_deg": 244.13469388263036,
+      "fit": {
+        "method": "grounded_yaw_scale_trimmed_nearest_surface_multistart",
+        "observed_samples": 850,
+        "trimmed_80pct_rmse_m": 0.013690853240755984,
+        "median_surface_error_m": 0.011361105348280566,
+        "p90_surface_error_m": 0.03231047931744248,
+        "full_6d_pose_calibrated": false
+      },
+      "reference_asset_path": "${XICLBENCH_TASK_PACKAGES}/ICL002_hanging_mug/assets/t02_usd_bundle/assets/cup_holder/00000/object.usdz",
+      "random_addition": false
+    }
+  ]
+}

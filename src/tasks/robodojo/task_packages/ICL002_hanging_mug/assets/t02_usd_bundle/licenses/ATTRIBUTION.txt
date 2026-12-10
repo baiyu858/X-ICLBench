@@ -1,0 +1,14 @@
+Task source: RoboDojo-Benchmark/RoboDojo, task/RoboDojo/tasks/hang_mugs.py
+Upstream URL: https://github.com/RoboDojo-Benchmark/RoboDojo
+Assets: locally installed RoboDojo Assets/Object/RoboDojo/Rigid/mug/00000..00009
+        and Assets/Object/RoboDojo/Geometry/cup_holder/00000.
+Task package mapping: Ego2SimSkill ICL002_hanging_mug.
+
+Original USDZ archives, metadata, descriptions and saved layouts are copied
+without modification. SHA256 and the local source code revision are recorded
+in the adjacent asset manifest. The scene layer replaces the environment with
+Ego2SimSkill shared_runtime and configures native rigid/static object behavior.
+
+robodojo_code_LICENSE.txt is the license accompanying the local code checkout.
+It does not establish a separate license grant for third-party object assets.
+Any asset repository license copied alongside this file applies on its own terms.

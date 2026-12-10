@@ -1,0 +1,38 @@
+{
+  "status": "excluded_from_sampling",
+  "reason": "User requested an existing RoboTwin/RoboDojo backpack asset before proceeding with any custom model.",
+  "assets": [
+    {
+      "id": "t11_school_bag",
+      "label_zh": "黑色双肩包",
+      "kind": "usd",
+      "path": "models/school_bag/backpack.usdc",
+      "size_m": [
+        0.22,
+        0.243,
+        0.28
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "334a08a35ff923d998933d00c9a021fe9f0f78b781af3f514bd1794bb93492da",
+      "dependencies": {},
+      "tags": [
+        "t11",
+        "hard",
+        "visual_only",
+        "school_bag",
+        "backpack"
+      ],
+      "provenance": {
+        "source_kind": "complete_procedural_geometry",
+        "semantic_category": "backpack",
+        "label_zh": "黑色双肩包",
+        "description": "Rounded black fabric backpack with two separate curved shoulder straps, back pad, front pocket, zipper pulls and lower strap buckles",
+        "dimensions_policy": "22 cm wide, 28 cm tall; depth includes curved shoulder straps",
+        "physics": "visual_only_no_collisions",
+        "replaces": "Official Clutter/bag/00000 satchel; replaced at user request"
+      }
+    }
+  ]
+}

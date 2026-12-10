@@ -1,0 +1,6 @@
+{
+  "mode": "official_embodiment",
+  "embodiment": "arx_x5",
+  "robot_mounts": "official env_cfg/arx_x5.yml and selected saved layout",
+  "task_local_mount_overrides": false
+}

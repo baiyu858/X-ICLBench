@@ -1,0 +1,8 @@
+{
+  "selection": "primitive:cylinder",
+  "path": null,
+  "sha256": null,
+  "kind": "complete_procedural_geometry",
+  "semantic_substitute": true,
+  "exact_real_reconstruction": false
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "policy": "task15_episode9to11_train50_eval25_shared_v2",
+  "task_id": "ICL012_insert_tubes",
+  "seed": 0,
+  "pool_size": 15,
+  "catalog_sha256": "60781fe913e17d2f6260c7f92725bfb9698d8519e2c6bfa98899a8f563ba5fb1",
+  "pools": {
+    "train": [
+      "ballpoint_pen",
+      "banana",
+      "bowl_blue",
+      "building_block_blue",
+      "button_blue",
+      "mandarin",
+      "mug_rack",
+      "notebook",
+      "onion",
+      "pen",
+      "phone",
+      "pink_cup",
+      "plug",
+      "pumpkin",
+      "toaster"
+    ],
+    "eval": [
+      "alarm_clock",
+      "badminton_racket",
+      "ballpoint_pen",
+      "banana",
+      "bowl_blue",
+      "cereal_box",
+      "comb",
+      "kettle",
+      "notebook",
+      "nut",
+      "pen",
+      "remote_control",
+      "shampoo",
+      "small_speaker",
+      "stapler"
+    ]
+  },
+  "excluded_asset_ids": [],
+  "episode_ranges": {
+    "train": [
+      0,
+      49
+    ],
+    "eval": [
+      50,
+      74
+    ]
+  },
+  "pool_sha256": "613a68008512effc4e1ab903a1e4701f456f7822c761eff702d47818c807b404"
+}

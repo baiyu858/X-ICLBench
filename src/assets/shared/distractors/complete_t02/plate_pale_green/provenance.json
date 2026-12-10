@@ -1,0 +1,11 @@
+{
+  "selection": "raw:003_plate/visual/base0.glb",
+  "path": "${XICLBENCH_DATA_ROOT}/base0.glb",
+  "sha256": "557429b6d585ff8b511428cb5726332a45bfc54f50537c9b5fa6ba60b08a39e0",
+  "kind": "existing_complete_mesh",
+  "semantic_substitute": true,
+  "exact_real_reconstruction": false,
+  "semantic_category": "plate_pale_green",
+  "label_zh": "plate_pale_green",
+  "user_confirmed_category": false
+}

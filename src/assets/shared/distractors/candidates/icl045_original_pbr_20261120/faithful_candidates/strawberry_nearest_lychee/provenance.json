@@ -1,0 +1,12 @@
+{
+  "source": "${XICLBENCH_TASK_PACKAGES}/ICL045_press_by_number_memory/reports/inventory_nearest_conversion_v8/strawberry_nearest_lychee/converted.usda",
+  "source_sha256": "9a1a5fbe71de20d40216cfcd412c6eb55d739a409ac1a27336456f85966f3e61",
+  "import_method": "source_shader_graph_and_face_material_preserved_v1",
+  "fidelity": {
+    "policy": "source_material_graph_fidelity_v1",
+    "passed": true,
+    "source_signature_sha256": "04e4838d0fe86a0c1ae5ae7d8db8bf03c95b07592e125e0ec5584cb7d10b184f",
+    "source_shader_graphs_preserved": true,
+    "real_render_approved": false
+  }
+}

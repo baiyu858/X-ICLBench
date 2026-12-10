@@ -1,0 +1,1096 @@
+{
+  "schema_version": 1,
+  "task_id": "ICL062_stack_bowls",
+  "split": "hard",
+  "assets": [
+    {
+      "id": "mango_red_yellow",
+      "label_zh": "芒果",
+      "usd": "assets/hard/models/mango_red_yellow/model.usdc",
+      "size_m": [
+        0.10000000149011612,
+        0.06499999761581421,
+        0.054999999701976776
+      ],
+      "bounds_min_m": [
+        -0.05000000074505806,
+        -0.032499998807907104,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "347a725159ba695cb36871721847840e9e50a66fcccb04d4aecc9c232144e4e1",
+      "dependencies": {
+        "assets/hard/models/mango_red_yellow/model.usdc": "347a725159ba695cb36871721847840e9e50a66fcccb04d4aecc9c232144e4e1",
+        "assets/hard/models/mango_red_yellow/object.usda": "4eedc2210e12ce05377ed2cdda651fb200f4fbd074f487bb742856689e89679b",
+        "assets/hard/models/mango_red_yellow/texture_000.png": "bd3f421fec41858f1476bccfbc94f91592ba48877f5b48363876eb0837dea442",
+        "assets/hard/models/mango_red_yellow/provenance.json": "834f1c1adaf1ba65172b822534c5d4c811cb9c80e079bacd9dd5d91f78b3f03d"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/mango_red_yellow/object.usda",
+      "source_sha256": "4eedc2210e12ce05377ed2cdda651fb200f4fbd074f487bb742856689e89679b",
+      "provenance": {
+        "selection": "official:Rigid/ego2sim_fruit_mango/00000",
+        "path": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/ego2sim_fruit_mango/00000/object.usd",
+        "sha256": "5f90740dcba15b8cf0f4979282e2c8e757beafb48f8d867aa5597d9891d2f94b",
+        "kind": "existing_complete_mesh",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false,
+        "semantic_category": "mango_red_yellow",
+        "label_zh": "mango_red_yellow",
+        "user_confirmed_category": false
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "peach",
+      "label_zh": "桃子",
+      "usd": "assets/hard/models/peach/model.usdc",
+      "size_m": [
+        0.06499999761581421,
+        0.06499999761581421,
+        0.05999999865889549
+      ],
+      "bounds_min_m": [
+        -0.032499998807907104,
+        -0.032499998807907104,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "b8226b1b866fda7782d958b8ddbb1dcc1be80c32f8cac53669ed8d7b06a50e18",
+      "dependencies": {
+        "assets/hard/models/peach/model.usdc": "b8226b1b866fda7782d958b8ddbb1dcc1be80c32f8cac53669ed8d7b06a50e18",
+        "assets/hard/models/peach/object.usda": "be0dfe58e090c856e9218d939683837e7b6ca4c30b216fe957b8fb0bfbe25505",
+        "assets/hard/models/peach/texture_000.png": "329959a8a54589be867efa6ad912f7338ccbf729f43dba8eff4f3c5cc0888c31",
+        "assets/hard/models/peach/provenance.json": "6a2e047ceecf9cc8a960512ca94689ec83211b9742846b073e95e03d03227f2e"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/peach/object.usda",
+      "source_sha256": "be0dfe58e090c856e9218d939683837e7b6ca4c30b216fe957b8fb0bfbe25505",
+      "provenance": {
+        "selection": "official:Rigid/ego2sim_fruit_peach/00000",
+        "path": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/ego2sim_fruit_peach/00000/object.usd",
+        "sha256": "1e6837a2f4de26bd0e0ddaf3d3146e2a069dcb5fd2626fae35ed78bf866b6c47",
+        "kind": "existing_complete_mesh",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false,
+        "semantic_category": "peach",
+        "label_zh": "peach",
+        "user_confirmed_category": false
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "cube_pink",
+      "label_zh": "粉色物块",
+      "usd": "assets/hard/models/cube_pink/model.usdc",
+      "size_m": [
+        0.06499999761581421,
+        0.06499999761581421,
+        0.06499999761581421
+      ],
+      "bounds_min_m": [
+        -0.032499998807907104,
+        -0.032499998807907104,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "6461ec3087337f794b882781c6c5e5f27c50d9c665089ae79b59350246f5f0f9",
+      "dependencies": {
+        "assets/hard/models/cube_pink/model.usdc": "6461ec3087337f794b882781c6c5e5f27c50d9c665089ae79b59350246f5f0f9",
+        "assets/hard/models/cube_pink/object.usda": "0026cf39192ea6609039e64bb70a4b88b8492159d055ed3920fb9c9522ebd05e",
+        "assets/hard/models/cube_pink/provenance.json": "35f31c64143382076acad2e0c62140d1b8c650e1092eb87a99433964876179eb"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/cube_pink/object.usda",
+      "source_sha256": "0026cf39192ea6609039e64bb70a4b88b8492159d055ed3920fb9c9522ebd05e",
+      "provenance": {
+        "selection": "primitive:box",
+        "path": null,
+        "sha256": null,
+        "kind": "complete_procedural_geometry",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false,
+        "semantic_category": "cube_pink",
+        "label_zh": "cube_pink",
+        "user_confirmed_category": false
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "green_long_pepper",
+      "label_zh": "长青椒",
+      "usd": "assets/hard/models/green_long_pepper/model.usdc",
+      "size_m": [
+        0.1599999964237213,
+        0.03500000014901161,
+        0.03500000014901161
+      ],
+      "bounds_min_m": [
+        -0.07999999821186066,
+        -0.017500000074505806,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "1ac21a06c186bcdd5b1a137d08aab2f3fe21ed767666b9a106fafe71739f169c",
+      "dependencies": {
+        "assets/hard/models/green_long_pepper/model.usdc": "1ac21a06c186bcdd5b1a137d08aab2f3fe21ed767666b9a106fafe71739f169c",
+        "assets/hard/models/green_long_pepper/object.usda": "0dd9f2bdd998abbe42df6ee3a9b3fd672e4fd2655f1361be7d50ca433809a2f9",
+        "assets/hard/models/green_long_pepper/provenance.json": "c2a3cd49a9cd515399a46bf601d6729b34bb1614b181578316ebdba98f4539eb"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/green_long_pepper/object.usda",
+      "source_sha256": "0dd9f2bdd998abbe42df6ee3a9b3fd672e4fd2655f1361be7d50ca433809a2f9",
+      "provenance": {
+        "selection": "primitive:long_green_chili",
+        "path": null,
+        "sha256": null,
+        "kind": "complete_procedural_geometry",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false,
+        "semantic_category": "long_green_chili",
+        "label_zh": "长青椒",
+        "user_confirmed_category": true
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "button_yellow",
+      "label_zh": "黄色按钮",
+      "usd": "assets/hard/models/button_yellow/model.usdc",
+      "size_m": [
+        0.07999999821186066,
+        0.07999999821186066,
+        0.02500000037252903
+      ],
+      "bounds_min_m": [
+        -0.03999999910593033,
+        -0.03999999910593033,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "1ef420e27db8e657cb6d14affa8b14aeef47b2d5e8e4f3bdb1364175bd6789e1",
+      "dependencies": {
+        "assets/hard/models/button_yellow/real_lens.png": "d5281c43eb2eed534ac04433f6206ad80f4667c73d5a1a2abab23f22deb553ea",
+        "assets/hard/models/button_yellow/model.usdc": "1ef420e27db8e657cb6d14affa8b14aeef47b2d5e8e4f3bdb1364175bd6789e1",
+        "assets/hard/models/button_yellow/object.usda": "9189b45c57ccb64fdcdc51e735388b0bdf7b8e9b6e3f835469601bb9d5f50c21",
+        "assets/hard/models/button_yellow/provenance.json": "e89f41ee7cda89d33f55ffa6410735bd23382f315685718d3431353ce54e63ad"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/button_yellow/object.usda",
+      "source_sha256": "9189b45c57ccb64fdcdc51e735388b0bdf7b8e9b6e3f835469601bb9d5f50c21",
+      "provenance": {
+        "selection": "primitive:layered_button",
+        "path": null,
+        "sha256": null,
+        "kind": "complete_procedural_geometry",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false,
+        "semantic_category": "button_yellow",
+        "label_zh": "button_yellow",
+        "user_confirmed_category": false
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "button_green",
+      "label_zh": "绿色按钮",
+      "usd": "assets/hard/models/button_green/model.usdc",
+      "size_m": [
+        0.07999999821186066,
+        0.07999999821186066,
+        0.02500000037252903
+      ],
+      "bounds_min_m": [
+        -0.03999999910593033,
+        -0.03999999910593033,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "6cefe9f4e78d3a08eb1cd17f3339cf76b12b36e88fcb18ec3cc2108e912e0dde",
+      "dependencies": {
+        "assets/hard/models/button_green/real_lens.png": "bccd6bdf7d9f05ef9fd37b36be23a41bd54ba0f5ec8784039cbf945b88643c1e",
+        "assets/hard/models/button_green/model.usdc": "6cefe9f4e78d3a08eb1cd17f3339cf76b12b36e88fcb18ec3cc2108e912e0dde",
+        "assets/hard/models/button_green/object.usda": "a7ed3e6d9044fc3423a691e31526e9ac4d6e74d502d74a2a9d0e56c87e184b3a",
+        "assets/hard/models/button_green/provenance.json": "b7ea0220e3767b5791cbaad11a52f6649b7a7491b68bbc289af9de5c0f4e957a"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/button_green/object.usda",
+      "source_sha256": "a7ed3e6d9044fc3423a691e31526e9ac4d6e74d502d74a2a9d0e56c87e184b3a",
+      "provenance": {
+        "selection": "primitive:layered_button",
+        "path": null,
+        "sha256": null,
+        "kind": "complete_procedural_geometry",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false,
+        "semantic_category": "button_green",
+        "label_zh": "button_green",
+        "user_confirmed_category": false
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "yellow_ridged_fruit",
+      "label_zh": "杨桃",
+      "usd": "assets/hard/models/yellow_ridged_fruit/model.usdc",
+      "size_m": [
+        0.09000000357627869,
+        0.054999999701976776,
+        0.05000000074505806
+      ],
+      "bounds_min_m": [
+        -0.04500000178813934,
+        -0.027499999850988388,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "bd2e56f9a6c80dad10bf4962dbc4f0931bc878d40f75a94f29a64188a5365b5b",
+      "dependencies": {
+        "assets/hard/models/yellow_ridged_fruit/model.usdc": "bd2e56f9a6c80dad10bf4962dbc4f0931bc878d40f75a94f29a64188a5365b5b",
+        "assets/hard/models/yellow_ridged_fruit/object.usda": "ece5baf8898f299416158eb39aa6c93bf66da0e744d6cdd03bc992114688614b",
+        "assets/hard/models/yellow_ridged_fruit/provenance.json": "4d3686d5c03b53a8e826755d65b7dc2eab88924eafa770901ef69e5be7249e1f"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/yellow_ridged_fruit/object.usda",
+      "source_sha256": "ece5baf8898f299416158eb39aa6c93bf66da0e744d6cdd03bc992114688614b",
+      "provenance": {
+        "selection": "primitive:five_ridged_starfruit",
+        "path": null,
+        "sha256": null,
+        "kind": "complete_procedural_geometry",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false,
+        "semantic_category": "starfruit",
+        "label_zh": "杨桃",
+        "user_confirmed_category": true
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "carrot",
+      "label_zh": "胡萝卜",
+      "usd": "assets/hard/models/carrot/model.usdc",
+      "size_m": [
+        0.17000000178813934,
+        0.03500000014901161,
+        0.03500000014901161
+      ],
+      "bounds_min_m": [
+        -0.08500000089406967,
+        -0.017500000074505806,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "dfc801c5d67f17e9863fc4002a78d2f76eedf3067166e4932b7054e0292b7bad",
+      "dependencies": {
+        "assets/hard/models/carrot/model.usdc": "dfc801c5d67f17e9863fc4002a78d2f76eedf3067166e4932b7054e0292b7bad",
+        "assets/hard/models/carrot/object.usda": "3a35e8cea9c2dcfcc9c1c2000d5ddd8e7bf929131c68cdfa0246c4ab21a638b9",
+        "assets/hard/models/carrot/texture_000.png": "9064bd2633011dd31815bce1bb2707ccfabda6fc976c6615c1c3b5064337570d",
+        "assets/hard/models/carrot/provenance.json": "2f09c2a5f739ba6397edb01b8b1132193b65a023c96e2055089f39d47fcca5c5"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/carrot/object.usda",
+      "source_sha256": "3a35e8cea9c2dcfcc9c1c2000d5ddd8e7bf929131c68cdfa0246c4ab21a638b9",
+      "provenance": {
+        "selection": "raw:069_vagetable/visual/base6.glb",
+        "path": "${XICLBENCH_DATA_ROOT}/base6.glb",
+        "sha256": "b1ee3ee8cceed44d1ae2e73be19b8b6127619c11fa636d68a94de33683ac32df",
+        "kind": "existing_complete_mesh",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false,
+        "semantic_category": "carrot",
+        "label_zh": "carrot",
+        "user_confirmed_category": false
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "lemon",
+      "label_zh": "柠檬",
+      "usd": "assets/hard/models/lemon/model.usdc",
+      "size_m": [
+        0.07500000298023224,
+        0.05000000074505806,
+        0.05000000074505806
+      ],
+      "bounds_min_m": [
+        -0.03750000149011612,
+        -0.02500000037252903,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "62e5c3748c7d24d19fcb5ae13af8ccb4d5e99e311e336a116ac3b3bf29439925",
+      "dependencies": {
+        "assets/hard/models/lemon/model.usdc": "62e5c3748c7d24d19fcb5ae13af8ccb4d5e99e311e336a116ac3b3bf29439925",
+        "assets/hard/models/lemon/object.usda": "240eb4492bbffca0e62ff25718a911a3e39e87d09a7e583d02397d38d778f085",
+        "assets/hard/models/lemon/provenance.json": "3a1732276c74058736b99ab0f5e69b7a5287b355a7c5ed9eae6e1f19e5c5e644"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/lemon/object.usda",
+      "source_sha256": "240eb4492bbffca0e62ff25718a911a3e39e87d09a7e583d02397d38d778f085",
+      "provenance": {
+        "selection": "primitive:pointed_lemon",
+        "path": null,
+        "sha256": null,
+        "kind": "complete_procedural_geometry",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false,
+        "semantic_category": "lemon",
+        "label_zh": "柠檬",
+        "user_confirmed_category": true
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "button_blue",
+      "label_zh": "蓝色按钮",
+      "usd": "assets/hard/models/button_blue/model.usdc",
+      "size_m": [
+        0.07999999821186066,
+        0.07999999821186066,
+        0.02500000037252903
+      ],
+      "bounds_min_m": [
+        -0.03999999910593033,
+        -0.03999999910593033,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "022cbe3a31207cec42731d6596da176b3fdf5eb9ab55ee5184b8ad660e1289cd",
+      "dependencies": {
+        "assets/hard/models/button_blue/real_lens.png": "3b182459d2529a5ae149165e9d096cc5e25056de7edc96034a0b7f21b457024b",
+        "assets/hard/models/button_blue/model.usdc": "022cbe3a31207cec42731d6596da176b3fdf5eb9ab55ee5184b8ad660e1289cd",
+        "assets/hard/models/button_blue/object.usda": "68d5cb656f6533c52ae670d30770a26de548bc982d83259e4b5b3f8b475c4665",
+        "assets/hard/models/button_blue/provenance.json": "84836cae142ce1c0df1e2b4d258e5c3309bfa1794174c14240ae2845bc73de9d"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/button_blue/object.usda",
+      "source_sha256": "68d5cb656f6533c52ae670d30770a26de548bc982d83259e4b5b3f8b475c4665",
+      "provenance": {
+        "selection": "primitive:layered_button",
+        "path": null,
+        "sha256": null,
+        "kind": "complete_procedural_geometry",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false,
+        "semantic_category": "button_blue",
+        "label_zh": "button_blue",
+        "user_confirmed_category": false
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "green_bell_pepper",
+      "label_zh": "青椒",
+      "usd": "assets/hard/models/green_bell_pepper/model.usdc",
+      "size_m": [
+        0.06499999761581421,
+        0.06499999761581421,
+        0.06499999761581421
+      ],
+      "bounds_min_m": [
+        -0.032499998807907104,
+        -0.032499998807907104,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "11a789750143c4968908d3793f3f66f2cc740e0f707226baaf3cab130da86a4f",
+      "dependencies": {
+        "assets/hard/models/green_bell_pepper/model.usdc": "11a789750143c4968908d3793f3f66f2cc740e0f707226baaf3cab130da86a4f",
+        "assets/hard/models/green_bell_pepper/object.usda": "1973b00c271b49895a03b6df38c8e0ea77a3c5219874664890f9ad8a8f60bf4f",
+        "assets/hard/models/green_bell_pepper/texture_000.png": "a2c5867d6284d6fe8719b22b11350c69351359b5bfa70f9db7df3e236b4b6bd9",
+        "assets/hard/models/green_bell_pepper/provenance.json": "871430d9fee937c1a1bf0464c2245a377034d8cabb31fd708ed730694954d42a"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/green_bell_pepper/object.usda",
+      "source_sha256": "1973b00c271b49895a03b6df38c8e0ea77a3c5219874664890f9ad8a8f60bf4f",
+      "provenance": {
+        "selection": "official:Rigid/pepper/00001",
+        "path": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/pepper/00001/object.usdz",
+        "sha256": "56bf99e71201c9e56f013dd63452b990a58aacef27dac43bb66c722dfd6dfe8d",
+        "kind": "existing_complete_mesh",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false,
+        "semantic_category": "green_bell_pepper",
+        "label_zh": "green_bell_pepper",
+        "user_confirmed_category": false
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "mug_pink",
+      "label_zh": "粉色马克杯",
+      "usd": "assets/hard/models/mug_pink/model.usdc",
+      "size_m": [
+        0.11999999731779099,
+        0.09514494985342026,
+        0.06152471899986267
+      ],
+      "bounds_min_m": [
+        -0.05999999865889549,
+        -0.04757247492671013,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "d5848edeea9cbd3fc662f64a6b888b6f832cf7aaac0c67564254004de66ab2b9",
+      "dependencies": {
+        "assets/hard/models/mug_pink/object.usdc": "b7678ffc63933b39981bc64912ae03f679d8046515445bdc082a5f431555edc4",
+        "assets/hard/models/mug_pink/model.usdc": "d5848edeea9cbd3fc662f64a6b888b6f832cf7aaac0c67564254004de66ab2b9",
+        "assets/hard/models/mug_pink/texture_000.png": "e21ffcc63d365c73175e8bc549058dfffca20781c33e3aade884ee468de410f4",
+        "assets/hard/models/mug_pink/provenance.json": "1ecfe5bb8d3dad9b10526c0c03d8aa4b2438944fe83a70c57d08b97b6eceeaa0"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/models/ceramic_cup/object.usdc",
+      "source_sha256": "b7678ffc63933b39981bc64912ae03f679d8046515445bdc082a5f431555edc4",
+      "provenance": {
+        "source": "${XICLBENCH_TASK_PACKAGES}/ICL002_hanging_mug/assets/t02_usd_bundle/assets/mug/00000/object.usdz",
+        "source_sha256": "899efbe9d6720e73dc3e2d1d572e0a3c3478094519067c44a489461fed1a1696",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset"
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "mandarin",
+      "label_zh": "橙子",
+      "usd": "assets/hard/models/mandarin/model.usdc",
+      "size_m": [
+        0.06499999761581421,
+        0.06499999761581421,
+        0.054999999701976776
+      ],
+      "bounds_min_m": [
+        -0.032499998807907104,
+        -0.032499998807907104,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "aabae08c5a4a0f5cf77c5e02506d95f9b27e555f3797b5e91458497e81266d1d",
+      "dependencies": {
+        "assets/hard/models/mandarin/model.usdc": "aabae08c5a4a0f5cf77c5e02506d95f9b27e555f3797b5e91458497e81266d1d",
+        "assets/hard/models/mandarin/object.usda": "57fb98cfb67f1735d73e55d23d37077e40cd1d0cfa5c6e6c62471323a509e1c4",
+        "assets/hard/models/mandarin/provenance.json": "22cc4e6624e18f1b67d4071cb8ea0e13829de5b996dfa14427b76672a2cee25f"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/mandarin/object.usda",
+      "source_sha256": "57fb98cfb67f1735d73e55d23d37077e40cd1d0cfa5c6e6c62471323a509e1c4",
+      "provenance": {
+        "selection": "official:Rigid/ego2sim_fruit_mandarin/00000",
+        "path": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/ego2sim_fruit_mandarin/00000/object.usd",
+        "sha256": "90e63eaaf40be2a8edb0d953122674514d4967a81fb8b030bc5b75f18ed512a7",
+        "kind": "existing_complete_mesh",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false,
+        "semantic_category": "mandarin",
+        "label_zh": "mandarin",
+        "user_confirmed_category": false
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "spoon_white_blue",
+      "label_zh": "白蓝汤匙",
+      "usd": "assets/hard/models/spoon_white_blue/model.usdc",
+      "size_m": [
+        0.15000000596046448,
+        0.03500000014901161,
+        0.017999999225139618
+      ],
+      "bounds_min_m": [
+        -0.07500000298023224,
+        -0.017500000074505806,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "d1710b39a32c5d3e93ea652ebac1019a02a970576be03d5f77dce6bf7f2b1765",
+      "dependencies": {
+        "assets/hard/models/spoon_white_blue/model.usdc": "d1710b39a32c5d3e93ea652ebac1019a02a970576be03d5f77dce6bf7f2b1765",
+        "assets/hard/models/spoon_white_blue/object.usda": "2f2373b33477156be308604976059657ea9cc37306f18cda6e617dce3a42f7b8",
+        "assets/hard/models/spoon_white_blue/provenance.json": "0da7d6c82bb2607550cf1d1d6a96622c342373b8246a12ba0419b5f24d94106c"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/spoon_white_blue/object.usda",
+      "source_sha256": "2f2373b33477156be308604976059657ea9cc37306f18cda6e617dce3a42f7b8",
+      "provenance": {
+        "selection": "raw:objaverse/spoon/011/textured.obj",
+        "path": "${XICLBENCH_DATA_ROOT}/textured.obj",
+        "sha256": "40227b6830420d8d2be720838df0525d2c5b0d51aba4a52955d391439737e3e4",
+        "kind": "existing_complete_mesh",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false,
+        "semantic_category": "spoon_white_blue",
+        "label_zh": "spoon_white_blue",
+        "user_confirmed_category": false
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "cube_wood_small",
+      "label_zh": "木色小物块",
+      "usd": "assets/hard/models/cube_wood_small/model.usdc",
+      "size_m": [
+        0.03500000014901161,
+        0.03500000014901161,
+        0.03500000014901161
+      ],
+      "bounds_min_m": [
+        -0.017500000074505806,
+        -0.017500000074505806,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "41a049c9011ab1041e3a52ef78db963b8c3af956fd9cc260b10e39fcf3359f0e",
+      "dependencies": {
+        "assets/hard/models/cube_wood_small/model.usdc": "41a049c9011ab1041e3a52ef78db963b8c3af956fd9cc260b10e39fcf3359f0e",
+        "assets/hard/models/cube_wood_small/object.usda": "d10b1db81841c2419f0910b6e2e0d2b5ea18a71dd95c152ec26185031ab9cdc5",
+        "assets/hard/models/cube_wood_small/provenance.json": "2835517040cf3db59bbda7f9626bb65c567110eac3bc8146582c38af83de537f"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/cube_wood_small/object.usda",
+      "source_sha256": "d10b1db81841c2419f0910b6e2e0d2b5ea18a71dd95c152ec26185031ab9cdc5",
+      "provenance": {
+        "selection": "primitive:box",
+        "path": null,
+        "sha256": null,
+        "kind": "complete_procedural_geometry",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false,
+        "semantic_category": "cube_wood_small",
+        "label_zh": "cube_wood_small",
+        "user_confirmed_category": false
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "cube_blue",
+      "label_zh": "蓝色物块",
+      "usd": "assets/hard/models/cube_blue/model.usdc",
+      "size_m": [
+        0.06499999761581421,
+        0.06499999761581421,
+        0.06499999761581421
+      ],
+      "bounds_min_m": [
+        -0.032499998807907104,
+        -0.032499998807907104,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "b20b0b76e770490fd9db52873c5216809b083154fbed4ce705b61311074c17ec",
+      "dependencies": {
+        "assets/hard/models/cube_blue/model.usdc": "b20b0b76e770490fd9db52873c5216809b083154fbed4ce705b61311074c17ec",
+        "assets/hard/models/cube_blue/object.usda": "ae0f9cd136bf2741f6163eebb8a8d2de3b37dca242e4f8b921179823fc9e680f",
+        "assets/hard/models/cube_blue/provenance.json": "cbe976b6ea48026e151e1d57b640a076674c98cb5210159c867520f5ad78e67c"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/cube_blue/object.usda",
+      "source_sha256": "ae0f9cd136bf2741f6163eebb8a8d2de3b37dca242e4f8b921179823fc9e680f",
+      "provenance": {
+        "selection": "primitive:box",
+        "path": null,
+        "sha256": null,
+        "kind": "complete_procedural_geometry",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false,
+        "semantic_category": "cube_blue",
+        "label_zh": "cube_blue",
+        "user_confirmed_category": false
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "cube_coral",
+      "label_zh": "珊瑚色物块",
+      "usd": "assets/hard/models/cube_coral/model.usdc",
+      "size_m": [
+        0.05000000074505806,
+        0.05000000074505806,
+        0.05000000074505806
+      ],
+      "bounds_min_m": [
+        -0.02500000037252903,
+        -0.02500000037252903,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "ee61c2dbd9d6603cdaa89f50196487de7bfe1ff0e541bf114877afbeff1640d4",
+      "dependencies": {
+        "assets/hard/models/cube_coral/model.usdc": "ee61c2dbd9d6603cdaa89f50196487de7bfe1ff0e541bf114877afbeff1640d4",
+        "assets/hard/models/cube_coral/object.usda": "c98c4d1d002a58e257badf69cbedf2bcaaaf6bc0ebc22295ed4cd2b8348f1a1e",
+        "assets/hard/models/cube_coral/provenance.json": "f8637ea0410b9a88e962fbc934083dfc085f5abcc78d52943643abe15c1f7a9e"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/cube_coral/object.usda",
+      "source_sha256": "c98c4d1d002a58e257badf69cbedf2bcaaaf6bc0ebc22295ed4cd2b8348f1a1e",
+      "provenance": {
+        "selection": "primitive:box",
+        "path": null,
+        "sha256": null,
+        "kind": "complete_procedural_geometry",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false,
+        "semantic_category": "cube_coral",
+        "label_zh": "cube_coral",
+        "user_confirmed_category": false
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "pink_clip",
+      "label_zh": "粉色夹状物",
+      "usd": "assets/hard/models/pink_clip/model.usdc",
+      "size_m": [
+        0.12999999523162842,
+        0.017999999225139618,
+        0.017999999225139618
+      ],
+      "bounds_min_m": [
+        -0.06499999761581421,
+        -0.008999999612569809,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "17f6e4b39fc176a5c842a789f9f14d45e1659c8d0b3902ce5b676501c5f446ed",
+      "dependencies": {
+        "assets/hard/models/pink_clip/model.usdc": "17f6e4b39fc176a5c842a789f9f14d45e1659c8d0b3902ce5b676501c5f446ed",
+        "assets/hard/models/pink_clip/object.usda": "cb768a827a6cd2e45257a0164ae6b9f94373ee83c182377ebcd06e87c6fac538",
+        "assets/hard/models/pink_clip/provenance.json": "d8efdd91ec46876453b3a19d495b4c9e71267cc4ad9a0cfc54fa5828e06f1ee3"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/pink_clip/object.usda",
+      "source_sha256": "cb768a827a6cd2e45257a0164ae6b9f94373ee83c182377ebcd06e87c6fac538",
+      "provenance": {
+        "selection": "primitive:pink_test_tube",
+        "path": null,
+        "sha256": null,
+        "kind": "complete_procedural_geometry",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false,
+        "semantic_category": "pink_test_tube",
+        "label_zh": "粉红色试管",
+        "user_confirmed_category": true
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "plate_pale_green",
+      "label_zh": "浅绿色盘子",
+      "usd": "assets/hard/models/plate_pale_green/model.usdc",
+      "size_m": [
+        0.15000000596046448,
+        0.15000000596046448,
+        0.014999999664723873
+      ],
+      "bounds_min_m": [
+        -0.07500000298023224,
+        -0.07500000298023224,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "3697ee6974e37562de286eddb19a9f33fa429cd5a807baa61fb078ba8ce2faf5",
+      "dependencies": {
+        "assets/hard/models/plate_pale_green/model.usdc": "3697ee6974e37562de286eddb19a9f33fa429cd5a807baa61fb078ba8ce2faf5",
+        "assets/hard/models/plate_pale_green/object.usda": "784d656ca6eb066dec5bd9f5b57899365ebf90f760142b5827c79ec390721a4f",
+        "assets/hard/models/plate_pale_green/provenance.json": "22019d31e84fc6bc7f176f7e6a41004ab7223f767e8bbc152b9b4966d1aac6fa"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/plate_pale_green/object.usda",
+      "source_sha256": "784d656ca6eb066dec5bd9f5b57899365ebf90f760142b5827c79ec390721a4f",
+      "provenance": {
+        "selection": "raw:003_plate/visual/base0.glb",
+        "path": "${XICLBENCH_DATA_ROOT}/base0.glb",
+        "sha256": "557429b6d585ff8b511428cb5726332a45bfc54f50537c9b5fa6ba60b08a39e0",
+        "kind": "existing_complete_mesh",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false,
+        "semantic_category": "plate_pale_green",
+        "label_zh": "plate_pale_green",
+        "user_confirmed_category": false
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "red_tongs",
+      "label_zh": "红色食品夹",
+      "usd": "assets/hard/models/red_tongs/model.usdc",
+      "size_m": [
+        0.20000000298023224,
+        0.05000000074505806,
+        0.012000000104308128
+      ],
+      "bounds_min_m": [
+        -0.10000000149011612,
+        -0.02500000037252903,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "45995790244de7498a02c1d80633123c07cc6012cef6021332b221d505d20390",
+      "dependencies": {
+        "assets/hard/models/red_tongs/model.usdc": "45995790244de7498a02c1d80633123c07cc6012cef6021332b221d505d20390",
+        "assets/hard/models/red_tongs/object.usda": "ce37348372680b38824e116d96069d74d2c71cf4d31d70c5d5c6b0c6dc9b01b2",
+        "assets/hard/models/red_tongs/provenance.json": "d7e2fa8c097e0bd28480f89b8dbfc75d215b1632e02416dbf66fccaa008353e0"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/red_tongs/object.usda",
+      "source_sha256": "ce37348372680b38824e116d96069d74d2c71cf4d31d70c5d5c6b0c6dc9b01b2",
+      "provenance": {
+        "selection": "primitive:food_tongs",
+        "path": null,
+        "sha256": null,
+        "kind": "complete_procedural_geometry",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false,
+        "semantic_category": "food_tongs",
+        "label_zh": "食品夹",
+        "user_confirmed_category": true
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "cube_magenta_small",
+      "label_zh": "洋红小物块",
+      "usd": "assets/hard/models/cube_magenta_small/model.usdc",
+      "size_m": [
+        0.02500000037252903,
+        0.02500000037252903,
+        0.02500000037252903
+      ],
+      "bounds_min_m": [
+        -0.012500000186264515,
+        -0.012500000186264515,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "e5b2834c6003c92e43f4cc8eb6c63a420b5e6a60a75836522d4ce398e1dbc502",
+      "dependencies": {
+        "assets/hard/models/cube_magenta_small/model.usdc": "e5b2834c6003c92e43f4cc8eb6c63a420b5e6a60a75836522d4ce398e1dbc502",
+        "assets/hard/models/cube_magenta_small/object.usda": "9e136b247ac0a9555026e165287b61141019d7b8a923a801d6fc9e993c2dd744",
+        "assets/hard/models/cube_magenta_small/provenance.json": "b06e375ab9201dd083b4830fa83c342e869d584b934896a7b0bf3d36647223ac"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/cube_magenta_small/object.usda",
+      "source_sha256": "9e136b247ac0a9555026e165287b61141019d7b8a923a801d6fc9e993c2dd744",
+      "provenance": {
+        "selection": "primitive:box",
+        "path": null,
+        "sha256": null,
+        "kind": "complete_procedural_geometry",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false,
+        "semantic_category": "cube_magenta_small",
+        "label_zh": "cube_magenta_small",
+        "user_confirmed_category": false
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "purple_tumbler",
+      "label_zh": "粉紫色高杯",
+      "usd": "assets/hard/models/purple_tumbler/model.usdc",
+      "size_m": [
+        0.07000000029802322,
+        0.07000000029802322,
+        0.11999999731779099
+      ],
+      "bounds_min_m": [
+        -0.03500000014901161,
+        -0.03500000014901161,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "97d7923ddb9efbcbc064e06166fc66d570e79c48d29c408f9e64c1e2395082e1",
+      "dependencies": {
+        "assets/hard/models/purple_tumbler/model.usdc": "97d7923ddb9efbcbc064e06166fc66d570e79c48d29c408f9e64c1e2395082e1",
+        "assets/hard/models/purple_tumbler/object.usda": "08369ca775a9cf2f184c35ee20047a7c4373ab0dffc7ab095080df44f60913e4",
+        "assets/hard/models/purple_tumbler/provenance.json": "2b99f6d222b04493428a4c41ee40bfaae1320cef54698f1e95f5df88d1d015f5"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/purple_tumbler/object.usda",
+      "source_sha256": "08369ca775a9cf2f184c35ee20047a7c4373ab0dffc7ab095080df44f60913e4",
+      "provenance": {
+        "selection": "primitive:pink_cup",
+        "path": null,
+        "sha256": null,
+        "kind": "complete_procedural_geometry",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false,
+        "semantic_category": "pink_cup",
+        "label_zh": "粉色杯子",
+        "user_confirmed_category": true
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "red_cylindrical_stick",
+      "label_zh": "红色圆棒",
+      "usd": "assets/hard/models/red_cylindrical_stick/model.usdc",
+      "size_m": [
+        0.10999999940395355,
+        0.02500000037252903,
+        0.02500000037252903
+      ],
+      "bounds_min_m": [
+        -0.054999999701976776,
+        -0.012500000186264515,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "9856de3bb81b714237a969f646deb2bc279ab6350bcb054407d7e8f34119d9f0",
+      "dependencies": {
+        "assets/hard/models/red_cylindrical_stick/model.usdc": "9856de3bb81b714237a969f646deb2bc279ab6350bcb054407d7e8f34119d9f0",
+        "assets/hard/models/red_cylindrical_stick/object.usda": "31ad64129252337c382697c1b220c68b291e695b83c48f3224df102fbac289c5",
+        "assets/hard/models/red_cylindrical_stick/provenance.json": "5b773b79a734c1cd89c235042fae4a7f7f290f90d7fce758097dbb8d52f67677"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/red_cylindrical_stick/object.usda",
+      "source_sha256": "31ad64129252337c382697c1b220c68b291e695b83c48f3224df102fbac289c5",
+      "provenance": {
+        "selection": "primitive:cylinder",
+        "path": null,
+        "sha256": null,
+        "kind": "complete_procedural_geometry",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "orange_lobed_fruit",
+      "label_zh": "橙色分瓣果蔬（南瓜形）",
+      "usd": "assets/hard/models/orange_lobed_fruit/model.usdc",
+      "size_m": [
+        0.06499999761581421,
+        0.06499999761581421,
+        0.05000000074505806
+      ],
+      "bounds_min_m": [
+        -0.032499998807907104,
+        -0.032499998807907104,
+        0.0
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "95eead2f7d2de22ce6950ad3dd55bb692cd6aa7de7f70f2cdf941e85823e391d",
+      "dependencies": {
+        "assets/hard/models/orange_lobed_fruit/model.usdc": "95eead2f7d2de22ce6950ad3dd55bb692cd6aa7de7f70f2cdf941e85823e391d",
+        "assets/hard/models/orange_lobed_fruit/object.usda": "15f4f8ce3570daca5f6c721370c472ad05b366d51464b6ddb5c468913c4bc145",
+        "assets/hard/models/orange_lobed_fruit/provenance.json": "cf149bc3c5aeea9ef95117ff66bbbaf2573e386b1c375deb7d40ca54c28ec73c"
+      },
+      "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/complete_t02/orange_lobed_fruit/object.usda",
+      "source_sha256": "15f4f8ce3570daca5f6c721370c472ad05b366d51464b6ddb5c468913c4bc145",
+      "provenance": {
+        "selection": "primitive:ribbed_pumpkin",
+        "path": null,
+        "sha256": null,
+        "kind": "complete_procedural_geometry",
+        "semantic_substitute": true,
+        "exact_real_reconstruction": false,
+        "semantic_category": "pumpkin",
+        "label_zh": "南瓜",
+        "user_confirmed_category": true
+      },
+      "geometry_evidence": "existing complete semantic mesh; reconstructed instance scale from RGB-D",
+      "exact_real_mesh": false,
+      "physics": "visual mesh; optional fixed convex collision in scene builder"
+    },
+    {
+      "id": "bowl_pink",
+      "label_zh": "米粉色碗",
+      "usd": "assets/hard/usd/bowl_pink.usda",
+      "size_m": [
+        0.15,
+        0.15,
+        0.06
+      ],
+      "pivot": "center",
+      "bounds_min_m": [
+        -0.075,
+        -0.075,
+        -0.0301
+      ],
+      "source": "assets/usd/bowl_pink.usda",
+      "sha256": "b36eeef02dd6d2d6952109cd8e8e8b108d75865613d8ad1431d8d9762295cf91",
+      "color_srgb": [
+        0.76,
+        0.72,
+        0.68
+      ],
+      "color_calibrated": false,
+      "exact_real_mesh": false,
+      "physics": "existing native bowl convex decomposition"
+    },
+    {
+      "id": "bowl_blue",
+      "label_zh": "蓝色碗",
+      "usd": "assets/hard/usd/bowl_blue.usda",
+      "size_m": [
+        0.15,
+        0.15,
+        0.06
+      ],
+      "pivot": "center",
+      "bounds_min_m": [
+        -0.075,
+        -0.075,
+        -0.0301
+      ],
+      "source": "assets/usd/bowl_blue.usda",
+      "sha256": "b4b4c3efe1fb15760a6c687b84a8e08283c33f95013debdbbcec6467746150e6",
+      "color_srgb": [
+        0.44,
+        0.68,
+        0.82
+      ],
+      "color_calibrated": false,
+      "exact_real_mesh": false,
+      "physics": "existing native bowl convex decomposition"
+    },
+    {
+      "id": "bowl_green",
+      "label_zh": "浅绿色碗",
+      "usd": "assets/hard/usd/bowl_green.usda",
+      "size_m": [
+        0.15,
+        0.15,
+        0.06
+      ],
+      "pivot": "center",
+      "bounds_min_m": [
+        -0.075,
+        -0.075,
+        -0.0301
+      ],
+      "source": "assets/usd/bowl_green.usda",
+      "sha256": "2877ba02424c5291502d3cb995110023f7a482c9e6d071dbff93020c40851fea",
+      "color_srgb": [
+        0.64,
+        0.78,
+        0.73
+      ],
+      "color_calibrated": false,
+      "exact_real_mesh": false,
+      "physics": "existing native bowl convex decomposition"
+    }
+  ],
+  "user_categories": {
+    "芒果": [
+      "mango_red_yellow"
+    ],
+    "桃子": [
+      "peach"
+    ],
+    "青椒": [
+      "green_bell_pepper",
+      "green_long_pepper"
+    ],
+    "物块": [
+      "cube_pink",
+      "cube_wood_small",
+      "cube_blue",
+      "cube_coral",
+      "cube_magenta_small"
+    ],
+    "胡萝卜": [
+      "carrot"
+    ],
+    "杨桃": [
+      "yellow_ridged_fruit"
+    ],
+    "按钮": [
+      "button_green",
+      "button_yellow",
+      "button_blue"
+    ],
+    "马克杯": [
+      "mug_pink"
+    ],
+    "柠檬": [
+      "lemon"
+    ],
+    "橙子": [
+      "mandarin"
+    ]
+  },
+  "additional_observed_items": [
+    "purple_tumbler",
+    "red_tongs",
+    "red_cylindrical_stick",
+    "pink_clip",
+    "spoon_white_blue",
+    "plate_pale_green",
+    "orange_lobed_fruit"
+  ],
+  "material_note": "Bowl and mug colors are visual estimates under source illumination, not measured reflectance.",
+  "scope": "Local asset bundle for the measured first 50 hard layouts. No random asset pool is used."
+}

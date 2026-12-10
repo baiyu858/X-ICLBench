@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ego2sim.asset_registry.schema.v1",
+  "title": "Ego2Sim reusable asset registry",
+  "type": "object",
+  "required": ["schema", "path_policy", "assets"],
+  "properties": {
+    "schema": {"const": "ego2sim.asset_registry.v1"},
+    "path_policy": {
+      "type": "object",
+      "required": ["committed_paths", "runtime_resolution"],
+      "properties": {
+        "committed_paths": {"const": "portable_relative_or_logical_uri_only"},
+        "runtime_resolution": {"const": "caller_supplied_asset_root"}
+      },
+      "additionalProperties": false
+    },
+    "assets": {
+      "type": "object",
+      "additionalProperties": {"$ref": "#/$defs/asset"}
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "asset": {
+      "type": "object",
+      "required": [
+        "asset_id",
+        "semantic_name",
+        "category",
+        "version",
+        "lifecycle",
+        "source",
+        "realization",
+        "geometry",
+        "physics",
+        "affordances"
+      ],
+      "properties": {
+        "asset_id": {"type": "string"},
+        "semantic_name": {"type": "string"},
+        "category": {"type": "string"},
+        "version": {"type": "integer", "minimum": 1},
+        "lifecycle": {"type": "object"},
+        "source": {"type": "object"},
+        "realization": {"type": "object"},
+        "geometry": {"type": "object"},
+        "physics": {"type": "object"},
+        "affordances": {"type": "object"}
+      },
+      "additionalProperties": false
+    }
+  }
+}

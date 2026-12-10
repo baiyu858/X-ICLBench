@@ -1,0 +1,72 @@
+{
+  "schema": "t05_task_assets_v1",
+  "task": "beat_block_hammer",
+  "embodiment": "arx_x5",
+  "runtime_object_source": "T05-only asset overlay: enlarged red-head hammer variant; other assets reference the original RoboDojo library.",
+  "objects": [
+    {
+      "role": "hammer_tool",
+      "model_index": 0,
+      "path": "objects/hammer/00000/metadata.json",
+      "official_relative_path": "Object/RoboDojo/Rigid/hammer/00000/metadata.json",
+      "sha256": "4345b3d67d4a298117bc96938a2e85a78d7147b8d1520588056fc63dfa6e2766",
+      "geometry_extents_m": [
+        0.0587,
+        0.1588,
+        0.0145
+      ],
+      "functional_end": "hammer head / striking face"
+    },
+    {
+      "role": "hammer_tool",
+      "model_index": 0,
+      "path": "objects/hammer/00000/object.usdz",
+      "official_relative_path": "Object/RoboDojo/Rigid/hammer/00000/object.usdz",
+      "sha256": "2828743097857093b17a788a3149eee7a1f2635da9008cd91cfe243e145103bc"
+    },
+    {
+      "role": "wooden_block_target",
+      "model_index": 1,
+      "path": "objects/block/00001/metadata.json",
+      "official_relative_path": "Object/RoboDojo/Rigid/block/00001/metadata.json",
+      "sha256": "7016602ec35c489a31c6282abc3b822ddee010776077c5436c751fb9bbb368e9",
+      "geometry_extents_m": [
+        0.0966,
+        0.0504,
+        0.014
+      ],
+      "material_evidence": "Laminate_Oak referenced by object.usdz"
+    },
+    {
+      "role": "wooden_block_target",
+      "model_index": 1,
+      "path": "objects/block/00001/object.usdz",
+      "official_relative_path": "Object/RoboDojo/Rigid/block/00001/object.usdz",
+      "sha256": "9e71af43eaa1afcf63198dfc5653f11472fae47d498264b065aa269aa26be611"
+    }
+  ],
+  "selection_rationale": {
+    "hammer": "User-selected official model index 00000.",
+    "block": "Selected rigid block 00001 because its 50.4 mm cross-section and 14.0 mm thickness are close to the hammer striking-end footprint; the embedded material is oak wood laminate."
+  },
+  "planner_integration": "tools/official_curobo.py::execute_hammer_grasp and preflight_hammer_strike",
+  "success_evaluator": "tools/official_curobo.py::strike_contact_metrics; 90% is normalized to the smaller hammer striking face, not the larger block face",
+  "license": "licenses/RoboDojo_LICENSE",
+  "runtime_variant": {
+    "name": "hammer_red_head_200",
+    "uniform_scale": 2.0,
+    "directory": "variants/hammer_red_head_200/00000",
+    "geometry_extents_m": [
+      0.1174,
+      0.3176,
+      0.029
+    ],
+    "wood_handle": "Original texture and material preserved",
+    "head": "Red material on the metal working head; mesh face subset",
+    "files": {
+      "object.usdz": "6207d61ec5cec8e2bb12a6da119e1b79a16a3f8e2331387941cf3af450376149",
+      "metadata.json": "9e3450e7d283c5a2479b7e6366f39049d732d315d5d9df11ae616010e40774a7"
+    },
+    "builder": "../tools/build_hammer_asset.py"
+  }
+}

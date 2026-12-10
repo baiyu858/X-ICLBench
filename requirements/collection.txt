@@ -1,0 +1,14 @@
+# Supplemental dependencies from the RoboDojo Python environment.
+numpy==1.26.0
+scipy==1.15.3
+PyYAML==6.0.2
+pyarrow==14.0.2
+Pillow==11.3.0
+opencv-python-headless==4.11.0.86
+imageio==2.37.0
+imageio-ffmpeg==0.6.0
+omegaconf==2.3.1
+trimesh==4.5.1
+h5py==3.16.0
+tqdm==4.70.0
+packaging==23.0

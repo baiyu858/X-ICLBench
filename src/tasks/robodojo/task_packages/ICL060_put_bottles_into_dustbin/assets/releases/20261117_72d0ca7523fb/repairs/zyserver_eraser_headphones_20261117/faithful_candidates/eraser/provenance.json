@@ -1,0 +1,12 @@
+{
+  "source": "${XICLBENCH_DATA_ROOT}/object.usdz",
+  "source_sha256": "09c76e00975966c76f1c3fb369bfef79ee78765db44f01885b033b528aa6b2de",
+  "import_method": "source_shader_graph_and_face_material_preserved_v1",
+  "fidelity": {
+    "policy": "source_material_graph_fidelity_v1",
+    "passed": true,
+    "source_signature_sha256": "fd857b82e6b0c05d2cf0f9f60f81e1a3cd22b0a2092ea1ba9bdb78bf77d99df7",
+    "source_shader_graphs_preserved": true,
+    "real_render_approved": false
+  }
+}

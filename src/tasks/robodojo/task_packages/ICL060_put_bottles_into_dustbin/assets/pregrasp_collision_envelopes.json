@@ -1,0 +1,87 @@
+{
+  "method": "root-frame radial bound of transformed native collision-mesh vertices",
+  "bottles": {
+    "bottle_left": {
+      "radius_m": 0.03505818176806005,
+      "z_low_m": -0.110000000799797,
+      "z_high_m": 0.110000000799797,
+      "asset_sha256": "d446bfd3b441332b038ff84fd84d15d045691bc18ba999a16a2786ed44d6b114",
+      "mesh_points": 117342,
+      "axial_slices": [
+        {
+          "radius_m": 0.03505818176806005,
+          "z_low_m": -0.110001,
+          "z_high_m": 0.03
+        },
+        {
+          "radius_m": 0.03502313120373268,
+          "z_low_m": 0.03,
+          "z_high_m": 0.05
+        },
+        {
+          "radius_m": 0.032470603848853946,
+          "z_low_m": 0.05,
+          "z_high_m": 0.065
+        },
+        {
+          "radius_m": 0.028510517237125207,
+          "z_low_m": 0.065,
+          "z_high_m": 0.08
+        },
+        {
+          "radius_m": 0.024560126686166334,
+          "z_low_m": 0.08,
+          "z_high_m": 0.095
+        },
+        {
+          "radius_m": 0.020610719735148244,
+          "z_low_m": 0.095,
+          "z_high_m": 0.110001
+        }
+      ],
+      "axial_slices_method": "Radial bounds of global collision-mesh convex hull clipped by axial slabs; encloses all convex-decomposition pieces."
+    },
+    "bottle_right": {
+      "radius_m": 0.03505818176806005,
+      "z_low_m": -0.110000000799797,
+      "z_high_m": 0.110000000799797,
+      "asset_sha256": "b70ebadd689ffb4241ac73358810ada187659264827e4d9ebb67a28e0a8562c2",
+      "mesh_points": 117342,
+      "axial_slices": [
+        {
+          "radius_m": 0.03505818176806005,
+          "z_low_m": -0.110001,
+          "z_high_m": 0.03
+        },
+        {
+          "radius_m": 0.03502313120373268,
+          "z_low_m": 0.03,
+          "z_high_m": 0.05
+        },
+        {
+          "radius_m": 0.032470603848853946,
+          "z_low_m": 0.05,
+          "z_high_m": 0.065
+        },
+        {
+          "radius_m": 0.028510517237125207,
+          "z_low_m": 0.065,
+          "z_high_m": 0.08
+        },
+        {
+          "radius_m": 0.024560126686166334,
+          "z_low_m": 0.08,
+          "z_high_m": 0.095
+        },
+        {
+          "radius_m": 0.020610719735148244,
+          "z_low_m": 0.095,
+          "z_high_m": 0.110001
+        }
+      ],
+      "axial_slices_method": "Radial bounds of global collision-mesh convex hull clipped by axial slabs; encloses all convex-decomposition pieces."
+    }
+  },
+  "referenced_source": "assets/sources/bottle/00000/object.usdz",
+  "referenced_source_sha256": "3a2ea65ba9d44eaab2f1916b8ddf599d9d4a8a62181bc28ed3036062073aac57"
+}

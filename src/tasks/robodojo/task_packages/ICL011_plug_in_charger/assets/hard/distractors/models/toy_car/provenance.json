@@ -1,0 +1,17 @@
+{
+  "path": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/toy_car/00000/object.usdz",
+  "sha256": "841d963dba06b8d8216f2c0586939587faaadc7fa5013e297acc8db09c677f9f",
+  "source_kind": "existing_complete_mesh",
+  "selection_seed": 20261104,
+  "selection_pool": [
+    "comb",
+    "calculator",
+    "toy_car",
+    "can",
+    "book",
+    "eraser"
+  ],
+  "semantic_category": "toy_car",
+  "scale_factor": 1.0,
+  "conversion": "Complete visible meshes and diffuse textures; baked transforms, metre Z-up bottom-center origin; no collisions or physics; maximum nominal extent 18 cm"
+}

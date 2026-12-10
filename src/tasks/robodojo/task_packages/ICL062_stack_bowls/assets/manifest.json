@@ -1,0 +1,217 @@
+{
+  "task_id": "ICL062",
+  "instruction": "Stack the three bowls together into one stable stack.",
+  "object_count": 3,
+  "objects": [
+    {
+      "source_object_key": "obj1",
+      "source_name": "bowl_1",
+      "official_label": "bowl0",
+      "color": "pink",
+      "usd": "assets/usd/bowl_pink.usda",
+      "source_model_index": 7,
+      "target_extents_m": [
+        0.15,
+        0.15,
+        0.06
+      ],
+      "scale_from_source": [
+        0.9375,
+        0.9375,
+        1
+      ],
+      "approximate_srgb": [
+        0.86,
+        0.65,
+        0.8
+      ],
+      "color_assignment": "visual_left_center_right_assumption",
+      "physics": {
+        "mass_kg": 0.35,
+        "friction": 0.25,
+        "calibrated": false
+      }
+    },
+    {
+      "source_object_key": "obj2",
+      "source_name": "bowl_2",
+      "official_label": "bowl1",
+      "color": "blue",
+      "usd": "assets/usd/bowl_blue.usda",
+      "source_model_index": 7,
+      "target_extents_m": [
+        0.15,
+        0.15,
+        0.06
+      ],
+      "scale_from_source": [
+        0.9375,
+        0.9375,
+        1
+      ],
+      "approximate_srgb": [
+        0.57,
+        0.81,
+        0.89
+      ],
+      "color_assignment": "visual_left_center_right_assumption",
+      "physics": {
+        "mass_kg": 0.35,
+        "friction": 0.25,
+        "calibrated": false
+      }
+    },
+    {
+      "source_object_key": "obj3",
+      "source_name": "bowl_3",
+      "official_label": "bowl2",
+      "color": "green",
+      "usd": "assets/usd/bowl_green.usda",
+      "source_model_index": 7,
+      "target_extents_m": [
+        0.15,
+        0.15,
+        0.06
+      ],
+      "scale_from_source": [
+        0.9375,
+        0.9375,
+        1
+      ],
+      "approximate_srgb": [
+        0.73,
+        0.86,
+        0.54
+      ],
+      "color_assignment": "visual_left_center_right_assumption",
+      "physics": {
+        "mass_kg": 0.35,
+        "friction": 0.25,
+        "calibrated": false
+      }
+    }
+  ],
+  "default_source": "RoboDojo/Rigid/bowl/00007",
+  "fallback_source": "RoboDojo/Rigid/bowl/00003",
+  "selection_reason": "00007 is an official stacking candidate with a shallow circular form; 16cm diameter requires only 6.25% XY reduction. 00003 is a 14cm shallow circular fallback. No exact pastel source model was found among the native bowls.",
+  "size_evidence": "session config extents, not a metric reconstruction",
+  "color_evidence": "manual observation of RGB frames, not calibrated reflectance",
+  "sources": [
+    {
+      "source": "${XICLBENCH_DATA_ROOT}/ICL_062_stack_bowls/clean/session_000/raw/session.json",
+      "path": "reference/session_000/session.json",
+      "sha256": "1567ba000291bee20b1c6e5db25974bece0db5b19891afc4c8e3060be10f48f3",
+      "bytes": 3459
+    },
+    {
+      "source": "${XICLBENCH_DATA_ROOT}/ICL_062_stack_bowls/clean/session_000/raw/head/intrinsics.json",
+      "path": "reference/session_000/head/intrinsics.json",
+      "sha256": "4d1a66d68ac3c7c816ed52c973100141971d03d68bb065c38de4ea439b498018",
+      "bytes": 4088
+    },
+    {
+      "source": "${XICLBENCH_DATA_ROOT}/ICL_062_stack_bowls/clean/session_000/raw/head/frames.csv",
+      "path": "reference/session_000/head/frames.csv",
+      "sha256": "e54823193a09a1182330d01590cc8d4fcd00608c3c8bf837b4d5309a16043ad6",
+      "bytes": 12202
+    },
+    {
+      "source": "${XICLBENCH_DATA_ROOT}/ICL_062_stack_bowls/clean/session_000/raw/head/color.mp4",
+      "path": "reference/session_000/head/color.mp4",
+      "sha256": "80dc86d3d942f107f203ae7122f03fa2b0196da6dface46edd1a1d87d6af3708",
+      "bytes": 1800411
+    },
+    {
+      "source": "${ROBODOJO_ROOT}/task/RoboDojo/tasks/stack_bowls.py",
+      "path": "reference/official/tasks/stack_bowls.py",
+      "sha256": "022c129ec3493183b1a26688a0402f5a00a1546ae011999e9c19f4c0029e2b7d",
+      "bytes": 4645
+    },
+    {
+      "source": "${ROBODOJO_ROOT}/task/RoboDojo/config/stack_bowls.yml",
+      "path": "reference/official/config/stack_bowls.yml",
+      "sha256": "4e2aaa12b8b0f58ca801f1a93638c46d3b49ebad809c5a8011382ccda846dcb1",
+      "bytes": 311
+    },
+    {
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/bowl/00003/object.usdz",
+      "path": "assets/sources/bowl/00003/object.usdz",
+      "sha256": "f99d6ce01a551e1d04664232aa7647701912f9b4da881e84c22d2f1c637595b7",
+      "bytes": 6335297
+    },
+    {
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/bowl/00003/metadata.json",
+      "path": "assets/sources/bowl/00003/metadata.json",
+      "sha256": "60523a5f610be39311c3903894a11fa9408fc4221745699bd632d1f24e2b5fb8",
+      "bytes": 3479
+    },
+    {
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/bowl/00003/description.json",
+      "path": "assets/sources/bowl/00003/description.json",
+      "sha256": "321cc939142366cc99586c04f7fb8025090499dd92dba3a25b2a77005cdbdad3",
+      "bytes": 6471
+    },
+    {
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/bowl/00007/object.usdz",
+      "path": "assets/sources/bowl/00007/object.usdz",
+      "sha256": "bbc09f450a687e5dbc46ec6e8fe4a3217b0f593facea011ea2b576d47b835ff3",
+      "bytes": 5526859
+    },
+    {
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/bowl/00007/metadata.json",
+      "path": "assets/sources/bowl/00007/metadata.json",
+      "sha256": "488962705e39a4cb216bd5103678f14b28c1a10a1ff71e4b0d7691ed0e4a4480",
+      "bytes": 3483
+    },
+    {
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/bowl/00007/description.json",
+      "path": "assets/sources/bowl/00007/description.json",
+      "sha256": "bd7450e6b80ed39a1a67934e9610dda34cb5e1ba277f2ffe735f445840070965",
+      "bytes": 6604
+    }
+  ],
+  "appearance_variants": {
+    "pink": {
+      "usd": "assets/usd/bowl_pink.usda",
+      "source_model_index": 7,
+      "dimensions_m": [
+        0.15,
+        0.15,
+        0.06
+      ],
+      "sha256": "14864010153d489376ab8896303341e4e89d2f8e7752bae675eb75ed782b95ee"
+    },
+    "blue": {
+      "usd": "assets/usd/bowl_blue.usda",
+      "source_model_index": 7,
+      "dimensions_m": [
+        0.15,
+        0.15,
+        0.06
+      ],
+      "sha256": "9f21493fb2665490e2c289f612cdc7fe8c26781c1a78b53f14e68a2868934d7f"
+    },
+    "green": {
+      "usd": "assets/usd/bowl_green.usda",
+      "source_model_index": 7,
+      "dimensions_m": [
+        0.15,
+        0.15,
+        0.06
+      ],
+      "sha256": "a0ad30f0f17f325c9936aba648f6d46cb9ab20dc2a5dad85887c1293a07db999"
+    },
+    "purple": {
+      "usd": "assets/usd/bowl_purple.usda",
+      "source_model_index": 7,
+      "dimensions_m": [
+        0.15,
+        0.15,
+        0.06
+      ],
+      "sha256": "94c2d43c045eea1938b4e8bffbfc1c27fde2a0e1fa4e04f706b71b9eb07e6034"
+    }
+  },
+  "object_roles_scope": "objects lists the original reference episode only; real episodes use layout-specific asset_override and colors",
+  "real_layout_asset_resolver": "tools/layout_assets.py:load_layout"
+}

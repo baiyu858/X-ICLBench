@@ -1,0 +1,11 @@
+{
+  "selection": "raw:069_vagetable/visual/base6.glb",
+  "path": "${XICLBENCH_DATA_ROOT}/base6.glb",
+  "sha256": "b1ee3ee8cceed44d1ae2e73be19b8b6127619c11fa636d68a94de33683ac32df",
+  "kind": "existing_complete_mesh",
+  "semantic_substitute": true,
+  "exact_real_reconstruction": false,
+  "semantic_category": "carrot",
+  "label_zh": "carrot",
+  "user_confirmed_category": false
+}

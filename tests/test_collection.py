@@ -1,0 +1,116 @@
+"""CPU tests for public collection behavior; no simulator is started."""
+import contextlib
+import io
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import unittest
+from unittest.mock import patch
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'src'))
+from xiclbench import collection
+
+
+class CollectionContract(unittest.TestCase):
+    def test_every_public_variant_has_a_real_episode_entry(self):
+        for task, config in collection.task_configs().items():
+            self.assertEqual(config['splits'], ['clean', 'hard'], task)
+            for split in config['splits']:
+                with self.subTest(task=task, split=split), contextlib.redirect_stdout(io.StringIO()) as output:
+                    self.assertEqual(collection.main(['--task', task, '--split', split, '--dry-run']), 0)
+                    command = json.loads(output.getvalue())['commands'][0]
+                    entry = command[command.index('--entry') + 1]
+                    self.assertTrue((ROOT / 'src/tasks/robodojo/task_packages' / task / entry).is_file())
+                    self.assertFalse(any('/nas/' in arg or '/autodl-fs/' in arg for arg in command))
+
+    def test_renamed_task_ids_resolve_to_the_same_collector(self):
+        configs = collection.task_configs()
+        for task in configs:
+            self.assertRegex(task, r'^ICL[0-9]{3}_')
+        for old, new in [('T1', 'ICL001'), ('T3', 'ICL003'), ('T14', 'ICL014'),
+                         ('T15', 'ICL035'), ('T20', 'ICL020'), ('T32', 'ICL032')]:
+            with self.subTest(old=old, new=new):
+                self.assertEqual(collection.resolve_task(old, configs),
+                                 collection.resolve_task(new, configs))
+
+    def test_a_diagnostic_or_failed_result_is_never_accepted(self):
+        cases = [({'success': False}, 0), ({'success': True}, 1),
+                 ({'success': True, 'expert_data_eligible': False}, 0),
+                 ({'success': True, 'planning_only': True}, 0),
+                 ({'success': True, 'failure_reasons': ['collision']}, 0)]
+        with tempfile.TemporaryDirectory() as directory:
+            p = Path(directory)
+            self.assertFalse(collection.accepted_episode(p, 0))
+            for result, code in cases:
+                (p / 'result.json').write_text(json.dumps(result))
+                self.assertFalse(collection.accepted_episode(p, code))
+            (p / 'result.json').write_text(json.dumps({'success': True, 'expert_data_eligible': True}))
+            self.assertTrue(collection.accepted_episode(p, 0))
+
+    def test_retry_preserves_failure_and_keeps_success_paths_valid(self):
+        actual_popen = subprocess.Popen
+        attempts = []
+        def fake_native(command, **kwargs):
+            native = command[command.index('--') + 1:]
+            out = native[native.index('--output-dir') + 1]
+            success = bool(attempts)
+            attempts.append(out)
+            code = ('import pathlib,json,sys; p=pathlib.Path(sys.argv[1]); p.mkdir(parents=True); '
+                    'ok=sys.argv[2]=="yes"; (p/"result.json").write_text(json.dumps('
+                    '{"success":ok,"output_dir":str(p),"expert_data_eligible":ok})); '
+                    'raise SystemExit(0 if ok else 1)')
+            return actual_popen([sys.executable, '-c', code, out, 'yes' if success else 'no'], **kwargs)
+        with tempfile.TemporaryDirectory() as temporary:
+            output = Path(temporary) / 'collection'
+            with patch.object(collection, 'check_runtime', return_value={'ready': True}), \
+                 patch.object(collection.subprocess, 'Popen', side_effect=fake_native), \
+                 contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                result = collection.main(['--task', 'T02', '--attempts', '2', '--output', str(output)])
+            self.assertEqual(result, 0)
+            accepted = output / 'episode_000'
+            failed = output / '.attempts/episode_000_attempt_00'
+            self.assertTrue(failed.is_dir())
+            self.assertFalse(json.loads((failed / 'result.json').read_text())['success'])
+            self.assertEqual(json.loads((accepted / 'result.json').read_text())['output_dir'], str(accepted))
+            self.assertTrue(collection.accepted_episode(accepted, 0))
+
+    def test_existing_episode_is_protected(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            directory = Path(temporary) / 'episode_000'
+            directory.mkdir()
+            marker = directory / 'user-file'
+            marker.write_text('keep me')
+            with patch.object(collection, 'check_runtime', return_value={'ready': True}), \
+                 contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
+                collection.main(['--task', 'T02', '--output', temporary])
+            self.assertEqual(marker.read_text(), 'keep me')
+
+    def test_native_output_override_is_rejected(self):
+        with contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
+            collection.main(['--task', 'T02', '--dry-run', '--', '--output-dir', '/tmp/unmanaged'])
+
+    def test_dynamic_background_dependency_and_root_config_are_bundled(self):
+        task = ROOT / 'src/tasks/robodojo/task_packages/ICL001_pick_place_block'
+        self.assertTrue((task / 'randomization.json').is_file())
+        self.assertTrue((ROOT / 'src/core/common/background_randomization.py').is_file())
+
+    def test_seeded_hanging_hard_uses_slot_without_a_saved_layout(self):
+        for episode in [0, 49, 50, 74]:
+            args = collection.native_arguments('ICL002_hanging_mug', 'hard', 0, 42, episode, 42, Path('/tmp/episode'))
+            self.assertIn('--generated-hard', args)
+            self.assertNotIn('--hard-layout-file', args)
+            self.assertEqual(args[args.index('--hard-episode-index') + 1], str(episode))
+
+    def test_t01_hard_slots_do_not_select_nonexistent_native_templates(self):
+        for episode in [0, 49, 74]:
+            args = collection.native_arguments('ICL001_pick_place_block', 'hard', 0, 42, episode, 42, Path('/tmp/episode'))
+            self.assertEqual(args[args.index('--layout-id') + 1], '0')
+            self.assertEqual(args[args.index('--hard-episode-index') + 1], str(episode))
+
+
+if __name__ == '__main__':
+    unittest.main()

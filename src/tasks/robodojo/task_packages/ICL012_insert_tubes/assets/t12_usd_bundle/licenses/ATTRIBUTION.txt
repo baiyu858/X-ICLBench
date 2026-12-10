@@ -1,0 +1,10 @@
+Test Tube by YouniqueĪdeaStudio
+https://sketchfab.com/3d-models/test-tube-c0dd417a4f5444c9a2bcf1dc2eb084c7
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+Modifications:
+Removed the two cap meshes
+Baked scene transforms; Z-up, bottom-tip origin
+Scaled longitudinal length; reduced cross-section independently
+Replaced transmission material by tinted UsdPreviewSurface approximation
+Added a conservative convex external collision proxy

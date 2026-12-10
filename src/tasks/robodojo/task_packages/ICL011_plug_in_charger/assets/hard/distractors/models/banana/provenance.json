@@ -1,0 +1,13 @@
+{
+  "path": "${XICLBENCH_DATA_ROOT}/franka_validation_kn/native_tasks/assets/icl053_hard_fruits/sources/banana/textured.obj",
+  "sha256": "6f9bc2218bf6ff483e8397c664ddb6c25603a37d9ffb7f4127ea66ee99e61619",
+  "conversion": "Extracted complete visible meshes in world rest pose; baked transforms, normalized bottom-center origin; omitted physics/joints/collision meshes",
+  "scale_factor": 1.0087028641557436,
+  "source_kind": "existing_complete_mesh",
+  "attribution": "YCB Object and Model Set, Calli et al., CC BY 4.0",
+  "source_url": "https://ycb-benchmarks.s3.amazonaws.com/data/google/011_banana_google_16k.tgz",
+  "source_dependencies": {
+    "${XICLBENCH_DATA_ROOT}/franka_validation_kn/native_tasks/assets/icl053_hard_fruits/sources/banana/textured.mtl": "a779e1d8a29bdbc18ee724b7faa2e1e53591cbc2ee451ff38c64df7222c3f31e",
+    "${XICLBENCH_DATA_ROOT}/franka_validation_kn/native_tasks/assets/icl053_hard_fruits/sources/banana/texture_map.png": "a5d70629ee8cff461e25f5c0aa87651746e3c9e405674dc6a20446f824d9d97a"
+  }
+}

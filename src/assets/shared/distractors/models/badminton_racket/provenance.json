@@ -1,0 +1,7 @@
+{
+  "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Clutter/racket/00004/object.usdz",
+  "source_sha256": "a4fce62eb96794d85a81d3f1a889a7c806be347482fd50755e4593738803ff07",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "existing repository asset"
+}
