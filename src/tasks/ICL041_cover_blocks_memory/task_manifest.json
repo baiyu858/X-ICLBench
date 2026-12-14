@@ -1,0 +1,46 @@
+{
+  "package_structure_version": 1,
+  "task": "ICL041_cover_blocks_memory",
+  "task_id": "ICL041",
+  "task_name": "Cover blocks from memory",
+  "purpose": "Remember the block order, uncover the matching cups, and validate the memory sequence.",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "runner": {
+    "clean": [
+      "native/tools/collect.py",
+      "--gpu",
+      "{gpu}",
+      "--slot",
+      "{episode}",
+      "--attempt",
+      "0",
+      "--output",
+      "{output}",
+      "--fast"
+    ],
+    "hard": [
+      "native/tools/collect.py",
+      "--gpu",
+      "{gpu}",
+      "--slot",
+      "{episode}",
+      "--attempt",
+      "0",
+      "--output",
+      "{output}",
+      "--hard",
+      "--fast"
+    ]
+  },
+  "required_files": [
+    "collection_tools/collect.py",
+    "configs/collection.json",
+    "native/tools/collect.py",
+    "task_manifest.json"
+  ],
+  "entry_note": "The final accelerated Clean path and Hard path use the same task-local expert and validation modules.",
+  "source_origin": "local simulation implementation for ICL041_cover_blocks_memory"
+}

@@ -1,0 +1,27 @@
+{
+  "broom": {
+    "path": "assets/beveled/broom.usd",
+    "sha256": "cf80c4b3319ea532083d541bc5ff1389e3ec00eb33d9f78e57a84ae271dc4a41",
+    "provenance": "manual tabletop geometry from the ICL022 clean RGB-D references"
+  },
+  "broom_shovel": {
+    "path": "assets/beveled/broom_shovel.usd",
+    "sha256": "c023a82c34f81de6b94073141873b93cad07dae8f59da29e77ed3df0bd6ddd04",
+    "provenance": "manual tabletop geometry from the ICL022 clean RGB-D references"
+  },
+  "cube_red": {
+    "path": "assets/beveled/cube_red.usd",
+    "sha256": "178193cd52c8d9b9ff212cad232b665bee2f9c3ed1d9d33f212a2abf1776daaf",
+    "provenance": "manual tabletop geometry from the ICL022 clean RGB-D references"
+  },
+  "cube_yellow": {
+    "path": "assets/beveled/cube_yellow.usd",
+    "sha256": "0f47f36f45c43805482ba8d4fd86988bb1e035c5083f27da0b88fbd49300d991",
+    "provenance": "manual tabletop geometry from the ICL022 clean RGB-D references"
+  },
+  "cube_teal": {
+    "path": "assets/beveled/cube_teal.usd",
+    "sha256": "6e2b7a13f5587f2fe3e7ab50d29cbafd546884f4dc722def9b857fa8d1714f4c",
+    "provenance": "manual tabletop geometry from the ICL022 clean RGB-D references"
+  }
+}

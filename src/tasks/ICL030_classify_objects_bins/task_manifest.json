@@ -1,0 +1,49 @@
+{
+  "package_structure_version": 1,
+  "task": "ICL030_classify_objects_bins",
+  "task_id": "ICL030",
+  "task_name": "Classify objects into bins",
+  "purpose": "Classify objects by category and place them into the matching bins with strict placement checks.",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "runner": {
+    "clean": [
+      "native/tools/launch.py",
+      "--gpu",
+      "{gpu}",
+      "--seed",
+      "{seed}",
+      "--mode",
+      "expert",
+      "--profile",
+      "clean",
+      "--output",
+      "{output}"
+    ],
+    "hard": [
+      "native/tools/launch.py",
+      "--gpu",
+      "{gpu}",
+      "--seed",
+      "{seed}",
+      "--mode",
+      "expert",
+      "--profile",
+      "hard",
+      "--episode-index",
+      "{episode}",
+      "--output",
+      "{output}"
+    ]
+  },
+  "required_files": [
+    "collection_tools/collect.py",
+    "configs/collection.json",
+    "native/tools/launch.py",
+    "task_manifest.json"
+  ],
+  "entry_note": "The packaged source includes the selected Clean and Hard contracts and the frozen task configuration.",
+  "source_origin": "local simulation implementation for ICL030_classify_objects_bins"
+}

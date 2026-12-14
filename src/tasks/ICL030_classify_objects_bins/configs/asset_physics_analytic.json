@@ -1,0 +1,8 @@
+{
+  "profile": "icl030_analytic_container_contact_final",
+  "solver_position_iteration_count": 32,
+  "solver_velocity_iteration_count": 8,
+  "container_collision_mode": "analytic_walls_final",
+  "scope": "task containers and task rigid bodies only",
+  "reason": "Compare five analytic wall/floor collisions matching the planner cavity against the native basket SDF; retain the native basket visual USD, robot, scene and success thresholds."
+}

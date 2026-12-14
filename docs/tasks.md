@@ -1,6 +1,6 @@
 # Task collection interfaces
 
-The 17 registered tasks each expose `--split clean` and `--split hard` through the common launcher and their own `collect.py`. Use the `ICLxxx` ID or the full package name with the common launcher. Legacy `T` IDs are still accepted on the command line. The default commands generate fresh attempts from a seed.
+The registered tasks each expose `--split clean` and `--split hard` through the common launcher and their own `collect.py`. Use the `ICLxxx` ID or the full package name with the common launcher. Legacy `T` IDs are still accepted on the command line. The default commands generate fresh attempts from a seed.
 
 | Task | Variants | Native episode entry |
 | --- | --- | --- |
@@ -21,6 +21,17 @@ The 17 registered tasks each expose `--split clean` and `--split hard` through t
 | ICL059_push_T | clean, hard | `collection_tools/run_push_t_expert.py` |
 | ICL060_put_bottles_into_dustbin | clean, hard | `collection_tools/run_expert.py` |
 | ICL062_stack_bowls | clean, hard | `collection_tools/run_expert.py` |
+| ICL007_dump_bin_bigbin | clean, hard | `collection_tools/collect.py` |
+| ICL016_unscrew_bottle_cap | clean, hard | `collection_tools/collect.py` |
+| ICL018_open_close_laptop | clean, hard | `collection_tools/collect.py` |
+| ICL022_sweep_blocks_into_dustpan | clean, hard | `collection_tools/collect.py` |
+| ICL024_wipe_marked_region | clean, hard | `collection_tools/collect.py` |
+| ICL025_pour_to_target_level | clean, hard | `collection_tools/collect.py` |
+| ICL028_pack_objects_into_box | clean, hard | `collection_tools/collect.py` |
+| ICL030_classify_objects_bins | clean, hard | `collection_tools/collect.py` |
+| ICL034_organize_box_compartments | clean, hard | `collection_tools/collect.py` |
+| ICL037_make_toast | clean, hard | `collection_tools/collect.py` |
+| ICL041_cover_blocks_memory | clean, hard | `collection_tools/collect.py` |
 
 Default collection generates a fresh initial scene from `--seed`. Hard
 also uses the slot and `--batch-seed` to schedule lighting and select the

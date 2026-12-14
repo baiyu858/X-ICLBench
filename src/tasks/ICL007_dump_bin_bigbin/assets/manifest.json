@@ -1,0 +1,58 @@
+[
+  {
+    "category": "icl007_ivory_bowl",
+    "kind": "Rigid",
+    "model_index": 0,
+    "usd": "assets/Object/RoboDojo/Rigid/icl007_ivory_bowl/00000/object.usd",
+    "sha256": "b16484af1408bb5d1a0552e1f0261979caaccc26dd71fd2cf0dad6403af8bd25",
+    "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/bowl/00014/object.usdz",
+    "source_sha256": "5f6fe31c497843e4c30f16927093c4f00995ffe52c8c1fb6944c748d4af09ee1",
+    "extents_m": [
+      0.16,
+      0.16,
+      0.06
+    ],
+    "ceramic_srgb": [
+      0.84,
+      0.75,
+      0.68
+    ],
+    "status": "usd_validated_pending_physx"
+  },
+  {
+    "category": "icl007_green_bowl",
+    "kind": "Rigid",
+    "model_index": 0,
+    "usd": "assets/Object/RoboDojo/Rigid/icl007_green_bowl/00000/object.usd",
+    "sha256": "7e6e22010bb02e8ef17a3c80afa4694a01950f0e902f7c898a6bb950319d9e24",
+    "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/bowl/00014/object.usdz",
+    "source_sha256": "5f6fe31c497843e4c30f16927093c4f00995ffe52c8c1fb6944c748d4af09ee1",
+    "extents_m": [
+      0.16,
+      0.16,
+      0.06
+    ],
+    "ceramic_srgb": [
+      0.52,
+      0.71,
+      0.61
+    ],
+    "status": "usd_validated_pending_physx"
+  },
+  {
+    "category": "icl007_liquid",
+    "kind": "Fluid",
+    "model_index": 0,
+    "usd": "assets/Object/RoboDojo/Fluid/icl007_liquid/00000/object.usd",
+    "sha256": "8c92c9732d26b05b0b202a41aa00fa78e01a5c392f71e268fd9e5174045f0195",
+    "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Fluid/wuliangye/00000/object.usdz",
+    "source_sha256": "91e05ec8f8bfba321e563a55a586d7a9795d1ae99558bc21dcb292c1a4f6ede4",
+    "extents_m": [
+      0.06,
+      0.06,
+      0.07
+    ],
+    "ceramic_srgb": null,
+    "status": "usd_validated_pending_physx"
+  }
+]

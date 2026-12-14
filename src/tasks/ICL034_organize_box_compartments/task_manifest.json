@@ -1,0 +1,42 @@
+{
+  "package_structure_version": 1,
+  "task": "ICL034_organize_box_compartments",
+  "task_id": "ICL034",
+  "task_name": "Organize box compartments",
+  "purpose": "Place the requested tools into their box compartments and return the articulated lid to its start state.",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "runner": {
+    "clean": [
+      "native/tools/scene.py",
+      "--gpu",
+      "{gpu}",
+      "--seed",
+      "{seed}",
+      "--mode",
+      "expert",
+      "--output",
+      "{output}"
+    ],
+    "hard": [
+      "native/hard/tools/collect_hard.py",
+      "--gpu",
+      "{gpu}",
+      "--seed",
+      "{seed}",
+      "--output",
+      "{output}"
+    ]
+  },
+  "required_files": [
+    "collection_tools/collect.py",
+    "configs/collection.json",
+    "native/hard/tools/collect_hard.py",
+    "native/tools/scene.py",
+    "task_manifest.json"
+  ],
+  "entry_note": "The package includes the final tool appearance and hard scene source under stable task paths.",
+  "source_origin": "local simulation implementation for ICL034_organize_box_compartments"
+}

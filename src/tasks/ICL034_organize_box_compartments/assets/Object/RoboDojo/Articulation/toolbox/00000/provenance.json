@@ -1,0 +1,9 @@
+{
+  "source": "ICL036 reference silhouette and RoboDojo toolbox compartment concept",
+  "original_geometry": true,
+  "hinge_limits_deg": [
+    -105.0,
+    0.0
+  ],
+  "drive_stiffness": 0.0
+}

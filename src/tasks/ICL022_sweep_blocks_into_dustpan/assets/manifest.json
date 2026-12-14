@@ -1,0 +1,27 @@
+{
+  "broom": {
+    "path": "assets/broom.usd",
+    "sha256": "cf80c4b3319ea532083d541bc5ff1389e3ec00eb33d9f78e57a84ae271dc4a41",
+    "provenance": "manual tabletop geometry from the ICL022 clean RGB-D references"
+  },
+  "broom_shovel": {
+    "path": "assets/broom_shovel.usd",
+    "sha256": "a85efa4ce4a4ae8faaec1457c199891cab8210ac0094e80453c902c6b4ddc83b",
+    "provenance": "manual tabletop geometry from the ICL022 clean RGB-D references"
+  },
+  "cube_red": {
+    "path": "assets/cube_red.usd",
+    "sha256": "4b2317ae1db1ab7a87cff4929236298ff276511bb47d54465d128888fcacc8e2",
+    "provenance": "manual tabletop geometry from the ICL022 clean RGB-D references"
+  },
+  "cube_yellow": {
+    "path": "assets/cube_yellow.usd",
+    "sha256": "d78a66ad838c4c1bacf4b6cf57e68c48961f89c72e3af541b153cf9dfc4e0954",
+    "provenance": "manual tabletop geometry from the ICL022 clean RGB-D references"
+  },
+  "cube_teal": {
+    "path": "assets/cube_teal.usd",
+    "sha256": "1fa2e3e65d3df82c9488e62915d59af3390e4fbb421c2ff4db168b002b9ec0f5",
+    "provenance": "manual tabletop geometry from the ICL022 clean RGB-D references"
+  }
+}

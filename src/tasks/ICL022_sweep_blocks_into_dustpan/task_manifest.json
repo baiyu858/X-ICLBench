@@ -1,0 +1,46 @@
+{
+  "package_structure_version": 1,
+  "task": "ICL022_sweep_blocks_into_dustpan",
+  "task_id": "ICL022",
+  "task_name": "Sweep blocks into a dustpan",
+  "purpose": "Sweep three blocks into the dustpan while preserving brush and pan contact evidence.",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "runner": {
+    "clean": [
+      "native/tools/collect_episode.py",
+      "--gpu",
+      "{gpu}",
+      "--seed",
+      "{seed}",
+      "--layout-id",
+      "{episode}",
+      "--output-dir",
+      "{output}",
+      "--record"
+    ],
+    "hard": [
+      "native/tools/collect_episode.py",
+      "--gpu",
+      "{gpu}",
+      "--seed",
+      "{seed}",
+      "--layout-id",
+      "{episode}",
+      "--output-dir",
+      "{output}",
+      "--hard",
+      "--record"
+    ]
+  },
+  "required_files": [
+    "collection_tools/collect.py",
+    "configs/collection.json",
+    "native/tools/collect_episode.py",
+    "task_manifest.json"
+  ],
+  "entry_note": "The single-episode entry is used for reproducible local runs. Batch supervisors remain in native/tools.",
+  "source_origin": "local simulation implementation for ICL022_sweep_blocks_into_dustpan"
+}

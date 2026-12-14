@@ -1,0 +1,9 @@
+{
+  "version": "hard_fast_final",
+  "move_seconds": 1.1,
+  "home_seconds": 0.9,
+  "settle_seconds": 0.12,
+  "grasp_close_seconds": 0.6,
+  "gripper_release_seconds": 1.0,
+  "note": "Only native cuRobo motor-path timing shortened; measured tracking, slip guards, release and final2s strict criteria unchanged."
+}

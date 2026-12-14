@@ -1,0 +1,32 @@
+{
+  "package_structure_version": 1,
+  "task": "ICL016_unscrew_bottle_cap",
+  "task_id": "ICL016",
+  "task_name": "Unscrew a bottle cap",
+  "purpose": "Grasp a bottle, unscrew its cap, and verify the final cap and bottle state.",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "runner": {
+    "clean": [
+      "native/collect_clean.py",
+      "--gpus",
+      "{gpu}"
+    ],
+    "hard": [
+      "native/collect_hard.py",
+      "--gpu",
+      "{gpu}"
+    ]
+  },
+  "required_files": [
+    "collection_tools/collect.py",
+    "configs/collection.json",
+    "native/collect_clean.py",
+    "native/collect_hard.py",
+    "task_manifest.json"
+  ],
+  "entry_note": "The native scene and replay validators are included beside the clean and hard collectors.",
+  "source_origin": "local simulation implementation for ICL016_unscrew_bottle_cap"
+}

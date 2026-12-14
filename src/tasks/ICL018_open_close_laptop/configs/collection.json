@@ -1,0 +1,10 @@
+{
+  "task": "ICL018_open_close_laptop",
+  "entry": "collection_tools/collect.py",
+  "hard_entry": "collection_tools/collect.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "legacy_name": "ICL018_open_close_laptop"
+}

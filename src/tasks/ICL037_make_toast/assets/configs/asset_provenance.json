@@ -1,0 +1,55 @@
+{
+  "dataset": "RoboDojo-Benchmark/RoboDojo",
+  "revision": "7289160159f99f9a65d3dc56921b053e14676326",
+  "models": [
+    {
+      "path": "Object/RoboDojo/Articulation/toaster/00000/metadata.json",
+      "sha256": "f3ff79a85c9cea9382e02b97cdc00a7bdd7de2660d9b7cc83ef3093150923041"
+    },
+    {
+      "path": "Object/RoboDojo/Articulation/toaster/00000/object.usdz",
+      "sha256": "0d80971f2a3d310e2fc65bc6ad624bab9866303099038ecbef91fe37b02e8e82"
+    },
+    {
+      "path": "Object/RoboDojo/Articulation/toaster/00001/metadata.json",
+      "sha256": "7d6cfbfab950b24862ac11256002911d151f82edf0be67252ba874f9de4c509c"
+    },
+    {
+      "path": "Object/RoboDojo/Articulation/toaster/00001/object.usdz",
+      "sha256": "796bc70d0edf20ca2959cf848c506097e2358931c110eec6612f9e27006ab305"
+    },
+    {
+      "path": "Object/RoboDojo/Geometry/bread_shelf/00000/metadata.json",
+      "sha256": "5866db2fcafca70d772bf7198a2bf75c187aa8a0bd2f8f8a352c633b513d7b34"
+    },
+    {
+      "path": "Object/RoboDojo/Geometry/bread_shelf/00000/object.usdz",
+      "sha256": "c4b7c56c5f609485808e6fd0db4fbdf09393b4b5f8aa8a214f11ce894b2a3b7e"
+    },
+    {
+      "path": "Object/RoboDojo/Rigid/bread/00000/metadata.json",
+      "sha256": "ab5b301ce650943bf7d3a2df684c8aa78a74dac7726c7b7c241badf2eb6567bc"
+    },
+    {
+      "path": "Object/RoboDojo/Rigid/bread/00000/object.usdz",
+      "sha256": "e3a1e5796c033de3c1b29e28e1a13e03e2e60725884d9a071326cd9397f33839"
+    },
+    {
+      "path": "Object/RoboDojo/Rigid/plate/00002/metadata.json",
+      "sha256": "59ade9e58d69a19a807af2c04d09a0f8583333bcbfde9ec7124be24b80986be7"
+    },
+    {
+      "path": "Object/RoboDojo/Rigid/plate/00002/object.usdz",
+      "sha256": "c63472e16a20fb12e856d89c4f92e33546677285124838766c6555f8abfbf473"
+    },
+    {
+      "path": "Object/RoboDojo/Geometry/camera_stand/00000/metadata.json",
+      "sha256": "4ab0f419e3347c667ce8cbb9d7c5de9697eaaa5a1367792fc9a0b4c61e868ece"
+    },
+    {
+      "path": "Object/RoboDojo/Geometry/camera_stand/00000/object.usd",
+      "sha256": "6c4b9ec4cd325f6e47d862b87e7dddbe9adc5e9a5aa0f04224c47d0f16a600a8"
+    }
+  ],
+  "scene_reference": "${XICLBENCH_WORKSPACE}/ICL018_open_close_laptop/runtime/robodojo_assets/ready.sha256"
+}
