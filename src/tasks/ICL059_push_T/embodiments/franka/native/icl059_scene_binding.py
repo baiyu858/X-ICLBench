@@ -2,16 +2,24 @@ import copy,hashlib,json,shutil
 from contextlib import contextmanager
 from pathlib import Path
 
+from core.common.franka.collection_tools.assets import task_asset_path
+
+
+def task_assets(layout):
+    task_root = Path(__file__).resolve().parents[3]
+    return {obj['label']: str(task_asset_path(task_root, obj['asset_override']))
+            for section in ('Rigid', 'Geometry') for group in layout.get(section, {}).values()
+            for obj in group if 'asset_override' in obj}
+
+
 @contextmanager
 def local_assets(layout):
     from env.scene_manager.scene_manager import SceneManager
-    root=Path(__file__).resolve().parent.parent/'task_assets'
-    assets={o['label']:root/Path(o['asset_override']).relative_to('assets')
-        for kind in ('Rigid','Geometry') for group in layout.get(kind,{}).values() for o in group if 'asset_override' in o}
+    assets = task_assets(layout)
     original=SceneManager.create_scene_object
     def create(manager,env_id,asset,prim,cfg,pos,quat,scale):
         if cfg.get('label') in assets:
-            asset=str(assets[cfg['label']].resolve(strict=True));cfg['usd_path']=asset
+            asset=assets[cfg['label']];cfg['usd_path']=asset
         return original(manager,env_id,asset,prim,cfg,pos,quat,scale)
     SceneManager.create_scene_object=create
     try:yield

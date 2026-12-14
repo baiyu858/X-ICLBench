@@ -7,6 +7,8 @@ import os
 from pathlib import Path
 import yaml
 
+from core.common.franka.collection_tools.assets import require_asset
+
 DEFAULT_PATH = Path(__file__).resolve().parent / 'franka.yml'
 
 
@@ -91,8 +93,7 @@ def load_config(path=None):
             value=stand[key]
             if isinstance(value,bool) or not isinstance(value,(int,float)) or not math.isfinite(value) or value<=0:
                 raise ValueError('camera_stand.'+key+' must be positive')
-        stand['usd']=str(path.parent/stand['usd'])
-        if not Path(stand['usd']).is_file():raise FileNotFoundError(stand['usd'])
+        stand['usd'] = str(require_asset(stand['usd'], path))
     if cfg.get('camera_stand',{}).get('mounting_style')=='level_table_native_flat_base':
         cfg['camera_stand']['support_surface_z_m']=table_top_z(cfg)
     robot=cfg['robot'];robot['initial_joint_pos']=vector(robot['initial_joint_pos'],7,'robot.initial_joint_pos')
@@ -120,16 +121,14 @@ def load_config(path=None):
     for name in ('head','wrist'):cams[name]=resolve_camera(cams[name],'cameras.'+name)
     keys(cams['front'],('cam_left_front','cam_right_front'),'cameras.front')
     for name in ('cam_left_front','cam_right_front'):cams['front'][name]=resolve_camera(cams['front'][name],name)
-    robot['usd_path']=str((path.parent/robot['usd_path']).resolve())
-    if not Path(robot['usd_path']).is_file():raise FileNotFoundError(robot['usd_path'])
+    robot['usd_path'] = str(require_asset(robot['usd_path'], path))
     visual=cams['wrist'].get('visual')
     if visual is not None:
         if not isinstance(visual,dict):raise ValueError('cameras.wrist.visual must be a mapping')
         keys(visual,('enabled','usd_path','model','mount_anchor_m','bracket_width_m','bracket_thickness_m','bracket_enabled'),'cameras.wrist.visual')
         if type(visual.get('enabled')) is not bool:raise ValueError('wrist visual enabled must be boolean')
         if visual['enabled']:
-            visual['usd_path']=str((path.parent/visual['usd_path']).resolve())
-            if not Path(visual['usd_path']).is_file():raise FileNotFoundError(visual['usd_path'])
+            visual['usd_path'] = str(require_asset(visual['usd_path'], path))
             visual['mount_anchor_m']=vector(visual['mount_anchor_m'],3,'wrist.visual.mount_anchor_m')
             for key in ('bracket_width_m','bracket_thickness_m'):
                 if isinstance(visual[key],bool) or not isinstance(visual[key],(int,float)) or not math.isfinite(visual[key]) or visual[key]<=0:raise ValueError('Invalid camera bracket dimension')

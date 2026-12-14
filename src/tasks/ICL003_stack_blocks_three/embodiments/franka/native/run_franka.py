@@ -2,6 +2,8 @@
 """ICL003 source-corresponding dual-Franka stacking with measured per-source duration limits."""
 import argparse, copy, hashlib, json, os, sys, time, traceback
 from pathlib import Path
+
+from core.common.franka.collection_tools.frozen_case import load_case, runtime_paths
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parent
 sys.path[:0]=[str(HERE),'/autodl-fs/data/kangning']
@@ -17,16 +19,25 @@ def collision_scene(layout,base):
     return scene
 
 def main():
-    a=argparse.ArgumentParser();a.add_argument('--gpu',type=int,required=True);a.add_argument('--case',type=int,required=True);a.add_argument('--out',type=Path,required=True);a.add_argument('--preflight',action='store_true');args=a.parse_args()
-    plan=json.loads((ROOT/'plan.json').read_text());row=next(x for x in plan['rows'] if x['case_id']==args.case)
-    from selection_policy import assert_missing
-    assert_missing(row,live=True)
-    assert globals().get('LAST_ENV') is None,'Release prior scene before creating another'
-    out=args.out;globals()['ACTIVE_OUT']=out;out.mkdir(parents=True,exist_ok=False)
-    assert out.resolve().parent==Path('/root/icl_runtime_pool/ICL003_stack_blocks_three/attempts')
-    assert Path(os.environ['XDG_CACHE_HOME']).resolve().is_relative_to(Path('/root/icl_runtime_pool/ICL003_stack_blocks_three'))
-    bundle=load_task_bundle(config_path=ROOT/'configs/franka.yml',resources_path=ROOT/'configs/resources.json');common=bundle['common'];r=common['robot'];assert common['_sha256']==plan['franka_config_sha256']
-    for label,path in row['assets'].items():assert sha(path)==row['asset_sha256'][label],label
+    a=argparse.ArgumentParser();a.add_argument('--gpu',type=int,required=True);a.add_argument('--case',type=int,required=True);a.add_argument('--out',type=Path,required=True);a.add_argument('--preflight',action='store_true')
+    a.add_argument('--plan', type=Path, help='Frozen collection plan. Defaults to the included NAS sample.')
+    a.add_argument('--franka-config', type=Path, help='Hardware YAML matching the plan hash.')
+    args=a.parse_args()
+    resident_app = globals().get('RESIDENT_APP')
+    plan_path = args.plan or ROOT / ('plan.json' if resident_app is not None else 'configs/clean_sample.json')
+    plan, row = load_case(plan_path, args.case, ROOT.parents[1])
+    if row['split'] != 'clean':
+        a.error('This worker handles the Clean split')
+    from franka_config import DEFAULT_PATH
+    hardware_path = args.franka_config or (ROOT / 'configs/franka.yml' if resident_app is not None
+                                          else DEFAULT_PATH.with_name('nas_collection.yml'))
+    bundle = load_task_bundle(config_path=hardware_path)
+    common = bundle['common']
+    if common['_sha256'] != plan['franka_config_sha256']:
+        raise ValueError('Franka hardware YAML differs from the frozen plan')
+    r = common['robot']
+    out = args.out.resolve()
+    out.mkdir(parents=True, exist_ok=False)
     layout=tabletop_layout(row['layout'],common)
     for section in ['Rigid','Geometry','Articulation']:
         for group in layout.get(section,{}).values():
@@ -35,9 +46,8 @@ def main():
                 original=next(x for g in row['layout'].get(section,{}).values() for x in g if x.get('label')==obj.get('label'))
                 assert obj['default_pos'][:2]==original['default_pos'][:2] and obj['default_ori']==original['default_ori'] and obj.get('scale')==original.get('scale')
     save_task_bundle(out,bundle);atomic(out/'layout.json',layout);atomic(out/'source_correspondence.json',row)
-    resources=bundle['resources']['environment'];REPO=Path(resources['robodojo_root']);SHARED=Path(resources['shared_runtime_python_root']);sys.path[:0]=[str(SHARED),str(REPO)]
+    REPO = runtime_paths()
     from shared_runtime.asset_paths import asset_root
-    os.environ['ROBODOJO_ASSET_ROOT']=str(ROOT/'assets/shared/runtime_base')
     import yaml
     assets=asset_root(REPO);planner_source=assets/'Robots/franka/curobo_tmp.yml'
     planner=yaml.safe_load(planner_source.read_text().replace('${ASSETS_PATH}/Assets/Robots/franka',str(assets/'Robots/franka')))
@@ -48,7 +58,9 @@ def main():
     report={'task':plan['task'],'status':'preflight','source_episode':row['source_episode'],'episode_id':args.case,'robot_task_success':False,'independent_task_success':False,'frames':0,'duration_limit_s':row['duration_limit_s'],'source_duration_s':row['source_duration_s'],'source_head_video':row['source_head_video'],'head_video':'video.mp4'}
     def save():atomic(out/'result.json',report)
     save()
-    if args.preflight:return 0
+    if args.preflight:
+        return 0
+    os.environ.setdefault('ROBODOJO_KIT_PORTABLE_ROOT', str(out / 'kit'))
     app=env=modalities=None;recorders={};frames=0;passed=False;started=time.monotonic()
     try:
         selection = {'index': int(args.gpu)}
@@ -56,7 +68,11 @@ def main():
         report['gpu_selection'] = selection
         save()
         print('[ICL003 GPU SELECT] '+json.dumps(selection), flush=True)
-        app = globals()['RESIDENT_APP']
+        if resident_app is None:
+            from icl061_launch import launch_app
+            app = launch_app(REPO, args.gpu, out / 'kit.log')
+        else:
+            app = resident_app
         import numpy as np
         from omegaconf import OmegaConf
         from shared_runtime.official_environment import load_official_config, reset_official_environment, register_camera_type, CameraProfile
@@ -235,7 +251,7 @@ def main():
         ctx=SimpleNamespace(env=env,row=row,plan=plan,report=report,out=out,r=r,common=common,rm=rm,robots=robots,home=home,targets=targets,grips=grips,arm_sides=arm_sides,rigid=rigid,geometry=geometry,pose=pose,hand=hand,bounds=bounds,tick=tick,run_path=run_path,move=move,save=save,callbacks=physics_callbacks)
         globals()['CONTACT_SUBSCRIPTION']=contact_subscription
         globals()['ACTIVE_CONTEXT']=ctx
-        atomic(ROOT/'runtime/active_scene.json',dict(active=True,out=str(out),source_episode=row['source_episode']))
+        atomic(out/'active_scene.json',dict(active=True,out=str(out),source_episode=row['source_episode']))
         from audit_active_scene import audit
         audit(ctx)
         checks=run_task(ctx)
@@ -269,7 +285,10 @@ def main():
         if errors:passed=False;report.update(status='failed',cleanup_errors=errors,robot_task_success=False,independent_task_success=False)
         report.update(frames=frames,video_duration_s=frames/30,exit_code=0 if passed else 1,writers_closed=not errors);save();atomic(out/'writers_closed.json',{'all_managed_writers_closed':not errors,'errors':errors,'frames':frames})
         sys.stdout.flush();sys.stderr.flush()
-        globals()['LAST_ENV']=env
-        globals()['LAST_REPORT']=report
+        if resident_app is not None:
+            globals()['LAST_ENV'] = env
+            globals()['LAST_REPORT'] = report
+        elif app is not None:
+            app.close()
     return 0 if passed else 1
 if __name__=='__main__':raise SystemExit(main())

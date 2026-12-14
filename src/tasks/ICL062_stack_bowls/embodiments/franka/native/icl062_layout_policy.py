@@ -1,5 +1,5 @@
 """Task object visibility and clearance policy; robot/camera state stays shared."""
-import copy,json
+import copy,json,os
 from functools import lru_cache
 from pathlib import Path
 import numpy as np
@@ -17,7 +17,7 @@ def vertices(category,index):
     if category=='bowl':
         return [[x,y,z] for x in (-.075,.075) for y in (-.075,.075) for z in (-.030,.030)]
     from shared_runtime.asset_paths import official_object_paths
-    asset=official_object_paths(Path('/autodl-fs/data/ouziyi/workspace/RoboDojo'),category,index)
+    asset=official_object_paths(Path(os.environ['ROBODOJO_ROOT']).expanduser(),category,index)
     return json.loads(asset['metadata'].read_text())['geometry']['aligned_bbox']['vertices']
 
 def all_objects(layout):

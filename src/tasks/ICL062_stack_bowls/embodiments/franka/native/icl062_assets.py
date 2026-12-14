@@ -2,6 +2,29 @@
 import hashlib,json
 from pathlib import Path
 
+from core.common.franka.collection_tools.assets import task_asset_path
+
+TASK_ROOT = Path(__file__).resolve().parents[3]
+_ARCHIVED_ROOTS = (
+    '/autodl-fs/data/kangning/icl062_stack_bowls_25504/clean_x5_75_20261111/code/',
+    '/autodl-fs/data/kangning/icl062_stack_bowls_25504/ICL062_stack_bowls/',
+)
+_VERIFIED_BOWLS = {f'assets/usd/bowl_{color}.usda' for color in ('pink', 'blue', 'green')}
+
+
+def resolve_task_asset(value):
+    """Preserve explicit custom assets and relocate the measured Clean bowls."""
+    for prefix in _ARCHIVED_ROOTS:
+        relative = value.removeprefix(prefix)
+        if relative in _VERIFIED_BOWLS:
+            return task_asset_path(TASK_ROOT, relative)
+    path = Path(value).expanduser()
+    if path.is_absolute():
+        if not path.is_file():
+            raise FileNotFoundError(path)
+        return path.resolve()
+    return task_asset_path(TASK_ROOT, path)
+
 def snapshot_dependencies(out,layout,common,repo):
     from shared_runtime.asset_paths import official_object_paths
     files={};assets=[]
@@ -18,7 +41,15 @@ def snapshot_dependencies(out,layout,common,repo):
                 for path in paths['usd'].parent.rglob('*'):
                     if path.is_file():record(path)
                 record(paths['metadata']);record(paths['usd'])
-                assets.append({'label':obj['label'],'category':obj['category'],'index':obj['category_idx'],'usd':str(paths['usd']),'metadata':str(paths['metadata'])})
+                entry = {'label': obj['label'], 'category': obj['category'], 'index': obj['category_idx'],
+                         'usd': str(paths['usd']), 'metadata': str(paths['metadata'])}
+                if 'asset_override' in obj:
+                    override = resolve_task_asset(obj['asset_override'])
+                    record(override)
+                    entry['asset_override'] = str(override)
+                    if override.parent == TASK_ROOT / 'assets/usd' and 'assets/usd/' + override.name in _VERIFIED_BOWLS:
+                        record(TASK_ROOT / 'assets/sources/bowl/00007/object.usdz')
+                assets.append(entry)
     for path in (Path(__file__).parent/'assets').rglob('*'):
         if path.is_file():record(path)
     for path in (common['_source'],common['robot']['usd_path'],common['camera_stand']['usd']):record(path)

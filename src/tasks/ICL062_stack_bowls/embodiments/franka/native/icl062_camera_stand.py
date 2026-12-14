@@ -1,6 +1,8 @@
 """Current shared ICL010 native post and clamp; no added top bar or housing."""
 from pathlib import Path
-SOURCE=Path(__file__).resolve().parent.parent/'franka_config/icl010_head_stand.py'
+import franka_config
+
+SOURCE = Path(franka_config.__file__).with_name('icl010_head_stand.py')
 
 def spawn_stand(stage,common):
     if common.get('camera_stand',{}).get('mounting_style')=='level_table_native_flat_base':

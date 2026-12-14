@@ -1,34 +1,9 @@
-"""Preplan a continuous approach/descent pair without moving the robot."""
-import math
-import numpy as np
+"""Compatibility import for the shared Franka collection helper."""
+from pathlib import Path
+import sys
 
+source_root = str(Path(__file__).resolve().parents[6])
+if source_root not in sys.path:
+    sys.path.insert(0, source_root)
 
-def top_down_quaternion(yaw):
-    # World Z rotation followed by hand X rotation pi: hand +Z points down.
-    return [0., math.cos(yaw/2), math.sin(yaw/2), 0.]
-
-
-def plan_grasp_candidates(plan, start, approach, grasp, tcp_offset, yaws=None):
-    attempts = []
-    if yaws is None:
-        yaws = (0., math.pi/2, math.pi, -math.pi/2)
-    for yaw in yaws:
-        quat = top_down_quaternion(yaw)
-        entry = {'yaw_deg':math.degrees(yaw), 'quaternion_wxyz':quat}
-        for label, position in [('approach', approach), ('grasp', grasp)]:
-            target = list(position)+quat
-            target[2] += tcp_offset
-            seed = start if label == 'approach' else np.asarray(paths[0]['position'])[-1]
-            path = plan(seed, target)
-            entry[label] = {'status':path['status'], 'target_hand_world':target,
-                            'diagnostics':path.get('diagnostics')}
-            if path['status'] != 'Success':
-                break
-            if label == 'approach':
-                paths = [path]
-            else:
-                paths.append(path)
-        attempts.append(entry)
-        if entry.get('grasp', {}).get('status') == 'Success':
-            return quat, paths, attempts
-    return None, None, attempts
+from core.common.franka.collection_tools.planning import plan_grasp_candidates, top_down_quaternion

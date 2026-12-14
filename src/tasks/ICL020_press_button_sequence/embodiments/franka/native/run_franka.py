@@ -2,6 +2,8 @@
 """ICL020 source-corresponding dual-Franka expert. Successful video <=30 seconds."""
 import argparse, copy, hashlib, json, os, sys, time, traceback
 from pathlib import Path
+
+from core.common.franka.collection_tools.frozen_case import load_case, runtime_paths
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parent
 sys.path[:0]=[str(HERE),'/autodl-fs/data/kangning']
@@ -14,12 +16,24 @@ def collision_scene(layout,base):
     return planner_table(layout,base)
 
 def main():
-    a=argparse.ArgumentParser();a.add_argument('--gpu',type=int,required=True);a.add_argument('--case',type=int,required=True);a.add_argument('--out',type=Path,required=True);a.add_argument('--preflight',action='store_true');args=a.parse_args()
-    plan=json.loads((ROOT/('plan.json' if (ROOT/'plan.json').exists() else 'inputs/plan_refresh_partial.json')).read_text());row=copy.deepcopy(next(x for x in plan['rows'] if x['case_id']==args.case))
-    row['layout']=copy.deepcopy(row['selected_layout'])
-    out=args.out;out.mkdir(parents=True,exist_ok=False)
-    bundle=load_task_bundle();common=bundle['common'];r=common['robot'];assert common['_sha256']==plan['franka_config_sha256']
-    for label,path in row['assets'].items():assert sha(path)==row['asset_sha256'][label],label
+    a=argparse.ArgumentParser();a.add_argument('--gpu',type=int,required=True);a.add_argument('--case',type=int,required=True);a.add_argument('--out',type=Path,required=True);a.add_argument('--preflight',action='store_true')
+    a.add_argument('--plan', type=Path, help='Frozen collection plan. Defaults to the included NAS sample.')
+    a.add_argument('--franka-config', type=Path, help='Hardware YAML matching the plan hash.')
+    args=a.parse_args()
+    plan_path = args.plan or ROOT / 'configs/clean_sample.json'
+    plan, row = load_case(plan_path, args.case, ROOT.parents[1])
+    if row['split'] != 'clean':
+        a.error('This worker handles the Clean split')
+    from franka_config import DEFAULT_PATH
+    hardware_path = args.franka_config or DEFAULT_PATH.with_name('nas_collection.yml')
+    bundle = load_task_bundle(config_path=hardware_path)
+    common = bundle['common']
+    if common['_sha256'] != plan['franka_config_sha256']:
+        raise ValueError('Franka hardware YAML differs from the frozen plan')
+    r = common['robot']
+    out = args.out.resolve()
+    out.mkdir(parents=True, exist_ok=False)
+    row['layout'] = copy.deepcopy(row['selected_layout'])
     layout=copy.deepcopy(row['layout']);layout.get('Geometry',{}).pop('camera_stand',None)
     limit=float(row['duration_limit_s']);max_frames=int((limit+1e-6)*30)
     for section in ['Rigid','Geometry','Articulation']:
@@ -29,9 +43,8 @@ def main():
                 original=next(x for g in row['layout'].get(section,{}).values() for x in g if x.get('label')==obj.get('label'))
                 assert obj['default_pos'][:2]==original['default_pos'][:2] and obj['default_ori']==original['default_ori'] and obj.get('scale')==original.get('scale')
     save_task_bundle(out,bundle);atomic(out/'layout.json',layout);atomic(out/'source_correspondence.json',row)
-    resources=bundle['resources']['environment'];REPO=Path(resources['robodojo_root']);SHARED=Path(resources['shared_runtime_python_root']);sys.path[:0]=[str(SHARED),str(REPO)]
+    REPO = runtime_paths()
     from shared_runtime.asset_paths import asset_root
-    os.environ['ROBODOJO_ASSET_ROOT']=str(ROOT/'asset_registry')
     import yaml
     assets=asset_root(REPO);planner_source=assets/'Robots/franka/curobo_tmp.yml'
     planner=yaml.safe_load(planner_source.read_text().replace('${ASSETS_PATH}/Assets/Robots/franka',str(assets/'Robots/franka')))
@@ -43,7 +56,9 @@ def main():
     atomic(out/'instruction.json',{'instruction':row['instruction'],'source_episode':row['source_episode'],'source_method_sha256':plan['source_instruction_method_sha256']})
     def save():atomic(out/'result.json',report)
     save()
-    if args.preflight:return 0
+    if args.preflight:
+        return 0
+    os.environ.setdefault('ROBODOJO_KIT_PORTABLE_ROOT', str(out / 'kit'))
     app=env=modalities=None;recorders={};frames=0;passed=False;started=time.monotonic()
     try:
         selection = {'index': int(args.gpu)}

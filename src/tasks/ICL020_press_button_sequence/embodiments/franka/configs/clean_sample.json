@@ -1,0 +1,1032 @@
+{
+  "task": "ICL020_press_button_sequence",
+  "native_task": "press_by_number",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "source": "ICL020_press_button_sequence/clean/episode000/source_correspondence.json",
+  "source_sha256": "5e0aa4b7c1677df3af21cc8d08407b649a97d4f657169e2881199d2516e55bd0",
+  "rows": [
+    {
+      "split": "clean",
+      "episode_id": 0,
+      "source_episode": "/nas/ouziyi/datasets/sim/ICL020_press_button_sequence/clean/episode000",
+      "source_success": true,
+      "source_layout": {
+        "Geometry": {
+          "camera_stand": [
+            {
+              "category": "camera_stand",
+              "category_idx": 0,
+              "xlim": [
+                0.0,
+                0.0
+              ],
+              "ylim": [
+                -0.47,
+                -0.47
+              ],
+              "zlim": [
+                0.715,
+                0.715
+              ],
+              "qpos": [
+                0.707,
+                -0.707,
+                0.0,
+                0.0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Ground",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "camera_stand",
+              "default_pos": [
+                0.0,
+                -0.47,
+                0.765
+              ],
+              "default_ori": [
+                0.707,
+                -0.707,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "geometry"
+              },
+              "visual": {}
+            }
+          ]
+        },
+        "Articulation": {
+          "SpringButton": [
+            {
+              "category": "SpringButton",
+              "category_idx": 2,
+              "xlim": [
+                -0.15,
+                -0.15
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button0",
+              "default_pos": [
+                -0.15,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            },
+            {
+              "category": "SpringButton",
+              "category_idx": 3,
+              "xlim": [
+                0.15,
+                0.15
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button1",
+              "default_pos": [
+                0.15,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            },
+            {
+              "category": "SpringButton",
+              "category_idx": 5,
+              "xlim": [
+                0.05,
+                0.05
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button2",
+              "default_pos": [
+                0.05,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            },
+            {
+              "category": "SpringButton",
+              "category_idx": 4,
+              "xlim": [
+                -0.05,
+                -0.05
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button3",
+              "default_pos": [
+                -0.05,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            }
+          ]
+        },
+        "Room": {
+          "default": "Simple_Room_nolight",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "default_rot": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "Table": {
+          "default": "material_0122",
+          "scale": [
+            1.4,
+            1.1,
+            0.05
+          ],
+          "default_pos": [
+            0.0,
+            -0.05,
+            0.74
+          ],
+          "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Ground": {
+          "geometry": "cube",
+          "thickness": 0.1,
+          "axis": "Z",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "materials": {
+            "type": "mdl",
+            "default": "material_0564",
+            "random": false
+          },
+          "physics_material": {
+            "static_friction": 1.0,
+            "dynamic_friction": 1.0,
+            "restitution": 0.0,
+            "friction_combine_mode": "multiply",
+            "restitution_combine_mode": "multiply",
+            "compliant_contact_stiffness": 0.0,
+            "compliant_contact_damping": 0.0
+          }
+        },
+        "Background": {
+          "intensity": 1000,
+          "category_name": "brown_photostudio_02_4k.hdr"
+        }
+      },
+      "source_layout_sha256": "cd07886039414c2320f37999111b85b0d3513f984bcf8cca04e685f68c6d298f",
+      "selected_layout": {
+        "Geometry": {
+          "camera_stand": [
+            {
+              "category": "camera_stand",
+              "category_idx": 0,
+              "xlim": [
+                0.0,
+                0.0
+              ],
+              "ylim": [
+                -0.47,
+                -0.47
+              ],
+              "zlim": [
+                0.715,
+                0.715
+              ],
+              "qpos": [
+                0.707,
+                -0.707,
+                0.0,
+                0.0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Ground",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "camera_stand",
+              "default_pos": [
+                0.0,
+                -0.47,
+                0.765
+              ],
+              "default_ori": [
+                0.707,
+                -0.707,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "geometry"
+              },
+              "visual": {}
+            }
+          ]
+        },
+        "Articulation": {
+          "SpringButton": [
+            {
+              "category": "SpringButton",
+              "category_idx": 2,
+              "xlim": [
+                -0.15,
+                -0.15
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button0",
+              "default_pos": [
+                -0.15,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            },
+            {
+              "category": "SpringButton",
+              "category_idx": 3,
+              "xlim": [
+                0.15,
+                0.15
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button1",
+              "default_pos": [
+                0.15,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            },
+            {
+              "category": "SpringButton",
+              "category_idx": 5,
+              "xlim": [
+                0.05,
+                0.05
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button2",
+              "default_pos": [
+                0.05,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            },
+            {
+              "category": "SpringButton",
+              "category_idx": 4,
+              "xlim": [
+                -0.05,
+                -0.05
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button3",
+              "default_pos": [
+                -0.05,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            }
+          ]
+        },
+        "Room": {
+          "default": "Simple_Room_nolight",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "default_rot": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "Table": {
+          "default": "material_0122",
+          "scale": [
+            1.4,
+            1.1,
+            0.05
+          ],
+          "default_pos": [
+            0.0,
+            -0.05,
+            0.74
+          ],
+          "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Ground": {
+          "geometry": "cube",
+          "thickness": 0.1,
+          "axis": "Z",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "materials": {
+            "type": "mdl",
+            "default": "material_0564",
+            "random": false
+          },
+          "physics_material": {
+            "static_friction": 1.0,
+            "dynamic_friction": 1.0,
+            "restitution": 0.0,
+            "friction_combine_mode": "multiply",
+            "restitution_combine_mode": "multiply",
+            "compliant_contact_stiffness": 0.0,
+            "compliant_contact_damping": 0.0
+          }
+        },
+        "Background": {
+          "intensity": 1000,
+          "category_name": "brown_photostudio_02_4k.hdr"
+        }
+      },
+      "source_task_duration_s": null,
+      "source_result_sha256": "3d74b052df569490058c9251c916d3223e3adfb7529edfb30c4c354dfdcc42dc",
+      "success_contract": {
+        "sequence": [
+          "red",
+          "blue",
+          "yellow",
+          "green"
+        ],
+        "each_press_requires_depress_below_50_percent_and_release_above_90_percent": true,
+        "both_robots_return_to_origin": true
+      },
+      "layout_policy": "seeded_button_row_random_color_slots_with_balanced_dual_arm_curobo_preflight",
+      "arm_assignment": {
+        "button0": 0,
+        "button1": 1,
+        "button2": 0,
+        "button3": 1
+      },
+      "source_environment": "official",
+      "layout": {
+        "Geometry": {
+          "camera_stand": [
+            {
+              "category": "camera_stand",
+              "category_idx": 0,
+              "xlim": [
+                0.0,
+                0.0
+              ],
+              "ylim": [
+                -0.47,
+                -0.47
+              ],
+              "zlim": [
+                0.715,
+                0.715
+              ],
+              "qpos": [
+                0.707,
+                -0.707,
+                0.0,
+                0.0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Ground",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "camera_stand",
+              "default_pos": [
+                0.0,
+                -0.47,
+                0.765
+              ],
+              "default_ori": [
+                0.707,
+                -0.707,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "geometry"
+              },
+              "visual": {}
+            }
+          ]
+        },
+        "Articulation": {
+          "SpringButton": [
+            {
+              "category": "SpringButton",
+              "category_idx": 2,
+              "xlim": [
+                -0.15,
+                -0.15
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button0",
+              "default_pos": [
+                -0.15,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            },
+            {
+              "category": "SpringButton",
+              "category_idx": 3,
+              "xlim": [
+                0.15,
+                0.15
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button1",
+              "default_pos": [
+                0.15,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            },
+            {
+              "category": "SpringButton",
+              "category_idx": 5,
+              "xlim": [
+                0.05,
+                0.05
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button2",
+              "default_pos": [
+                0.05,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            },
+            {
+              "category": "SpringButton",
+              "category_idx": 4,
+              "xlim": [
+                -0.05,
+                -0.05
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button3",
+              "default_pos": [
+                -0.05,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            }
+          ]
+        },
+        "Room": {
+          "default": "Simple_Room_nolight",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "default_rot": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "Table": {
+          "default": "material_0122",
+          "scale": [
+            1.4,
+            1.1,
+            0.05
+          ],
+          "default_pos": [
+            0.0,
+            -0.05,
+            0.74
+          ],
+          "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Ground": {
+          "geometry": "cube",
+          "thickness": 0.1,
+          "axis": "Z",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "materials": {
+            "type": "mdl",
+            "default": "material_0564",
+            "random": false
+          },
+          "physics_material": {
+            "static_friction": 1.0,
+            "dynamic_friction": 1.0,
+            "restitution": 0.0,
+            "friction_combine_mode": "multiply",
+            "restitution_combine_mode": "multiply",
+            "compliant_contact_stiffness": 0.0,
+            "compliant_contact_damping": 0.0
+          }
+        },
+        "Background": {
+          "intensity": 1000,
+          "category_name": "brown_photostudio_02_4k.hdr"
+        }
+      },
+      "case_id": 0,
+      "assets": {
+        "button0": "assets/objects/spring_button/00002/object.usdz",
+        "button1": "assets/objects/spring_button/00003/object.usdz",
+        "button2": "assets/objects/spring_button/00005/object.usdz",
+        "button3": "assets/objects/spring_button/00004/object.usdz"
+      },
+      "asset_sha256": {
+        "button0": "0b5e0adeeaa15179b3ab14a56a581c960fe118d4917957b6914e3ecdd7a1330d",
+        "button1": "4be7c9213bff9aceaa5ea385707aeeb7b982bc63bed891a14ad95812e256aecd",
+        "button2": "fa74862917393b24cfb50857a61c402637d97abe16fe5cec5fab1b5d356e1b27",
+        "button3": "c7a5e5d7955980ca1843e72c371aacaadba77c268af6a5b507670ebc7f10a3df"
+      },
+      "instruction": [
+        "Press the red, blue, yellow, and green buttons in that order."
+      ],
+      "sequence_colors": [
+        "red",
+        "blue",
+        "yellow",
+        "green"
+      ],
+      "sequence_labels": [
+        "button0",
+        "button1",
+        "button2",
+        "button3"
+      ],
+      "sequence_model_indices": [
+        2,
+        3,
+        5,
+        4
+      ],
+      "source_evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL020_press_button_sequence/source/x5/clean/episode000",
+      "source_video_duration_s": 25.666667,
+      "duration_limit_s": 29.666667,
+      "source_fresh_sha256": {
+        "result.json": "3d74b052df569490058c9251c916d3223e3adfb7529edfb30c4c354dfdcc42dc",
+        "source_layout.json": "cd07886039414c2320f37999111b85b0d3513f984bcf8cca04e685f68c6d298f"
+      }
+    }
+  ],
+  "source_instruction_method_sha256": "bd4c71158d5f252aaa9fa7023bbccda054f778d8c7be8a9889e1ff1d1cc77008"
+}

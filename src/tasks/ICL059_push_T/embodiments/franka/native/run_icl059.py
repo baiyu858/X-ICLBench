@@ -11,11 +11,16 @@ import sys
 import traceback
 
 HERE = Path(__file__).resolve().parent
-REPO = Path(os.environ.get('ROBODOJO_ROOT','/autodl-fs/data/ouziyi/workspace/RoboDojo'))
-SHARED = Path(os.environ.get('ROBODOJO_TASK_ROOT','/autodl-fs/data/ouziyi/workspace/robodojo'))
+from collection_pipeline.resource_paths import configure as configure_resources
+
+configure_resources(HERE.parents[2].name)
+REPO = Path(os.environ['ROBODOJO_ROOT']).expanduser().resolve()
+SHARED = os.environ.get('ROBODOJO_TASK_ROOT')
 sys.path.insert(0,str(HERE.parent))
 from franka_config import load_task_bundle, save_task_bundle, apply_scene_config, native_camera_profile, apply_native_home, install_native_robot_factory, physics_dt
-sys.path[:0] = [str(HERE), str(SHARED), str(REPO)]
+sys.path[:0] = [str(HERE), str(REPO)]
+if SHARED:
+    sys.path.insert(0, str(Path(SHARED).expanduser().resolve()))
 from icl059_reporting import json_default
 
 
@@ -65,6 +70,7 @@ def main():
     root = asset_root(REPO)
     from icl059_scene import tabletop_layout, planner_table, validate_token_support
     from icl059_grasp import world_bbox
+    from icl059_scene_binding import task_assets
     source_layout = json.loads(args.layout.read_text())
     reference = source_layout.get('icl059_layout', {}).get('exact_reference_file')
     if reference and not Path(reference).is_absolute():
@@ -72,6 +78,7 @@ def main():
     from icl059_layout_policy import effective_layout,validate_layout
     layout=effective_layout(source_layout,common)
     visibility=validate_layout(layout,common)
+    task_assets(layout)
     appearance=layout['icl059_layout'].get('appearance',{'table_style':'clean','light_color':'native','seed':0})
     seed=int(layout['icl059_layout'].get('seed',0))
     objects = {o['label']:o for section in ('Rigid','Geometry') for group in layout.get(section,{}).values() for o in group if o.get('label')}

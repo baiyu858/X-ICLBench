@@ -1,32 +1,54 @@
-# Dual Franka integration proposal
+# Franka expert collection
 
-The unified launcher accepts an embodiment selector. Running an existing
-collection command without a robot option still selects X5. Franka source
-packages are staged by task, with one explicit-layout Clean pilot for ICL059.
-The presence of source files does not establish physics or dataset acceptance.
+The shared launcher selects Franka with `--robot franka`. Each task keeps its
+own controller and collection configuration under `embodiments/franka/`.
+Task-local resources use `assets/`. Reusable Franka GPU, pose, capture, grasp
+planning, and geometry utilities live in `src/core/common/franka/collection_tools/`.
 
-## Quick start
+From the repository root, inspect the selected worker and its inputs:
 
-From the repository root:
-
-\`\`\`sh
+```sh
 python scripts/collect.py --robot franka --list
-python scripts/collect.py --robot franka --task ICL059 --split clean --check
+python scripts/collect.py --robot franka --task ICL020 --split clean --check
+python scripts/collect.py --robot franka --task ICL020 --split clean --franka-preflight --output /path/to/new-output
+```
 
+ICL003 and ICL020 include a frozen Clean case 0 from the delivered NAS data.
+Their expert workers also accept a compatible frozen plan via native arguments
+after `--`. Use a hardware YAML with the SHA256 recorded in that plan.
+
+```sh
+python scripts/collect.py --robot franka --task ICL003 --split clean -- \
+    --plan /path/to/plan.json --franka-config /path/to/franka.yml \
+    --case 0 --gpu 0 --out /path/to/new-episode --preflight
+```
+
+ICL059 takes an explicit layout. The included sample points at the matching
+source layout in the same task package.
+
+```sh
 layout=src/tasks/ICL059_push_T/embodiments/franka/native/configs/pilot_layout.json
 python scripts/collect.py --robot franka --task ICL059 --split clean \
-    --franka-layout "$layout" --dry-run
-\`\`\`
+    --franka-layout "$layout" --franka-preflight --output /path/to/new-output
+```
 
 Use an Isaac Sim Python environment for actual execution. Set
-\`ROBODOJO_ROOT\` to the compatible RoboDojo checkout containing
-\`Assets/Robots/franka\`, and \`ROBODOJO_TASK_ROOT\` to the checked-out companion
-package containing \`shared_runtime\`. The pilot requires NumPy, PyYAML and OmegaConf
-for preflight, plus the simulator, planner and recording dependencies for
-physics. Use `--franka-config /path/to/franka.yml` with the same robot and
-camera settings and locally installed USD paths if the archived hardware
-config refers to a retired mount. \`--check\` checks prerequisite paths and Python packages.
-\`--franka-preflight\` prepares one explicit layout without starting physics.
+`ROBODOJO_ROOT` to a compatible RoboDojo checkout and `ROBODOJO_TASK_ROOT`
+to the companion package containing `shared_runtime`. Standard assets are
+resolved under `ROBODOJO_ASSET_ROOT`, which defaults to `$ROBODOJO_ROOT/Assets`.
+Set `XICLBENCH_FRANKA_ASSET_ROOT` to the directory containing
+`d435_robotwin/robotwin_d435_with_mount.usdc` to relocate the archived wrist
+camera reference. The ICL059 and ICL062 Clean workers use task-relative
+paths under `assets/`. ICL062 resolves its archived bowl paths when loading
+the layout, preserving the original layout bytes.
+
+The shared hardware loader supports paths relative to the YAML file and
+references using `${ROBODOJO_ASSET_ROOT}` or `${XICLBENCH_FRANKA_ASSET_ROOT}`.
+It can also resolve known archived paths to the configured roots while
+preserving the YAML hash. The pilot needs NumPy, PyYAML and OmegaConf for
+preflight, plus the simulator, planner and recording dependencies for
+physics. `--check` checks prerequisites and `--franka-preflight` prepares
+one explicit layout without starting physics.
 The included Push T layout and its matching source layout were checked in the
 CPU preflight on 196kn with locally resolved hardware paths. Regular pilot
 execution checks its native result for acceptance. Each pilot
@@ -36,9 +58,8 @@ takes one layout, uses the layout's own seed and keeps its output under
 See [the source inventory](franka-sources.md) for provenance and support.
 The remaining source candidates can be inspected, with dependencies and
 task-specific Linux paths to be resolved before connecting an entry.
-An end-to-end benchmark needs an observation/action API, fixed evaluation
-layouts, a scoring protocol and simulator validation. This source import does
-not provide that complete evaluation suite.
+The [source inventory](franka-sources.md) records which splits are imported or
+preflight-tested and which inputs still need to be recovered.
 
 ## Source selection
 

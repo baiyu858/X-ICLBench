@@ -10,6 +10,8 @@ import subprocess
 import sys
 import traceback
 
+from collection_pipeline.resource_paths import configure as configure_resources
+
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE.parent))
 from franka_config import load_task_bundle, save_task_bundle, apply_scene_config, native_camera_profile, apply_native_home, install_native_robot_factory, physics_dt
@@ -27,7 +29,7 @@ def main():
     parser.add_argument('--layout', type=Path, default=HERE/'configs/reference_layout.json')
     parser.add_argument('--out', type=Path, required=True)
     parser.add_argument('--preflight', action='store_true')
-    parser.add_argument('--motion-config',type=Path,default=HERE/'configs/motion_fast.yml')
+    parser.add_argument('--motion-config',type=Path,default=HERE/'motion.yml')
     parser.add_argument('--franka-config',type=Path,default=None)
     parser.add_argument('--plan',type=Path,help='Frozen plan.json with layout hashes')
     parser.add_argument('--case',help='clean:000 or hard:000')
@@ -49,12 +51,15 @@ def main():
         if key in grasp_profile and (not isinstance(grasp_profile[key],int) or grasp_profile[key]<1):raise ValueError('Invalid frame count: '+key)
     if plan_row and plan.get('motion_config_sha256')!=hashlib.sha256(motion_path.read_bytes()).hexdigest():
         raise ValueError('Frozen plan motion/protocol config changed; use a matching version')
+    configure_resources(HERE.parents[2].name)
+    if not os.environ.get('ROBODOJO_TASK_ROOT'):
+        parser.error('Set ROBODOJO_TASK_ROOT to the package containing shared_runtime')
     out = args.out.resolve()
     out.mkdir(parents=True, exist_ok=False)
     bundle=load_task_bundle(config_path=args.franka_config)
     common=bundle['common']
-    REPO=Path(bundle['resources']['environment']['robodojo_root'])
-    SHARED=Path(bundle['resources']['environment']['shared_runtime_python_root'])
+    REPO = Path(os.environ['ROBODOJO_ROOT']).expanduser().resolve()
+    SHARED = Path(os.environ['ROBODOJO_TASK_ROOT']).expanduser().resolve()
     sys.path[:0]=[str(HERE),str(SHARED),str(REPO)]
     if plan_row and common['_sha256']!=plan['franka_config_sha256']:
         raise ValueError('Shared Franka config changed; regenerate the layout plan or explicitly replay its snapshot')
@@ -81,6 +86,10 @@ def main():
     source_layout = json.loads(args.layout.read_text())
     from icl062_layout_policy import effective_layout,validate_layout
     source_layout.setdefault('icl062_layout',{})['coordinate_frame']='world';layout=effective_layout(source_layout,common)
+    from icl062_assets import resolve_task_asset, snapshot_dependencies
+    asset_overrides = {obj['label']: str(resolve_task_asset(obj['asset_override']))
+                       for section in ('Rigid', 'Geometry') for group in layout.get(section, {}).values()
+                       for obj in group if obj.get('label') and 'asset_override' in obj}
     visibility=validate_layout(layout,common)
     appearance=layout['icl062_layout'].get('appearance',{'table_style':'clean','light_color':'native','seed':0})
     seed=int(layout['icl062_layout'].get('seed',0))
@@ -118,7 +127,6 @@ def main():
     config['task'] = {'id': 'ICL062', 'official_task': 'stack_bowls', 'layout': str(args.layout), **answer}
     (out/'scene_config_used.yml').write_text(yaml.safe_dump(config, sort_keys=False))
     (out/'layout.json').write_text(json.dumps(layout, indent=2))
-    from icl062_assets import snapshot_dependencies
     snapshot_dependencies(out,layout,common,REPO)
     report = {'task': 'ICL062', 'robot': 'franka', 'accepted': False, 'robot_task_success': False,
               'status': 'preflight_passed', 'answer': answer, 'robot_count':2,
@@ -215,7 +223,7 @@ def main():
         install_gripper_name_fix(env.robot_manager)
         native_layout={key:value for key,value in layout.items() if key in ('Rigid','Geometry','Light','Room','Ground','Background','Table')}
         from icl062_task import local_asset_loading
-        with local_asset_loading({k:v['asset_override'] for k,v in objects.items() if 'asset_override' in v}):
+        with local_asset_loading(asset_overrides):
             reset_official_environment(env, native_layout, seed)
         from icl062_camera_stand import spawn_stand
         report['camera_stand']=spawn_stand(env.scene_manager.stage,common)

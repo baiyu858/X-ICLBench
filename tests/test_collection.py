@@ -42,14 +42,50 @@ class CollectionContract(unittest.TestCase):
         self.assertEqual(command[command.index('--layout') + 1], str(layout))
         self.assertEqual(report['verified_splits'], [])
 
+    def test_franka_sample_routes_to_the_registered_expert_and_plan(self):
+        for task in ('ICL003', 'ICL020'):
+            with self.subTest(task=task), contextlib.redirect_stdout(io.StringIO()) as output:
+                self.assertEqual(collection.main([
+                    '--robot', 'franka', '--task', task, '--split', 'clean',
+                    '--dry-run', '--franka-preflight',
+                ]), 0)
+            report = json.loads(output.getvalue())
+            command = report['commands'][0]
+            self.assertFalse(report['requires_native_arguments'])
+            self.assertIn('--preflight', command)
+            self.assertEqual(command[command.index('--case') + 1], '0')
+            self.assertTrue(Path(command[command.index('--plan') + 1]).is_file())
+            self.assertTrue(command[1].endswith('/embodiments/franka/native/run_franka.py'))
+
     def test_franka_source_candidate_does_not_fall_back_to_x5(self):
         with contextlib.redirect_stdout(io.StringIO()) as output:
             self.assertEqual(collection.main([
                 '--robot', 'franka', '--task', 'ICL001', '--check',
             ]), 2)
-        self.assertFalse(json.loads(output.getvalue())['ready'])
-        with contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
-            collection.main(['--robot', 'franka', '--task', 'ICL001', '--dry-run'])
+        report = json.loads(output.getvalue())
+        self.assertFalse(report['ready'])
+        self.assertTrue(report['source_available'])
+        self.assertFalse(report['integrated_pilot'])
+
+    def test_franka_native_entry_uses_selected_task_and_split(self):
+        with contextlib.redirect_stdout(io.StringIO()) as output:
+            self.assertEqual(collection.main([
+                '--robot', 'franka', '--task', 'ICL001', '--split', 'hard',
+                '--dry-run', '--', '--gpu', '0', '--layout', '/tmp/layout.json',
+                '--out', '/tmp/franka-episode', '--preflight',
+            ]), 0)
+        report = json.loads(output.getvalue())
+        self.assertEqual(report['mode'], 'native-entry')
+        self.assertEqual(report['entry'], 'variants/hard/run_icl001.py')
+        self.assertEqual(report['commands'][0][1], str(
+            ROOT / 'src/tasks/ICL001_pick_place_block/embodiments/franka/variants/hard/run_icl001.py'))
+        self.assertEqual(report['commands'][0][-1], '--preflight')
+
+    def test_franka_shared_capture_helper_preserves_clock_contract(self):
+        from core.common.franka.collection_tools.capture import capture_step
+        self.assertEqual(capture_step(30, 0.004, 30), 250)
+        with self.assertRaises(ValueError):
+            capture_step(1, 0.1, 30)
 
     def test_franka_check_uses_the_selected_split_source(self):
         for split, expected_entry, expected_selection in [
