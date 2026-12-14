@@ -15,7 +15,7 @@ MIN_GAP=.018
 @lru_cache(maxsize=None)
 def vertices(category,index):
     from shared_runtime.asset_paths import official_object_paths
-    asset=official_object_paths(Path('/data0/ouziyi/workspace/RoboDojo'),category,index)
+    asset=official_object_paths(Path('/autodl-fs/data/ouziyi/workspace/RoboDojo'),category,index)
     return json.loads(asset['metadata'].read_text())['geometry']['aligned_bbox']['vertices']
 
 def all_objects(layout):
@@ -41,6 +41,9 @@ def set_position(obj,xy,top=None):
         obj[key]=[obj['default_pos'][axis]]*2
 
 def validate_layout(layout,common,*,check_gap=True):
+    if layout.get('icl001_layout',{}).get('strict_reference'):
+        from icl001_exact_reference import validate_strict
+        return validate_strict(layout,common,check_gap)
     objects=all_objects(layout)
     if layout.get('icl001_layout',{}).get('shared_clutter'):
         from icl001_shared_clutter import virtual_objects
@@ -92,4 +95,7 @@ def effective_layout(source,common):
                 set_position(obj,[x,max(obj['default_pos'][1],.10)])
     layout['Geometry']={}
     layout['icl001_layout']={**source.get('icl001_layout',{}),'coordinate_frame':'world','policy':POLICY_VERSION}
+    if source.get('icl001_layout',{}).get('strict_reference'):
+        from icl001_exact_reference import verify_input
+        verify_input(layout)
     return layout

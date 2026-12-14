@@ -78,7 +78,7 @@ def predict_push(position, rotation, contact, direction, travel, *, mobility=.00
     return center-new_rotation @ MASS_CENTER, angle
 
 
-def push_proposal(position, rotation, target_position, target_rotation, *, fine_max_travel=.008, coarse_yaw_cap_deg=15., medium_max_travel=.025):
+def push_proposal(position, rotation, target_position, target_rotation):
     p, goal = np.asarray(position), np.asarray(target_position)
     error = angle_error(yaw(rotation), yaw(target_rotation))
     distance = float(np.linalg.norm(goal[:2]-p[:2]))
@@ -89,8 +89,8 @@ def push_proposal(position, rotation, target_position, target_rotation, *, fine_
     stage = 'coarse' if distance > .06 else 'medium' if distance > .025 else 'fine'
     weight = .030 if stage == 'coarse' else YAW_WEIGHT_M
     if stage == 'coarse':max_travel = min(.08, .8*(distance-.025))
-    elif stage == 'medium':max_travel = min(medium_max_travel, .8*(distance-.012))
-    else:max_travel = fine_max_travel
+    elif stage == 'medium':max_travel = min(.025, .8*(distance-.012))
+    else:max_travel = .008
     candidates = []
     initial_cost = distance**2 + weight**2*error**2
     for local_contact, local_direction, edge in contact_candidates():
@@ -102,7 +102,7 @@ def push_proposal(position, rotation, target_position, target_rotation, *, fine_
         denominator = np.dot(velocity, velocity) + weight**2*omega*omega
         travel = float(np.clip(.75*numerator/denominator, .001, max_travel))
         if stage == 'coarse' and abs(omega)>1e-8:
-            travel=min(travel,float(np.radians(coarse_yaw_cap_deg)/abs(omega)))
+            travel=min(travel,float(np.radians(15)/abs(omega)))
         predicted, delta = predict_push(p, rotation, local_contact, local_direction, travel)
         remaining_angle = angle_error(0., error-delta)
         cost = float(np.sum((predicted-goal[:2])**2) + weight**2*remaining_angle**2)

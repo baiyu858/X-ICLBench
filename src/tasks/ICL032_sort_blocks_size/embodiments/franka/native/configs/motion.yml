@@ -1,4 +1,4 @@
-time_scale: 1.0
+time_scale: 0.42
 pregrasp_height: 0.10
 lift_height: 0.18
 grasp_depth: 0.0
@@ -6,7 +6,12 @@ table_clearance: 0.002
 release_clearance: 0.004
 planner_self_collision_buffer_m:
   panda_link1: 0.035
-path_settle_frames: 6
-grip_frames: 10
-place_settle_frames: 10
+path_settle_frames: 1
+grip_frames: 8
+place_settle_frames: 2
 max_extra_settle_frames: 24
+grasp_time_scale: 0.65
+pregrasp_position_tolerance_m: 0.0015
+pregrasp_rotation_tolerance_rad: 0.02
+pregrasp_max_settle_frames: 60
+descent_segments: 2

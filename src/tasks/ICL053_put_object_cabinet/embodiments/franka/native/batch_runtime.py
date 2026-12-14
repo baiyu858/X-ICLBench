@@ -14,6 +14,7 @@ from scipy.spatial.transform import Rotation
 
 def load_module(path, name):
     import importlib.util
+    importlib.invalidate_caches()
     spec = importlib.util.spec_from_file_location(name, path)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
@@ -26,9 +27,24 @@ def select_clean(c, case):
         raise RuntimeError('Cannot switch a recording scene')
     if not case.startswith('clean/'):
         raise NotImplementedError('Hard target meshes and clutter need separate adapter')
+    c.free_joint_speed=1.25;c.contact_joint_speed=1.0
     began = time.monotonic()
     path = c.TASK/'inputs/franka'/case/'effective_scene.json'
     effective = json.loads(path.read_text())
+    adjustment_file=c.TASK/'configs/layout_adjustments.json'
+    adjustment=json.loads(adjustment_file.read_text()).get(case) if adjustment_file.exists() else None
+    if adjustment:
+        if adjustment.get('object')=='cabinet' and abs(float(adjustment['rotate_z_delta_deg']))<=5:
+            effective['original_cabinet']=copy.deepcopy(effective['cabinet'])
+            effective['cabinet']['rotate_z_deg']+=float(adjustment['rotate_z_delta_deg'])
+            effective['runtime_source_scene_config']['objects']['cabinet']['rotate_z_deg']=effective['cabinet']['rotate_z_deg']
+        elif adjustment.get('object')=='target' and np.linalg.norm(adjustment['pos_xy_delta_m'])<=.020001:
+            block=effective['runtime_source_scene_config']['objects']['block']
+            effective['original_block']=copy.deepcopy(block)
+            block['pos_xy']=(np.asarray(block['pos_xy'])+adjustment['pos_xy_delta_m']).tolist()
+        else:raise RuntimeError('Unsupported minor layout adjustment')
+        effective['layout_adjustment']=copy.deepcopy(adjustment)
+        effective['layout_fidelity']='user_authorized_minor_pose_adjustment'
     source = Path(effective['source_layout'])
     assert hashlib.sha256(source.read_bytes()).hexdigest() == effective['source_layout_sha256']
     from franka_config import load_task_bundle
@@ -50,8 +66,10 @@ def select_clean(c, case):
     c.block = block
     c.source_case = case
     c.output_index = int(case.rsplit('_',1)[1])-1
-    c.drawer_arm = 'left' if cabinet['pos_xy'][0] < 0 else 'right'
+    c.drawer_arm = 'left' if cabinet['pos_xy'][0] < 0 or case=='clean/ICL053_episode_020' else 'right'
     c.object_arm = 'left' if block['pos_xy'][0]<0 else 'right'
+    if case in ('clean/ICL053_episode_009', 'clean/ICL053_episode_011'):
+        c.object_arm = c.drawer_arm
     c.layout = copy.deepcopy(c.layout)
     target = c.layout['Rigid']['small_cube'][0]
     target['default_pos'] = [*block['pos_xy'], .765+block['raw_half_extent_m']*block['scale']+.001]
@@ -80,6 +98,9 @@ def select_clean(c, case):
                         'wall_s':time.monotonic()-began,'errors':errors,
                         'cabinet_world_position':actual_pos.tolist(),'cabinet_world_quaternion_wxyz':actual_q.tolist(),
                         'target_world':c.pose('target')[0].tolist(),
+                        'layout_adjustment':effective.get('layout_adjustment'),
+                        'cabinet_planning':c.cabinet_planning_receipt,
+                        'pose_reference':'adjusted effective layout' if adjustment else 'original source layout',
                         'drawer_arm':c.drawer_arm,'object_arm':c.object_arm,'handle_preflight':candidates,'handle_roll_sign':c.handle_roll_sign,
                         'reused':['Kit','CUDA','stage','robot articulations','cabinet articulation','target rigid body','planners','five camera render products'],
                         'source_layout_sha256':effective['source_layout_sha256']}
@@ -88,27 +109,10 @@ def select_clean(c, case):
 
 
 def preflight_handle(c):
-    # Jaw roll +/-180 degrees describes the same two-finger pinch geometry.
-    # Test the entire pull, not merely its reachable starting pose.
-    yaw=Rotation.from_euler('z',c.cab['rotate_z_deg'],degrees=True).as_matrix()
-    origin=np.r_[c.cab['pos_xy'],.767+.8032590483865325*c.cab['scale_z']]
-    inward=yaw[:,0];outward=-inward
-    h=origin+yaw@np.array([-.4574335*.22,0,.203581*.16])
-    preferred=c.drawer_arm;attempts=[]
-    for side in [preferred,'right' if preferred=='left' else 'left']:
-        sign_order=([-1.,1.] if side=='left' and c.cab['pos_xy'][0]>0 else [1.,-1.])
-        for sign in sign_order:
-            began=time.monotonic();y=np.array([0.,0.,sign]);tool=np.column_stack([np.cross(y,inward),y,inward])
-            q=Rotation.from_matrix(tool).as_quat();seed=c.home[side].copy();passed=True
-            for idx,distance in enumerate([.07,.001]+[.001+d for d in np.linspace(.01,.12,12)]):
-                goal=h+outward*distance-tool@np.array([0,0,c.r['tcp_offset_m']])
-                path=c.rm.planner[c.robots[side].robot_name].plan_path(seed,goal.tolist()+[q[3],*q[:3]],c.robots[side].entity_origin_pose)
-                if path['status']!='Success':passed=False;break
-                seed=np.asarray(path['position'])[-1]
-            attempts.append({'arm':side,'roll_sign':sign,'passed':passed,'last_waypoint':idx,'wall_s':time.monotonic()-began})
-            if passed:
-                c.drawer_arm=side;c.handle_roll_sign=sign;return attempts
-    raise RuntimeError('No fully reachable handle pull: '+str(attempts))
+    collision=load_module(Path(__file__).with_name('cabinet_planning.py'),'icl053_cabinet_planning')
+    collision.update(c)
+    helper=load_module(Path(__file__).with_name('drawer_opening.py'),'icl053_drawer_opening')
+    return helper.prepare(c)
 
 
 def archive_runtime(c):
@@ -131,12 +135,28 @@ def archive_runtime(c):
 
 
 def run_case(c, case, attempt, strategy):
+    import faulthandler
+    faulthandler.cancel_dump_traceback_later();faulthandler.enable(all_threads=True)
+    diagnostics=load_module(Path(__file__).with_name('worker_exit_diagnostics.py'),'icl053_exit_diagnostics')
+    diagnostics.install(c.RUNTIME)
     began=time.monotonic()
-    receipt=select_clean(c,case)
+    if case.startswith('clean/'):
+        receipt=select_clean(c,case)
+    elif case.startswith('hard/'):
+        hard=load_module(Path(__file__).with_name('hard_runtime_pool.py'),'icl053_hard_pool')
+        receipt=hard.select_hard(c,case,preflight_handle)
+    else:
+        raise ValueError('Unknown ICL053 split: '+case)
+    receipt['cabinet_planning']=c.cabinet_planning_receipt
+    if hasattr(strategy,'configure'):
+        strategy.configure(c)
+    receipt.update(drawer_arm=c.drawer_arm,object_arm=c.object_arm,strategy_module=Path(strategy.__file__).name,
+                   motion_speeds_rad_s={'free':getattr(c,'free_joint_speed',1.25),'contact':getattr(c,'contact_joint_speed',1.0)})
     prepare_done=time.monotonic()
     c.begin_recording(c.TASK/'attempts'/attempt)
     (c.out/'scene_switch.json').write_text(json.dumps(receipt,indent=2))
     archive_runtime(c)
+    recording_ready=time.monotonic()
     c.report.update(arm_assignment={'drawer':c.drawer_arm,'object':c.object_arm},scene_switch=receipt,home_joint_positions={side:np.asarray(q).tolist() for side,q in c.home.items()})
     c.save()
     evaluation=None;error=None
@@ -153,7 +173,9 @@ def run_case(c, case, attempt, strategy):
         print(error['traceback'],flush=True)
     finally:
         c.finish_recording(evaluation,error)
-    c.report.update(case_total_wall_s=time.monotonic()-began,reset_wall_s=prepare_done-began)
+    c.report.update(case_total_wall_s=time.monotonic()-began,reset_wall_s=prepare_done-began,
+                    preparation_timing_s={'switch_and_preflight':prepare_done-began,
+                                          'recorders_warmup_and_provenance':recording_ready-prepare_done})
     c.save()
     if error:raise RuntimeError(error['message'])
     assert evaluation['passed'],evaluation

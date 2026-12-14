@@ -1,5 +1,5 @@
 
-"""ICL020 source-corresponding dual-Franka expert. Successful video <=30 seconds."""
+"""ICL049 source-corresponding dual-Franka expert; full synchronized task strictly below 24 seconds."""
 import argparse, copy, hashlib, json, os, sys, time, traceback
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
@@ -17,7 +17,7 @@ def main():
     a=argparse.ArgumentParser();a.add_argument('--gpu',type=int,required=True);a.add_argument('--case',type=int,required=True);a.add_argument('--out',type=Path,required=True);a.add_argument('--preflight',action='store_true');args=a.parse_args()
     plan=json.loads((ROOT/'plan.json').read_text());row=next(x for x in plan['rows'] if x['case_id']==args.case)
     out=args.out;out.mkdir(parents=True,exist_ok=False)
-    bundle=load_task_bundle();common=bundle['common'];r=common['robot'];assert common['_sha256']==plan['franka_config_sha256']
+    bundle=load_task_bundle(config_path=ROOT/'configs/franka.yml');common=bundle['common'];r=common['robot'];assert common['_sha256']==plan['franka_config_sha256']
     for label,path in row['assets'].items():assert sha(path)==row['asset_sha256'][label],label
     layout=tabletop_layout(row['layout'],common)
     for section in ['Rigid','Geometry','Articulation']:
@@ -29,7 +29,7 @@ def main():
     save_task_bundle(out,bundle);atomic(out/'layout.json',layout);atomic(out/'source_correspondence.json',row)
     resources=bundle['resources']['environment'];REPO=Path(resources['robodojo_root']);SHARED=Path(resources['shared_runtime_python_root']);sys.path[:0]=[str(SHARED),str(REPO)]
     from shared_runtime.asset_paths import asset_root
-    os.environ['ROBODOJO_ASSET_ROOT']=str(ROOT/'asset_registry')
+    os.environ['ROBODOJO_ASSET_ROOT']=str(ROOT/'assets/shared/runtime_base')
     import yaml
     assets=asset_root(REPO);planner_source=assets/'Robots/franka/curobo_tmp.yml'
     planner=yaml.safe_load(planner_source.read_text().replace('${ASSETS_PATH}/Assets/Robots/franka',str(assets/'Robots/franka')))
@@ -37,7 +37,7 @@ def main():
     planner_path=out/'franka_curobo.yml';planner_path.write_text(yaml.safe_dump(planner))
     head_profile=native_camera_profile(common,'head');wrist_profile=native_camera_profile(common,'wrist');side='left';arm_sides=('left','right')
     config={'robots':{'base_pos':r['arms'][side]['base_pos'],'base_quat_wxyz':r['arms'][side]['base_quat_wxyz']}}
-    report={'task':plan['task'],'status':'preflight','source_episode':row['source_episode'],'episode_id':args.case,'robot_task_success':False,'independent_task_success':False,'frames':0,'duration_limit_s':30,'head_video':'video.mp4'}
+    report={'task':plan['task'],'status':'preflight','source_episode':row['source_episode'],'episode_id':args.case,'robot_task_success':False,'independent_task_success':False,'frames':0,'duration_limit_s':24,'head_video':'video.mp4'}
     def save():atomic(out/'result.json',report)
     save()
     if args.preflight:return 0
@@ -48,22 +48,23 @@ def main():
         report['gpu_selection'] = selection
         save()
         print('[ICL020 GPU SELECT] '+json.dumps(selection), flush=True)
-        from icl061_launch import launch_app
-        app = launch_app(REPO, args.gpu, out/'kit.log')
+        app = globals()['RESIDENT_APP']
         import numpy as np
         from omegaconf import OmegaConf
         from shared_runtime.official_environment import load_official_config, reset_official_environment, register_camera_type, CameraProfile
         from shared_runtime.tiled_video_capture import RGBVideoRecorder
         from shared_runtime.render_sync import configure_render_sync, render_sync_diagnostics
-        cfg = configure_render_sync(load_official_config(REPO, plan['native_task'], 0, 0,
+        native_task='fill_pen_holder' if plan['task'].startswith('ICL035') else plan['native_task']
+        cfg = configure_render_sync(load_official_config(REPO, native_task, 0, 0,
             camera_profile=head_profile, capture_depth=True))
         # Configure asset globals before native modules take wildcard snapshots.
         from icl061_control import ICL061MetaControl, install_gripper_name_fix
         import importlib
-        OriginalTask=getattr(importlib.import_module('task.RoboDojo.tasks.'+plan['native_task']),plan['native_task'])
+        OriginalTask=getattr(importlib.import_module('task.RoboDojo.tasks.'+native_task),native_task)
         class BottleTask(OriginalTask):
             def run_reward(self):return None
-        cfg.sim.use_fabric=False
+        cfg.sim.use_fabric=True
+        cfg.sim.enable_scene_query_support=True
         cfg.sim.dt=physics_dt(common)
         cfg.sim.render_interval = round(1/(physics_dt(common)*common['cameras']['fps']))
         OmegaConf.update(cfg, 'sim.frequency_settings',
@@ -107,6 +108,8 @@ def main():
 
         (out/'native_config_used.yml').write_text(OmegaConf.to_yaml(cfg))
         print('[ICL020] initializing official put_bottles_into_dustbin with Franka', flush=True)
+        import carb
+        carb.settings.get_settings().set_bool('/physics/disableContactProcessing',False)
         install_native_robot_factory(common)
 
         from env.robot_manager.robot_manager import RobotManager
@@ -117,13 +120,14 @@ def main():
             return original_setup(manager, arm)
         RobotManager._setup_planner = arm_planner_setup
         from asset_override import local_assets
-        with local_assets(row['assets']):
-            env = BottleTask(cfg, app)
-        install_gripper_name_fix(env.robot_manager)
         from pxr import UsdGeom
-        if not env.scene_manager.stage.GetPrimAtPath('/OmniverseKit_Persp'):
-            UsdGeom.Camera.Define(env.scene_manager.stage,'/OmniverseKit_Persp')
-        reset_official_environment(env, layout, 0)
+        with local_assets(row['assets'],row):
+            env = BottleTask(cfg, app)
+            install_gripper_name_fix(env.robot_manager)
+            if not env.scene_manager.stage.GetPrimAtPath('/OmniverseKit_Persp'):
+                UsdGeom.Camera.Define(env.scene_manager.stage,'/OmniverseKit_Persp')
+            reset_official_environment(env, {k:v for k,v in layout.items() if k!='ReferenceClutter'}, 0)
+        env.sim.sim.get_physics_context().set_physx_update_transformations_settings(update_to_usd=True)
         RobotManager._setup_planner = original_setup
         from franka_config.level_table_stand import ensure_level_head_camera_stand
         report['camera_stand'] = ensure_level_head_camera_stand(env.scene_manager.stage, common)
@@ -133,8 +137,11 @@ def main():
         save()
 
         apply_native_home(env,common,list(arm_sides))
-        from replay_hard import replay_hard
-        if row['split']=='hard':report['hard_scene']=replay_hard(env,row['hard_scene'],out)
+        from replay_hard import replay_hard,apply_shared_lighting
+        if row['split']=='hard':report['hard_scene']=replay_hard(env,row,out)
+        else:report['lighting']=apply_shared_lighting(env,'white',out)
+        from scene_evidence import setup as setup_evidence
+        contact_subscription=setup_evidence(env,row,out,report)
         from scipy.spatial.transform import Rotation
         from pxr import Usd,UsdGeom
         from icl061_modalities import ICL061Modalities,VIDEO_FILES
@@ -162,7 +169,7 @@ def main():
         physics_callbacks=[]
         def tick(phase):
             nonlocal frames,recording_step
-            if frames>=900:raise RuntimeError('Duration limit: 30s; reject this attempt')
+            if frames>=720:raise RuntimeError('Duration limit: strictly below 24s; reject this attempt')
             if time.monotonic()-started>1800:raise RuntimeError('Worker wall deadline')
             info={}
             for s,rob in robots.items():
@@ -181,14 +188,16 @@ def main():
                     if index:env.render=lambda:None
                     rec.capture(force=True)
             finally:env.render=render
+            trace={'frame_idx':frames,'step':recording_step,'timestamp':recording_step*env.dt,'phase':phase,'objects':{k:pose(k)[0].tolist() for k in rigid},'orientations':{k:pose(k)[1].tolist() for k in rigid}}
+            with (out/'object_trace.jsonl').open('a') as f:f.write(json.dumps(trace)+'\n')
             frames+=1
         def run_path(s,path,phase):
             if path['status']!='Success':raise RuntimeError('Planning failed '+phase+': '+str(path.get('diagnostics')))
-            positions=np.asarray(path['position']);start=rm.get_joint(robots[s])[0];positions=np.vstack([start,positions]);times=np.r_[0,np.cumsum(np.max(np.abs(np.diff(positions,axis=0)),axis=1)/1.6)]
+            positions=np.asarray(path['position']);start=rm.get_joint(robots[s])[0];positions=np.vstack([start,positions]);times=np.r_[0,np.cumsum(np.max(np.abs(np.diff(positions,axis=0)),axis=1)/1.9)]
             n=max(2,int(np.ceil(times[-1]*fps))+1);ts=np.linspace(0,max(times[-1],1e-6),n)
             for t in ts:
                 targets[s]=np.array([np.interp(t,times,positions[:,j]) for j in range(7)]);tick(phase)
-            for _ in range(15):
+            for _ in range(30):
                 tick(phase+'_track')
                 if np.max(np.abs(rm.get_joint(robots[s])[0]-positions[-1]))<.012:break
         def move(s,pos,rot,phase,tcp=False,preplanned=None):
@@ -203,12 +212,17 @@ def main():
         from types import SimpleNamespace
         from task_strategy import run_task
         ctx=SimpleNamespace(env=env,row=row,plan=plan,report=report,out=out,r=r,common=common,rm=rm,robots=robots,home=home,targets=targets,grips=grips,arm_sides=arm_sides,rigid=rigid,geometry=geometry,pose=pose,hand=hand,bounds=bounds,tick=tick,run_path=run_path,move=move,save=save,callbacks=physics_callbacks)
+        globals()['ACTIVE_CONTEXT']=ctx
+        from audit_active_scene import audit
+        audit(ctx)
         checks=run_task(ctx)
         for s in arm_sides:
             grips[s]=r['gripper_open_m'];run_path(s,plan_joint_with_graph(rm.planner[robots[s].robot_name],rm.get_joint(robots[s])[0],home[s]),s+'_home')
-        for _ in range(9):tick('final_settle')
+        for _ in range(60):tick('final_settle')
         home_error=max(float(np.max(np.abs(rm.get_joint(robots[s])[0]-home[s]))) for s in arm_sides)
-        passed=checks['passed'] and home_error<.06 and frames<=900
+        contact_ok=report['contacts']['tool_robot']>0 and all(n>0 for n in report['contacts']['tool_cubes'].values()) and not report['contacts']['direct_robot_cube']
+        passed=checks['passed'] and home_error<.06 and frames<720 and contact_ok
+        report['contact_passed']=contact_ok
         report.update(status='completed' if passed else 'failed',robot_task_success=bool(checks['passed']),independent_task_success=bool(passed),independent_checks=checks,home_joint_max_error=home_error,video_duration_s=frames/30)
         atomic(out/'independent_validation.json',dict(checks,home_error=home_error,duration_s=frames/30));save()
     except BaseException as exc:
@@ -224,6 +238,7 @@ def main():
         if errors:passed=False;report.update(status='failed',cleanup_errors=errors,robot_task_success=False,independent_task_success=False)
         report.update(frames=frames,video_duration_s=frames/30,exit_code=0 if passed else 1,writers_closed=not errors);save();atomic(out/'writers_closed.json',{'all_managed_writers_closed':not errors,'errors':errors,'frames':frames})
         sys.stdout.flush();sys.stderr.flush()
-        if app is not None:os._exit(0 if passed else 1)
+        globals()['LAST_ENV']=env
+        globals()['LAST_REPORT']=report
     return 0 if passed else 1
 if __name__=='__main__':raise SystemExit(main())

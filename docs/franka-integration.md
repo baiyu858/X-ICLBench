@@ -40,6 +40,16 @@ An end-to-end benchmark needs an observation/action API, fixed evaluation
 layouts, a scoring protocol and simulator validation. This source import does
 not provide that complete evaluation suite.
 
+## Source selection
+
+Use the code attached to the current published Franka data or its delivery
+bundle ahead of a working-tree copy. Record the artifact and scope for each
+selection. When Clean and Hard snapshots materially differ, keep the
+implementations in separate directories. When only an episode snapshot is
+available, its scope is that sample, and other episodes may have used other
+revisions. If no attributable NAS source is recoverable, use the latest
+coherent local snapshot found and label it as a fallback.
+
 ## Design principles
 
 - Keep one package per ICL task. Reuse the X5 task definition as the source of task semantics, object identity, Clean/Hard split meaning, and source layout where appropriate.

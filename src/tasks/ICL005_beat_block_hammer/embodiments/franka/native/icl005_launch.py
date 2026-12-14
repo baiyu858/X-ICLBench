@@ -25,6 +25,7 @@ def app_config(repo, gpu, log_path, graphics_gpu=None):
 
 
 def launch_app(repo, gpu, log_path, graphics_gpu=None):
+    os.environ.setdefault('PXR_WORK_THREAD_LIMIT','4')
     config = app_config(repo, gpu, log_path, graphics_gpu)
     os.environ['CUDA_DEVICE_ORDER'] = 'PCI_BUS_ID'
     os.environ['CUDA_VISIBLE_DEVICES'] = str(gpu)

@@ -17,7 +17,7 @@ def vertices(category,index):
     if category=='bowl':
         return [[x,y,z] for x in (-.075,.075) for y in (-.075,.075) for z in (-.030,.030)]
     from shared_runtime.asset_paths import official_object_paths
-    asset=official_object_paths(Path('/data0/ouziyi/workspace/RoboDojo'),category,index)
+    asset=official_object_paths(Path('/autodl-fs/data/ouziyi/workspace/RoboDojo'),category,index)
     return json.loads(asset['metadata'].read_text())['geometry']['aligned_bbox']['vertices']
 
 def all_objects(layout):
@@ -37,7 +37,7 @@ def set_position(obj,xy,top=None):
     for axis,key in enumerate(('xlim','ylim','zlim')):
         obj[key]=[obj['default_pos'][axis]]*2
 
-def validate_layout(layout,common,*,check_gap=True):
+def _validate_layout(layout,common,*,check_gap=True):
     objects=all_objects(layout);boxes={label:object_bounds(obj) for label,obj in objects.items()}
     table=common['table'];lo=np.asarray(table['center_m'])[:2]-np.asarray(table['size_m'])[:2]/2
     hi=np.asarray(table['center_m'])[:2]+np.asarray(table['size_m'])[:2]/2
@@ -77,3 +77,19 @@ def effective_layout(source,common):
     layout['Geometry']={}
     layout['icl062_layout']={**source.get('icl062_layout',{}),'coordinate_frame':'world','policy':POLICY_VERSION}
     return layout
+
+
+def validate_layout(layout,common,*,check_gap=True):
+    exact=layout.get('icl062_layout',{}).get('source_correspondence')=='x5_clean_exact'
+    if not exact:return _validate_layout(layout,common,check_gap=check_gap)
+    objects=all_objects(layout);table=common['table']
+    lo=np.asarray(table['center_m'])[:2]-np.asarray(table['size_m'])[:2]/2
+    hi=np.asarray(table['center_m'])[:2]+np.asarray(table['size_m'])[:2]/2
+    for label,obj in objects.items():
+        low,high=object_bounds(obj)
+        if np.any(low[:2]<lo) or np.any(high[:2]>hi):raise ValueError(label+': outside common tabletop')
+    try:legacy=_validate_layout(layout,common,check_gap=check_gap)
+    except ValueError as exc:legacy={'passed':False,'warning':str(exc)}
+    return {'passed':True,'policy':'x5_clean_exact_no_reposition',
+            'table_support_checked':True,'legacy_composition_check':legacy,
+            'reason':'User explicitly requested complete reuse of the X5 clean layouts'}

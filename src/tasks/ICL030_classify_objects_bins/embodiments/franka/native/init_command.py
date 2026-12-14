@@ -18,3 +18,6 @@ actual={'time':time.time(),'source_episode':effective['source_episode'],'franka_
 assert max(r['position_error_m'] for r in source_pose_errors)<.025,source_pose_errors
 assert abs(env.dt-.004)<1e-10
 print('ICL030_SCENE_PREFLIGHT_PASS',flush=True)
+
+from planner_clearance import install as install_clearance
+install_clearance(c)

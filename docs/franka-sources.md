@@ -1,44 +1,58 @@
 # Franka source inventory
 
-The table records one source selection per task. Review paths are relative to
-the preserved source review bundle, and sim_franka paths identify dataset
-snapshots. AutoDL entries identify archived deployments. Some tasks also have
-other historical versions.
+Source selection follows the current Franka dataset on NAS. A recoverable
+delivery archive or executed episode snapshot takes precedence over local
+working copies. For a task or split without recoverable NAS code, the
+latest coherent local snapshot found is recorded as a fallback.
 
-The imported sources are candidates for code review. Files can still depend
-on the original simulator, external assets or companion packages. Dataset
-samples, video and storage archives are outside this import. For ICL059, the
-preserved L20 version builds on the earlier Franka Push T implementation
-and includes the follow-up work from its contributors.
+Paths beginning with sim_franka are relative to the parent of the NAS
+dataset. AutoDL entries refer to source trees in the evacuation backup.
+When a row names a single episode, the artifact is evidence for that
+episode only. Other accepted episodes may have used different revisions.
+Separate Clean and Hard trees are retained when their selected snapshots
+differ. Some delivery bundles provide code used across multiple cases, and
+the nominal worker entry on NAS may have changed during collection.
 
-| Task | Source | Native entry or helper | Integration status |
-| --- | --- | --- | --- |
-| ICL001_pick_place_block | `review/source/workspace/franka_validation_kn/ICL001_pick_place_block` | `native/run_icl001.py` | Source candidate |
-| ICL002_hanging_mug | `review/source/workspace/franka_validation_kn/native_tasks/icl002_hanging_mug_franka` | `native/run_icl002.py` | Source candidate |
-| ICL003_stack_blocks_three | `review/source/workspace/franka_validation_kn/ICL003_stack_blocks_three` | `native/run_icl003.py` | Source candidate |
-| ICL005_beat_block_hammer | `review/source/workspace/franka_validation_kn/ICL005_beat_block_hammer` | `native/run_icl005.py` | Source candidate |
-| ICL010_place_dual_shoes | `review/source/workspace/franka_validation_kn/native_tasks/icl010_public` | `native/run_icl010.py` | Source candidate |
-| ICL011_plug_in_charger | `sim_franka/ICL011_plug_in_charger/clean/episode000/task_code.zip` | `native/launch_pilot.py` | Source candidate |
-| ICL012_insert_tubes | `sim_franka/ICL012_insert_tubes/clean/episode072/source` | `native/run_case.py` | Source candidate |
-| ICL013_insert_key_turn | `sim_franka/ICL013_insert_key_turn/clean/episode014/executed_motion_source` and `sim_franka/ICL013_insert_key_turn/task_reproduction.tar.gz` | — | Source candidate |
-| ICL014_fasten_screws | `sim_franka/ICL014_fasten_screws/clean/episode000/source/code.tar.gz` | `native/launch_resident.py` | Source candidate |
-| ICL017_clamp_pick_place | `review/source/kangning/ICL017_v39_small_wood_accepted_20261110/code/project/native_tasks/icl017` | `native/run_icl017_shared_red_tongs_natural_v39.py` | Source candidate |
-| ICL020_press_button_sequence | `sim_franka/ICL020_press_button_sequence/clean/episode000/task_code.zip` | `native/code/run_franka.py` | Source candidate |
-| ICL028_pack_objects_into_box | `sim_franka/ICL028_pack_objects_into_box/clean/episode000/code_snapshot.tar.gz` | `native/run_franka.py` | Source candidate |
-| ICL030_classify_objects_bins | `sim_franka/ICL030_classify_objects_bins/clean/episode000/source` | `native/capture_command.py` | Source candidate |
-| ICL032_sort_blocks_size | `review/source/workspace/franka_validation_kn/ICL032_sort_blocks_size` | `native/run_icl032.py` | Source candidate |
-| ICL035_fill_pen_holder | `AutoDL archive package035.zip` | `native/run_franka.py` | Source candidate |
-| ICL036_organize_table | `review/source/workspace/franka_validation_kn/ICL036_organize_table` | `native/collect_sorting_demo.py` | Source candidate |
-| ICL040_clean_table_and_reset | `review/source/workspace/franka_validation_kn/ICL040_clean_table_and_reset` | `native/run_icl040_episode.py` | Source candidate |
-| ICL049_align_blocks | `AutoDL archive package049.zip` | `native/run_franka.py` | Source candidate |
-| ICL050_arrange_largest_number | `AutoDL archive package050.zip` | `native/run_franka.py` | Source candidate |
-| ICL053_put_object_cabinet | `sim_franka/ICL053_put_object_cabinet/clean/episode002/source` | `native/initialize_pilot.py` | Source candidate |
-| ICL057_play_Xylophone | `AutoDL archive package057_20261117.zip` | `native/run_franka.py` | Source candidate |
-| ICL059_push_T | `review/source/L20/ICL059_push_T/code` | `native/run_icl059.py` | Clean preflight passed on 196kn; physics unverified |
-| ICL060_put_bottles_into_dustbin | `AutoDL archive icl060_franka_clean75_20261116/deploy.zip` | `native/run_icl060_franka.py` | Source candidate |
-| ICL061_solve_equation | `review/source/workspace/franka_validation_kn/ICL061` | `native/icl061_demo.py` | Source candidate |
-| ICL062_stack_bowls | `review/source/workspace/franka_validation_kn/ICL062_stack_bowls` | `native/run_icl062.py` | Source candidate |
+Each embodiment's collection.json records source locations and the hashes
+available for the retrieved snapshots. Imported code excludes dataset
+video, media payloads, and transfer or cleanup tools where separable.
+Native files can still require original assets and runtime packages.
+
+| Task | Selection | Source scope and imported directory |
+| --- | --- | --- |
+| ICL001_pick_place_block | NAS-preferred source | clean `sim_franka/ICL001_pick_place_block/clean/episode000/reproduction_code.tar.gz` → `native`; hard `sim_franka/ICL001_pick_place_block/hard/episode000/reproduction_code.tar.gz` → `variants/hard` |
+| ICL002_hanging_mug | NAS-preferred source | hard `sim_franka/ICL002_hanging_mug/hard/episode000/source_code.tar.gz` → `native`; clean `review/source/workspace/franka_validation_kn/native_tasks/icl002_hanging_mug_franka` → `variants/local_clean` [local fallback] |
+| ICL003_stack_blocks_three | NAS-preferred source | clean `sim_franka/ICL003_stack_blocks_three/clean/episode_000/code_snapshot.tar.gz` → `native`; hard `sim_franka/ICL003_stack_blocks_three/hard/episode001/code_snapshot.tar.gz` → `variants/hard` |
+| ICL005_beat_block_hammer | NAS-preferred source | clean `sim_franka/ICL005_beat_block_hammer/clean/episode_000/source_code.tar.gz` → `native`; hard `sim_franka/ICL005_beat_block_hammer/hard/episode_000/source_code.tar.gz` → `variants/hard` |
+| ICL010_place_dual_shoes | Local fallback | task `AutoDL archive icl010_random_xyyaw_gap8_10_150_20261113_v3/code` → `native` [local fallback] |
+| ICL011_plug_in_charger | NAS-preferred source | clean `sim_franka/ICL011_plug_in_charger/clean/episode000/task_code.zip` → `native`; hard `sim_franka/ICL011_plug_in_charger/hard/episode000/task_code.zip` → `variants/hard` |
+| ICL012_insert_tubes | NAS-preferred source | delivery `sim_franka/ICL012_insert_tubes/task_reproduction.tar.gz` → `native` |
+| ICL013_insert_key_turn | NAS-preferred source | delivery `sim_franka/ICL013_insert_key_turn/task_reproduction.tar.gz` → `native`; hard example `sim_franka/ICL013_insert_key_turn/hard/episode074/executed_motion_source` → `variants/hard_executed` |
+| ICL014_fasten_screws | NAS-preferred source | clean `sim_franka/ICL014_fasten_screws/clean/episode000/source/code.tar.gz` → `native`; hard `sim_franka/ICL014_fasten_screws/hard/episode000/source/code.tar.gz` → `native` |
+| ICL017_clamp_pick_place | Local fallback | task `AutoDL archive icl017_clean_public_wood_tong_yaw_v95_20261117/code_revision/native_tasks/icl017` → `native` [local fallback] |
+| ICL020_press_button_sequence | NAS-preferred source | clean `sim_franka/ICL020_press_button_sequence/clean/episode000/task_code.zip` → `native`; hard `sim_franka/ICL020_press_button_sequence/hard/episode000/task_code.zip` → `variants/hard` |
+| ICL028_pack_objects_into_box | NAS-preferred source | clean `sim_franka/ICL028_pack_objects_into_box/clean/episode000/code_snapshot.tar.gz` → `native`; hard `sim_franka/ICL028_pack_objects_into_box/hard/episode000/code_snapshot.tar.gz` → `variants/hard` |
+| ICL030_classify_objects_bins | NAS-preferred source | delivery `sim_franka/ICL030_classify_objects_bins/task_reproduction.tar.gz` → `native` |
+| ICL032_sort_blocks_size | Local fallback | task `AutoDL archive icl032_clean065_recollect_20261116/code` → `native` [local fallback] |
+| ICL035_fill_pen_holder | Local fallback | task `AutoDL archive package035.zip` → `native` [local fallback] |
+| ICL036_organize_table | Local fallback | task `workspace/ICL036_organize_table_v13_fixedanchors_50mm_20261115/runtime/workspace/franka_validation_kn/ICL036_organize_table_robodojo_v1` → `native` [local fallback] |
+| ICL040_clean_table_and_reset | Local fallback | task `review/source/workspace/franka_validation_kn/ICL040_clean_table_and_reset` → `native` [local fallback]; local overlay `AutoDL archive icl040_firstframe47_random28_safe_v2_20261116/control` → `variants/local_controls` [local fallback] |
+| ICL049_align_blocks | NAS-preferred source | hard `sim_franka/ICL049_align_blocks/ICL049_hard_reproduction.tar.gz` → `native`; clean `AutoDL archive package049.zip` → `variants/local_clean` [local fallback] |
+| ICL050_arrange_largest_number | NAS-preferred source | hard `sim_franka/ICL050_arrange_largest_number/hard/episode000/code_snapshot.tar.gz` → `native`; clean `AutoDL archive package050.zip` → `variants/local_clean` [local fallback] |
+| ICL053_put_object_cabinet | NAS-preferred source | delivery `sim_franka/ICL053_put_object_cabinet/task_reproduction.tar.gz` → `native` |
+| ICL057_play_Xylophone | Local fallback | task `AutoDL archive icl057_franka_x5_20261117/code_bounded_repair_v1` → `native` [local fallback] |
+| ICL059_push_T | NAS-preferred source; Clean CPU preflight passed | active `sim_franka/ICL059_push_T/_collection/reproducibility_v6.tar.gz` (`strict_nas_franka_v6_path_15mm_height20mm`) → `native` |
+| ICL060_put_bottles_into_dustbin | NAS-preferred source | hard `sim_franka/ICL060_put_bottles_into_dustbin/hard/episode001/collector_executed.py` → `variants/hard`; clean `AutoDL archive icl060_franka_clean75_20261116/deploy.zip` → `native` [local fallback] |
+| ICL061_solve_equation | NAS-preferred source | clean `sim_franka/ICL061_solve_equation/clean/episode_000/source` → `native`; hard `sim_franka/ICL061_solve_equation/hard/episode000/source` → `variants/hard` |
+| ICL062_stack_bowls | NAS-preferred source | clean `sim_franka/ICL062_stack_bowls/clean/session_000/source` → `native`; hard `sim_franka/ICL062_stack_bowls/hard/episode000/source` → `variants/hard` |
+
+For ICL059, NAS lists code_v6 as the active worker. The delivered sample
+metadata contains additional policy revisions, so v6 is the selected active
+reference and is not attributed to every published episode. The pilot
+adapter loads the matching layout fixture and the NAS hardware config.
+The resource manifest and collection profile hashes match Clean episode000.
 
 ICL007, ICL016 and ICL018 have videos but their matching Franka implementations
-have not been located in the reviewed sources. ICL036 has source code, but its
-current NAS task directory did not contain a video in the inspected snapshot.
+have not been located in the reviewed sources. ICL036 has a migrated local
+v13 source bundle; its current NAS task directory did not expose a delivered
+code snapshot in the inspected scope.

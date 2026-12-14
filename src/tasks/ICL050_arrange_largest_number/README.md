@@ -2,8 +2,9 @@
 
 ## Franka
 
-Source: `AutoDL archive package050.zip`. See [the source inventory](../../../docs/franka-sources.md).
+See [the source inventory](../../../docs/franka-sources.md) for the selection policy.
 
-Original entry or launch helper: `embodiments/franka/native/run_franka.py`.
+- hard `sim_franka/ICL050_arrange_largest_number/hard/episode000/code_snapshot.tar.gz` → `native`.
+- clean `AutoDL archive package050.zip` → `variants/local_clean` [local fallback].
 
-This import preserves task implementation for review. Dependencies, assets and paths may need adaptation before running collection or policy evaluation.
+These are source candidates. Check local dependencies, assets, and launch paths before running collection or policy evaluation.

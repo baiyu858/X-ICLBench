@@ -20,6 +20,8 @@ from cabinet_appearance import apply_cabinet_appearance
 began=time.monotonic()
 effective=json.loads((TASK/'inputs/franka'/globals().get('selected_case','clean/ICL053_episode_001')/'effective_scene.json').read_text())
 sc=effective['runtime_source_scene_config'];cab=effective['cabinet'];block=sc['objects']['block']
+if 'raw_half_extent_m' not in block:
+ block=json.loads((TASK/'inputs/franka/clean/ICL053_episode_001/effective_scene.json').read_text())['runtime_source_scene_config']['objects']['block']
 bundle=load_task_bundle(config_path=TASK/'configs/franka.yml');common=bundle['common'];r=common['robot']
 assert common['_sha256']==effective['hardware_authority']['config_sha256']
 REPO=Path(os.environ['ROBODOJO_ROOT'])
@@ -89,7 +91,8 @@ def setup_planner(manager,arm,_original=oldsetup):
  arm.robot_name='franka_'+str(len(manager.robot_list)-1)
  if arm.robot_name in cached_planners:
   manager.planner[arm.robot_name]=cached_planners[arm.robot_name];manager.ik_solver[arm.robot_name]=cached_planners[arm.robot_name];return
- manager.planner_scene_model=OmegaConf.create(planner_table(layout,arm.entity_origin_pose))
+ from cabinet_planning import scene_model
+ manager.planner_scene_model=OmegaConf.create(scene_model(layout,cab,arm.entity_origin_pose))
  return _original(manager,arm)
 RobotManager._setup_planner=setup_planner
 
@@ -118,6 +121,9 @@ class CabinetTask(TaskEnv):
   empty=stage.GetPrimAtPath('/World/Fixture/base/visuals')
   if empty:empty.SetActive(False)
   apply_cabinet_appearance(stage,'/World/Fixture',cab['appearance'],RUNTIME)
+  # Fix the complete hard-body topology before PhysX tensor views/CUDA graphs.
+  import hard_runtime_pool
+  self._icl053_precomposed_hard_pool=hard_runtime_pool.compose_pool(TASK)
 
 from env.scene_manager.objects.background import Background
 _original_background_reset=getattr(Background,'_icl053_original_reset',Background.reset)
@@ -144,3 +150,11 @@ fixture=SingleArticulation('/World/Fixture',name='cabinet');fixture.initialize()
 rm=env.robot_manager;robots=dict(zip(('left','right'),rm.robot_list));home={s:rm.get_joint(ro)[0].copy() for s,ro in robots.items()};targets=copy.deepcopy(home);grips={s:.04 for s in robots}
 rigid={o.instance_config['label']:o for o in env.scene_manager.get_objects(env_ids=[0],object_type='rigid').values()}
 print('INITIALIZED',time.monotonic()-began,'DOFS',fixture.dof_names,fixture.get_joint_positions(),flush=True)
+# The stand is composed after env.reset() has started PhysX. Complete one
+# physics update before issuing any articulation-root relocation. Without this
+# boundary the first layout switch reproducibly poisons the GPU PhysX context.
+# This is pre-recording warm-up; source poses are restored by select_clean.
+import torch
+env.sim_step(render=False)
+torch.cuda.synchronize()
+print('INITIALIZATION_PHYSICS_BARRIER_COMPLETE',flush=True)

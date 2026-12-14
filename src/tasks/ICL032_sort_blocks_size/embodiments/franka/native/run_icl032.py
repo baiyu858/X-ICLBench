@@ -11,8 +11,8 @@ import sys
 import traceback
 
 HERE = Path(__file__).resolve().parent
-REPO = Path('/data0/ouziyi/workspace/RoboDojo')
-SHARED = Path('/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo')
+REPO = Path('/autodl-fs/data/ouziyi/workspace/RoboDojo')
+SHARED = Path('/autodl-fs/data/ouziyi/workspace/robodojo')
 sys.path.insert(0,str(HERE.parent))
 from franka_config import load_task_bundle, save_task_bundle, apply_scene_config, native_camera_profile, apply_native_home, install_native_robot_factory, physics_dt
 sys.path[:0] = [str(HERE), str(SHARED), str(REPO)]
@@ -48,8 +48,8 @@ def main():
     common=bundle['common']
     collection_profile=bundle['collection_profile']
     if collection_profile['resolution']!=[640,480] or collection_profile['schema']!='franka_shared_synchronized_v2':raise ValueError('Unsupported shared collection protocol')
-    common['physics']['dt_s']=float(collection_profile['physics_dt_s'])
-    common['cameras']['fps']=int(collection_profile['fps'])
+    pass  # hardware values come from the central franka.yml
+    pass  # hardware values come from the central franka.yml
     common['_collection_profile_applied']={'source':bundle['collection_profile_source'],'sha256':bundle['collection_profile_sha256']}
     if plan_row:
         from icl032_collection import verify_frozen
@@ -165,6 +165,8 @@ def main():
         from shared_runtime.official_environment import load_official_config, reset_official_environment, register_camera_type, CameraProfile
         from shared_runtime.tiled_video_capture import RGBVideoRecorder
         from icl032_control import ICL032MetaControl, install_gripper_name_fix
+        from native_asset_paths import configure
+        report['native_asset_paths']=configure(root)
         from icl032_task import SortBlocksSize
         from shared_runtime.render_sync import configure_render_sync, render_sync_diagnostics
         cfg = configure_render_sync(load_official_config(REPO, 'stack_blocks', 0, seed,
@@ -306,6 +308,10 @@ def main():
             for front_recorder in front_recorders.values():
                 front_recorder.capture(force=True)
             if int(env.sim.sim.current_time_step_index)!=absolute_step:raise RuntimeError('Camera capture advanced physics unexpectedly')
+            if not trace:
+                import imageio.v2 as imageio
+                for camera_name,rec in [('cam_head',recorder),('cam_'+side+'_wrist',wrist_recorder),*front_recorders.items()]:
+                    imageio.imwrite(out/('initial_'+camera_name+'.png'),rec._previous_frame)
             state = rm.get_joint(robot)[0].copy()
             gripper_state = rm.get_end_effector_real_val(robot)[0].copy()
             entry = {'frame':len(trace), 'step':recording_step,'absolute_step':absolute_step,'timestamp_s':timestamp, 'phase':phase,
@@ -323,24 +329,57 @@ def main():
             goal = list(position) + active_quaternion
             goal[2] += tcp_offset
             planner_obj = rm.planner[robot.robot_name]
-            path = preplanned if preplanned is not None else planner_obj.plan_path(current(), goal, robot.entity_origin_pose)
+            if phase=='grasp':
+                from icl032_vertical import plan_vertical
+                path=plan_vertical(planner_obj,current(),goal,robot.entity_origin_pose)
+            else:
+                path=preplanned if preplanned is not None else planner_obj.plan_path(current(),goal,robot.entity_origin_pose)
             report.setdefault('motion_plans', []).append({'phase':phase,'goal_hand_world':goal,
                 'start_joint_pos':current().tolist(),'status':path['status'],'diagnostics':path.get('diagnostics')})
             save()
             if path['status'] != 'Success':
+                if phase=='carry':
+                    # Lower the payload only within measured clearance before retrying a far reach.
+                    hand_now=np.asarray(rm.get_real_endpose(robot,is_relative=False)[0][:3])
+                    payload_low,_=bounds(selected)
+                    lower_by=min(.06,float(payload_low[2]-table_z-.06))
+                    if lower_by>.01:
+                        low_start=hand_now.copy();low_start[2]-=tcp_offset+lower_by
+                        low_goal=np.asarray(position,dtype=float).copy();low_goal[2]-=lower_by
+                        start_hand=list(low_start)+active_quaternion;start_hand[2]+=tcp_offset
+                        goal_hand=list(low_goal)+active_quaternion;goal_hand[2]+=tcp_offset
+                        descent_path=planner_obj.plan_path(current(),start_hand,robot.entity_origin_pose)
+                        carry_path=None
+                        if descent_path['status']=='Success':
+                            carry_path=planner_obj.plan_path(np.asarray(descent_path['position'])[-1],goal_hand,robot.entity_origin_pose)
+                        report.setdefault('carry_recovery',[]).append({'lower_by_m':lower_by,'minimum_payload_clearance_m':.06,'descent_status':descent_path['status'],'carry_status':None if carry_path is None else carry_path['status']})
+                        save()
+                        if carry_path is not None and carry_path['status']=='Success':
+                            move(low_start,'carry_lower',preplanned=descent_path)
+                            move(low_goal,'carry_recovery',preplanned=carry_path)
+                            report['last_carry_recovery']={'block':selected,'tcp_z_m':float(low_goal[2])}
+                            save()
+                            return
                 raise RuntimeError('Planning failed at '+phase+'; see motion_plans in result.json')
             positions = np.asarray(path['position'])
-            for q in action_targets(positions, env.dt*float(grasp_profile['time_scale']), fps):
-                execute(q, phase)
+            segment_scale=float(grasp_profile.get('grasp_time_scale',2.0)) if phase=='grasp' else float(grasp_profile['time_scale'])
+            for q in action_targets(positions,env.dt*segment_scale,fps):
+                execute(q,phase)
             for _ in range(int(grasp_profile.get('path_settle_frames',6))): execute(positions[-1], phase+'_settle')
             measured = rm.get_real_endpose(robot, is_relative=False)[0]
+            from scipy.spatial.transform import Rotation
+            position_limit=float(grasp_profile.get('pregrasp_position_tolerance_m',.0015)) if phase=='approach' else .002 if phase=='grasp' else .008
+            rotation_limit=float(grasp_profile.get('pregrasp_rotation_tolerance_rad',.02))
+            def rotation_error():return float((Rotation.from_quat(np.asarray(measured)[[4,5,6,3]])*Rotation.from_quat(np.asarray(goal)[[4,5,6,3]]).inv()).magnitude())
             extra_settle=0
-            while np.linalg.norm(np.asarray(measured[:3])-goal[:3])>.008 and extra_settle<int(grasp_profile.get('max_extra_settle_frames',24)):
+            settle_limit=int(grasp_profile.get('pregrasp_max_settle_frames',60)) if phase in ['approach','grasp'] else int(grasp_profile.get('max_extra_settle_frames',24))
+            while (np.linalg.norm(np.asarray(measured[:3])-goal[:3])>position_limit or (phase=='approach' and rotation_error()>rotation_limit)) and extra_settle<settle_limit:
                 execute(positions[-1],phase+'_converge')
                 extra_settle+=1
                 measured=rm.get_real_endpose(robot,is_relative=False)[0]
             report['motion_plans'][-1].update(tracking_error_m=float(np.linalg.norm(np.asarray(measured[:3])-goal[:3])),extra_settle_frames=extra_settle)
             save()
+            if phase=='approach' and (np.linalg.norm(np.asarray(measured[:3])-goal[:3])>position_limit or rotation_error()>rotation_limit):raise RuntimeError('Pregrasp centering failed')
             if np.linalg.norm(np.asarray(measured[:3])-goal[:3]) > .015: raise RuntimeError('Tracking failed at '+phase)
         lm = env.scene_manager.layout_manager
         def pose(label):
@@ -409,7 +448,8 @@ def main():
             save()
             move(approach, 'approach', preplanned=grasp_paths[0])
             # Replan descent from measured joints after approaching; cached path served the continuity precheck.
-            move(grasp, 'grasp')
+            for descent_z in np.linspace(approach[2],grasp[2],int(grasp_profile.get('descent_segments',4))+1)[1:]:
+                move([grasp[0],grasp[1],float(descent_z)],'grasp')
             grip = r['gripper_close_m']
             for _ in range(int(grasp_profile.get('grip_frames',10))): execute(current(), 'close')
             move([grasp[0],grasp[1],carry_z], 'lift')
@@ -422,6 +462,8 @@ def main():
             step_result['release_tcp_target'] = release.tolist()
             save()
             move([release[0],release[1],carry_z], 'carry')
+            if report.get('last_carry_recovery',{}).get('block')==selected:
+                carry_z=report['last_carry_recovery']['tcp_z_m']
             # Lower to the measured support surface before releasing.
             move(release, 'place')
             grip = r['gripper_open_m']

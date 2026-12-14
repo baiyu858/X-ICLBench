@@ -18,7 +18,22 @@ def hold(c,n,phase):
 def nearest(c,p):return min(c.arm_sides,key=lambda s:np.linalg.norm(np.asarray(c.r['arms'][s]['base_pos'][:2])-p[:2]))
 
 def grasp(c,label,point,jaw,depth=0.):
-    s=nearest(c,point);rot=down(jaw);point=np.asarray(point).copy();point[2]+=depth
+    point=np.asarray(point).copy();point[2]+=depth
+    sides=sorted(c.arm_sides,key=lambda s:np.linalg.norm(np.asarray(c.r['arms'][s]['base_pos'][:2])-point[:2]));choice=None
+    jaws=[np.asarray(jaw),-np.asarray(jaw)]
+    if c.plan['task'].startswith('ICL050'):jaws += [np.cross([0,0,1],jaw),-np.cross([0,0,1],jaw)]
+    for side in sides:
+        planner=c.rm.planner[c.robots[side].robot_name];current=c.rm.get_joint(c.robots[side])[0]
+        for candidate in jaws:
+            rotation=down(candidate);q=Rotation.from_matrix(rotation).as_quat();last=current;paths=[]
+            for xyz in [point+[0,0,.09],point,point+[0,0,.065]]:
+                hp=xyz-rotation@np.array([0,0,c.r['tcp_offset_m']]);path=planner.plan_path(last,hp.tolist()+[q[3],*q[:3]],c.robots[side].entity_origin_pose)
+                if path['status']!='Success':break
+                paths.append(path);last=np.asarray(path['position'])[-1]
+            if len(paths)==3:choice=(side,rotation);break
+        if choice:break
+    if choice is None:raise RuntimeError('No complete physical grasp/lift branch for '+label)
+    s,rot=choice
     c.grips[s]=c.r['gripper_open_m']
     c.move(s,point+[0,0,.09],rot,'approach_'+label,tcp=True)
     c.move(s,point,rot,'grasp_'+label,tcp=True)
@@ -103,7 +118,8 @@ def align(c):
     cubes=[n for n in c.rigid if n!=tool and not n.startswith('distractor')];initial={n:c.pose(n)[0].copy() for n in cubes}
     # Open fingers push the original ruler; blocks move only by ruler contact.
     s=nearest(c,p);handrot=down(tangent);start=p-tangent*.020-normal*.033;start[2]=.765+.018
-    c.grips[s]=c.r['gripper_open_m'];c.move(s,start+[0,0,.08],handrot,'approach_ruler',tcp=True);c.move(s,start,handrot,'engage_ruler',tcp=True)
+    profile=c.row.get('control_override',{})
+    c.grips[s]=profile.get('push_finger_position_m',c.r['gripper_open_m']);c.move(s,start+[0,0,.08],handrot,'approach_ruler',tcp=True);c.move(s,start,handrot,'engage_ruler',tcp=True)
     src=c.row['source_result'];distance=float(src.get('tool_push_distance_m',.12))+.012
     for i in range(1,13):c.move(s,start+normal*(distance*i/12),handrot,'push_ruler_'+str(i),tcp=True)
     hp,hr=c.hand(s);c.move(s,hp+[0,0,.08],hr,'retreat_ruler');hold(c,12,'settle_blocks')
@@ -116,7 +132,9 @@ def pen(c):
     for label in labels:
         p,rot=c.pose(label);axis=rot[:,2];jaw=np.cross([0,0,-1],axis)
         if np.linalg.norm(jaw)<.01:jaw=rot[:,0]
-        s,rel,rr=grasp(c,label,p,jaw,depth=.001)
+        penmeta=c.row['scene_metadata']['geometry']['pens'][label]
+        point=p+axis*(penmeta['tip_local_m'][2]+.80*penmeta['length_m'])
+        s,rel,rr=grasp(c,label,point,jaw,depth=.001)
         holder='pen_holder';cp,cr=c.pose(holder)
         geom=c.row['scene_metadata']['geometry'];penmeta=geom['pens'][label];cup=geom.get('holder',{})
         # Native recorded functional metadata defines the cavity and pen tip.

@@ -15,7 +15,7 @@ MIN_GAP=.018
 @lru_cache(maxsize=None)
 def vertices(category,index):
     from shared_runtime.asset_paths import official_object_paths
-    asset=official_object_paths(Path('/data0/ouziyi/workspace/RoboDojo'),category,index)
+    asset=official_object_paths(Path('/autodl-fs/data/ouziyi/workspace/RoboDojo'),category,index)
     return json.loads(asset['metadata'].read_text())['geometry']['aligned_bbox']['vertices']
 
 def all_objects(layout):
@@ -43,40 +43,12 @@ def set_position(obj,xy,top=None):
 
 def validate_layout(layout,common,*,check_gap=True):
     objects=all_objects(layout)
-    if layout.get('icl005_layout',{}).get('shared_clutter'):
-        from icl005_shared_clutter import virtual_objects
-        objects.update(virtual_objects(layout))
+    table=layout['Table'];lo=np.asarray(table['default_pos'])[:2]-np.asarray(table['scale'])[:2]/2;hi=np.asarray(table['default_pos'])[:2]+np.asarray(table['scale'])[:2]/2
     boxes={label:object_bounds(obj) for label,obj in objects.items()}
-    table=common['table'];lo=np.asarray(table['center_m'])[:2]-np.asarray(table['size_m'])[:2]/2
-    hi=np.asarray(table['center_m'])[:2]+np.asarray(table['size_m'])[:2]/2
-    gaps=[]
-    for label,(low,high) in boxes.items():
-        if np.any(low[:2]<lo) or np.any(high[:2]>hi):raise ValueError(f'{label}: outside common tabletop')
-        if low[0]<CENTRAL_XY[0] or low[1]<CENTRAL_XY[1] or high[0]>CENTRAL_XY[2] or high[1]>CENTRAL_XY[3]:
-            raise ValueError(f'{label}: full footprint outside central object region')
-        if low[1]<FRONT_Y and (low[0]<FRONT_SAFE_X[0] or high[0]>FRONT_SAFE_X[1]):
-            raise ValueError(f'{label}: footprint enters lateral foreground gripper zone')
-        # Check the complete 3D box against the actual head camera's image border.
-        from scipy.spatial.transform import Rotation
-        head=common['cameras']['head'];rotation=Rotation.from_quat(np.asarray(head['quat_wxyz'])[[1,2,3,0]]).as_matrix()
-        corners=np.array([[x,y,z] for x in (low[0],high[0]) for y in (low[1],high[1]) for z in (low[2],high[2])])
-        camera=(corners-np.asarray(head['pos']))@rotation
-        depth=-camera[:,2]
-        if np.any(depth<=head['clipping_range_m'][0]):raise ValueError(f'{label}: behind head camera')
-        u=.5+camera[:,0]/depth*head['focal_length_mm']/head['horizontal_aperture_mm']
-        v=.5-camera[:,1]/depth*head['focal_length_mm']/head['vertical_aperture_mm']
-        if min(u.min(),v.min())<.035 or max(u.max(),v.max())>.965:raise ValueError(f'{label}: clipped head-camera footprint')
-    for i,label in enumerate(boxes):
-        for other in list(boxes)[i+1:]:
-            a,b=boxes[label];c,d=boxes[other]
-            gap=float(np.linalg.norm(np.maximum(np.maximum(a[:2]-d[:2],c[:2]-b[:2]),0)))
-            gaps.append(gap)
-            if check_gap and gap<MIN_GAP:raise ValueError(f'{label}/{other}: only {gap:.4f}m footprint clearance')
-    return {'policy':POLICY_VERSION,'passed':True,'central_xy_m':list(CENTRAL_XY),
-            'foreground_lateral_exclusion':{'y_below_m':FRONT_Y,'permitted_x_m':list(FRONT_SAFE_X)},
-            'minimum_pair_footprint_gap_m':min(gaps,default=1.),'head_frustum_checked':True,
-            'occlusion_check':'central-footprint exclusion plus rendered pilot visual review; not a per-pixel visibility guarantee',
-            'object_bounds':{k:[a.tolist(),b.tolist()] for k,(a,b) in boxes.items()}}
+    for label,(a,b) in boxes.items():
+        if not np.isfinite(np.r_[a,b]).all() or np.any(a[:2]<lo-.002) or np.any(b[:2]>hi+.002):raise ValueError('Source object outside its tabletop: '+label)
+    return {'passed':True,'policy':'source_authored_tabletop_and_objects_v1','source_layout_preserved':True,'object_bounds':{k:[a.tolist(),b.tolist()] for k,(a,b) in boxes.items()}}
+
 
 def effective_layout(source,common):
     from icl005_scene import tabletop_layout

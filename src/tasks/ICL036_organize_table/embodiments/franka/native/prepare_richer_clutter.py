@@ -2,7 +2,7 @@ from pathlib import Path
 import json,sys,copy,random,math,hashlib
 import numpy as np
 from collections import Counter
-r=Path('/data0/kangning/workspace/franka_validation_kn/ICL036_organize_table');sys.path[:0]=[str(r.parent),str(r.parent/'native_tasks/icl010')]
+r=Path('/data0/kangning/icl036_pilot196_20261115/runtime/workspace/franka_validation_kn/ICL036_organize_table');sys.path[:0]=[str(r.parent),str(r.parent/'native_tasks/icl010')]
 from franka_config import load_config,camera_scene_config,sorting_table_config
 from prepare_icl010_layout50 import visible_box
 c=load_config();top=sorting_table_config(c)['surface_z_m'];source=r.parent/'native_tasks/out/ICL053_coffee_near_cabinet_plan/plan.json';pool={}

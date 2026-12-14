@@ -1,5 +1,17 @@
 {
-  "source": "sim_franka/ICL053_put_object_cabinet/clean/episode002/source",
+  "source": "sim_franka/ICL053_put_object_cabinet/task_reproduction.tar.gz",
   "entry": "native/initialize_pilot.py",
-  "verified_splits": []
+  "verified_splits": [],
+  "source_selection": "nas_delivery",
+  "source_variants": [
+    {
+      "scope": "delivery",
+      "artifact": "sim_franka/ICL053_put_object_cabinet/task_reproduction.tar.gz",
+      "source_file_count": 30,
+      "imported_content_sha256": "8b131c79eef3813edf4c20b815b4e8cb04b356159c26e98008abcca7b63d7ab6",
+      "artifact_sha256": "4bc4711acbedb3265c7e62d33cf574c31140bf3b92d730c3b540b7ed5cc3348d",
+      "directory": "native",
+      "entry": "native/initialize_pilot.py"
+    }
+  ]
 }

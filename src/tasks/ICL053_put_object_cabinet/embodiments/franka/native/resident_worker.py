@@ -7,9 +7,10 @@ sys.path[:0]=[str(TASK/'code'),str(TASK/'source/x5'),'/autodl-fs/data/kangning',
 from icl059_launch import launch_app
 import faulthandler
 faulthandler.enable()
-faulthandler.dump_traceback_later(180,repeat=True)
+faulthandler.cancel_dump_traceback_later()
 start=time.monotonic()
 app=launch_app(Path(os.environ['ROBODOJO_ROOT']),int(os.environ.get('ICL053_GPU','0')),RUNTIME/'kit.log')
+faulthandler.enable(all_threads=True)
 state={'pid':os.getpid(),'status':'ready','launch_s':time.monotonic()-start}
 (RUNTIME/'worker.json').write_text(json.dumps(state))
 print('RESIDENT_READY '+json.dumps(state),flush=True)

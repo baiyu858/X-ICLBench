@@ -3,8 +3,8 @@ B=pathlib.Path(__file__).resolve().parents[1];R=B/'runtime';C=pathlib.Path('/roo
 def save(p,d):tmp=p.with_suffix('.tmp');tmp.write_text(json.dumps(d,indent=2));os.replace(tmp,p)
 # Bootstrap budget covers initialization/cache only; recording separately reserves0.55GiB.
 assert not (R/'STORAGE_RELAYOUT').exists(),'Storage relocation still in progress'
-bootstrap_budget_GiB=.4 if '--cached-initialization' in sys.argv else .65
-if bootstrap_budget_GiB==.15:assert (R/'cache/kit/cache/DerivedDataCache').is_dir(),'No measured warm cache'
+bootstrap_budget_GiB=.25 if '--cached-initialization' in sys.argv else .65
+if '--cached-initialization' in sys.argv:assert (R/'cache/kit/cache/DerivedDataCache').is_dir(),'No measured warm cache'
 def space():
  return {n:{'available_bytes':(v:=os.statvfs(p)).f_bavail*v.f_frsize,'free_inodes':v.f_favail,'path':p} for n,p in [('system','/'),('data','/root/autodl-tmp'),('fs','/root/autodl-fs')]}
 with (C/'resources/admission.lock').open('a') as f:

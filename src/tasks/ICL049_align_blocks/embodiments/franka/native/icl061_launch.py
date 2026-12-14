@@ -19,6 +19,7 @@ def app_config(repo, gpu, log_path, graphics_gpu=None):
     kit_args += (f' --/log/file={log_path} --/renderer/activeGpu={graphics_gpu}'
                  ' --/physics/cudaDevice=0 --/renderer/multiGpu/enabled=false'
                  ' --/renderer/multiGpu/autoEnable=false --/renderer/multiGpu/maxGpuCount=1')
+    kit_args += ' --/app/hydraEngine/waitIdle=true --/app/asyncRendering=false --/omni/replicator/asyncRendering=false'
     portable=Path(os.environ['ROBODOJO_KIT_PORTABLE_ROOT']);portable.mkdir(parents=True,exist_ok=True)
     (portable/'config').mkdir(exist_ok=True)
     kit_args+=f' --portable-root {portable} --/app/userConfigPath={portable}/config/user.config.json --/plugins/carb.tasking.plugin/threadCount=8'

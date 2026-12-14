@@ -5,25 +5,30 @@ between successive observations (first row zero), not commanded actions.
 """
 import json
 from pathlib import Path
+import sys
 
 import numpy as np
 import pyarrow as pa
 import pyarrow.parquet as pq
+from scipy.spatial.transform import Rotation
 
 from shared_runtime.lerobot_storage import encode_depth_uint16_mm, DEPTH_DTYPE, DEPTH_SCALE_M
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from ICL001_pick_place_block.icl001_storage_schema import metadata_contract,standard_table
 
 
 class SynchronizedParquet:
-    def __init__(self, output, camera_resolutions, joint_names, *, fps, tcp_offset_m, chunk_frames=8):
+    def __init__(self, output, camera_resolutions, joint_names, *, fps, tcp_offset_m, common=None, chunk_frames=8):
         self.output = Path(output)
         self.cameras = {k: tuple(v) for k, v in camera_resolutions.items()}
         self.joint_names = joint_names
+        self.common = common
         self.chunk_frames = chunk_frames
         self.frames = 0
         self.previous = {}
-        self.last_time = -1.
+        self.last_sim_time = -1.
         self.closed = False
-        self.rows = {k: [] for k in ('joint', 'ee_pose', 'ee_delta', 'depth', 'action', 'camera_pose')}
+        self.rows = {k: [] for k in ('joint', 'ee_pose', 'ee_delta', 'ee_delta_pose6', 'depth', 'action', 'camera_pose')}
         self.writers = {}
         self.metadata = dict(format='project_shared_lerobot_modalities', fps=fps,
             cameras={k: {'resolution': list(v)} for k, v in self.cameras.items()},
@@ -46,13 +51,15 @@ class SynchronizedParquet:
     def append(self, timestamp, robots, depths, camera_matrices):
         if self.closed:
             raise RuntimeError('Recorder already closed')
-        if not np.isfinite(timestamp) or timestamp <= self.last_time:
+        if not np.isfinite(timestamp) or timestamp <= self.last_sim_time:
             raise ValueError('Timestamps must increase strictly')
+        sim_timestamp=timestamp
         if set(depths) != set(self.cameras) or set(camera_matrices) != set(self.cameras):
             raise ValueError('Every frame must contain depth and pose for all cameras')
         index = self.frames
+        timestamp=sim_timestamp
         joint = dict(frame_idx=index, timestamp=float(timestamp))
-        pose, delta, action = (dict(joint) for _ in range(3))
+        pose, delta, delta6, action = (dict(joint) for _ in range(4))
         next_poses = {}
         for arm in ('left', 'right'):
             item = robots[arm]
@@ -63,6 +70,8 @@ class SynchronizedParquet:
                 raise ValueError('EE quaternion must be unit length')
             targets = self._vector(item['target'], 9, arm+' targets')
             dx = ee[:3]-self.previous[arm][:3] if arm in self.previous else np.zeros(3)
+            prior=self.previous.get(arm)
+            rotvec=(Rotation.from_quat(ee[[4,5,6,3]]) * Rotation.from_quat(prior[[4,5,6,3]]).inv()).as_rotvec() if prior is not None else np.zeros(3)
             for prefix, values, table in (
                 (f'{arm}_arm_joint_states', q, joint), (f'{arm}_ee_joint_states', fingers, joint),
                 (f'{arm}_arm_joint_state_ee_pose_absolute', ee, pose),
@@ -70,6 +79,8 @@ class SynchronizedParquet:
                 (f'{arm}_joint_target', targets, action)):
                 for j, v in enumerate(values):
                     table[f'{prefix}_{j}'] = np.float32(v)
+            for j,v in enumerate(np.r_[dx,rotvec]):
+                delta6[f'{arm}_arm_joint_state_ee_delta_cartesian_{j}']=np.float32(v)
             next_poses[arm] = ee.copy()
         joint = {key: joint[key] for key in ['frame_idx', 'timestamp'] +
                  [f'{arm}_{kind}_{j}' for kind, size in (('arm_joint_states', 7), ('ee_joint_states', 2))
@@ -89,12 +100,12 @@ class SynchronizedParquet:
             camera_rows.append(dict(frame_idx=index, timestamp=float(timestamp), cam_name=name,
                                     camera_to_world=matrix.reshape(-1).tolist()))
         # Commit only after every modality passes validation.
-        for key, row in (('joint', joint), ('ee_pose', pose), ('ee_delta', delta), ('action', action)):
+        for key, row in (('joint', joint), ('ee_pose', pose), ('ee_delta', delta),('ee_delta_pose6',delta6),('action', action)):
             self.rows[key].append(row)
         self.rows['depth'].extend(depth_rows)
         self.rows['camera_pose'].extend(camera_rows)
         self.previous = next_poses
-        self.last_time = timestamp
+        self.last_sim_time = sim_timestamp
         self.frames += 1
         if self.frames % self.chunk_frames == 0:
             self.flush()
@@ -103,7 +114,7 @@ class SynchronizedParquet:
         for name, rows in self.rows.items():
             if not rows:
                 continue
-            table = pa.Table.from_pylist(rows)
+            table = standard_table(pa.Table.from_pylist(rows),name)
             if name not in self.writers:
                 self.writers[name] = pq.ParquetWriter(self.output/f'{name}.parquet', table.schema, compression='zstd')
             self.writers[name].write_table(table)
@@ -127,6 +138,11 @@ class SynchronizedParquet:
             if count != expected:
                 raise ValueError(f'{name}: {count} rows != {expected}')
             counts[name] = count
-        self.metadata.update(frames=self.frames, parquet_rows=counts, camera_metadata=camera_metadata)
+        if self.common is not None:
+            cameras={name:{'file':(camera_metadata or {}).get(name,{}).get('file'),'resolution':list(size)} for name,size in self.cameras.items()}
+            self.metadata=metadata_contract(self.common,self.frames,cameras,counts,self.metadata['fps'])
+            self.metadata['physics_dt_s']=self.common['physics']['dt_s']
+            self.metadata['camera_metadata']=camera_metadata
+        else:self.metadata.update(frames=self.frames, parquet_rows=counts, camera_metadata=camera_metadata)
         (self.output/'modalities.json').write_text(json.dumps(self.metadata, indent=2)+'\n')
         return dict(passed=True, frames=self.frames, parquet_rows=counts, metadata='modalities.json')

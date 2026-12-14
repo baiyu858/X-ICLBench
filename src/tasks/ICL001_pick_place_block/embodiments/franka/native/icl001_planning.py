@@ -8,7 +8,7 @@ def top_down_quaternion(yaw):
     return [0., math.cos(yaw/2), math.sin(yaw/2), 0.]
 
 
-def plan_grasp_candidates(plan, start, approach, grasp, tcp_offset, yaws=None):
+def plan_grasp_candidates(plan, start, approach, grasp, tcp_offset, yaws=None, descent_plan=None):
     attempts = []
     if yaws is None:
         yaws = (0., math.pi/2, math.pi, -math.pi/2)
@@ -19,9 +19,9 @@ def plan_grasp_candidates(plan, start, approach, grasp, tcp_offset, yaws=None):
             target = list(position)+quat
             target[2] += tcp_offset
             seed = start if label == 'approach' else np.asarray(paths[0]['position'])[-1]
-            path = plan(seed, target)
+            path = (descent_plan if label=='grasp' and descent_plan is not None else plan)(seed, target)
             entry[label] = {'status':path['status'], 'target_hand_world':target,
-                            'diagnostics':path.get('diagnostics')}
+                            'diagnostics':path.get('diagnostics'),'vertical_validation':path.get('vertical_validation')}
             if path['status'] != 'Success':
                 break
             if label=='grasp':

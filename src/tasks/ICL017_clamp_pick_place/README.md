@@ -2,8 +2,8 @@
 
 ## Franka
 
-Source: `review/source/kangning/ICL017_v39_small_wood_accepted_20261110/code/project/native_tasks/icl017`. See [the source inventory](../../../docs/franka-sources.md).
+See [the source inventory](../../../docs/franka-sources.md) for the selection policy.
 
-Original entry or launch helper: `embodiments/franka/native/run_icl017_shared_red_tongs_natural_v39.py`.
+- task `AutoDL archive icl017_clean_public_wood_tong_yaw_v95_20261117/code_revision/native_tasks/icl017` → `native` [local fallback]. The retained v95 candidate contains a yaw_v82 runner; the previously bundled v39 tongs asset and scene file are retained as historical aids and are not verified against the v95 candidate.
 
-This import preserves task implementation for review. Dependencies, assets and paths may need adaptation before running collection or policy evaluation.
+These are source candidates. Check local dependencies, assets, and launch paths before running collection or policy evaluation.

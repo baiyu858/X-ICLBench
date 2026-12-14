@@ -14,7 +14,7 @@ HERE = Path(__file__).resolve().parent
 REPO = Path('/data0/ouziyi/workspace/RoboDojo')
 SHARED = Path('/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo')
 sys.path.insert(0,str(HERE.parent))
-from franka_config import load_config, save_snapshot, apply_scene_config, native_camera_profile, apply_native_home, install_native_robot_factory, physics_dt
+from franka_config import load_task_bundle, save_task_bundle, load_config, save_snapshot, apply_scene_config, native_camera_profile, apply_native_home, install_native_robot_factory, physics_dt
 sys.path[:0] = [str(HERE), str(SHARED), str(REPO)]
 from icl061_reporting import json_default
 
@@ -48,6 +48,7 @@ def solve(layout):
 
 
 def main():
+    global REPO, SHARED
     import yaml
     parser = argparse.ArgumentParser(__doc__)
     parser.add_argument('--gpu', default='auto', help='auto (default) or a physical GPU index')
@@ -69,12 +70,19 @@ def main():
     grasp_profile = yaml.safe_load((HERE/'configs/franka_grasp.yml').read_text())
     out = args.out.resolve()
     out.mkdir(parents=True, exist_ok=False)
-    load_config()  # Re-read the shared Franka defaults on every launch.
-    common=load_config(args.franka_config)
+    bundle=load_task_bundle(config_path=args.franka_config)
+    common=bundle['common']
+    REPO=Path(bundle['resources']['environment']['robodojo_root'])
+    SHARED=Path(bundle['resources']['environment']['shared_runtime_python_root'])
+    sys.path[:0]=[str(HERE),str(SHARED),str(REPO)]
     # Construct both profiles during preflight, before any GPU/Isaac startup.
     head_profile = native_camera_profile(common, 'head')
     wrist_profile = native_camera_profile(common, 'wrist')
-    save_snapshot(out,common)
+    save_task_bundle(out,bundle)
+    import shutil
+    source=out/'source';source.mkdir()
+    for file in HERE.glob('*.py'):shutil.copy2(file,source/file.name)
+    shutil.copy2(HERE/'configs/franka_grasp.yml',source/'franka_grasp.yml')
     print('[FRANKA CONFIG] '+common['_source']+' sha256='+common['_sha256'],flush=True)
     r=common['robot'];side=args.active_arm or r['single_arm']
     if plan_row and common['_sha256']!=plan_row['franka_config_sha256']:raise ValueError('Common config differs from frozen plan')
@@ -167,15 +175,15 @@ def main():
         from icl061_launch import launch_app
         app = launch_app(REPO, args.gpu, out/'kit.log')
         import numpy as np
-        import h5py
         from omegaconf import OmegaConf
         from shared_runtime.official_environment import load_official_config, reset_official_environment, register_camera_type, CameraProfile
         from shared_runtime.tiled_video_capture import RGBVideoRecorder
-        from icl061_control import ICL061MetaControl, install_gripper_name_fix
-        from task.RoboDojo.tasks.solve_equation import solve_equation
         from shared_runtime.render_sync import configure_render_sync, render_sync_diagnostics
         cfg = configure_render_sync(load_official_config(REPO, 'solve_equation', 0, 0,
             camera_profile=head_profile, capture_depth=True))
+        # Configure asset globals before native modules take wildcard snapshots.
+        from icl061_control import ICL061MetaControl, install_gripper_name_fix
+        from task.RoboDojo.tasks.solve_equation import solve_equation
         cfg.sim.dt=physics_dt(common)
         cfg.sim.render_interval = round(1/(physics_dt(common)*common['cameras']['fps']))
         OmegaConf.update(cfg, 'sim.frequency_settings',
@@ -223,26 +231,12 @@ def main():
         env = solve_equation(cfg, app)
         install_gripper_name_fix(env.robot_manager)
         reset_official_environment(env, layout, 0)
-        if plan_row and plan_row.get('camera_stand') == 'icl010_v21_camera_stand':
-            import isaaclab.sim as sim_utils
-            icl010_dir = Path('/data0/kangning/workspace/franka_validation_kn/native_tasks/icl010_shoebox_aligned_release_v21')
-            sys.path.insert(0, str(icl010_dir))
-            from icl010_camera_stand import spawn_camera_stand
-            stand_source = icl010_dir / 'scene_icl010.yml'
-            if hashlib.sha256(stand_source.read_bytes()).hexdigest() != plan_row['camera_stand_source_sha256']:
-                raise ValueError('ICL010 camera stand configuration changed since plan freeze')
-            if hashlib.sha256((icl010_dir / 'icl010_camera_stand.py').read_bytes()).hexdigest() != plan_row['camera_stand_code_sha256']:
-                raise ValueError('ICL010 camera stand generator changed since plan freeze')
-            stand_cfg = yaml.safe_load(stand_source.read_text())['camera_stand']
-            report['camera_stand'] = spawn_camera_stand(
-                env.scene_manager.stage, sim_utils, stand_cfg, common['cameras']['head'])
-            required = ('/World/CameraStand', '/World/CameraStandTopMount', '/World/CameraStandClamp')
-            report['camera_stand']['stage_prims'] = list(required)
-            if not all(env.scene_manager.stage.GetPrimAtPath(path).IsValid() for path in required):
-                raise RuntimeError('ICL010 camera stand is incomplete in the stage')
-            report['camera_stand']['source_sha256'] = plan_row['camera_stand_source_sha256']
-            report['camera_stand']['code_sha256'] = plan_row['camera_stand_code_sha256']
-            save()
+        from franka_config.level_table_stand import ensure_level_head_camera_stand
+        report['camera_stand'] = ensure_level_head_camera_stand(env.scene_manager.stage, common)
+        report['camera_stand']['implementation_sha256'] = hashlib.sha256(
+            (Path(bundle['resources_source']).parent/'level_table_stand.py').read_bytes()).hexdigest()
+        (out/'camera_stand_used.json').write_text(json.dumps(report['camera_stand'],indent=2)+'\n')
+        save()
         if plan_row and plan_row.get('equation_support') == 'yanting_single_white_sheet_v1':
             from icl061_equation_support import apply_support
             geometry = env.scene_manager.get_objects(env_ids=[0], object_type='geometry')
@@ -315,7 +309,8 @@ def main():
         steps_per_frame = 1 / (fps * env.dt)
         if steps_per_frame < 1:
             raise RuntimeError('Physics step is too large for the camera frame rate')
-        frame_number = 0
+        recording_step = 0
+        from icl061_synchronization import capture_step
         from icl061_modalities import ICL061Modalities, VIDEO_FILES
         modalities = ICL061Modalities(out, env, robots, rm, common, fps=fps)
         recorder = RGBVideoRecorder(env, out/VIDEO_FILES['cam_head'], camera_name='cam_head',
@@ -331,13 +326,16 @@ def main():
                 camera_name=name, fps=fps, every_steps=1, episode_writer=modalities)
             front_recorders[name].warmup()
         modalities.arm_after_warmup()
+        report['timeline_origin_sim_time_s']=float(env.sim.sim.current_time)
+        report['timeline_origin_sim_step']=int(env.sim.sim.current_time_step_index)
+        save()
         from icl061_motion import action_targets, plan_joint_with_graph
         from icl061_grasp import world_bbox, grasp_center, release_tcp
         tcp_offset = float(grasp_profile['tcp_offset'])
         report['phases'] = []
         trace_path = out/'action_trace.jsonl'
         def execute(q, phase):
-            nonlocal frame_number
+            nonlocal recording_step
             if not report['phases'] or report['phases'][-1] != phase:
                 report['phases'].append(phase)
                 report['current_phase'] = phase
@@ -351,13 +349,17 @@ def main():
                 info[rm.process_name(arm.gripper_name)] = {'position':[finger_target,finger_target],'velocity':[0.,0.]}
 
             env.step([ICL061MetaControl(info)])
-            start_tick = round(frame_number * steps_per_frame)
-            frame_number += 1
-            end_tick = round(frame_number * steps_per_frame)
-            for _ in range(end_tick - start_tick): env.sim_step(render=True)
+            target_step=capture_step(len(trace),env.dt,fps)
+            while recording_step<target_step:
+                env.sim_step(render=recording_step+1==target_step)
+                recording_step+=1
+            timestamp=recording_step*env.dt
+            absolute_step=int(env.sim.sim.current_time_step_index)
+            if absolute_step-report['timeline_origin_sim_step']!=recording_step:
+                raise RuntimeError('Recorded step disagrees with simulator integer step')
             # Flush measured articulation/rigid poses into Hydra before RGB reads.
             env.sim.sim.forward()
-            modalities.set_context(frame=len(trace),phase=phase,
+            modalities.set_context(frame=len(trace),phase=phase,step=recording_step,timestamp=timestamp,absolute_step=absolute_step,
                 targets={name:info[rm.process_name(robots[name].arm_name)]['position']
                          for name in arm_sides},
                 gripper_targets={name:info[rm.process_name(robots[name].gripper_name)]['position']
@@ -368,7 +370,7 @@ def main():
                 front_recorder.capture(force=True)
             state = rm.get_joint(robot)[0].copy()
             gripper_state = rm.get_end_effector_real_val(robot)[0].copy()
-            entry = {'frame':len(trace), 'timestamp_s':len(trace)/fps, 'phase':phase,
+            entry = {'frame':len(trace), 'timestamp_s':timestamp, 'step':recording_step, 'absolute_step':absolute_step, 'phase':phase,
                      'state':state, 'action':q.copy(), 'gripper':grip, 'gripper_state':gripper_state}
             entry['both_arm_joint_positions'] = [rm.get_joint(robots[name])[0].tolist() for name in arm_sides]
             entry['both_gripper_positions'] = [rm.get_end_effector_real_val(robots[name])[0].tolist() for name in arm_sides]
@@ -559,6 +561,11 @@ def main():
                 modalities.close()
             except Exception as exc:
                 cleanup_errors.append({'resource':'parquet_modalities', 'error':repr(exc)})
+        if cleanup_errors:
+            report['cleanup_errors']=cleanup_errors
+            report['output_complete']=False
+        save()
+        (out/'writers_closed.json').write_text(json.dumps({'frames':len(trace),'errors':cleanup_errors})+'\n')
         # Preserve the original failure if native environment shutdown also fails.
         for name, resource in [('environment', env), ('application', app)]:
             if resource is not None:

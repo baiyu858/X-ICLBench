@@ -17,6 +17,8 @@ def validate(out):
     checks['snapshot']={'passed':all((out/f).is_file() for f in ('franka_config_input.yml','franka_config_used.yml','layout.json'))}
     checks['physics']={'passed':bool(result.get('robot_task_success'))}
     checks['finalization']={'passed':not result.get('cleanup_errors') and result.get('status')=='completed'}
+    from validate_table_material import validate_table_material
+    checks['nas_table_material']=validate_table_material(out)
     report={'passed':all(v['passed'] for v in checks.values()),'frames':n,'checks':checks}
     (out/'validation.json').write_text(json.dumps(report,indent=2)+'\n')
     return report

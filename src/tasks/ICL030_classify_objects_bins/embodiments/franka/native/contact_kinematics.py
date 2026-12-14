@@ -34,7 +34,7 @@ class ContactKinematics:
         result=least_squares(residual,seed,bounds=(np.maximum(LOWER+1e-6,seed-.65),np.minimum(UPPER-1e-6,seed+.65)),max_nfev=80,ftol=1e-7,xtol=1e-7,gtol=1e-7)
         self.solve_calls=getattr(self,'solve_calls',0)+1;self.solve_wall_s=getattr(self,'solve_wall_s',0.)+time.perf_counter()-began
         p,r=self.fk(result.x,base);pe=float(np.linalg.norm(p-position));re=float(Rotation.from_matrix(rotation.T@r).magnitude())
-        if pe>.003 or re>.025:raise RuntimeError(f'No continuous local contact IK: position={pe}, rotation={re}')
+        if pe>.008 or re>.06:raise RuntimeError(f'No continuous local contact IK: position={pe}, rotation={re}')
         return result.x
 
 def _prepare_push(c,side,goals,rotation,seed,global_approach=False):

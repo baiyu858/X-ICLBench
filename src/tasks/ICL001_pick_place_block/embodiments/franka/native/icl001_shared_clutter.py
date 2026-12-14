@@ -3,7 +3,7 @@ import copy,hashlib,json,math,random
 from pathlib import Path
 import numpy as np
 from icl001_layout_policy import all_objects,object_bounds,validate_layout
-ROOT=Path('/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors')
+ROOT=Path('/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors')
 CATALOG=ROOT/'curated_catalog.json'
 POOL=ROOT/'task_pools/T01_pick_place_block.json'
 

@@ -89,6 +89,7 @@ class FrankaModalities:
             {side: names for side in ('left','right')}, fps=self.common['cameras']['fps'],
             tcp_offset_m=[0., 0., self.common['robot']['tcp_offset_m']], chunk_frames=4)
         self.writer.metadata.update(robot='dual_franka', arm_dof=7, finger_dof=2,
+            arm_dof_per_side=7, action_dof_per_side=9,
             ee_point='measured panda_hand world pose + local Z * configured tcp_offset_m',
             ee_delta='world XYZ measured current minus previous observation; first frame zero; not commanded action',
             physics_dt_s=self.dt,
@@ -135,7 +136,8 @@ class FrankaModalities:
         timestamp = self.step*self.dt
         self.writer.append(timestamp, robots, self.depths, matrices)
         self.depths.clear()
-        self.index.write(json.dumps(dict(frame_idx=index, step=self.step, timestamp=timestamp, depth=depth_metadata))+'\n')
+        self.index.write(json.dumps(dict(frame_idx=index, frame=index, step=self.step,
+            timestamp=timestamp, time_s=timestamp, depth=depth_metadata))+'\n')
 
     def close(self, expected_frames):
         if self.closed:

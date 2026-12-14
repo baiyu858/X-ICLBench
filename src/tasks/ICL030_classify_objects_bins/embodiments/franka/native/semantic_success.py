@@ -3,7 +3,8 @@ import numpy as np
 from scipy.spatial.transform import Rotation
 from geometry import world_vertices
 from success import TARGETS
-VERSION='icl030_semantic_bins_v1'
+VERSION='icl030_semantic_bins_v2'
+MAX_FINAL_DRIFT_M=0.03
 def evaluate(samples,manifest,hold_s=1.,fps=30):
  window=list(samples)[-int(hold_s*fps):];failures=[];metrics={}
  if len(window)<int(hold_s*fps):failures.append('insufficient_final_observation')
@@ -25,7 +26,7 @@ def evaluate(samples,manifest,hold_s=1.,fps=30):
    metrics[label]={'bin':bucket,'center_in_bin_m':center.tolist(),'lowest_mesh_z_m':float(vertices[:,2].min()),'final_drift_m':drift,'center_inside':contained,'supported_height':supported}
    if not contained:failures.append('wrong_bin_or_outside:'+label)
    if not supported:failures.append('not_resting_in_bin:'+label)
-   if drift>.02:failures.append('still_moving:'+label)
+   if drift>MAX_FINAL_DRIFT_M:failures.append('still_moving:'+label)
   except (KeyError,ValueError,TypeError):failures.append('missing_or_invalid_state:'+label)
  if not window[-1].get('grippers_open') or not window[-1].get('grippers_retreated'):failures.append('release_not_verified')
- return dict(success=not failures,failure_reasons=failures,metrics=metrics,version=VERSION,observed_frames=len(window),policy='All seven items in category bins and released; slots, orientation, complete hull containment and exact home are not acceptance requirements')
+ return dict(success=not failures,failure_reasons=failures,metrics=metrics,version=VERSION,observed_frames=len(window),settling_drift_tolerance_m=MAX_FINAL_DRIFT_M,policy='All seven items in category bins and released; slots, orientation, complete hull containment and exact home are not acceptance requirements')

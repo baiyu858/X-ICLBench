@@ -8,7 +8,7 @@ def evaluate(actual, targets, position_tolerance=.04, angle_tolerance_deg=180, r
         xy=math.hypot(p[0]-q[0],p[1]-q[1]);z=abs(p[2]-q[2]);inside=True
         if receivers:
             side='left' if name in ('banana','green_block') else 'right'
-            receiver=receivers[side];cx,cy=receiver['center_xy_m'];radius=receiver['radius_m']-.006
+            receiver=next(iter(receivers.values())) if len(receivers)==1 else receivers[side];cx,cy=receiver['center_xy_m'];radius=receiver['radius_m']-.006
             if name in ('banana','green_block'):
                 hx,hy=(.07,.0263) if name=='banana' else (.0275,.018)
                 yaw=math.atan2(pose['toe_direction'][1],pose['toe_direction'][0]);co=math.cos(yaw);si=math.sin(yaw)

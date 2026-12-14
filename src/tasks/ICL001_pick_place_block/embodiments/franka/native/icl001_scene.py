@@ -8,21 +8,7 @@ def tabletop_layout(layout, common):
     result=copy.deepcopy(layout)
     # The head/wrist/front cameras are configured independently of this legacy prop.
     result.get('Geometry', {}).pop('camera_stand', None)
-    old=result['Table']
-    old_top=old['default_pos'][2]+old['scale'][2]/2
-    table=common['table']
-    new_top=table['center_m'][2]+table['size_m'][2]/2
-    delta=new_top-old_top
-    old['scale']=list(table['size_m'])
-    old['default_pos']=list(table['center_m'])
-    old['default_ori']=[1.,0.,0.,0.]
-    for section in ('Rigid','Geometry'):
-        for group in result.get(section,{}).values():
-            for obj in group:
-                if obj.get('relative_plane')=='Ground':
-                    continue
-                if 'default_pos' in obj:
-                    obj['default_pos'][2]+=delta
+    # User's current instruction: table dimensions and position follow each X5 source.
     return result
 
 

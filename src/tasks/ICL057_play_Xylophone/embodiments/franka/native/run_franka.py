@@ -16,6 +16,11 @@ def collision_scene(layout,base):
 def main():
     a=argparse.ArgumentParser();a.add_argument('--gpu',type=int,required=True);a.add_argument('--case',type=int,required=True);a.add_argument('--out',type=Path,required=True);a.add_argument('--preflight',action='store_true');args=a.parse_args()
     plan=json.loads((ROOT/'plan.json').read_text());row=next(x for x in plan['rows'] if x['case_id']==args.case)
+    source_row=copy.deepcopy(row)
+    repair_spec=json.loads(os.environ.get('FRANKA_BOUNDED_REPAIR','null'))
+    if repair_spec:
+        from bounded_layout_repair import apply
+        row=apply(row,repair_spec)
     out=args.out;out.mkdir(parents=True,exist_ok=False)
     bundle=load_task_bundle();common=bundle['common'];r=common['robot'];assert common['_sha256']==plan['franka_config_sha256']
     for label,path in row['assets'].items():assert sha(path)==row['asset_sha256'][label],label
@@ -26,7 +31,8 @@ def main():
                 if obj.get('label')=='camera_stand':continue
                 original=next(x for g in row['layout'].get(section,{}).values() for x in g if x.get('label')==obj.get('label'))
                 assert obj['default_pos'][:2]==original['default_pos'][:2] and obj['default_ori']==original['default_ori'] and obj.get('scale')==original.get('scale')
-    save_task_bundle(out,bundle);atomic(out/'layout.json',layout);atomic(out/'source_correspondence.json',row)
+    save_task_bundle(out,bundle);atomic(out/'layout.json',layout);atomic(out/'source_correspondence.json',source_row)
+    if repair_spec:atomic(out/'layout_repair.json',repair_spec)
     resources=bundle['resources']['environment'];REPO=Path(resources['robodojo_root']);SHARED=Path(resources['shared_runtime_python_root']);sys.path[:0]=[str(SHARED),str(REPO)]
     from shared_runtime.asset_paths import asset_root
     os.environ['ROBODOJO_ASSET_ROOT']=str(ROOT/'asset_registry')
@@ -38,6 +44,7 @@ def main():
     head_profile=native_camera_profile(common,'head');wrist_profile=native_camera_profile(common,'wrist');side='left';arm_sides=('left','right')
     config={'robots':{'base_pos':r['arms'][side]['base_pos'],'base_quat_wxyz':r['arms'][side]['base_quat_wxyz']}}
     report={'task':plan['task'],'status':'preflight','source_episode':row['source_episode'],'episode_id':args.case,'robot_task_success':False,'independent_task_success':False,'frames':0,'duration_limit_s':30,'head_video':'video.mp4'}
+    if repair_spec:report['layout_repair']=repair_spec
     def save():atomic(out/'result.json',report)
     save()
     if args.preflight:return 0
@@ -55,15 +62,17 @@ def main():
         from shared_runtime.official_environment import load_official_config, reset_official_environment, register_camera_type, CameraProfile
         from shared_runtime.tiled_video_capture import RGBVideoRecorder
         from shared_runtime.render_sync import configure_render_sync, render_sync_diagnostics
-        cfg = configure_render_sync(load_official_config(REPO, plan['native_task'], 0, 0,
+        native_task='fill_pen_holder' if plan['task'].startswith('ICL035') else plan['native_task']
+        cfg = configure_render_sync(load_official_config(REPO, native_task, 0, 0,
             camera_profile=head_profile, capture_depth=True))
         # Configure asset globals before native modules take wildcard snapshots.
         from icl061_control import ICL061MetaControl, install_gripper_name_fix
         import importlib
-        OriginalTask=getattr(importlib.import_module('task.RoboDojo.tasks.'+plan['native_task']),plan['native_task'])
+        OriginalTask=getattr(importlib.import_module('task.RoboDojo.tasks.'+native_task),native_task)
         class BottleTask(OriginalTask):
             def run_reward(self):return None
-        cfg.sim.use_fabric=False
+        cfg.sim.use_fabric=True
+        cfg.sim.enable_scene_query_support=True
         cfg.sim.dt=physics_dt(common)
         cfg.sim.render_interval = round(1/(physics_dt(common)*common['cameras']['fps']))
         OmegaConf.update(cfg, 'sim.frequency_settings',
@@ -107,6 +116,8 @@ def main():
 
         (out/'native_config_used.yml').write_text(OmegaConf.to_yaml(cfg))
         print('[ICL020] initializing official put_bottles_into_dustbin with Franka', flush=True)
+        import carb
+        carb.settings.get_settings().set_bool('/physics/disableContactProcessing',False)
         install_native_robot_factory(common)
 
         from env.robot_manager.robot_manager import RobotManager
@@ -117,13 +128,15 @@ def main():
             return original_setup(manager, arm)
         RobotManager._setup_planner = arm_planner_setup
         from asset_override import local_assets
-        with local_assets(row['assets']):
-            env = BottleTask(cfg, app)
-        install_gripper_name_fix(env.robot_manager)
         from pxr import UsdGeom
-        if not env.scene_manager.stage.GetPrimAtPath('/OmniverseKit_Persp'):
-            UsdGeom.Camera.Define(env.scene_manager.stage,'/OmniverseKit_Persp')
-        reset_official_environment(env, layout, 0)
+        with local_assets(row['assets'],row):
+            env = BottleTask(cfg, app)
+            install_gripper_name_fix(env.robot_manager)
+            if not env.scene_manager.stage.GetPrimAtPath('/OmniverseKit_Persp'):
+                UsdGeom.Camera.Define(env.scene_manager.stage,'/OmniverseKit_Persp')
+            reset_official_environment(env, {k:v for k,v in layout.items() if k!='ReferenceClutter'}, 0)
+        env.sim.sim.get_physics_context().set_physx_update_transformations_settings(update_to_usd=True)
+        carb.settings.get_settings().set_bool('/physics/disableContactProcessing',False)
         RobotManager._setup_planner = original_setup
         from franka_config.level_table_stand import ensure_level_head_camera_stand
         report['camera_stand'] = ensure_level_head_camera_stand(env.scene_manager.stage, common)
@@ -133,14 +146,16 @@ def main():
         save()
 
         apply_native_home(env,common,list(arm_sides))
-        from replay_hard import replay_hard
-        if row['split']=='hard':report['hard_scene']=replay_hard(env,row['hard_scene'],out)
+        from replay_hard import replay_hard,apply_shared_lighting
+        if row['split']=='hard':report['hard_scene']=replay_hard(env,row,out)
+        else:report['lighting']=apply_shared_lighting(env,'white',out)
         from scipy.spatial.transform import Rotation
         from pxr import Usd,UsdGeom
         from icl061_modalities import ICL061Modalities,VIDEO_FILES
         from icl061_synchronization import capture_step
         from icl061_motion import plan_joint_with_graph
         rm=env.robot_manager;robots=dict(zip(arm_sides,rm.robot_list));home={s:rm.get_joint(rob)[0].copy() for s,rob in robots.items()};targets=copy.deepcopy(home);grips={s:r['gripper_open_m'] for s in arm_sides};fps=30
+        velocities={s:np.zeros(7) for s in arm_sides}
         modalities=ICL061Modalities(out,env,robots,rm,common,fps=fps)
         for cam,filename in VIDEO_FILES.items():
             rec=RGBVideoRecorder(env,out/filename,camera_name=cam,fps=fps,every_steps=1,episode_writer=modalities);recorders[cam]=rec;rec.warmup(render_frames=10 if len(recorders)==1 else 1)
@@ -166,7 +181,7 @@ def main():
             if time.monotonic()-started>1800:raise RuntimeError('Worker wall deadline')
             info={}
             for s,rob in robots.items():
-                info[rm.process_name(rob.arm_name)]={'position':targets[s].tolist(),'velocity':[0.]*7};info[rm.process_name(rob.gripper_name)]={'position':[grips[s]]*2,'velocity':[0.,0.]}
+                info[rm.process_name(rob.arm_name)]={'position':targets[s].tolist(),'velocity':velocities[s].tolist()};info[rm.process_name(rob.gripper_name)]={'position':[grips[s]]*2,'velocity':[0.,0.]}
             env.step([ICL061MetaControl(info)]);target=capture_step(frames,env.dt,fps)
             while recording_step<target:
                 env.sim_step(render=recording_step+1==target);recording_step+=1;[callback() for callback in physics_callbacks]
@@ -184,11 +199,15 @@ def main():
             frames+=1
         def run_path(s,path,phase):
             if path['status']!='Success':raise RuntimeError('Planning failed '+phase+': '+str(path.get('diagnostics')))
-            positions=np.asarray(path['position']);start=rm.get_joint(robots[s])[0];positions=np.vstack([start,positions]);times=np.r_[0,np.cumsum(np.max(np.abs(np.diff(positions,axis=0)),axis=1)/1.6)]
+            positions=np.asarray(path['position']);start=rm.get_joint(robots[s])[0];positions=np.vstack([start,positions]);times=np.r_[0,np.cumsum(np.max(np.abs(np.diff(positions,axis=0)),axis=1)/1.9)]
             n=max(2,int(np.ceil(times[-1]*fps))+1);ts=np.linspace(0,max(times[-1],1e-6),n)
-            for t in ts:
-                targets[s]=np.array([np.interp(t,times,positions[:,j]) for j in range(7)]);tick(phase)
-            for _ in range(15):
+            previous=start.copy()
+            for index,t in enumerate(ts):
+                targets[s]=np.array([np.interp(t,times,positions[:,j]) for j in range(7)])
+                velocities[s]=np.zeros(7) if index==0 else .8*(targets[s]-previous)*fps
+                previous=targets[s].copy();tick(phase)
+            velocities[s]=np.zeros(7)
+            for _ in range(18):
                 tick(phase+'_track')
                 if np.max(np.abs(rm.get_joint(robots[s])[0]-positions[-1]))<.012:break
         def move(s,pos,rot,phase,tcp=False,preplanned=None):

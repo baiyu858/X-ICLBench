@@ -20,7 +20,9 @@ def accept_episode(out,row,plan,independent=False):
         result=json.loads((out/'result.json').read_text())
         if not all(result.get(k) is True for k in ['accepted','output_complete','robot_task_success']):return False,'task or output failed'
         if result['layout_sha256']!=row['layout_sha256']:return False,'layout hash differs'
-        if result['collection_plan']!=row:return False,'case identity differs'
+        recorded=dict(result['collection_plan']);expected=dict(row)
+        recorded.pop('layout',None);expected.pop('layout',None)
+        if recorded!=expected:return False,'case identity differs'
         if sha(out/'franka_config_input.yml')!=plan['franka_config_sha256']:return False,'hardware input hash differs'
         if sha(out/'franka_collection_profile_input.yml')!=plan['collection_profile_sha256']:return False,'profile hash differs'
         if json.loads((out/'shared_resources_used.json').read_text())['sha256']!=plan['resources_sha256']:return False,'resource hash differs'

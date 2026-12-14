@@ -1,6 +1,6 @@
 from pathlib import Path
 import subprocess,json,sys,time
-r=Path('/data0/kangning/workspace/franka_validation_kn/ICL036_organize_table');split=sys.argv[1];gpu=sys.argv[2]
+r=Path('/data0/kangning/icl036_pilot196_20261115/runtime/workspace/franka_validation_kn/ICL036_organize_table');split=sys.argv[1];gpu=sys.argv[2]
 plan=r/'out/layout50_proposal_20261101';rows=json.loads((plan/'plan.json').read_text())['episodes'];rows=[e for e in rows if e['split']==split][:3]
 base=r/split;base.mkdir(exist_ok=True);status=[]
 for row in rows:

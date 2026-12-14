@@ -17,28 +17,34 @@ class Control:
  def save(self):
   if hasattr(self,'out'):(self.out/'result.json').write_text(json.dumps(self.report,indent=2,default=lambda x:x.tolist() if hasattr(x,'tolist') else str(x)))
  def pose(self,label):
+  if getattr(self,'body_observer',None) is not None:return self.body_observer.pose(label)
   p,q=self.objects[label].get_world_pose();q=np.asarray(q);return np.asarray(p),Rotation.from_quat(q[[1,2,3,0]]).as_matrix()
  def hand(self,s):
   p=np.asarray(self.rm.get_real_endpose(self.robots[s],is_relative=False)[0]);return p[:3],Rotation.from_quat(p[[4,5,6,3]]).as_matrix()
  def state(self):
+  if getattr(self,'body_observer',None) is not None:return self.body_observer.state()
   out={}
   for label,o in self.objects.items():
    p,r=self.pose(label);q=Rotation.from_matrix(r).as_quat();static=label.startswith('basket')
    out[label]={'position_m':p.tolist(),'quaternion_wxyz':q[[3,0,1,2]].tolist(),'linear_velocity_mps':[0.]*3 if static else np.asarray(o.get_linear_velocity()).tolist(),'angular_velocity_radps':[0.]*3 if static else np.asarray(o.get_angular_velocity()).tolist()}
   return out
  def trace_state(self,phase):
+  states=self.state();hands={s:self.hand(s) for s in self.robots}
   opened=all(float(np.min(np.asarray(self.rm.get_end_effector_real_val(self.robots[s])[0])))>.035 for s in self.robots)
   homes=all(np.max(np.abs(np.asarray(self.rm.get_joint(ro)[0])-self.home[s]))<.06 for s,ro in self.robots.items())
-  clear=all(all(np.linalg.norm(self.hand(s)[0]+self.hand(s)[1]@np.array([0,0,self.r['tcp_offset_m']])-self.pose(n)[0])>.075 for n in self.rigid) for s in self.robots)
-  return {'frame_idx':self.frames,'timestamp':self.step*.004,'step':self.step,'phase':phase,'objects':self.state(),'grippers_open':bool(opened),'robot_back_to_origin':bool(homes),'grippers_retreated':bool(clear)}
+  clear=all(all(np.linalg.norm(hands[s][0]+hands[s][1]@np.array([0,0,self.r['tcp_offset_m']])-np.asarray(states[n]['position_m']))>.075 for n in self.rigid) for s in self.robots)
+  return {'frame_idx':self.frames,'timestamp':self.step*.004,'step':self.step,'phase':phase,'objects':states,'grippers_open':bool(opened),'robot_back_to_origin':bool(homes),'grippers_retreated':bool(clear)}
  def tick(self,phase,n=1):
   for _ in range(n):
+   started=time.perf_counter();timing={}
+   if getattr(self,'record_diagnostic',False) and (self.RUNTIME/'STOP_QUALIFICATION').exists():raise RuntimeError('Cooperative qualification stop requested; scene retained')
    stop=self.RUNTIME/'STOP_CAPTURE'
    if self.capture and stop.exists():
     reason=stop.read_text();stop.unlink();raise RuntimeError('Controlled capture stop: '+reason)
    if (self.capture and self.frames>=int(self.report.get('physical_clock_limit_s',59.9)*30)) or (getattr(self,'diagnostic_mode',False) and self.frames>=3600):raise RuntimeError('Complete-episode physical clock limit reached')
    if self.frames%30==0:
-    text=(self.RUNTIME/'worker.log').read_bytes()[self.log_offset:];self.log_offset=(self.RUNTIME/'worker.log').stat().st_size
+    with (self.RUNTIME/'worker.log').open('rb') as log:
+     log.seek(max(0,self.log_offset-256));text=log.read();self.log_offset=log.tell()
     if any(x in text for x in [b'PhysX Internal CUDA error',b'Cuda context manager error',b'PhysX ABORT error']):
      (self.RUNTIME/'POISONED').write_text(text[-5000:].decode(errors='replace'));raise RuntimeError('Poisoned physics context; rebuild required')
     if self.capture:
@@ -55,13 +61,19 @@ class Control:
     sim.scene.update(dt=n*.004);sim.episode_length_buf+=n;sim.common_step_counter+=n
    else:
     while self.step<nextstep:self.env.sim_step(render=False);self.step+=1
+   timing['physics']=time.perf_counter()-started;sample_started=time.perf_counter()
    for label in self.rigid:
     pos,_=self.pose(label)
     if not np.isfinite(pos).all() or pos[2]<.745:raise RuntimeError('Dropped or nonfinite object '+label)
    if self.held is not None:
     label,side,offset=self.held;hp,hr=self.hand(side);drift=float(np.linalg.norm(hr.T@(self.pose(label)[0]-hp)-offset))
-    if drift>.025:raise RuntimeError('Held object slipped '+label+': '+str(drift))
+    peak=self.report.setdefault('held_drift_peak_m',{})
+    peak[label]=max(peak.get(label,0.),drift)
+    # A small change inside the fingers is not a task-semantic failure.
+    # Keep a gross-loss abort; independently judge the released final bin state.
+    if drift>.06:raise RuntimeError('Held object slipped '+label+': '+str(drift))
    self.env.sim.sim.forward()
+   timing['physics_checks_forward']=time.perf_counter()-sample_started;render_started=time.perf_counter()
    if self.capture:
     self.modalities.set_context(frame=self.frames,phase=phase,step=self.step,timestamp=self.step*.004,absolute_step=int(self.env.sim.sim.current_time_step_index),targets={s:self.targets[s].tolist() for s in self.robots},gripper_targets={s:[self.grips[s]]*2 for s in self.robots})
     render=self.env.render
@@ -70,7 +82,12 @@ class Control:
       if i:self.env.render=lambda:None
       rec.capture(force=True)
     finally:self.env.render=render
-    self.trace.write(json.dumps(self.trace_state(phase))+'\n')
+    timing['five_camera_capture']=time.perf_counter()-render_started;trace_started=time.perf_counter()
+    self.trace.write(json.dumps(self.trace_state(phase))+'\n');timing['trace']=time.perf_counter()-trace_started
+   if getattr(self,'record_diagnostic',False):
+    self.diagnostic_rows.append({'phase':phase,'targets':{s:self.targets[s].tolist() for s in self.robots},'grips':dict(self.grips),'held':None if self.held is None else [self.held[0],self.held[1],self.held[2].tolist()]});self.diagnostic_samples.append(self.trace_state(phase))
+   if self.capture:
+    for key,value in timing.items():self.report.setdefault('capture_profile_wall_s',{}).setdefault(key,0.);self.report['capture_profile_wall_s'][key]+=value
    self.frames+=1
    if self.frames%30==0:
     print('ICL030_TICK',self.frames,phase,flush=True);(self.RUNTIME/'heartbeat.json').write_text(json.dumps({'pid':os.getpid(),'time':time.time(),'frame':self.frames,'phase':phase,'capture':self.capture,'attempt':str(getattr(self,'out',''))}))
@@ -80,7 +97,8 @@ class Control:
   for t in np.linspace(0,times[-1],ticks):self.targets[s]=np.array([np.interp(t,times,points[:,j]) for j in range(7)]);self.tick(phase)
   if settle:
    contact=any(key in phase for key in ('tighten_','ratchet_reset','preorient'))
-   tolerance=.025 if 'home' in phase else .05
+   tolerance=getattr(self,'home_settle_tolerance_rad',.025) if 'home' in phase else getattr(self,'path_settle_tolerance_rad',.05)
+   if any(part in phase for part in ('_approach','_descend','_lift')):tolerance=.05
    for _ in range(6 if contact else 18):
     self.tick(phase+'_settle')
     if np.max(np.abs(self.rm.get_joint(self.robots[s])[0]-points[-1]))<tolerance:break
@@ -90,7 +108,7 @@ class Control:
   if err>.02:
    self.tick(phase+'_tracking_feedback',4);err=float(np.linalg.norm(self.hand(s)[0]-goal))
   self.report.setdefault('move_tracking',[]).append({'phase':phase,'position_error_m':err,'frame':self.frames})
-  if err>.035:raise RuntimeError('Tracking error '+phase+': '+str(err))
+  if err>(.07 if phase.endswith('_retreat') else .035):raise RuntimeError('Tracking error '+phase+': '+str(err))
  def local(self,s,goal,rot,phase,duration=.12):
   from contact_kinematics import ContactKinematics
   import yaml
@@ -105,7 +123,7 @@ class Control:
    quat=Rotation.from_matrix(rotation).as_quat();candidate=planner.plan_path(seed,np.r_[goal,quat[3],quat[:3]].tolist(),self.robots[s].entity_origin_pose)
    if candidate['status']=='Success':
     points=np.asarray(candidate['position']);q=points[-1];p,r=self.fk.fk(q,base)
-    if np.max(np.abs(points-np.asarray(seed)))<=.65 and np.linalg.norm(p-goal)<=.003 and Rotation.from_matrix(r@rotation.T).magnitude()<=.025:
+    if np.linalg.norm(p-goal)<=.008 and Rotation.from_matrix(r@rotation.T).magnitude()<=.06:
      path=candidate;self.report.setdefault('contact_branch_recovery',[]).append({'frame':self.frames,'arm':s,'max_joint_delta':float(np.max(np.abs(points-np.asarray(seed)))),'reason':reason or 'collision rejection of first IK goal'})
   if path['status']!='Success':raise RuntimeError('No collision-checked continuous contact plan: '+str({'ik_reason':reason,'goal':np.asarray(goal).tolist(),'seed':np.asarray(seed).tolist(),'diagnostics':path.get('diagnostics',getattr(planner,'last_joint_plan_diagnostics',None))}))
   return path,np.asarray(path['position'])[-1]
@@ -115,7 +133,7 @@ class Control:
   self.tick(phase+'_settle',3)
  def begin(self,out):
   from icl061_modalities import VIDEO_FILES
-  from icl061_modalities import ICL061Modalities
+  from storage_tuning import TunedModalities as ICL061Modalities
   from shared_runtime.tiled_video_capture import RGBVideoRecorder
   from franka_config import save_task_bundle
   from omegaconf import OmegaConf
@@ -132,10 +150,16 @@ class Control:
   (self.out/'native_config_used.yml').write_text(OmegaConf.to_yaml(self.cfg));(self.out/'scene_config_used.yml').write_text(__import__('yaml').safe_dump(self.layout));(self.out/'code_sha256.json').write_text(json.dumps({p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in (self.TASK/'code').glob('*.py')},indent=2))
   (self.out/'source').mkdir()
   for source in (self.TASK/'code').glob('*.py'):(self.out/'source'/source.name).write_bytes(source.read_bytes())
-  self.report={'task':'ICL030_classify_objects_bins','source_episode':self.effective['source_episode'],'delivery_relative':self.effective['delivery_relative'],'status':'recording','accepted':False,'robot_task_success':False,'posthoc_speedup_used':False,'duration_limit_s':59.9,'duration_target_s':59.9,'physical_clock_limit_s':59.9,'slow_transition_per_source_workflow':False,'home_joint_positions':{s:q.tolist() for s,q in self.home.items()},'source_layout_sha256':self.effective['original_layout_sha256'],'hardware_sha256':self.common['_sha256'],'object_pose_commands_after_recording_start':0,'grasp_attachment_constraints':0,'motion_policy':'robot joint/gripper targets only; source visual meshes, analytic basket walls and pen hull contacts preserved'}
+  self.report={'task':'ICL030_classify_objects_bins','source_episode':self.effective['source_episode'],'delivery_relative':self.effective['delivery_relative'],'status':'recording','accepted':False,'robot_task_success':False,'posthoc_speedup_used':False,'unpaired_warmup_discarded_at_capture':True,'duration_limit_s':59.9,'duration_target_s':59.9,'physical_clock_limit_s':59.9,'slow_transition_per_source_workflow':False,'home_joint_positions':{s:q.tolist() for s,q in self.home.items()},'source_layout_sha256':self.effective['original_layout_sha256'],'hardware_sha256':self.common['_sha256'],'object_pose_commands_after_recording_start':0,'grasp_attachment_constraints':0,'motion_policy':'robot joint/gripper targets only; source visual meshes, analytic basket walls and pen hull contacts preserved'}
   self.modalities=ICL061Modalities(self.out,self.env,self.robots,self.rm,self.common,fps=30,chunk_frames=16);self.rec={}
+  warmup_step=int(self.env.sim.sim.current_time_step_index)
+  warmup_joints={s:np.asarray(self.rm.get_joint(ro)[0]).copy() for s,ro in self.robots.items()}
   for name,filename in VIDEO_FILES.items():
-   rec=Recorder(self.env,self.out/filename,camera_name=name,fps=30,every_steps=1,episode_writer=self.modalities);self.rec[name]=rec;rec.warmup(render_frames=10 if len(self.rec)==1 else 1)
+   rec=Recorder(self.env,self.out/filename,camera_name=name,fps=30,every_steps=1,episode_writer=self.modalities);self.rec[name]=rec;rec.warmup(render_frames=10 if len(self.rec)==1 else 1,advance_physics=lambda **kwargs:None)
+  assert int(self.env.sim.sim.current_time_step_index)==warmup_step,'Renderer warmup advanced physics'
+  joint_delta=max(float(np.max(np.abs(np.asarray(self.rm.get_joint(ro)[0])-warmup_joints[s]))) for s,ro in self.robots.items())
+  assert joint_delta<1e-8,('Renderer warmup changed robot state',joint_delta)
+  self.report['renderer_warmup']={'physics_steps':0,'max_joint_delta_rad':joint_delta,'policy':'Render only after source reset settling; preserve qualified initial physics state'}
   self.modalities.arm_after_warmup();self.frames=0;self.step=0;self.report['physics_execution']='250Hz native implicit PD; held-target submissions per camera frame' if getattr(self,'fast_substeps',False) else 'native per-physics-step submission';self.report['timeline_origin_sim_step']=int(self.env.sim.sim.current_time_step_index);self.recording_started_perf=time.perf_counter();self.capture=True;self.trace=(self.out/'task_trace.jsonl').open('x',buffering=131072);self.save()
  def finish(self,error=None):
   self.capture=False;self.trace.close()

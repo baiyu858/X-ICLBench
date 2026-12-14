@@ -13,7 +13,7 @@ CAMERAS = ('cam_head', 'cam_left_wrist', 'cam_right_wrist',
 VIDEO_FILES = dict(zip(CAMERAS, ('video.mp4', 'video_left_wrist.mp4',
                                  'video_right_wrist.mp4', 'video_left_front.mp4',
                                  'video_right_front.mp4')))
-MODALITIES = ('joint', 'ee_pose', 'ee_delta', 'action', 'depth', 'camera_pose')
+MODALITIES = ('joint', 'ee_pose', 'ee_delta', 'action', 'depth', 'camera_pose', 'ee_delta_pose6')
 
 
 class ICL061Modalities:
@@ -34,6 +34,9 @@ class ICL061Modalities:
         self.writers = {}
         self.previous_ee = {}
         self.context = None
+        self.camera_paths={}
+        self.mounts={}
+        self.camera_metadata={}
         self.video_index = (self.output / 'video_frames.jsonl').open('w')
         self.camera_videos = {name: {'file': VIDEO_FILES[name], 'frames': 0}
                               for name in CAMERAS}
@@ -41,12 +44,34 @@ class ICL061Modalities:
     def arm_after_warmup(self):
         self.depths.clear()
         self.callbacks.clear()
+        self.configure_camera_mounts()
         self.armed = True
 
-    def set_context(self, *, frame, phase, targets, gripper_targets):
+    def configure_camera_mounts(self):
+        from pxr import Usd,UsdGeom
+        manager=self.env.camera_manager
+        names=list(manager.camera_names[0])
+        stage=self.env.scene_manager.stage
+        parent=self.common['robot']['tcp_parent_link']
+        for name in CAMERAS:
+            path=manager.cameras[0][names.index(name)].prim_path
+            self.camera_paths[name]=path
+            self.camera_metadata[name]={'file':VIDEO_FILES[name],'prim_path':path,'resolution':[640,480]}
+            if name in ('cam_left_wrist','cam_right_wrist'):
+                side='left' if name=='cam_left_wrist' else 'right'
+                anchor=stage.GetPrimAtPath(path).GetParent()
+                while anchor and anchor.GetName()!=parent:anchor=anchor.GetParent()
+                if not anchor:raise ValueError(f'{name}: camera not mounted under {parent}')
+                def matrix(prim):return np.asarray(UsdGeom.Xformable(prim).ComputeLocalToWorldTransform(Usd.TimeCode.Default())).T
+                relative=np.linalg.inv(matrix(anchor))@matrix(stage.GetPrimAtPath(path))
+                self.mounts[name]=(side,relative)
+                self.camera_metadata[name].update(mount_link=parent,hand_to_camera=relative.tolist())
+
+    def set_context(self, *, frame, phase, step, timestamp, targets, gripper_targets, absolute_step=None):
         if frame != self.frames or self.depths or self.callbacks:
             raise ValueError('Previous five-camera frame is incomplete')
-        self.context = dict(frame=frame, phase=phase, targets=targets,
+        if step<0 or abs(timestamp-step*self.common['physics']['dt_s'])>1e-9:raise ValueError('Physics timestamp mismatch')
+        self.context = dict(frame=frame, phase=phase, step=step,timestamp=timestamp,absolute_step=absolute_step,targets=targets,
                             gripper_targets=gripper_targets)
 
     def record_depth(self, camera_name, depth):
@@ -86,20 +111,23 @@ class ICL061Modalities:
         from pxr import Usd, UsdGeom
 
         frame = self.frames
-        timestamp = frame / self.fps
+        timestamp = self.context['timestamp']
         stamp = {'frame_idx': frame, 'timestamp': timestamp}
         joint, pose, delta, action = (dict(stamp) for _ in range(4))
         observed = {}
+        hand_matrices={}
+        from icl061_synchronization import pose_matrix,world_tcp
         for side in ('left', 'right'):
             robot = self.robots[side]
             arm = np.asarray(self.manager.get_joint(robot)[0], dtype=float)
             fingers = np.asarray(self.manager.get_end_effector_real_val(robot)[0], dtype=float)
-            hand = np.asarray(self.manager.get_real_endpose(robot, is_relative=False)[0], dtype=float)
+            hand = np.asarray(self.manager.get_link_pose(robot,link_name=self.common['robot']['tcp_parent_link'],is_relative=False)[0], dtype=float)
             if arm.shape != (7,) or fingers.shape != (2,) or hand.shape != (7,):
                 raise ValueError(f'{side}: incomplete Franka observation')
             q_xyzw = hand[[4, 5, 6, 3]]
             rotation = Rotation.from_quat(q_xyzw)
-            tcp = hand[:3] + rotation.apply([0., 0., self.common['robot']['tcp_offset_m']])
+            hand_matrices[side]=pose_matrix(hand)
+            tcp = world_tcp(hand,[0.,0.,self.common['robot']['tcp_offset_m']])
             ee = np.r_[tcp, hand[3:]]
             prior = self.previous_ee.get(side)
             ee_delta = np.zeros(6) if prior is None else np.r_[
@@ -120,18 +148,14 @@ class ICL061Modalities:
                     table[f'{name}_{index}'] = float(value)
             observed[side] = {'joints': arm.tolist(), 'fingers': fingers.tolist(),
                               'ee_pose_world_xyz_wxyz': ee.tolist()}
-        camera_paths = {}
-        manager = self.env.camera_manager
-        names = list(manager.camera_names[0])
-        for name in CAMERAS:
-            if name not in names:
-                raise ValueError(f'Missing camera {name}')
-            camera_paths[name] = manager.cameras[0][names.index(name)].prim_path
         camera_rows = []
         for name in CAMERAS:
-            prim = self.env.scene_manager.stage.GetPrimAtPath(camera_paths[name])
+            prim = self.env.scene_manager.stage.GetPrimAtPath(self.camera_paths[name])
             matrix = np.asarray(UsdGeom.Xformable(prim).ComputeLocalToWorldTransform(
                 Usd.TimeCode.Default())).T
+            if name in self.mounts:
+                side,relative=self.mounts[name]
+                matrix=hand_matrices[side]@relative
             if matrix.shape != (4, 4) or not np.isfinite(matrix).all():
                 raise ValueError(f'{name}: invalid camera pose')
             camera_rows.append(dict(**stamp, cam_name=name,
@@ -144,9 +168,10 @@ class ICL061Modalities:
         for name, row in (('joint', joint), ('ee_pose', pose),
                           ('ee_delta', delta), ('action', action)):
             self.rows[name].append(row)
+        self.rows['ee_delta_pose6'].append(dict(delta))
         self.rows['depth'].extend(depth_rows)
         self.rows['camera_pose'].extend(camera_rows)
-        self.video_index.write(json.dumps(dict(frame_idx=frame, timestamp=timestamp,
+        self.video_index.write(json.dumps(dict(frame_idx=frame, frame=frame,step=self.context['step'],absolute_step=self.context['absolute_step'],timestamp=timestamp,time_s=timestamp,
                                                phase=self.context['phase'],
                                                cameras=list(CAMERAS))) + '\n')
         self.frames += 1
@@ -159,7 +184,8 @@ class ICL061Modalities:
         for name, rows in self.rows.items():
             if not rows:
                 continue
-            table = pa.Table.from_pylist(rows)
+            from icl061_storage_schema import standard_table
+            table = standard_table(pa.Table.from_pylist(rows), name)
             if name not in self.writers:
                 self.writers[name] = pq.ParquetWriter(
                     self.output / f'{name}.parquet', table.schema, compression='zstd')
@@ -190,15 +216,9 @@ class ICL061Modalities:
             target = self.frames * (5 if name in ('depth', 'camera_pose') else 1)
             if counts[name] != target:
                 raise ValueError(f'{name}: {counts[name]} rows != {target}')
-        metadata = dict(format='icl061_shared_five_camera_franka_v1', fps=self.fps,
-                        frames=self.frames, cameras={name: {'file': VIDEO_FILES[name],
-                            'resolution': [640, 480]} for name in CAMERAS},
-                        parquet_rows=counts, joint_names=self.common['robot']['arm_joint_names'],
-                        finger_joint_names=self.common['robot']['finger_joint_names'],
-                        ee_point='panda_hand + local Z * franka_config.robot.tcp_offset_m',
-                        ee_delta='world XYZ and rotation-vector difference; first frame zeros',
-                        depth={'dtype': 'uint16_le', 'scale_m': .001,
-                               'alignment': 'same camera render product as RGB'},
-                        synchronization='frame_idx and timestamp shared across all modalities')
+        from icl061_storage_schema import metadata_contract
+        metadata = metadata_contract(self.common,self.frames,
+            {name:{'file':VIDEO_FILES[name],'resolution':[640,480]} for name in CAMERAS},counts,self.fps)
+        metadata['camera_metadata']=self.camera_metadata
         (self.output / 'modalities.json').write_text(json.dumps(metadata, indent=2) + '\n')
         return metadata

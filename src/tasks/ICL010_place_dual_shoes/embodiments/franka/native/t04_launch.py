@@ -6,6 +6,7 @@ explicitly if the Vulkan device table uses a different order.
 """
 import json
 import os
+from pathlib import Path
 
 
 def app_config(repo, gpu, log_path, graphics_gpu=None):
@@ -25,14 +26,17 @@ def app_config(repo, gpu, log_path, graphics_gpu=None):
 
 
 def launch_app(repo, gpu, log_path, graphics_gpu=None):
-    config = app_config(repo, gpu, log_path, graphics_gpu)
-    runtime_root=log_path.parent/'kit_runtime'
+    local_base=Path(os.environ['ICL010_RUNTIME_ROOT']) if 'ICL010_RUNTIME_ROOT' in os.environ else Path('/root/autodl-tmp/kangning_icl010_kit')
+    runtime_root=local_base/log_path.parent.name
     runtime_root.mkdir(parents=True,exist_ok=True)
+    local_log=runtime_root/'kit.log'
+    if not log_path.exists():log_path.symlink_to(local_log)
+    config = app_config(repo, gpu, local_log, graphics_gpu)
     for variable,folder in [('XDG_CACHE_HOME','cache'),('XDG_CONFIG_HOME','config'),('XDG_DATA_HOME','data')]:
         directory=runtime_root/folder
         if folder=='cache':
             # Collection is serialized per GPU; reuse only task-owned compiled caches.
-            shared_cache=log_path.parent.parent/f'.kit_cache_gpu{gpu}'
+            shared_cache=local_base/f'cache_gpu{gpu}'
             shared_cache.mkdir(parents=True,exist_ok=True)
             if not directory.exists():directory.symlink_to(shared_cache.resolve(),target_is_directory=True)
         else:directory.mkdir(exist_ok=True)

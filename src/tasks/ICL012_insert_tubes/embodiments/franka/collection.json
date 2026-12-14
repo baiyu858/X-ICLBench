@@ -1,5 +1,17 @@
 {
-  "source": "sim_franka/ICL012_insert_tubes/clean/episode072/source",
+  "source": "sim_franka/ICL012_insert_tubes/task_reproduction.tar.gz",
   "entry": "native/run_case.py",
-  "verified_splits": []
+  "verified_splits": [],
+  "source_selection": "nas_delivery",
+  "source_variants": [
+    {
+      "scope": "delivery",
+      "artifact": "sim_franka/ICL012_insert_tubes/task_reproduction.tar.gz",
+      "source_file_count": 76,
+      "imported_content_sha256": "d1dc702ea41d07238b65c3a89ad3d94c607ee3bb21f3f43d94e7bf52d8a0d08e",
+      "artifact_sha256": "cde06f694eb982cfc8066d1b9a50212a71025fd758dcb4bb7e0681c18d33c9de",
+      "directory": "native",
+      "entry": "native/run_case.py"
+    }
+  ]
 }

@@ -15,8 +15,9 @@ Fresh attempts run locally. Only episodes passing the native task's success chec
 
 ## Franka
 
-Source: `sim_franka/ICL020_press_button_sequence/clean/episode000/task_code.zip`. See [the source inventory](../../../docs/franka-sources.md).
+See [the source inventory](../../../docs/franka-sources.md) for the selection policy.
 
-Original entry or launch helper: `embodiments/franka/native/code/run_franka.py`.
+- clean `sim_franka/ICL020_press_button_sequence/clean/episode000/task_code.zip` → `native`.
+- hard `sim_franka/ICL020_press_button_sequence/hard/episode000/task_code.zip` → `variants/hard`.
 
-This import preserves task implementation for review. Dependencies, assets and paths may need adaptation before running collection or policy evaluation.
+These are source candidates. Check local dependencies, assets, and launch paths before running collection or policy evaluation.

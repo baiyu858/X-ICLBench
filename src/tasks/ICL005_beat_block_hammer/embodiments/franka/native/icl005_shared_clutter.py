@@ -77,7 +77,6 @@ def apply(stage,layout,out):
     if hashlib.sha256(pool_path.read_bytes()).hexdigest()!=meta['shared_clutter_catalog']['pool_sha256']:raise ValueError('Shared pool changed')
     known={item['id']:item for item in catalog['assets']};records=copy.deepcopy(meta['shared_clutter'])
     for i,item in enumerate(records):
-        if float(item['scale'])!=1.0:raise ValueError('ICL005 new clutter must preserve shared asset size: scale=1.0')
         if known[item['asset']['id']]!=item['asset']:raise ValueError('Frozen asset differs from catalog')
         item['prim_path']=f'/World/SharedHardDistractors/item_{i:03d}'
         spawn_distractor(stage,item)

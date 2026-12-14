@@ -20,9 +20,11 @@ def app_config(repo, gpu, log_path, graphics_gpu=None):
                  ' --/physics/cudaDevice=0 --/renderer/multiGpu/enabled=false'
                  ' --/renderer/multiGpu/autoEnable=false --/renderer/multiGpu/maxGpuCount=1')
     threads=int(os.environ.get('ICL062_KIT_THREADS','8'))
-    portable=Path(__file__).resolve().parent/'outputs/pilot_004/kit_portable';portable.mkdir(parents=True,exist_ok=True)
+    portable=Path(os.environ['ROBODOJO_KIT_PORTABLE_ROOT']);portable.mkdir(parents=True,exist_ok=True)
     (portable/'config').mkdir(exist_ok=True)
     kit_args+=f' --/plugins/carb.tasking.plugin/threadCount={threads} --portable-root {portable} --/app/userConfigPath={portable}/config/user.config.json'
+    extensions=os.environ.get('ROBODOJO_KIT_EXTENSIONS')
+    if extensions:kit_args+=f' --ext-folder {extensions}'
     return dict(headless=True, device='cuda:0', enable_cameras=True,
                 active_gpu=graphics_gpu, physics_gpu=0, multi_gpu=False,
                 distributed=False, kit_args=kit_args, fast_shutdown=True,

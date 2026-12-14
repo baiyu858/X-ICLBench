@@ -2,23 +2,29 @@
   "description": "Central initial objects; cabinet shifted 10 cm toward the far edge to clear the initial objects. Physical settling and full route validation required.",
   "positions_xy_m": {
     "cup": [
-      -0.2,
-      0.015
+      -0.28,
+      -0.15
     ],
     "keyboard": [
       0.016922024458287083,
       -0.13
     ],
     "mouse": [
-      0.31,
+      0.26,
       0.02
     ]
   },
   "fixture_offsets_xy_m": {
     "drawer": [
-      0.0,
-      0.1
-    ]
+      0.02,
+      0.12
+    ],
+    "mousemat": [
+      -0.1,
+      0.0
+    ],
+    "monitor": [0.03, -0.02],
+    "cube_cushion": [0.0, -0.03]
   },
   "bowl_front_region": {
     "support": "drawer",
@@ -35,5 +41,6 @@
       0.5,
       0.5
     ]
-  }
+  },
+  "mousemat_adjustment": "Move mousemat 10 cm toward image center along world -X; target follows measured support pose."
 }

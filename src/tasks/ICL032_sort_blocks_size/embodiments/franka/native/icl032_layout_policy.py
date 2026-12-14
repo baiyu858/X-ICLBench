@@ -15,7 +15,7 @@ MIN_GAP=.018
 @lru_cache(maxsize=None)
 def vertices(category,index):
     from shared_runtime.asset_paths import official_object_paths
-    asset=official_object_paths(Path('/data0/ouziyi/workspace/RoboDojo'),category,index)
+    asset=official_object_paths(Path('/autodl-fs/data/ouziyi/workspace/RoboDojo'),category,index)
     return json.loads(asset['metadata'].read_text())['geometry']['aligned_bbox']['vertices']
 
 def all_objects(layout):
@@ -38,11 +38,12 @@ def validate_layout(layout,common,*,check_gap=True):
     table=common['table'];lo=np.asarray(table['center_m'])[:2]-np.asarray(table['size_m'])[:2]/2
     hi=np.asarray(table['center_m'])[:2]+np.asarray(table['size_m'])[:2]/2
     gaps=[]
+    exact_x5=layout.get('icl032_layout',{}).get('policy')=='x5_exact_clean_v1'
     for label,(low,high) in boxes.items():
         if np.any(low[:2]<lo) or np.any(high[:2]>hi):raise ValueError(f'{label}: outside common tabletop')
-        if low[0]<CENTRAL_XY[0] or low[1]<CENTRAL_XY[1] or high[0]>CENTRAL_XY[2] or high[1]>CENTRAL_XY[3]:
+        if not exact_x5 and (low[0]<CENTRAL_XY[0] or low[1]<CENTRAL_XY[1] or high[0]>CENTRAL_XY[2] or high[1]>CENTRAL_XY[3]):
             raise ValueError(f'{label}: full footprint outside central object region')
-        if low[1]<FRONT_Y and (low[0]<FRONT_SAFE_X[0] or high[0]>FRONT_SAFE_X[1]):
+        if not exact_x5 and low[1]<FRONT_Y and (low[0]<FRONT_SAFE_X[0] or high[0]>FRONT_SAFE_X[1]):
             raise ValueError(f'{label}: footprint enters lateral foreground gripper zone')
         # Check the complete 3D box against the actual head camera's image border.
         from scipy.spatial.transform import Rotation
@@ -60,7 +61,7 @@ def validate_layout(layout,common,*,check_gap=True):
             gap=float(np.linalg.norm(np.maximum(np.maximum(a[:2]-d[:2],c[:2]-b[:2]),0)))
             gaps.append(gap)
             if check_gap and gap<MIN_GAP:raise ValueError(f'{label}/{other}: only {gap:.4f}m footprint clearance')
-    return {'policy':POLICY_VERSION,'passed':True,'central_xy_m':list(CENTRAL_XY),
+    return {'policy':'x5_exact_clean_v1' if exact_x5 else POLICY_VERSION,'passed':True,'central_xy_m':list(CENTRAL_XY),
             'foreground_lateral_exclusion':{'y_below_m':FRONT_Y,'permitted_x_m':list(FRONT_SAFE_X)},
             'minimum_pair_footprint_gap_m':min(gaps),'head_frustum_checked':True,
             'occlusion_check':'central-footprint exclusion plus rendered pilot visual review; not a per-pixel visibility guarantee',
@@ -80,5 +81,5 @@ def effective_layout(source,common):
                 x+=max(0.,CENTRAL_XY[0]+.006-low[0])-max(0.,high[0]-CENTRAL_XY[2]+.006)
                 set_position(obj,[x,max(obj['default_pos'][1],.10)])
     layout['Geometry']={}
-    layout['icl032_layout']={**source.get('icl032_layout',{}),'coordinate_frame':'world','policy':POLICY_VERSION}
+    layout['icl032_layout']={**source.get('icl032_layout',{}),'coordinate_frame':'world','policy':source.get('icl032_layout',{}).get('policy',POLICY_VERSION)}
     return layout

@@ -1,5 +1,5 @@
 """Build frozen ICL012 scene with public Franka hardware, once per resident worker."""
-import copy,hashlib,json,time,os
+import copy,hashlib,json,time,os,carb
 import numpy as np
 import yaml
 from pathlib import Path
@@ -32,7 +32,9 @@ layout=copy.deepcopy(effective['runtime_layout'])
 REPO=Path(os.environ['ROBODOJO_ROOT'])
 head_profile=native_camera_profile(common,'head');wrist_profile=native_camera_profile(common,'wrist')
 cfg=configure_render_sync(load_official_config(REPO,'insert_tubes',0,0,camera_profile=head_profile,capture_depth=True))
-cfg.sim.dt=.004;cfg.sim.use_fabric=True;cfg.sim.enable_scene_query_support=True
+# The native Franka articulation loader skips visual link instances with Fabric.
+# Keep PhysX-to-USD transform writeback enabled for camera rendering.
+cfg.sim.dt=.004;cfg.sim.use_fabric=False;cfg.sim.enable_scene_query_support=True
 cfg.sim.render_interval=8
 OmegaConf.update(cfg,'sim.frequency_settings',{'/app/runLoops/main/rateLimitFrequency':30},force_add=True)
 cfg.task_env=OmegaConf.create({})
@@ -119,5 +121,17 @@ from run_t12_bimanual import repair_slot_geometry
 slot_metadata=json.loads((TASK/'assets/shared/native/Object/RoboDojo/Geometry/test_tube_slot/00000/metadata.json').read_text())
 rack_repair=repair_slot_geometry(stage,geometry['slot'].prim_path,slot_metadata)
 import torch
+env.sim.sim.get_physics_context().set_physx_update_transformations_settings(update_to_usd=True)
 env.sim_step(render=False);torch.cuda.synchronize()
+render_transport={
+ 'mode':'physx_usd',
+ 'configured_fabric':bool(cfg.sim.use_fabric),
+ 'fabric_enabled':bool(env.sim.sim.is_fabric_enabled()),
+ 'usd_pose_writes':carb.settings.get_settings().get('/physics/updateToUsd'),
+ 'render_mode':getattr(env.sim.sim.render_mode,'name',str(env.sim.sim.render_mode)),
+ 'time':time.time(),
+}
+assert not render_transport['configured_fabric'] and not render_transport['fabric_enabled'],render_transport
+assert render_transport['usd_pose_writes'] is True,render_transport
+(RUNTIME/'robot_render_transport.json').write_text(json.dumps(render_transport,indent=2)+'\n')
 print('INITIALIZED',time.monotonic()-began,'rigid',list(rigid),'geometry',list(geometry),flush=True)

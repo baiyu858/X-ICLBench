@@ -31,8 +31,9 @@ trajectory quality are also required by the collection entry.
 
 ## Franka
 
-Source: `sim_franka/ICL014_fasten_screws/clean/episode000/source/code.tar.gz`. See [the source inventory](../../../docs/franka-sources.md).
+See [the source inventory](../../../docs/franka-sources.md) for the selection policy.
 
-Original entry or launch helper: `embodiments/franka/native/launch_resident.py`.
+- clean `sim_franka/ICL014_fasten_screws/clean/episode000/source/code.tar.gz` → `native`.
+- hard `sim_franka/ICL014_fasten_screws/hard/episode000/source/code.tar.gz` → `native`.
 
-This import preserves task implementation for review. Dependencies, assets and paths may need adaptation before running collection or policy evaluation.
+These are source candidates. Check local dependencies, assets, and launch paths before running collection or policy evaluation.

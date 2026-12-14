@@ -17,8 +17,8 @@ Fresh attempts run locally. Only episodes passing the native task's success chec
 
 ## Franka
 
-Source: `AutoDL archive package057_20261117.zip`. See [the source inventory](../../../docs/franka-sources.md).
+See [the source inventory](../../../docs/franka-sources.md) for the selection policy.
 
-Original entry or launch helper: `embodiments/franka/native/run_franka.py`.
+- task `AutoDL archive icl057_franka_x5_20261117/code_bounded_repair_v1` → `native` [local fallback]. Some NAS code hashes match the recovered local source; an exact complete NAS-source match has not been confirmed.
 
-This import preserves task implementation for review. Dependencies, assets and paths may need adaptation before running collection or policy evaluation.
+These are source candidates. Check local dependencies, assets, and launch paths before running collection or policy evaluation.

@@ -6,6 +6,7 @@ explicitly if the Vulkan device table uses a different order.
 """
 import json
 import os
+from pathlib import Path
 
 
 def app_config(repo, gpu, log_path, graphics_gpu=None):
@@ -18,6 +19,10 @@ def app_config(repo, gpu, log_path, graphics_gpu=None):
     kit_args += (f' --/log/file={log_path} --/renderer/activeGpu={graphics_gpu}'
                  ' --/physics/cudaDevice=0 --/renderer/multiGpu/enabled=false'
                  ' --/renderer/multiGpu/autoEnable=false --/renderer/multiGpu/maxGpuCount=1')
+    portable=Path(os.environ['ROBODOJO_KIT_PORTABLE_ROOT']);portable.mkdir(parents=True,exist_ok=True)
+    (portable/'config').mkdir(exist_ok=True)
+    kit_args+=f' --portable-root {portable} --/app/userConfigPath={portable}/config/user.config.json --/plugins/carb.tasking.plugin/threadCount=8'
+    if os.environ.get('ROBODOJO_KIT_EXTENSIONS'):kit_args+=' --ext-folder '+os.environ['ROBODOJO_KIT_EXTENSIONS']
     return dict(headless=True, device='cuda:0', enable_cameras=True,
                 active_gpu=graphics_gpu, physics_gpu=0, multi_gpu=False,
                 distributed=False, kit_args=kit_args, fast_shutdown=True,

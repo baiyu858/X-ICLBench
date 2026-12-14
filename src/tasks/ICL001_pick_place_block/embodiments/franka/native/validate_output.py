@@ -25,6 +25,9 @@ def validate(out):
         rgb=appearance['light_color_rgb']
         checks['lighting_readback']={'passed':bool(records) and all(len(x['color_rgb'])==3 and all(abs(a-b)<1e-6 for a,b in zip(x['color_rgb'],rgb)) and x['intensity']>0 for x in records)}
     checks['physics']={'passed':bool(result.get('robot_task_success'))}
+    from icl001_exact_reference import verify_input
+    checks['exact_source_objects']=verify_input(layout)
+    checks['exact_initial_stage']={'passed':bool(result.get('exact_stage_validation',{}).get('passed'))}
     checks['finalization']={'passed':not result.get('cleanup_errors') and result.get('status')=='completed'}
     from icl001_t32_json import read_metadata,validate_json
     metadata=read_metadata(out)

@@ -15,8 +15,8 @@ Fresh attempts run locally. Only episodes passing the native task's success chec
 
 ## Franka
 
-Source: `sim_franka/ICL012_insert_tubes/clean/episode072/source`. See [the source inventory](../../../docs/franka-sources.md).
+See [the source inventory](../../../docs/franka-sources.md) for the selection policy.
 
-Original entry or launch helper: `embodiments/franka/native/run_case.py`.
+- delivery `sim_franka/ICL012_insert_tubes/task_reproduction.tar.gz` → `native`.
 
-This import preserves task implementation for review. Dependencies, assets and paths may need adaptation before running collection or policy evaluation.
+These are source candidates. Check local dependencies, assets, and launch paths before running collection or policy evaluation.

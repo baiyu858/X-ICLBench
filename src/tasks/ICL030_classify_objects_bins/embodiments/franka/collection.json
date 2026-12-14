@@ -1,5 +1,17 @@
 {
-  "source": "sim_franka/ICL030_classify_objects_bins/clean/episode000/source",
+  "source": "sim_franka/ICL030_classify_objects_bins/task_reproduction.tar.gz",
   "entry": "native/capture_command.py",
-  "verified_splits": []
+  "verified_splits": [],
+  "source_selection": "nas_delivery",
+  "source_variants": [
+    {
+      "scope": "delivery",
+      "artifact": "sim_franka/ICL030_classify_objects_bins/task_reproduction.tar.gz",
+      "source_file_count": 63,
+      "imported_content_sha256": "499c39f5423296d18db3c176d672d5bd43aecc548aeb60cd6c514658b863b286",
+      "artifact_sha256": "2123f9989e7a702e507e71a28b0394cbb4762441f6c678a6bc48260917f83391",
+      "directory": "native",
+      "entry": "native/capture_command.py"
+    }
+  ]
 }

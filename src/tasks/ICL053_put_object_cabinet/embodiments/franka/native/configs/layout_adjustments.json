@@ -1,0 +1,107 @@
+{
+  "clean/ICL053_episode_023": {
+    "object": "cabinet",
+    "rotate_z_delta_deg": -3.0,
+    "reason": "Repeated handle exit/approach tracking failures after control-only repairs; test a minor yaw adjustment",
+    "authorization": "User 2026-11-18: minor object pose changes allowed for frequent failures; task semantics unchanged"
+  },
+  "clean/ICL053_episode_034": {
+    "object": "target",
+    "pos_xy_delta_m": [
+      0.0,
+      0.015
+    ],
+    "reason": "Repeated transfer branch failures; minor initial target shift to qualify continuous held-object lift",
+    "authorization": "User 2026-11-18 permits minor item pose adjustments while retaining task semantics"
+  },
+  "clean/ICL053_episode_059": {
+    "object": "target",
+    "pos_xy_delta_m": [
+      -0.015,
+      0.01
+    ],
+    "reason": "Repeated full-transfer preflight failures for six jaw directions near Panda joint limits; move target 18mm toward reachable interior; same object, cabinet and second-drawer task",
+    "authorization": "User permits minor object pose adjustments for repeated failures without changing task semantics"
+  },
+  "clean/ICL053_episode_064": {
+    "object": "target",
+    "pos_xy_delta_m": [
+      0.0,
+      0.015
+    ],
+    "reason": "All six grasp-frame directions failed full-path preflight near folded Panda joint limits; move target 15mm toward table interior, preserving task semantics",
+    "authorization": "User permits minor initial item pose changes after repeated failures"
+  },
+  "hard/ICL053_episode_003": {
+    "object": "target",
+    "pos_xy_delta_m": [
+      0,
+      0.035
+    ],
+    "reason": "Repeated original-layout preferred-arm descent rejection; 20mm adjustment passed physical diagnostic but formal far-arm grasp still slipped. Use 35mm Y shift to match already-qualified near-arm reachable region, preserving task semantics.",
+    "authorization": "User permits minor initial object pose changes after repeated failures"
+  },
+  "hard/ICL053_episode_009": {
+    "object": "target",
+    "pos_xy_delta_m": [
+      0,
+      0.025
+    ],
+    "reason": "Near-arm continuous grasp descent rejected across multiple heights and jaw angles; far-arm actual lift displaced onion on table. Shift 25mm away from base reach limit to restore near-arm grasp, preserving target and task semantics.",
+    "authorization": "User permits minor initial object pose changes after frequent failures"
+  },
+  "hard/ICL053_episode_013": {
+    "object": "target",
+    "pos_xy_delta_m": [
+      0,
+      0.025
+    ],
+    "reason": "Repeated near-base grasp class: preferred near-arm paths rejected and far-arm formal attempt lifted target 0mm. Shift target 25mm away from base reach limit; unchanged target, drawer and semantic task.",
+    "authorization": "User allows minor initial object pose changes after frequent failures"
+  },
+  "hard/ICL053_episode_019": {
+    "object": "target",
+    "pos_xy_delta_m": [
+      0,
+      0.035
+    ],
+    "reason": "Original near-base button layout repeatedly failed real grasp (0mm lift, then large horizontal displacement on canonical-axis diagnostic). Move35mm away from base/stand contact region; unchanged target scale, correct drawer and task semantics.",
+    "authorization": "User permits minor initial object pose changes after frequent failures"
+  },
+  "hard/ICL053_episode_060": {
+    "object": "target",
+    "pos_xy_delta_m": [
+      0,
+      0.035
+    ],
+    "reason": "Original near-base tomato repeatedly failed physical grasp/transfer: low grasp displaced target; centered grasp passed lift but opposite-arm high transfer ejected target. Move35mm away from near-base region, keep asset scale/orientation and correct drawer semantics.",
+    "authorization": "User permits minor initial object pose changes after frequent failures"
+  },
+  "hard/ICL053_episode_064": {
+    "object": "target",
+    "pos_xy_delta_m": [
+      0,
+      0.035
+    ],
+    "reason": "Original near-base tomato descent repeatedly tracked32-33mm away from nominal, including opposite-arm preference retry. Move35mm away from base region; same target orientation/scale and task semantics.",
+    "authorization": "User permits minor initial object pose changes after frequent failures"
+  },
+  "hard/ICL053_episode_071": {
+    "object": "target",
+    "pos_xy_delta_m": [
+      0,
+      0.035
+    ],
+    "reason": "Original near-base thin button failed real lift in formal capture and centered-height diagnostic. Move35mm away from base; height trial withdrawn, same source asset/scale/orientation and correct drawer.",
+    "authorization": "User permits minor initial object pose changes after frequent failures"
+  },
+  "hard/ICL053_episode_073": {
+    "object": "target",
+    "pos_xy_delta_m": [
+      0,
+      0.04
+    ],
+    "reason": "Original near-base red-button pose missed physical grasp after drawer approach repair; reuse qualified thin-button12mm aligned grasp40mm away from base. Multiple task near-base thin-target grasp failures establish need.",
+    "authorization": "User permits minor initial object pose changes after frequent failures"
+  }
+}

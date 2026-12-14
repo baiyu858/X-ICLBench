@@ -70,11 +70,19 @@ def run_franka(args, parser, resolve_task, stop_worker):
     except ValueError as error:
         parser.error(str(error))
     config = configs[task]
+    split = args.split or 'clean'
     folder = root / 'src/tasks' / task / 'embodiments/franka'
-    entry = folder / config['entry'] if config['entry'] else None
+    variants = config.get('source_variants')
+    chosen = config
+    if variants:
+        chosen = next((variant for variant in variants if variant['scope'] == split), None)
+        if chosen is None:
+            chosen = next((variant for variant in variants
+                           if variant['scope'] in {'delivery', 'active', 'task'}), {})
+    entry_name = chosen.get('entry')
+    entry = folder / entry_name if entry_name else None
     if entry is not None and folder.resolve() not in entry.resolve().parents:
         parser.error('The Franka entry must be inside its embodiment')
-    split = args.split or 'clean'
     pilot = split in config.get('pilot_splits', ())
     issues = runtime_issues(entry, pilot)
     hardware = (args.franka_config or folder / config['robot_config']).expanduser().resolve() if pilot else None
@@ -83,7 +91,9 @@ def run_franka(args, parser, resolve_task, stop_worker):
     if args.check:
         print(json.dumps({
             'task': task, 'robot': 'franka', 'split': split,
-            'entry': config['entry'], 'verified_splits': config['verified_splits'],
+            'entry': entry_name, 'verified_splits': config['verified_splits'],
+            'source': chosen.get('artifact', chosen.get('source')),
+            'source_selection': chosen.get('selection', config.get('source_selection')) if chosen else None,
             'ready': not issues, 'issues': issues,
         }, indent=2))
         return 2 if issues else 0

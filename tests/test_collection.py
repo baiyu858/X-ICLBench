@@ -51,6 +51,19 @@ class CollectionContract(unittest.TestCase):
         with contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
             collection.main(['--robot', 'franka', '--task', 'ICL001', '--dry-run'])
 
+    def test_franka_check_uses_the_selected_split_source(self):
+        for split, expected_entry, expected_selection in [
+            ('clean', 'variants/local_clean/run_icl002.py', 'local_fallback'),
+            ('hard', 'native/collect_episode.py', 'nas_delivery'),
+        ]:
+            with self.subTest(split=split), contextlib.redirect_stdout(io.StringIO()) as output:
+                self.assertEqual(collection.main([
+                    '--robot', 'franka', '--task', 'ICL002', '--split', split, '--check',
+                ]), 2)
+            report = json.loads(output.getvalue())
+            self.assertEqual(report['entry'], expected_entry)
+            self.assertEqual(report['source_selection'], expected_selection)
+
     def test_renamed_task_ids_resolve_to_the_same_collector(self):
         configs = collection.task_configs()
         for task in configs:

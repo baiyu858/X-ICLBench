@@ -15,6 +15,9 @@ Fresh attempts run locally. Only episodes passing the native task's success chec
 
 ## Franka
 
-Source: `sim_franka/ICL013_insert_key_turn/clean/episode014/executed_motion_source` and `sim_franka/ICL013_insert_key_turn/task_reproduction.tar.gz`. See [the source inventory](../../../docs/franka-sources.md).
+See [the source inventory](../../../docs/franka-sources.md) for the selection policy.
 
-This import preserves task implementation for review. Dependencies, assets and paths may need adaptation before running collection or policy evaluation.
+- delivery `sim_franka/ICL013_insert_key_turn/task_reproduction.tar.gz` → `native`.
+- hard example `sim_franka/ICL013_insert_key_turn/hard/episode074/executed_motion_source` → `variants/hard_executed`.
+
+These are source candidates. Check local dependencies, assets, and launch paths before running collection or policy evaluation.

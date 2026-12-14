@@ -1,0 +1,21 @@
+{
+  "authority": "User requested slightly faster robot motion after pilot review",
+  "free_joint_speed_rad_s": 1.25,
+  "contact_joint_speed_rad_s": 1.0,
+  "previous_free_joint_speed_rad_s": 1.0,
+  "physics_dt_s": 0.004,
+  "fps": 30,
+  "posthoc_speedup": false,
+  "contact_settle_frames": 5,
+  "free_settle_max_frames": 24,
+  "free_settle_joint_error_rad": 0.008,
+  "contact_phases": [
+    "handle_engage",
+    "pull_drawer",
+    "clear_handle",
+    "cube_descend",
+    "cube_lift",
+    "push_closed"
+  ],
+  "phase_classification": "Listed phases use contact_joint_speed_rad_s; remaining joint paths use free_joint_speed_rad_s. Explicit duration and settling rules still apply."
+}

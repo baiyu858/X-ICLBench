@@ -229,6 +229,7 @@ def main():
             table_appearance=sample_table_appearance(seed,{'styles':[appearance['table_style']]})
             report['table_appearance']=apply_table_appearance(env.scene_manager.stage,
                 env.scene_manager._tables[0].prim_path,table_appearance,out)
+        if appearance.get('light_color') not in (None,'native'):
             from pxr import Gf,UsdLux
             light_records=[]
             for prim in env.scene_manager.stage.Traverse():
@@ -240,7 +241,7 @@ def main():
                 if not np.allclose(actual,appearance['light_color_rgb']):raise RuntimeError('Light color readback differs')
                 light_records.append({'path':str(prim.GetPath()),'color_rgb':actual,'intensity':float(light.GetIntensityAttr().Get())})
             if not light_records:raise RuntimeError('No native lights to tint')
-            report['hard_lighting']={'color':appearance['light_color'],'stage_readback':light_records}
+            report['lighting']={'color':appearance['light_color'],'stage_readback':light_records}
 
         if layout['icl062_layout'].get('shared_clutter'):
             from icl062_shared_clutter import apply as apply_shared_clutter

@@ -1,5 +1,37 @@
 {
-  "source": "AutoDL archive package057_20261117.zip",
+  "source": "AutoDL archive icl057_franka_x5_20261117/code_bounded_repair_v1",
   "entry": "native/run_franka.py",
-  "verified_splits": []
+  "verified_splits": [],
+  "source_selection": "local_fallback",
+  "source_variants": [
+    {
+      "scope": "task",
+      "artifact": "AutoDL archive icl057_franka_x5_20261117/code_bounded_repair_v1",
+      "directory": "native",
+      "entry": "native/run_franka.py",
+      "selection": "local_fallback",
+      "source_file_count": 27,
+      "imported_content_sha256": "7f8c98a488dea8d4a56cae11e71b9f23cae3dffd9a5e7491953db543dead0468",
+      "note": "The inspected NAS evidence has hashes that match some local files. No complete matching NAS worker was recovered; this is a local fallback.",
+      "nas_hash_evidence": "sim_franka/ICL057_play_Xylophone/clean/episode000/code_hashes.json",
+      "matched_source_files": [
+        "asset_override.py",
+        "bounded_layout_repair.py",
+        "icl061_clutter.py",
+        "icl061_control.py",
+        "icl061_demo_posealign_v1.py",
+        "icl061_equation_support.py",
+        "icl061_exclusion.py",
+        "icl061_gpu.py",
+        "icl061_grasp.py",
+        "icl061_head_clutter.py",
+        "icl061_motion.py",
+        "icl061_planning.py",
+        "icl061_posealign_v1.py",
+        "icl061_reporting.py",
+        "t15_interaction.py",
+        "validate_render_motion.py"
+      ]
+    }
+  ]
 }

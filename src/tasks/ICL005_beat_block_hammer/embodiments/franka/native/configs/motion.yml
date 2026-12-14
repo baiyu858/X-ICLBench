@@ -1,5 +1,13 @@
-time_scale: 2.0
-pregrasp_height: 0.10
+time_scale: 0.72
+strike_time_scale_multiplier: 1.1
+gripper_ramp_frames: 26
+motion_settle_frames: 2
+start_frames: 3
+final_settle_frames: 60
+release_frames: 8
+strike_hold_frames: 5
+strike_load_hold_frames: 5
+pregrasp_height: 0.1
 lift_height: 0.18
 grasp_depth: 0.0
 table_clearance: 0.002

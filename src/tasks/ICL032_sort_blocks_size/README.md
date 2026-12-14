@@ -15,8 +15,8 @@ Fresh attempts run locally. Only episodes passing the native task's success chec
 
 ## Franka
 
-Source: `review/source/workspace/franka_validation_kn/ICL032_sort_blocks_size`. See [the source inventory](../../../docs/franka-sources.md).
+See [the source inventory](../../../docs/franka-sources.md) for the selection policy.
 
-Original entry or launch helper: `embodiments/franka/native/run_icl032.py`.
+- task `AutoDL archive icl032_clean065_recollect_20261116/code` → `native` [local fallback]. The newest recovered Clean controller is a local snapshot; no matching NAS source archive was located for Clean or Hard.
 
-This import preserves task implementation for review. Dependencies, assets and paths may need adaptation before running collection or policy evaluation.
+These are source candidates. Check local dependencies, assets, and launch paths before running collection or policy evaluation.

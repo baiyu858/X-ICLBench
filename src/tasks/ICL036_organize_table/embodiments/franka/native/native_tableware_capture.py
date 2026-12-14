@@ -35,21 +35,22 @@ class RGBVideoRecorder(NativeRecorder):
 
     def _setup_third_person_cameras(self):
         import omni.replicator.core as rep
-        from pxr import Gf,UsdGeom
+        from pxr import Gf,UsdGeom,Tf
         stage=self._task_env.scene_manager.stage
+        suffix=Tf.MakeValidIdentifier(self.output_path.parent.name)
         try:
             for name,spec in self._common['cameras']['front'].items():
                 path='/World/'+name
                 camera=UsdGeom.Camera.Define(stage,path)
                 xf=UsdGeom.Xformable(camera.GetPrim());xf.ClearXformOpOrder()
-                xf.AddTranslateOp(opSuffix=self.output_path.parent.name).Set(Gf.Vec3d(*spec['pos']))
+                xf.AddTranslateOp(opSuffix=suffix).Set(Gf.Vec3d(*spec['pos']))
                 q=spec['quat_wxyz']
-                xf.AddOrientOp(opSuffix=self.output_path.parent.name).Set(Gf.Quatf(q[0],*q[1:]))
+                xf.AddOrientOp(opSuffix=suffix).Set(Gf.Quatf(q[0],*q[1:]))
                 camera.CreateFocalLengthAttr(spec['focal_length_mm'])
                 camera.CreateHorizontalApertureAttr(spec['horizontal_aperture_mm'])
                 camera.CreateVerticalApertureAttr(spec['vertical_aperture_mm'])
                 camera.CreateClippingRangeAttr(Gf.Vec2f(*spec['clipping_range_m']))
-                product=rep.create.render_product(path,tuple(spec['resolution']),name=name+'_'+self.output_path.parent.name)
+                product=rep.create.render_product(path,tuple(spec['resolution']),name=name+'_'+suffix)
                 record=dict(product=product,rgb=None,depth=None,resolution=tuple(spec['resolution']))
                 self._third_person[name]=record
                 record['rgb']=rep.AnnotatorRegistry.get_annotator('rgb',device='cpu',do_array_copy=True)

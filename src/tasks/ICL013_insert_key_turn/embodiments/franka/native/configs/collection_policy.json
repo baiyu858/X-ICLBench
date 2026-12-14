@@ -1,0 +1,19 @@
+{
+  "task": "ICL013_insert_key_turn",
+  "target_counts": {
+    "clean": 75,
+    "hard": 24
+  },
+  "video_max_duration_s": 80,
+  "physics_dt_s": 0.004,
+  "fps": 30,
+  "per_task_resident_processes": 1,
+  "active_scenes": 1,
+  "first_sample": "clean/episode000",
+  "await_sample_approval": false,
+  "posthoc_speedup_allowed": false,
+  "source_semantics": "bimanual held padlock and key, measured insertion, clockwise unlock, shackle open, put down, release and home",
+  "storage": "data disk working files; directory symlinks only on FS; upload+manifest/size/SHA verification+atomic NAS publish before cleanup",
+  "table_policy": "exact_corresponding_source_experiment",
+  "pilot_accepted_on": "2026-11-19"
+}

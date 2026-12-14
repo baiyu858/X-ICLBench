@@ -188,7 +188,7 @@ class ICL059Modalities:
             table = standard_table(pa.Table.from_pylist(rows), name)
             if name not in self.writers:
                 self.writers[name] = pq.ParquetWriter(
-                    self.output / f'{name}.parquet', table.schema, compression='zstd', compression_level=9 if name=='depth' else 3)
+                    self.output / f'{name}.parquet', table.schema, compression='zstd')
             self.writers[name].write_table(table)
             rows.clear()
         self.video_index.flush()
@@ -220,6 +220,5 @@ class ICL059Modalities:
         metadata = metadata_contract(self.common,self.frames,
             {name:{'file':VIDEO_FILES[name],'resolution':[640,480]} for name in CAMERAS},counts,self.fps)
         metadata['camera_metadata']=self.camera_metadata
-        metadata['lossless_parquet_compression']={'codec':'zstd','depth_level':9,'other_modalities_level':3,'depth_values_dtype_scale_schema_unchanged':True}
         (self.output / 'modalities.json').write_text(json.dumps(metadata, indent=2) + '\n')
         return metadata

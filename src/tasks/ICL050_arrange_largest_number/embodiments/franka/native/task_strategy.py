@@ -18,15 +18,36 @@ def hold(c,n,phase):
 def nearest(c,p):return min(c.arm_sides,key=lambda s:np.linalg.norm(np.asarray(c.r['arms'][s]['base_pos'][:2])-p[:2]))
 
 def grasp(c,label,point,jaw,depth=0.):
-    s=nearest(c,point);rot=down(jaw);point=np.asarray(point).copy();point[2]+=depth
+    point=np.asarray(point).copy();point[2]+=depth
+    sides=sorted(c.arm_sides,key=lambda s:np.linalg.norm(np.asarray(c.r['arms'][s]['base_pos'][:2])-point[:2]));choice=None
+    jaws=[np.asarray(jaw),-np.asarray(jaw)]
+    if c.plan['task'].startswith('ICL050'):jaws += [np.cross([0,0,1],jaw),-np.cross([0,0,1],jaw)]
+    for side in sides:
+        planner=c.rm.planner[c.robots[side].robot_name];current=c.rm.get_joint(c.robots[side])[0]
+        for candidate in jaws:
+            rotation=down(candidate);q=Rotation.from_matrix(rotation).as_quat();last=current;paths=[]
+            for xyz in [point+[0,0,.09],point,point+[0,0,.065]]:
+                hp=xyz-rotation@np.array([0,0,c.r['tcp_offset_m']]);path=planner.plan_path(last,hp.tolist()+[q[3],*q[:3]],c.robots[side].entity_origin_pose)
+                if path['status']!='Success':break
+                paths.append(path);last=np.asarray(path['position'])[-1]
+            if len(paths)==3:choice=(side,rotation,paths);break
+        if choice:break
+    if choice is None:raise RuntimeError('No complete physical grasp/lift branch for '+label)
+    s,rot,paths=choice
+    if c.plan['task'].startswith('ICL050'):
+        from icl061_motion import plan_joint_with_graph
+        for other in c.arm_sides:
+            if other!=s and np.max(np.abs(c.rm.get_joint(c.robots[other])[0]-c.home[other]))>.03:
+                c.run_path(other,plan_joint_with_graph(c.rm.planner[c.robots[other].robot_name],c.rm.get_joint(c.robots[other])[0],c.home[other]),'clear_idle_arm_before_'+label)
     c.grips[s]=c.r['gripper_open_m']
-    c.move(s,point+[0,0,.09],rot,'approach_'+label,tcp=True)
-    c.move(s,point,rot,'grasp_'+label,tcp=True)
+    c.move(s,point+[0,0,.09],rot,'approach_'+label,tcp=True,preplanned=paths[0])
+    c.move(s,point,rot,'grasp_'+label,tcp=True,preplanned=paths[1])
     c.grips[s]=.001;hold(c,15,'close_'+label)
     before,br=c.pose(label);hp,hr=c.hand(s);rel=hr.T@(before-hp);rr=hr.T@br
-    c.move(s,hp+[0,0,.065],hr,'lift_'+label)
+    c.move(s,hp+[0,0,.065],hr,'lift_'+label,preplanned=paths[2])
     after,_=c.pose(label)
     if after[2]-before[2]<.035:raise RuntimeError('Physical lift failed '+label)
+    hp,hr=c.hand(s);after,ar=c.pose(label);rel=hr.T@(after-hp);rr=hr.T@ar
     c.report.setdefault('grasp_trials',[]).append({'label':label,'rise_m':float(after[2]-before[2])})
     return s,rel,rr
 
@@ -72,16 +93,48 @@ def play(c):
     for k in keys:
         # Measured sphere center, physical downward impact, then distinct lift.
         target=k['position'].copy();target[2]=xp[2]+.013*sc-.0005
-        state['phase']='approach';state['armed']=True
-        c.move(s,target+[0,0,.035]-hrot@rel,hrot,'approach_key_'+str(k['key']))
+        state['phase']='approach';state['armed']=True;planner=c.rm.planner[c.robots[s].robot_name];selected=None
+        for tilt,yaw in [(0,0),(0,25),(0,-25),(0,50),(0,-50),(0,90),(0,-90),(20,0),(20,50),(20,-50),(35,0),(35,25),(35,-25)]:
+            rz=Rotation.from_euler('z',yaw,degrees=True).as_matrix();shaft=rz@(hrot@rr)[:,1];axis=np.cross(shaft,[0,0,1]);axis/=np.linalg.norm(axis)
+            candidate=Rotation.from_rotvec(axis*np.deg2rad(tilt)).as_matrix()@rz@hrot
+            q=Rotation.from_matrix(candidate).as_quat();last=c.rm.get_joint(c.robots[s])[0];paths=[]
+            for xyz in [target+[0,0,.035]-candidate@rel,target-candidate@rel,target+[0,0,.035]-candidate@rel]:
+                path=planner.plan_path(last,xyz.tolist()+[q[3],*q[:3]],c.robots[s].entity_origin_pose)
+                if path['status']!='Success':break
+                paths.append(path);last=np.asarray(path['position'])[-1]
+            if len(paths)==3:selected=(candidate,paths,tilt,yaw);break
+        if selected is None:raise RuntimeError('No feasible approach/strike/lift orientation for key '+str(k['key']))
+        strike_rot,paths,tilt,yaw=selected;c.report.setdefault('strike_orientations',[]).append({'key':k['key'],'tilt_deg':tilt,'yaw_deg':yaw})
+        c.move(s,target+[0,0,.035]-strike_rot@rel,strike_rot,'approach_key_'+str(k['key']),preplanned=paths[0])
         n=len(events);state['phase']='strike_'+str(k['key'])
-        c.move(s,target-hrot@rel,hrot,state['phase'])
-        hold(c,2,state['phase']);state['phase']='lift'
-        c.move(s,target+[0,0,.035]-hrot@rel,hrot,'lift_after_'+str(k['key']))
+        c.move(s,target-strike_rot@rel,strike_rot,state['phase'],preplanned=paths[1])
+        hold(c,2,state['phase'])
+        for extra in range(1,5):
+            if len(events)>n:break
+            c.move(s,target-[0,0,.0015*extra]-strike_rot@rel,strike_rot,state['phase'])
+            hold(c,2,state['phase'])
+        state['phase']='lift'
+        c.move(s,target+[0,0,.035]-strike_rot@rel,strike_rot,'lift_after_'+str(k['key']),preplanned=paths[2])
         if len(events)!=n+1:raise RuntimeError('No validated physical mallet strike '+str(k['key']))
         c.save()
-    state['phase']='release';place(c,s,label,initial+[0,0,.001],initialrot,rel,rr);hold(c,9,'settle_mallet')
-    return {'passed':[e['key'] for e in events]==order,'ordered_contacts':events,'physical_grasp':True,'tabletop_released':float(c.pose(label)[0][2])<.81}
+    state['phase']='release';planner=c.rm.planner[c.robots[s].robot_name];selected=None
+    for clearance in [.012,.018,.006]:
+        for yaw in [0,15,-15,30,-30,180]:
+            rotation=Rotation.from_euler('z',yaw,degrees=True).as_matrix()@initialrot;handrot=rotation@rr.T
+            destination=initial+[0,0,clearance];q=Rotation.from_matrix(handrot).as_quat();last=c.rm.get_joint(c.robots[s])[0];paths=[]
+            goals=[destination+[0,0,.09]-handrot@rel,destination-handrot@rel,destination+[0,0,.07]-handrot@rel]
+            for xyz in goals:
+                path=planner.plan_path(last,xyz.tolist()+[q[3],*q[:3]],c.robots[s].entity_origin_pose)
+                if path['status']!='Success':break
+                paths.append(path);last=np.asarray(path['position'])[-1]
+            if len(paths)==3:selected=(handrot,goals,paths,yaw,clearance);break
+        if selected:break
+    if selected is None:raise RuntimeError('No reachable physical tabletop mallet release route')
+    handrot,goals,paths,yaw,clearance=selected;c.report['tabletop_release_route']={'yaw_delta_deg':yaw,'drop_clearance_m':clearance}
+    c.move(s,goals[0],handrot,'carry_mallet',preplanned=paths[0]);c.move(s,goals[1],handrot,'place_mallet',preplanned=paths[1])
+    c.grips[s]=c.r['gripper_open_m'];hold(c,9,'release_mallet');c.move(s,goals[2],handrot,'retreat_mallet',preplanned=paths[2]);hold(c,9,'settle_mallet')
+    released=bool(abs(float(c.pose(label)[0][2]-initial[2]))<.025 and np.linalg.norm(c.pose(label)[0][:2]-initial[:2])<.05)
+    return {'passed':[e['key'] for e in events]==order and released,'ordered_contacts':events,'physical_grasp':True,'tabletop_released':released}
 
 def numbers(c):
     hold(c,6,'initial');ordered=sorted(c.rigid,key=lambda n:int(c.rigid[n].instance_config['category_idx'])%10,reverse=True);checks=[]
@@ -116,21 +169,48 @@ def pen(c):
     for label in labels:
         p,rot=c.pose(label);axis=rot[:,2];jaw=np.cross([0,0,-1],axis)
         if np.linalg.norm(jaw)<.01:jaw=rot[:,0]
-        s,rel,rr=grasp(c,label,p,jaw,depth=.001)
+        penmeta=c.row['scene_metadata']['geometry']['pens'][label]
+        point=p+axis*(penmeta['tip_local_m'][2]+.80*penmeta['length_m'])
+        s,rel,rr=grasp(c,label,point,jaw,depth=.001)
         holder='pen_holder';cp,cr=c.pose(holder)
         geom=c.row['scene_metadata']['geometry'];penmeta=geom['pens'][label];cup=geom.get('holder',{})
         # Native recorded functional metadata defines the cavity and pen tip.
         low=np.array(penmeta['low_m']);high=np.array(penmeta['high_m']);tip=np.array(penmeta['tip_local_m'])
         lowcup,highcup=c.bounds(c.geometry.get(holder,c.rigid.get(holder)))
-        desiredrot=np.eye(3);dest=cp.copy();dest[2]=highcup[2]-tip[2]+.025
-        hrot=desiredrot@rr.T
-        c.move(s,dest-hrot@rel,hrot,'upright_pen')
-        dest[2]=lowcup[2]+.018-tip[2]
-        c.move(s,dest-hrot@rel,hrot,'insert_pen');c.grips[s]=c.r['gripper_open_m'];hold(c,12,'release_pen')
+        cavity=c.row['scene_metadata']['holder_collision_geometry'];cupscale=np.asarray(c.rigid[holder].scale)
+        center=np.asarray(cavity['center_xy_m']);floor=cp+cr@(np.r_[center,cavity['floor_z_m']]*cupscale);rim=cp+cr@(np.r_[center,cavity['rim_z_m']]*cupscale)
+        above_tip=rim+[0,0,.035];insertion_tip=floor+[0,0,.005]
+        hp,hr=c.hand(s);c.move(s,hp+[0,0,.10],hr,'raise_before_upright')
+        planner=c.rm.planner[c.robots[s].robot_name];selected=None
+        for yaw in [0,90,-90,180,45,-45,135,-135]:
+            desiredrot=Rotation.from_euler('z',yaw,degrees=True).as_matrix();hrot=desiredrot@rr.T
+            above=above_tip-desiredrot@tip;dest=insertion_tip-desiredrot@tip
+            q=Rotation.from_matrix(hrot).as_quat();last=c.rm.get_joint(c.robots[s])[0];paths=[]
+            for xyz in [above-hrot@rel,dest-hrot@rel]:
+                path=planner.plan_path(last,xyz.tolist()+[q[3],*q[:3]],c.robots[s].entity_origin_pose)
+                if path['status']!='Success':break
+                paths.append(path);last=np.asarray(path['position'])[-1]
+            if len(paths)==2:selected=(yaw,hrot,above,dest,paths);break
+        if selected is None:raise RuntimeError('No reachable upright pen yaw and insertion route')
+        yaw,hrot,above,dest,paths=selected;c.report['pen_upright_yaw_deg']=yaw
+        c.move(s,above-hrot@rel,hrot,'upright_pen',preplanned=paths[0])
+        axis_errors=[]
+        for _ in range(3):
+            pp,pr=c.pose(label);hp,hr=c.hand(s);worldtip=pp+pr@tip;axis_errors.append(float(np.degrees(np.arccos(np.clip(pr[2,2],-1,1)))))
+            if pr[2,2]>np.cos(np.radians(5)):break
+            correction=Rotation.align_vectors(np.array([[0.,0.,1.]]),pr[:,2][None,:])[0].as_matrix();hrot=correction@hr;relative_tip=hr.T@(worldtip-hp)
+            c.move(s,above_tip-hrot@relative_tip,hrot,'align_pen_before_insertion')
+        c.report['pen_preinsert_axis_errors_deg']=axis_errors
+        pp,pr=c.pose(label);hp,hr=c.hand(s);worldtip=pp+pr@tip
+        if pr[2,2]<np.cos(np.radians(10)):raise RuntimeError('Pen did not remain upright before insertion')
+        relative_tip=hr.T@(worldtip-hp);c.move(s,insertion_tip-hr@relative_tip,hr,'insert_pen')
+        for i in range(12):c.grips[s]=.001+(c.r['gripper_open_m']-.001)*(i+1)/12;c.tick('release_pen')
         hp,hr=c.hand(s);c.move(s,hp+[0,0,.10],hr,'retreat_pen');hold(c,15,'settle_pen')
-        pp,pr=c.pose(label);worldtip=pp+pr@tip;inside=bool(np.linalg.norm(worldtip[:2]-cp[:2])<.025 and lowcup[2]-.005<worldtip[2]<highcup[2]-.01)
-        checks.append({'label':label,'tip_world':worldtip.tolist(),'inside':inside,'axis_vertical_cos':float(abs(pr[2,2]))})
-    return {'passed':all(x['inside'] and x['axis_vertical_cos']>.85 for x in checks),'pens':checks}
+        pp,pr=c.pose(label);worldtip=pp+pr@tip;cp,cr=c.pose(holder);local=cr.T@(worldtip-cp)/cupscale
+        radius=min(np.linalg.norm(np.asarray(cavity['inner_ring_xy_m'])-center,axis=1))-penmeta['radius_m']+.001
+        inside=bool(np.linalg.norm(local[:2]-center)<radius and cavity['floor_z_m']-.003/cupscale[2]<local[2]<cavity['rim_z_m']-.015/cupscale[2])
+        checks.append({'label':label,'tip_world':worldtip.tolist(),'tip_holder_local':local.tolist(),'inside':inside,'axis_vertical_cos':float(pr[:,2]@cr[:,2]),'source_cavity_radius_limit_m':float(radius)})
+    return {'passed':all(x['inside'] and x['axis_vertical_cos']>np.cos(np.radians(45)) for x in checks),'pens':checks,'source_axis_limit_deg':45}
 
 def run_task(c):
     return {'057':play,'050':numbers,'049':align,'035':pen}[c.plan['task'][3:6]](c)

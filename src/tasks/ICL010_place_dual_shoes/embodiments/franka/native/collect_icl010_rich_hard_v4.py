@@ -12,7 +12,7 @@ from franka_config import load_config,save_snapshot
 from collect_icl010_layout50 import accepted,digest,atomic_json,RUNTIME
 from export_icl010_episode import link_or_copy
 from prepare_icl010_wide import angular_distance,layout_visible,segment_distance
-DEFAULT_PLAN=HERE.parent/'out/ICL010_public_hard25_plan_v1/plan.json'
+DEFAULT_PLAN=HERE.parent/'out/ICL010_rich_hard25_plan_v4/plan.json'
 
 def key(e):return f'{e["split"]}:{e["episode_id"]}'
 
@@ -23,20 +23,20 @@ def validate_plan(path):
     for e in p['episodes']:
         assert e['split']=='hard' and digest(e['config'])==e['config_sha256']
         sc=yaml.safe_load(Path(e['config']).read_text());assert sc['objects']==e['objects'] and sc['collection_plan']['episode_id']==e['episode_id']
-        assert layout_visible(sc,sc['objects']) and 9<=len(sc['distractors'])<=11
+        assert layout_visible(sc,sc['objects']) and 6<=len(sc['distractors'])<=8
         assert len({o['name'] for o in sc['distractors']})==len(sc['distractors'])
         for o in sc['distractors']:
-            assert Path(o['usd']).is_file()
-            for shoe in sc['objects'].values():assert segment_distance(o['pos_xy_m'],shoe['pos'][:2],shoe['target_position'][:2])>=.20+o['radius_xy_m']+.039
+            assert Path(o['usd']).is_file() and digest(o['usd'])==o['asset_sha256']
+            for shoe in sc['objects'].values():assert segment_distance(o['pos_xy_m'],shoe['pos'][:2],shoe['target_position'][:2])>=.20+o['radius_xy_m']+.059
     assert sorted(Counter(e['table_style'] for e in p['episodes']).values())==[4,4,4,4,4,5]
-    assert sum(e['light']=='native' for e in p['episodes'])>=0
+    assert sorted(Counter(e['light'] for e in p['episodes']).values())==[8,8,9]
     return p,frozen
 
 def verified(source,e,p):
     ok,error=accepted(source,e,p)
     if not ok:return False,error
     try:
-        r=json.loads((source/'result.json').read_text());assert r['shared_hard']['status']=='applied' and r['shared_hard']['count']>=9;sc=yaml.safe_load((source/'scene_config_used.yml').read_text())
+        r=json.loads((source/'result.json').read_text());sc=yaml.safe_load((source/'scene_config_used.yml').read_text())
         assert sc['objects']==e['objects'] and r['collection_plan']['collection_id']==e['collection_id']
         assert r['collection_plan']['split']==e['split'] and r['table_appearance']['style']==e['table_style']
         assert r['clutter_validation']['minimum_shoe_pair_xy_gap_m']>=.05
@@ -53,7 +53,7 @@ def verified(source,e,p):
 
 def main():
     ap=argparse.ArgumentParser(__doc__);ap.add_argument('--plan',type=Path,default=DEFAULT_PLAN)
-    ap.add_argument('--out',type=Path,default=HERE.parent/'out/ICL010_public_hard25_v1')
+    ap.add_argument('--out',type=Path,default=HERE.parent/'out/ICL010_rich_hard25_v4')
     ap.add_argument('--gpus',nargs='+',type=int,default=[3,6]);ap.add_argument('--select',nargs='+',help='Examples: clean:1 hard:1')
     ap.add_argument('--attempts',type=int,default=3);ap.add_argument('--run',action='store_true');a=ap.parse_args()
     p,frozen=validate_plan(a.plan);assert 1<=len(a.gpus)<=2 and len(a.gpus)==len(set(a.gpus)) and a.attempts>0
@@ -78,7 +78,7 @@ def main():
         if dest.exists():return
         dest.parent.mkdir(parents=True,exist_ok=True);stage=dest.with_name('.'+dest.name+'.partial')
         shutil.copytree(source/stem,stage,copy_function=link_or_copy)
-        for name in ['franka_config_input.yml','franka_config_used.yml','gpu_launch.json','process_shutdown.json','hard_scene.json','hard_scene_overrides.usda','distractor_catalog.json']:
+        for name in ['franka_config_input.yml','franka_config_used.yml','gpu_launch.json','process_shutdown.json']:
             if (source/name).exists():shutil.copyfile(source/name,stage/name)
         atomic_json(stage/'collection_validation.json',{'dataset_accepted':True,'split':e['split'],'episode_id':e['episode_id'],'collection_id':e['collection_id'],'xy_quality_limit_m':.015,'source_recording':str(source),'source_result_sha256':digest(source/'result.json'),'plan_sha256':digest(a.plan)})
         stage.rename(dest)

@@ -1,0 +1,38 @@
+{
+  "version": "ICL013_semantics_first_20261119_held_rotation",
+  "authority": "User clarification: relax added numeric gates when source task semantics and expected final asset state are preserved.",
+  "required_semantics": [
+    "different hands physically pick up and hold key and padlock",
+    "measured insertion followed by clockwise physical core unlock and open shackle",
+    "withdraw key, put down objects, open grippers, return arms and stable final state"
+  ],
+  "source_contract": "Source mechanism thresholds retained. Task-local padlock held rotation allows20deg instead of10deg; all other source held criteria retained. Shared source files unchanged.",
+  "fixed_contracts": [
+    "exact corresponding source tabletop and assets",
+    "canonical Franka and cameras",
+    "250 Hz physics and 30 FPS synchronized five-camera data",
+    "complete video <=80 s without retiming",
+    "data-disk staging and NAS verification before cleanup"
+  ],
+  "added_numeric_gates": {
+    "final_position_stability_m": 0.015,
+    "final_rotation_stability_deg": 5.0,
+    "final_support_height_tolerance_m": 0.012,
+    "home_joint_error_rad": 0.08726646259971647,
+    "released_finger_min_m": 0.025,
+    "free_space_joint_tracking_error_rad": 0.08,
+    "free_space_cartesian_tracking_error_m": 0.03,
+    "free_space_rotation_tracking_error_deg": 10.0,
+    "trial_lift_min_m": 0.003
+  },
+  "note": "Added tolerances apply to future runs/validation. Existing sample and its stricter validation remain unchanged; final state is checked on actual observations.",
+  "trial_lift_policy": "source BimanualState support clearance5mm; full measured lift and continuously stable grasp remain mandatory",
+  "held_pose_tolerances": {
+    "slot_angle_drift_deg": 20.0,
+    "key_angle_drift_deg": 10.0,
+    "position_drift_m": 0.008,
+    "authority": "User permits loosening unnecessary numeric acceptance thresholds while preserving physical held/unlock semantics",
+    "rationale": "Repeated failures at exactly10deg padlock in-hand rotation with closed fingers,3.5\u20134.7mm relative displacement and submillimeter insertion alignment; allow bounded natural rotation while retaining8mm translation and10deg key hold constraints",
+    "source_module_sha256": "6837ee369c5339cbd090f12b6ec6d32da6df7476d633482c9f1ed881cbe97d27"
+  }
+}

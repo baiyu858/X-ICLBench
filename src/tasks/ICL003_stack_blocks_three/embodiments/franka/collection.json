@@ -1,5 +1,26 @@
 {
-  "source": "review/source/workspace/franka_validation_kn/ICL003_stack_blocks_three",
-  "entry": "native/run_icl003.py",
-  "verified_splits": []
+  "source": "sim_franka/ICL003_stack_blocks_three/clean/episode_000/code_snapshot.tar.gz",
+  "entry": "native/run_franka.py",
+  "verified_splits": [],
+  "source_selection": "nas_delivery",
+  "source_variants": [
+    {
+      "scope": "clean",
+      "artifact": "sim_franka/ICL003_stack_blocks_three/clean/episode_000/code_snapshot.tar.gz",
+      "source_file_count": 34,
+      "imported_content_sha256": "77a8846035598177f2f8761d147a74e8da83a33adf3504e43529109142990630",
+      "artifact_sha256": "2735570f6d3655613741182a514329e277bd412b5fd7d759fcd450035e12562e",
+      "directory": "native",
+      "entry": "native/run_franka.py"
+    },
+    {
+      "scope": "hard",
+      "artifact": "sim_franka/ICL003_stack_blocks_three/hard/episode001/code_snapshot.tar.gz",
+      "source_file_count": 27,
+      "imported_content_sha256": "f0fafe54083dbddbd96af285ed17c8027ab08dda7eccdf016e65e8d487ca4d54",
+      "artifact_sha256": "acba96519a1de7506b9976aabd69e34beae2fa67b106166af35896f381c01c1e",
+      "directory": "variants/hard",
+      "entry": "variants/hard/run_franka.py"
+    }
+  ]
 }

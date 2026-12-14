@@ -7,7 +7,7 @@
     "hard": 25
   },
   "episode_configuration": "pending_review",
-  "reference_collector": "/data0/kangning/workspace/franka_validation_kn/native_tasks/t04_cfg_fruit_hard.py",
+  "reference_collector": "/data0/kangning/icl036_pilot196_20261115/runtime/workspace/franka_validation_kn/native_tasks/t04_cfg_fruit_hard.py",
   "format_family": "project_shared_parquet_five_camera_v1",
   "recording_fps": 25,
   "cameras": [

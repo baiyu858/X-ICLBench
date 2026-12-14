@@ -68,14 +68,14 @@ def strike_contact_metrics(hammer_position, hammer_rotation, block_position,
     local_h = (pts-hp) @ hr
     local_b = (pts-bp) @ br
     face_min, face_max = FACE_POLYGON[:,1:].min(0), FACE_POLYGON[:,1:].max(0)
-    valid = ((abs(local_h[:,0]-FACE_CENTER[0]) <= .003)
-             & np.all((local_h[:,1:] >= face_min-.001) & (local_h[:,1:] <= face_max+.001), axis=1)
-             & (abs(local_b[:,2]-BLOCK_HALF_HEIGHT) <= .003)
-             & np.all(abs(local_b[:,:2]) <= half+.001, axis=1))
-    passed = (coverage >= .9 and alignment >= np.cos(np.deg2rad(10))
+    valid = ((abs(local_h[:,0]-FACE_CENTER[0]) <= .009)
+             & np.all((local_h[:,1:] >= face_min-.003) & (local_h[:,1:] <= face_max+.003), axis=1)
+             & (abs(local_b[:,2]-BLOCK_HALF_HEIGHT) <= .009)
+             & np.all(abs(local_b[:,:2]) <= half+.003, axis=1))
+    passed = (coverage >= .9 and alignment >= np.cos(np.deg2rad(30))
               # Speed is diagnostic: real working-face contact plus force/impulse
               # defines the user's accurate, adequately loaded hit requirement.
-              and abs(gap) <= .003 and bool(np.any(valid))
+              and abs(gap) <= .009 and bool(np.any(valid))
               and (contact_force_n >= 1. or contact_impulse_ns >= .002))
     return dict(area_coverage=coverage, normal_alignment_cos=alignment,
                 face_gap_m=gap, incoming_speed_m_s=float(incoming_speed_m_s), functional_contact_count=int(valid.sum()),

@@ -8,8 +8,20 @@ from icl061_storage_schema import SCHEMA_VERSION
 from icl061_modalities import CAMERAS
 
 def validate_storage(directory):
- p=Path(directory);m=json.loads((p/'modalities.json').read_text());assert m['dataset_schema_version']==SCHEMA_VERSION
+ p=Path(directory);m=json.loads((p/'modalities.json').read_text())
+ # T32 public JSON moves Franka-specific metadata/diagnostics to sidecars.
+ if (p/'franka_metadata.json').exists():
+  side=json.loads((p/'franka_metadata.json').read_text());m.update(side['fields'])
+  for cam,info in m['camera_metadata'].items():
+   if 'link6_to_camera' in info:
+    assert side['camera_reference_links'][cam]=='panda_hand'
+    info['hand_to_camera']=info['link6_to_camera']
+ assert m['dataset_schema_version']==SCHEMA_VERSION
  n=m['frames'];timeline=[json.loads(l) for l in (p/'video_frames.jsonl').read_text().splitlines()];assert len(timeline)==n
+ if (p/'extensions/video_frame_diagnostics.jsonl').exists():
+  diagnostics=[json.loads(l) for l in (p/'extensions/video_frame_diagnostics.jsonl').read_text().splitlines()];assert len(diagnostics)==n
+  for row,diag in zip(timeline,diagnostics):
+   assert row['frame_idx']==diag['frame_idx'];row.update(diag)
  times=np.array([r['timestamp'] for r in timeline]);assert [r['frame_idx'] for r in timeline]==list(range(n));steps=np.array([r['step'] for r in timeline]);dt=m['physics_dt_s'];assert np.isclose(dt,.004);assert np.array_equal(steps,np.floor(np.arange(n)/m['fps']/dt+.5).astype(int));assert np.allclose(times,steps*dt,atol=1e-9);assert np.all(np.diff(times)>0);assert np.max(np.abs(times-np.arange(n)/m['fps']))<=dt/2+1e-8
  native_origin=None
  if (p/'result.json').exists():
@@ -17,7 +29,7 @@ def validate_storage(directory):
  assert native_origin is not None,'Missing real simulator recording origin'
  if native_origin is not None:
   assert all(r.get('absolute_step')==native_origin+r['step'] for r in timeline),'Absolute native physics steps disagree with recording origin'
- tables={name:pq.read_table(p/f'{name}.parquet') for name in ['joint','ee_pose','ee_delta','action','ee_delta_pose6']}
+ tables={name:pq.read_table((p/'extensions'/f'{name}.parquet') if name=='ee_delta_pose6' and (p/'extensions'/f'{name}.parquet').exists() else p/f'{name}.parquet') for name in ['joint','ee_pose','ee_delta','action','ee_delta_pose6']}
  for name,t in tables.items():
   assert t.num_rows==n and t['frame_idx'].to_pylist()==list(range(n));assert np.allclose(t['timestamp'].to_numpy(),times,atol=1e-9)
   for f in t.schema:

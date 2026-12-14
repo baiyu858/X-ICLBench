@@ -31,16 +31,25 @@ def update(c,side,exclude=()):
  roots=[p for p in c.stage.Traverse() if p.HasAPI(__import__('pxr.UsdPhysics',fromlist=['']).ArticulationRootAPI)]
  other_root=roots[1] if side=='left' else roots[0]
  idx=0
+ if not hasattr(c,'arm_link_bounds'):c.arm_link_bounds={}
+ body_names=c.rm.robot_key[c.rm.robot_list.index(other)].body_names
  for child in other_root.GetChildren():
   if idx>=15:break
-  box=cache.ComputeWorldBound(child).ComputeAlignedRange()
-  if box.IsEmpty():continue
-  lo,hi=np.asarray(box.GetMin()),np.asarray(box.GetMax())
-  if np.max(hi-lo)>1.5:continue
-  p=br.inv().apply((lo+hi)/2-base[:3]);q=br.inv().as_quat();model['cuboid']['other_arm_'+str(idx)]={'dims':np.maximum(hi-lo,.001).tolist(),'pose':p.tolist()+q[[3,0,1,2]].tolist()};idx+=1
+  if child.GetName() not in body_names:continue
+  key=str(child.GetPath())
+  if key not in c.arm_link_bounds:
+   box=cache.ComputeRelativeBound(child,child).ComputeAlignedRange()
+   if box.IsEmpty():continue
+   lo,hi=np.asarray(box.GetMin()),np.asarray(box.GetMax())
+   if np.max(hi-lo)>1.5:continue
+   c.arm_link_bounds[key]=((lo+hi)/2,np.maximum(hi-lo,.001))
+  center,dims=c.arm_link_bounds[key]
+  measured=np.asarray(c.rm.get_link_pose(other,link_name=child.GetName(),is_relative=False)[0]);rot=Rotation.from_quat(measured[[4,5,6,3]])
+  p=br.inv().apply(measured[:3]+rot.apply(center)-base[:3]);q=(br.inv()*rot).as_quat();model['cuboid']['other_arm_'+str(idx)]={'dims':dims.tolist(),'pose':p.tolist()+q[[3,0,1,2]].tolist()};idx+=1
+ assert idx>=9,('Missing other-arm measured link proxies',idx,body_names)
  planner=c.rm.planner[robot.robot_name]
  while hasattr(planner,'wrapped'):planner=planner.wrapped
  cfg=SceneCfg.create(model)
  for solver in (planner.motion_planner,planner.motion_planner_batch,planner.ik_solver):solver.update_world(cfg)
  planner.scene_model=copy.deepcopy(model)
- c.report.setdefault('planning_world_updates',[]).append({'frame':c.frames,'arm':side,'excluded_for_target_contact':list(exclude),'obstacles':len(model['cuboid']),'other_arm_boxes':idx})
+ c.report.setdefault('planning_world_updates',[]).append({'frame':c.frames,'arm':side,'excluded_for_target_contact':list(exclude),'obstacles':len(model['cuboid']),'other_arm_boxes':idx,'other_arm_pose_source':'measured physical link transforms plus cached link-local visual bounds'})

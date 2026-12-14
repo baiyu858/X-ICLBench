@@ -3,7 +3,7 @@ import argparse,hashlib,json,sys
 from collections import Counter
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
-sys.path[:0]=[str(HERE.parent),str(HERE),'/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo','/data0/ouziyi/workspace/RoboDojo']
+sys.path[:0]=[str(HERE.parent),str(HERE),'/autodl-fs/data/ouziyi/workspace/robodojo','/autodl-fs/data/ouziyi/workspace/RoboDojo']
 from franka_config import load_config
 from icl001_layout_policy import validate_layout,all_objects
 
@@ -40,7 +40,7 @@ def validate(plan_path):
     if plan.get('version',0)>=15:
         policy=plan['collection_policy']
         for split in ('clean','hard'):
-            assert summary[split]['light_colors']==policy['lighting_counts'][split]
+            assert Counter(summary[split]['light_colors'])==Counter(policy['lighting_counts'][split])
         assert summary['hard']['table_styles']=={k:sum(v.values()) for k,v in plan['cloth_light_coverage'].items()}
         for style,expected in plan['cloth_light_coverage'].items():
             assert dict(Counter(r['light_color'] for r in plan['entries'] if r['split']=='hard' and r['table_style']==style))==expected

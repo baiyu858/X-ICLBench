@@ -15,8 +15,8 @@ Fresh attempts run locally. Only episodes passing the native task's success chec
 
 ## Franka
 
-Source: `review/source/L20/ICL059_push_T/code`. See [the source inventory](../../../docs/franka-sources.md).
+See [the source inventory](../../../docs/franka-sources.md) for the selection policy.
 
-Original entry or launch helper: `embodiments/franka/native/run_icl059.py`.
+- active `sim_franka/ICL059_push_T/_collection/reproducibility_v6.tar.gz` (`strict_nas_franka_v6_path_15mm_height20mm`) → `native`. Active NAS worker. Some accepted episodes retain older policy versions. Repository adapter resolves a relative reference layout and records the hardware manifest.
 
-The explicit-layout Clean pilot passed CPU preflight on 196kn using locally resolved hardware assets. A physical success run is still pending.
+The repository adapter runs the NAS v6 worker with an explicit layout. The NAS v6 pilot passed CPU preflight on 196kn. Physical execution still needs validation.

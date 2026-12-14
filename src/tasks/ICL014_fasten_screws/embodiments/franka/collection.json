@@ -1,5 +1,26 @@
 {
   "source": "sim_franka/ICL014_fasten_screws/clean/episode000/source/code.tar.gz",
   "entry": "native/launch_resident.py",
-  "verified_splits": []
+  "verified_splits": [],
+  "source_selection": "nas_delivery",
+  "source_variants": [
+    {
+      "scope": "clean",
+      "artifact": "sim_franka/ICL014_fasten_screws/clean/episode000/source/code.tar.gz",
+      "source_file_count": 101,
+      "imported_content_sha256": "d5e0ae00977a3025391f86c526abded931085bda31fbf87c6e980b9d16779b1b",
+      "artifact_sha256": "18d8389a0e66a184438286abc8b6a6c49f460534cbb840e902258b844f235310",
+      "directory": "native",
+      "entry": "native/launch_resident.py"
+    },
+    {
+      "scope": "hard",
+      "artifact": "sim_franka/ICL014_fasten_screws/hard/episode000/source/code.tar.gz",
+      "source_file_count": 101,
+      "imported_content_sha256": "d5e0ae00977a3025391f86c526abded931085bda31fbf87c6e980b9d16779b1b",
+      "artifact_sha256": "370f1be5d35450e4e8cfd6a2b9cb95dab09ad5658b0db51270f77b1069267167",
+      "directory": "native",
+      "entry": "native/launch_resident.py"
+    }
+  ]
 }

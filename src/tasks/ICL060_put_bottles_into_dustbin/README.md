@@ -15,8 +15,9 @@ Fresh attempts run locally. Only episodes passing the native task's success chec
 
 ## Franka
 
-Source: `AutoDL archive icl060_franka_clean75_20261116/deploy.zip`. See [the source inventory](../../../docs/franka-sources.md).
+See [the source inventory](../../../docs/franka-sources.md) for the selection policy.
 
-Original entry or launch helper: `embodiments/franka/native/run_icl060_franka.py`.
+- hard `sim_franka/ICL060_put_bottles_into_dustbin/hard/episode001/collector_executed.py` → `variants/hard`.
+- clean `AutoDL archive icl060_franka_clean75_20261116/deploy.zip` → `native` [local fallback].
 
-This import preserves task implementation for review. Dependencies, assets and paths may need adaptation before running collection or policy evaluation.
+These are source candidates. Check local dependencies, assets, and launch paths before running collection or policy evaluation.

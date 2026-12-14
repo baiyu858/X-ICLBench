@@ -15,8 +15,9 @@ Fresh attempts run locally. Only episodes passing the native task's success chec
 
 ## Franka
 
-Source: `review/source/workspace/franka_validation_kn/ICL005_beat_block_hammer`. See [the source inventory](../../../docs/franka-sources.md).
+See [the source inventory](../../../docs/franka-sources.md) for the selection policy.
 
-Original entry or launch helper: `embodiments/franka/native/run_icl005.py`.
+- clean `sim_franka/ICL005_beat_block_hammer/clean/episode_000/source_code.tar.gz` → `native`.
+- hard `sim_franka/ICL005_beat_block_hammer/hard/episode_000/source_code.tar.gz` → `variants/hard`.
 
-This import preserves task implementation for review. Dependencies, assets and paths may need adaptation before running collection or policy evaluation.
+These are source candidates. Check local dependencies, assets, and launch paths before running collection or policy evaluation.

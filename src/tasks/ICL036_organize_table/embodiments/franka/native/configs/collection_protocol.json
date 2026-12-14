@@ -35,7 +35,8 @@
   "franka_parameters": "../franka_config/franka.yml",
   "shared_runtime": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime",
   "robodojo_root": "/data0/ouziyi/workspace/RoboDojo",
-  "status": "75 clean + 75 hard requested; physical pilot and batch acceptance pending",
+  "status": "collection started; accept only after physical, five-camera video and Parquet validation",
   "scope": "Data format alignment only; preserve existing Franka task design, scene, motion, cameras and Clean/Hard configuration",
-  "local_output_root": "/data0/kangning/workspace/franka_validation_kn/ICL036_organize_table"
+  "local_output_root": "/data0/kangning/icl036_pilot196_20261115/runtime",
+  "active_batch": "/data0/kangning/icl036_pilot196_20261115/runtime/outputs/collection75_20261111_v1"
 }

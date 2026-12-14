@@ -34,7 +34,7 @@ class DualFrankaPlanner:
         self.config=config
         self.planners={}
         source=Path(__file__).with_name('franka_curobo_reference.yml')
-        planner=yaml.safe_load(source.read_text());robot=Path(asset_root)/'Robots/franka'
+        planner=yaml.safe_load(source.read_text());robot=Path(config.get('urdf_path',Path(asset_root)/'Robots/franka/panda.urdf')).parent
         k=planner['robot_cfg']['kinematics'];k['asset_root_path']=str(robot)
         k['urdf_path']=str(robot/'panda.urdf')
         # Planner retract/locked-finger values follow the same authoritative runtime configuration.
@@ -52,7 +52,8 @@ class DualFrankaPlanner:
                 raise ValueError('Invalid per-link planner self-collision padding override')
             k.setdefault('self_collision_buffer',{})[name]=float(value)
         from icl010_collision_audit import audit_start
-        audit=audit_start(k,config,table_geometry)
+        per_arm={side:audit_start(k,{**config,'rest_joints':base.get('initial_joint_pos',config['rest_joints']),'arms':{side:base}},table_geometry) for side,base in config['arms'].items()}
+        audit={**next(iter(per_arm.values())),'passed':all(a['passed'] for a in per_arm.values()),'per_arm':per_arm}
         audit['padding_overrides_m']=overrides
         audit['original_padding_m']=original_padding
         (Path(output)/'planner_start_audit.json').write_text(json.dumps(audit,indent=2)+'\n')
@@ -77,6 +78,7 @@ class DualFrankaPlanner:
     def plan(self,current,points,yaws):
         paths={}
         for side,planner in self.planners.items():
+            if side not in current:continue
             base=self.config['arms'][side]
             goal=hand_goal_in_base(points[side],yaws[side],base['base_pos'],base['base_quat_wxyz'],self.config['tcp_offset_m'])
             result=None
@@ -86,3 +88,12 @@ class DualFrankaPlanner:
             if result['status']!='Success':raise RuntimeError('cuRobo planning failed for '+side+': '+str(result.get('diagnostics')))
             paths[side]=result['position']
         return paths
+
+
+    def plan_joint_home(self, side, current, goal):
+        """Plan a collision-aware joint path to the configured initial arm pose."""
+        arm_planner=self.planners[side]
+        result=arm_planner.plan_joint(np.asarray(current).tolist(),np.asarray(goal).tolist())
+        if result['status']!='Success':
+            raise RuntimeError('cuRobo joint-home planning failed for '+side+': '+str(result.get('diagnostics')))
+        return result['position']

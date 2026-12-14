@@ -1,21 +1,23 @@
 """Dual Franka place_dual_shoes native RoboDojo/IsaacLab pilot.
 Five-camera ICL053 recording structure, seven joints per arm. GPU validation required.
 """
-import argparse,json,os,sys,subprocess,traceback,math,time
+import argparse,json,os,sys,subprocess,traceback,math,time,hashlib
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
-REPO=Path('/data0/ouziyi/workspace/RoboDojo')
-SHARED=Path('/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo')
+REPO=Path('/root/autodl-fs/ouziyi/workspace/RoboDojo')
+SHARED=Path('/root/autodl-fs/ouziyi/workspace/robodojo')
 sys.path.insert(0,str(HERE.parents[1]))
-from franka_config import load_config,save_snapshot,apply_scene_config,front_specs,physics_dt
+from franka_config import load_task_bundle,save_task_bundle,apply_scene_config,front_specs,physics_dt
 sys.path[:0]=[str(HERE),str(SHARED),str(REPO)]
 
 def main():
  wall_started=time.perf_counter()
  import yaml
  p=argparse.ArgumentParser(__doc__)
+ p.add_argument('--preview-cameras',action='store_true')
  p.add_argument('--config',type=Path,default=HERE/'scene_icl010.yml')
- p.add_argument('--franka-config',type=Path,default=Path('/data0/kangning/workspace/franka_validation_kn/franka_config/franka.yml'))
+ p.add_argument('--franka-config',type=Path,default=Path('/autodl-fs/data/kangning/icl010_place_dual_shoes_25504/project/franka_config/franka.yml'))
+ p.add_argument('--franka-resources',type=Path)
  p.add_argument('--table-style',default='clean',choices=['clean','red_white_diamond','sage_white_woven','yellow_white_woven','beige','purple','blue'])
  p.add_argument('--franka-usd',type=Path)
  p.add_argument('--asset-root',type=Path)
@@ -24,7 +26,7 @@ def main():
  p.add_argument('--out',type=Path,required=True);p.add_argument('--preflight',action='store_true')
  p.add_argument('--tracking-settle-seconds',type=float,default=8.)
  p.add_argument('--motion-backend',choices=['curobo','dls'])
- p.add_argument('--speed-profile',choices=['cautious','balanced'],default='cautious')
+ p.add_argument('--speed-profile',choices=['cautious','balanced','fast'],default='fast')
  p.add_argument('--tracking-stall-seconds',type=float,default=3.)
  a=p.parse_args()
  if not (math.isfinite(a.tracking_settle_seconds) and math.isfinite(a.tracking_stall_seconds) and a.tracking_settle_seconds>0 and a.tracking_stall_seconds>0):p.error('Tracking time budgets must be positive finite seconds')
@@ -32,7 +34,10 @@ def main():
  requested_out=a.out.resolve();a.out=create_output_directory(requested_out)
  if a.out!=requested_out:print(f'[OUTPUT] Existing directory preserved: {requested_out}',flush=True)
  print(f'[OUTPUT] {a.out}',flush=True)
- common=load_config(a.franka_config);DT=physics_dt(common);common_snapshot=save_snapshot(a.out,common)
+ bundle=load_task_bundle(a.franka_config,a.franka_resources);common=bundle['common']
+ requested_scene=yaml.safe_load(a.config.read_text())
+ # Hardware initial pose is authoritative in the central franka.yml.
+ DT=physics_dt(common);common_snapshot=save_task_bundle(a.out,bundle)
  print('[FRANKA CONFIG] '+common['_source']+' sha256='+common['_sha256'],flush=True)
  SC=apply_scene_config(yaml.safe_load(a.config.read_text()),common);SC.setdefault('motion',{});SC['motion']['backend']=a.motion_backend or SC['motion'].get('backend','curobo');CAM=SC['cameras'];ROB=SC['robots'];TCP=ROB['tcp_offset_m'];GRIP_OPEN=float(ROB['gripper_open_m']);GRIP_CLOSE=float(ROB['gripper_close_m'])
  from icl010_speed import configure_motion,minimum_duration
@@ -53,8 +58,12 @@ def main():
  if a.franka_usd is None:a.franka_usd=Path(common['robot']['usd_path'])
  for spec in SC['objects'].values():spec['usd']=str((a.config.resolve().parent/spec['usd']).resolve())
  (a.out/'scene_config_used.yml').write_text(yaml.safe_dump(SC,sort_keys=False))
+ model_hashes={str(Path(spec['usd'])):hashlib.sha256(Path(spec['usd']).read_bytes()).hexdigest() for spec in SC['objects'].values()}
+ model_hashes.update({str(Path(spec['usd'])):hashlib.sha256(Path(spec['usd']).read_bytes()).hexdigest() for spec in SC.get('distractors',[])})
+ (a.out/'layout.json').write_text(json.dumps({'task':'ICL010','episode_id':a.episode_id,'seed':a.seed,'scene_config':SC,'model_sha256':model_hashes,'franka_config_sha256':common['_sha256'],'shared_resources_sha256':bundle['resources_sha256']},indent=2)+'\n')
  report={'task':'ICL010','robot':'dual_franka','accepted':False,'robot_task_success':False,'independent_task_success':False,'instruction':SC['task']['instruction'],'status':'preflight','action_contract':'one_held_joint_target_per_observation_v1','limitations':['Unvalidated native Isaac pilot; DLS local IK is not a global collision planner.','Wrist extrinsics adapted to panda_hand; actual framing requires GPU image inspection.','Seven arm joints retained; action dimension 16 differs from X5 action dimension 14.']}
  report['franka_config']=common_snapshot
+ report['shared_resources']={'source':bundle['resources_source'],'sha256':bundle['resources_sha256']}
  report['table_appearance']=SC['table_appearance']
  report['speed_profile']=a.speed_profile
  report['timing']={'render_read_wall_s':0.,'observation_storage_wall_s':0.,'video_encode_wall_s':0.,'capture_count':0}
@@ -124,7 +133,15 @@ def main():
   initial_joints=dict(zip(ROB['arm_joint_names'],home))
   initial_joints.update({n:GRIP_OPEN for n in ROB['finger_joint_names']})
   for side,base in ROB['arms'].items():
+   initial_joints=dict(zip(ROB['arm_joint_names'],base.get('initial_joint_pos',home)))
+   initial_joints.update({n:GRIP_OPEN for n in ROB['finger_joint_names']})
    arms[side]=Articulation(robot_cfg.replace(prim_path='/World/Robot_'+side,init_state=robot_cfg.init_state.replace(pos=tuple(base['base_pos']),rot=tuple(base['base_quat_wxyz']),joint_pos=initial_joints)))
+  from icl010_shoebox import spawn as spawn_shoebox,planner_obstacles,containment
+  table_top=float(SC['table']['center'][2])+float(SC['table']['size'][2])/2
+  report['shoebox']=spawn_shoebox(stage,sim_utils,SC['shoebox'],table_top)
+  SC['planner_only_obstacles']=planner_obstacles(SC['shoebox'],table_top)
+  from icl010_camera_stand import spawn_camera_stand
+  report['camera_stand']=spawn_camera_stand(stage,sim_utils,SC['camera_stand'],common['cameras']['head'])
   bodies={};destination={}
   for side,spec in SC['objects'].items():
    path='/World/Shoe_'+side
@@ -132,26 +149,26 @@ def main():
    spawn=sim_utils.UsdFileCfg(usd_path=spec['usd']);spawn.func(path,spawn,translation=tuple(spec['pos']),orientation=tuple(q))
    bodies[side]=SingleRigidPrim(path,name='shoe_'+side)
    theta=math.radians(spec['target_yaw_deg']);destination[side]={'position':spec['target_position'],'toe_direction':[math.cos(theta),math.sin(theta),0]}
-   from icl010_target_regions import create_target_region
-   report.setdefault('target_regions',{})[side]=create_target_region(stage,'/World/Target_'+side,spec['target_position'],spec['target_yaw_deg'],side)
+
   clutter_bodies={}
-  if SC.get('shared_hard'):
-   import copy
-   from types import SimpleNamespace
-   from shared_runtime.hard_scene import apply_hard_scene,HardSceneConfig
-   from isaacsim.core.prims import SingleXFormPrim
-   frozen=SC['shared_hard'];config=HardSceneConfig(**frozen['config'])
-   env=SimpleNamespace(scene_manager=SimpleNamespace(stage=stage,_tables=[SimpleNamespace(prim_path='/World/Table')]))
-   applied=apply_hard_scene(env,a.out,int(frozen['seed']),episode_index=50+a.episode_id,batch_seed=10425,table_bounds_xy=frozen['placement']['table_bounds_xy'],tabletop_z=frozen['placement']['tabletop_z'],protected_regions=frozen['placement']['protected_regions'],config=config,scene_sampler=lambda *args,**kwargs:copy.deepcopy(frozen))
-   report['shared_hard']={'manifest':'hard_scene.json','status':applied['status'],'distractor_physics':applied['distractor_physics'],'count':len(applied['distractors'])}
-   class VisualBody:
-    def __init__(self,path):self.prim=SingleXFormPrim(path)
-    def initialize(self):pass
-    def get_world_pose(self):return self.prim.get_world_pose()
-    def get_linear_velocity(self):return np.zeros(3)
-    def get_angular_velocity(self):return np.zeros(3)
-   for item in applied['distractors']:clutter_bodies[item['asset']['id']]=VisualBody(item['prim_path'])
-   report['light_stage_readback']['color_rgb']=list(stage.GetPrimAtPath('/World/Light').GetAttribute('inputs:color').Get())
+  if SC.get('distractors'):
+   from shared_runtime.distractor_assets import load_distractor_catalog
+   from shared_runtime.hard_scene_usd import spawn_distractor
+   from icl010_clutter import VisualClutterPose
+   catalog=load_distractor_catalog(bundle['resources']['hard_distractors']['catalog'])
+   if catalog['sha256']!=SC['hard_randomization']['shared_asset_catalog_sha256']:
+    raise RuntimeError('Frozen hard distractor catalog changed')
+   assets={item['id']:item for item in catalog['assets']}
+   for spec in SC['distractors']:
+    category=spec['category'];asset=assets[spec['name']]
+    if asset['resolved_path']!=spec['usd'] or asset['sha256']!=spec['asset_sha256']:
+     raise RuntimeError('Frozen distractor asset changed: '+spec['name'])
+    prim_path=f'/World/Rigid/{category}/{category}_0_0'
+    spawn_distractor(stage,{'asset':asset,'prim_path':prim_path,
+       'position_xyz_m':[ *spec['pos_xy_m'],spec['initial_z_m']],
+       'yaw_deg':spec['yaw_deg'],'size_m':spec['extents_m'],
+       'footprint_radius_m':spec['radius_xy_m'],'scale':1.})
+    clutter_bodies[spec['name']]=VisualClutterPose(spec)
   from icl010_clutter import ClutterGuard
   clutter_guard=ClutterGuard(SC.get('distractors',[]),clutter_bodies)
   report['clutter_validation']=clutter_guard.report
@@ -191,8 +208,7 @@ def main():
   import omni.replicator.core as rep
   from pxr import UsdGeom
   RECORDING_FPS=int(CAM['fps'])
-  from t04_action_clock import interval_steps, rounded_steps, trajectory_actions
-  ACTION_STEPS=interval_steps(RECORDING_FPS,DT)
+  from t04_action_clock import rounded_steps, trajectory_actions
   report['action_contract']='one_held_joint_target_per_observation_v1'
   from shared_runtime.multi_camera_capture import (CAMERA_FILES,THIRD_PERSON_CAMERA_FILES,
       third_person_camera_specs,validate_camera_videos)
@@ -249,11 +265,20 @@ def main():
       return apply_rgb_tint(frame,RGB_TINT['color_rgb'],RGB_TINT['strength']) if RGB_TINT else frame
   for _ in range(32):sim.render()
   for name in captures:read_rgb(name)
+  from icl010_visibility import capture_head_visibility
+  report['initial_head_visibility']=capture_head_visibility(rep,captures['cam_head']['product'],sim,SC,a.out)
+  if not report['initial_head_visibility']['passed']:
+   raise RuntimeError('Initial head camera does not show every shoe and distractor with 8 px border margin')
+  if a.preview_cameras:
+   from icl010_camera_stand import preview_candidates
+   report['camera_previews']=preview_candidates(stage,sim,rep,captures,read_rgb,SC,common,a.out,arms=arms,shoes=bodies)
+   for camera in captures.values():camera['writer'].close()
+   captures.clear();report['status']='preview_completed';rc=0;save();return 0
   from icl010_parquet import SynchronizedParquet
   modalities=SynchronizedParquet(a.out,{n:c['resolution'] for n,c in captures.items()},
-      {n:[ar.joint_names[i] for i in ai+gi] for n,ar in arms.items()},fps=RECORDING_FPS,tcp_offset_m=TCP)
-  from icl010_observation_trace import ObservationTrace
-  observation_trace=ObservationTrace(a.out/'observation_trace.hdf5',captures)
+      {n:[ar.joint_names[i] for i in ai+gi] for n,ar in arms.items()},fps=RECORDING_FPS,tcp_offset_m=TCP,common=common)
+  # The synchronized Parquet streams and five MP4 videos are the delivered data.
+  # No HDF5 observation trace is created for this task.
   modalities.metadata['physics_dt_s']=DT
   report['recording_format']='project_shared_parquet_five_camera_v1'
   report['rgb_postprocess']=RGB_TINT.copy() if RGB_TINT else {'mode':'none'}
@@ -268,6 +293,8 @@ def main():
           link_world=np.asarray(camera_cache.GetLocalToWorldTransform(stage.GetPrimAtPath(f'/World/Robot_{side}/{wrist_cfg["mount_link"]}'))).T
           camera_mounts[name]=(side,np.linalg.inv(link_world)@world)
       else:camera_mounts[name]=(None,world)
+  for name,(side,mount) in camera_mounts.items():
+      if side:report['camera_videos'][name]['hand_to_camera']=mount.tolist()
   def frame_state():
       robots={};link_matrices={}
       for side,ar in arms.items():
@@ -292,23 +319,27 @@ def main():
    depths={name:np.asarray(c['depth'].get_data()) for name,c in captures.items()}
    report['timing']['render_read_wall_s']+=time.perf_counter()-capture_started
    storage_started=time.perf_counter()
-   observation_trace.observation(frames);robots,camera_matrices=frame_state()
+   robots,camera_matrices=frame_state()
    modalities.append(steps*DT,robots,depths,camera_matrices)
    report['timing']['observation_storage_wall_s']+=time.perf_counter()-storage_started
    encode_started=time.perf_counter()
    for name,rgb in frames.items():
     captures[name]['writer'].append_data(rgb);report['camera_videos'][name]['frames']+=1
-   video_index.write(json.dumps({'frame':cap['frame'],'step':steps,'time_s':steps*DT})+'\n')
+   video_index.write(json.dumps({'frame_idx':cap['frame'],'timestamp':steps*DT,'step':steps,
+       'simulation_step':steps,'phase':phase,'cameras':list(captures)})+'\n')
    report['timing']['video_encode_wall_s']+=time.perf_counter()-encode_started
    report['timing']['capture_count']+=1
    cap['frame']+=1;last_rgb=frames['cam_head']
-   clutter_guard.check(bodies)
+   try:clutter_guard.check(bodies)
+   except RuntimeError:
+    report['clutter_failure_phase']=phase
+    raise
   def step(intervals=1):
    nonlocal steps
    for _ in range(intervals):
-    for _ in range(ACTION_STEPS):
+    next_frame_step=math.floor(cap['frame']/(RECORDING_FPS*DT)+.5)
+    for _ in range(next_frame_step-steps):
      for side,ar in arms.items():ar.set_joint_position_target(targets[side]);ar.write_data_to_sim()
-     observation_trace.control((steps+1)*DT,{side:array(t[0])[ai+gi] for side,t in targets.items()})
      sim.step(render=False)
      for ar in arms.values():ar.update(DT)
      steps+=1
@@ -319,8 +350,8 @@ def main():
    ar=arms[side];idx=bi[side]
    pos=array(ar.data.body_link_pos_w[0,idx]);quat=array(ar.data.body_link_quat_w[0,idx])
    return pos,quat
-  def set_grip(value):
-   for t in targets.values():t[0,gi]=value
+  def set_grip(value,sides=None):
+   for side in (sides or targets):targets[side][0,gi]=value
   def move_dls(points,yaws,name,duration=1.5):
    nonlocal phase
    phase=name;print('[PHASE]',name,flush=True)
@@ -380,13 +411,13 @@ def main():
   report['motion_backend']=SC['motion']['backend']
   report['planner_only_obstacles']=SC.get('planner_only_obstacles',[])
   report['shoe_asset_assignment']={side:spec['usd'] for side,spec in SC['objects'].items()}
-  report['limitations'][0]='cuRobo plans self/table/clutter boxes independently per arm; joint dual-arm and carried-shoe mesh planning pending' if SC['motion']['backend']=='curobo' else 'DLS local IK is not a global collision planner'
-  def move(points,yaws,name,duration=1.5):
+  report['limitations'][0]='cuRobo plans self/table independently per arm; joint dual-arm and carried-shoe mesh planning pending' if SC['motion']['backend']=='curobo' else 'DLS local IK is not a global collision planner'
+  def move(points,yaws,name,duration=1.5,active_sides=None):
    nonlocal phase
    if planner is None:return move_dls(points,yaws,name,duration)
    phase=name;print('[PHASE] '+phase+' backend=curobo',flush=True)
    move_started=time.perf_counter();start_step=steps;plan_started=time.perf_counter()
-   paths=planner.plan({side:array(ar.data.joint_pos[0])[ai] for side,ar in arms.items()},points,yaws)
+   paths=planner.plan({side:array(ar.data.joint_pos[0])[ai] for side,ar in arms.items() if active_sides is None or side in active_sides},points,yaws)
    planning_wall_s=time.perf_counter()-plan_started
    duration=minimum_duration(SC['motion'],name,duration)
    actions=synchronized_actions(paths,RECORDING_FPS,dt=DT,time_scale=float(SC['motion'].get('time_scale',4)),minimum_seconds=duration)
@@ -394,14 +425,16 @@ def main():
     for side,values in actions.items():targets[side][0,ai]=torch.as_tensor(values[i],device=targets[side].device,dtype=targets[side].dtype)
     step()
    # Hold the planner endpoint rather than replacing its path with live differential IK.
+   endpoint_pos_tolerance=float(SC['motion'].get('place_tracking_tolerance_m',.003)) if name.endswith('_place_inside_box') else .008
+   endpoint_angle_tolerance=.03 if name.endswith('_place_inside_box') else .06
    for k in range(math.ceil(a.tracking_settle_seconds*RECORDING_FPS)):
     measured={}
-    for side in arms:
+    for side in paths:
      pos,quat=ee(side);rot=t3d.quaternions.quat2mat(quat)
      actual=pos+rot[:,2]*TCP;desired=t3d.euler.euler2mat(math.pi,0,yaws[side])
      _,angle=t3d.axangles.mat2axangle(desired@rot.T)
      measured[side]={'position_error_m':float(np.linalg.norm(np.asarray(points[side])-actual)),'angle_error_rad':abs(float(angle))}
-    if all(x['position_error_m']<.008 and x['angle_error_rad']<.06 for x in measured.values()):break
+    if all(x['position_error_m']<endpoint_pos_tolerance and x['angle_error_rad']<endpoint_angle_tolerance for x in measured.values()):break
     if k%RECORDING_FPS==0:print('[TRACK] '+json.dumps({'phase':phase,'backend':'curobo','tracking':measured}),flush=True)
     step()
    else:
@@ -413,10 +446,7 @@ def main():
   report['status']='running';save()
   capture_observation();hold(1)
   if clutter_bodies:
-   for _ in range(4):
-    if all(np.linalg.norm(array(body.get_linear_velocity()))<.02 and np.linalg.norm(array(body.get_angular_velocity()))<.1 for body in clutter_bodies.values()):break
-    hold(.5)
-   else:raise RuntimeError('Clutter did not settle')
+   # Shared hard distractors are static visual assets with no rigid-body velocity.
    clutter_guard.start();clutter_guard.check(bodies)
    report['clutter_settled_positions_m']={n:p.tolist() for n,p in clutter_guard.reference.items()}
    for spec in SC['distractors']:
@@ -425,7 +455,7 @@ def main():
   if SC['motion']['backend']=='curobo':
    from icl010_motion import DualFrankaPlanner,synchronized_actions
    top=float(SC['table']['center'][2])+float(SC['table']['size'][2])/2
-   planner=DualFrankaPlanner(ROB,asset_root,a.out,top,table_geometry=SC['table'],planner_options=SC['motion'],physics_dt_s=DT,obstacles=SC.get('distractors',[])+SC.get('planner_only_obstacles',[]))
+   planner=DualFrankaPlanner(ROB,asset_root,a.out,top,table_geometry=SC['table'],planner_options=SC['motion'],physics_dt_s=DT,obstacles=SC.get('planner_only_obstacles',[]))
   for name in captures:imageio.imwrite(a.out/f'start_{name}.png',read_rgb(name))
   top=float(SC['table']['center'][2])+float(SC['table']['size'][2])/2
   candidates=SC.get('grasp',{}).get('candidates',[{'forward_m':.105,'tcp_height_m':.0312},{'forward_m':.11,'tcp_height_m':.0302},{'forward_m':.10,'tcp_height_m':.0292}])
@@ -483,25 +513,42 @@ def main():
     raise RuntimeError(side+' shoe failed physical lift check after successful low-lift probe')
    hp,hq=ee(side)
    from icl010_grasp_transform import placement_target
-   hand_targets[side],target_yaws[side],diagnostic=placement_target(pos,quat,hp,hq,destination[side]['position'],math.radians(SC['objects'][side]['target_yaw_deg']),TCP,top)
+   hand_targets[side],target_yaws[side],diagnostic=placement_target(pos,quat,hp,hq,destination[side]['position'],math.radians(SC['objects'][side]['target_yaw_deg']),TCP,top+SC['shoebox']['floor_thickness_m'])
    report.setdefault('placement_transform',{})[side]=diagnostic
   imageio.imwrite(a.out/'frames/dual_lift.png',last_rgb)
-  move({s:[*v[:2],top+.18] for s,v in hand_targets.items()},target_yaws,'dual_orient_carry',2)
-  move({s:v+[0,0,.012] for s,v in hand_targets.items()},target_yaws,'dual_place')
-  phase='dual_release';set_grip(GRIP_OPEN);hold(.8)
-  move({s:[*v[:2],top+.20] for s,v in hand_targets.items()},target_yaws,'dual_retreat')
+  from icl010_rim_release import rim_safe_release
+  kinematics=yaml.safe_load((a.out/'franka_curobo_used.yml').read_text())['robot_cfg']['kinematics']
+  release_targets={}
+  for side in arms:
+   release_targets[side],release_info=rim_safe_release(hand_targets[side]+[0,0,.012],target_yaws[side],ROB,SC['shoebox'],top,kinematics,float(SC['motion'].get('rim_release_clearance_m',.008)))
+   report.setdefault('rim_release',{})[side]=release_info
+  save()
+  # RoboTwin task sequence: left shoe first, park left arm, then right shoe.
+  for side in ('left','right'):
+   if side=='right' and SC['motion'].get('high_carry_for_right_shoe',False):
+    # Lift at the source before crossing above the already placed left shoe.
+    move({side:[*picks[side][:2],top+.38]}, {side:target_yaws[side]},side+'_precarry_lift',1.2,active_sides=[side])
+   carry_height=.38 if side=='right' and SC['motion'].get('high_carry_for_right_shoe',False) else .30
+   move({side:[*hand_targets[side][:2],top+carry_height]}, {side:target_yaws[side]},side+'_orient_above_box',2,active_sides=[side])
+   move({side:release_targets[side]}, {side:target_yaws[side]},side+'_place_inside_box',2,active_sides=[side])
+   phase=side+'_release';set_grip(GRIP_OPEN,[side]);hold(.8)
+   move({side:[*hand_targets[side][:2],top+.32]}, {side:target_yaws[side]},side+'_retreat_from_box',2,active_sides=[side])
+   if side=='left':
+    move({side:[-.34,-.25,top+.32]}, {side:target_yaws[side]},side+'_park',2,active_sides=[side])
   phase='final_settle';hold(1)
   from task_spec import evaluate
   actual={}
   for side,b in bodies.items():
    pos,quat=b.get_world_pose();rot=t3d.quaternions.quat2mat(array(quat))
-   actual[side]={'position':array(pos).tolist(),'toe_direction':rot[:,0].tolist(),'up_direction':rot[:,2].tolist()}
+   actual[side]={'position':array(pos).tolist(),'toe_direction':rot[:,0].tolist(),'up_direction':rot[:,2].tolist(),'rotation':rot.tolist()}
   speeds={side:float(np.linalg.norm(array(body.get_linear_velocity()))) for side,body in bodies.items()}
   report['final_linear_speed_m_s']=speeds
   evaluation=evaluate(actual,destination,position_tolerance=SC['task']['position_tolerance_m'],angle_tolerance_deg=SC['task']['toe_tolerance_deg'])
+  report['shoebox_containment']=containment(actual,SC['shoebox'],top,{side:array(ar.data.joint_pos[0])[gi].tolist() for side,ar in arms.items()})
+  evaluation['box_success']=report['shoebox_containment']['success']
   evaluation['static_success']=all(speed<.02 for speed in speeds.values())
   evaluation['clutter_success']=clutter_guard.report['passed']
-  evaluation['success']=evaluation['success'] and evaluation['static_success'] and evaluation['clutter_success']
+  evaluation['success']=evaluation['success'] and evaluation['box_success'] and evaluation['static_success'] and evaluation['clutter_success']
   report.update(evaluation=evaluation,robot_task_success=evaluation['success'],independent_task_success=evaluation['success'],status='completed')
   imageio.imwrite(a.out/'final.png',last_rgb)
   rc=0 if evaluation['success'] else 2
@@ -513,24 +560,28 @@ def main():
    except Exception as exc:report.setdefault('close_errors',[]).append(str(exc));rc=1
   if records:records.close()
   if video_index:video_index.close()
-  if observation_trace:
-   try:observation_trace.close()
-   except Exception as exc:report.setdefault('close_errors',[]).append(str(exc));rc=1
   if modalities:
    try:report['data_validation']=modalities.close(cap['frame'],report['camera_videos'])
    except Exception as exc:report['data_validation']={'passed':False,'error':str(exc)};rc=1
+  report['frames']=cap['frame']
   if captures:
    try:
     from shared_runtime.multi_camera_capture import validate_camera_videos
     report['camera_validation']={'passed':True,'decoded_frames':validate_camera_videos(a.out,report,cap['frame'],fps=CAM['fps'],include_third_person=True)}
    except Exception as exc:report['camera_validation']={'passed':False,'error':str(exc)};rc=1
   report['exit_code']=rc
-  if report.get('data_validation',{}).get('passed') and report.get('camera_validation',{}).get('passed'):
+  report['episode_bundle']={'format':'five_mp4_plus_synchronized_parquet','hdf5':False,
+      'passed':bool(report.get('data_validation',{}).get('passed') and report.get('camera_validation',{}).get('passed'))}
+  save()
+  if rc==0 and report['episode_bundle']['passed']:
    try:
-    (a.out/'scene_config_used.yml').write_text(yaml.safe_dump(SC,sort_keys=False))
-    from export_icl010_episode import export_episode
-    report['episode_bundle']=export_episode(a.out,a.episode_id,a.seed,report)
-   except Exception as exc:report['export_error']=str(exc);rc=1;report['exit_code']=rc
+    sys.path.insert(0,str(HERE.parents[1]/'ICL001_pick_place_block'))
+    from validate_output import validate as validate_output
+    report['independent_storage_validation']=validate_output(a.out)
+    if not report['independent_storage_validation']['passed']:rc=2
+   except Exception as exc:
+    report['independent_storage_validation']={'passed':False,'error':f'{type(exc).__name__}: {exc}'};rc=1
+  report['exit_code']=rc
   save()
   ready=a.out/'shutdown_ready.json'
   pending=a.out/'shutdown_ready.json.tmp'

@@ -11,7 +11,7 @@ import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = Path('/data0/ouziyi/workspace/RoboDojo')
-FRANKA = Path('/data0/ouziyi/workspace/franka_validation_kn/t01_franka')
+FRANKA = Path('/data0/kangning/workspace/ICL036_organize_table_v13_fixedanchors_50mm_20261115/runtime/deps/t01_franka')
 sys.path.insert(0,str(ROOT))
 from native_tableware_spec import INSTRUCTION, task_factory, prepare_layout
 from franka_config import load_config,save_snapshot,load_task_bundle,save_task_bundle,native_camera_profile,apply_native_home,install_native_robot_factory,physics_dt,table_top_z
@@ -64,6 +64,7 @@ def main():
     parser.add_argument('--execute', action='store_true', help='Execute the fixed-layout expert pilot')
     parser.add_argument('--items', default='mouse,garage,alarm,keyboard', help='Comma-separated pilot items')
     parser.add_argument('--out', type=Path, default=Path(__file__).resolve().parent / 'out' / 'scene_smoke')
+    parser.add_argument('--episode-spec',type=Path,default=None,help='Task layout and appearance specification for collection')
     args = parser.parse_args()
     if args.gpu < 0 or args.seed < 0 or args.layout_id < 0:
         parser.error('gpu, seed and layout-id must be nonnegative')
@@ -74,7 +75,8 @@ def main():
     layout_path = asset_root(REPO) / f'Eval_Layout/RoboDojo/arx_x5/0/organize_table_{args.layout_id}.json'
     bundle=load_task_bundle(args.franka_config)
     common=bundle['common']
-    layout = prepare_layout(json.loads(layout_path.read_text()),common,REPO)
+    episode_spec=json.loads(args.episode_spec.read_text()) if args.episode_spec else None
+    layout = prepare_layout(json.loads(layout_path.read_text()),common,REPO,settings=episode_spec['layout_settings'] if episode_spec else None)
     if common['cameras']['fps']*physics_dt(common)>1:
         raise SystemExit('Capture FPS exceeds physics frequency')
     # Preflight before creating any output or launching Kit.
@@ -97,14 +99,17 @@ def main():
     for name in ('native_tableware_demo.py', 'native_tableware_expert.py', 'native_tableware_spec.py', 'native_tableware_capture.py', 'native_support_surface.py', 'native_franka_dataset.py'):
         shutil.copy2(source_dir / name, out / 'code' / name)
     shutil.copy2(ROOT/'franka_config/camera_stand.py',out/'code/camera_stand.py')
-    shutil.copy2(source_dir/'configs/native_initial_layout.json',out/'native_initial_layout_used.json')
+    (out/'native_initial_layout_used.json').write_text(json.dumps(episode_spec['layout_settings'],indent=2)+'\n') if episode_spec else shutil.copy2(source_dir/'configs/native_initial_layout.json',out/'native_initial_layout_used.json')
+    if episode_spec:
+        shutil.copy2(args.episode_spec,out/'episode_spec_used.json')
+        shutil.copy2(source_dir/'native_collection_variation.py',out/'code/native_collection_variation.py')
     shutil.copy2(source_dir/'configs/collection_protocol.json',out/'task_collection_protocol_used.json')
     (out / 'run_args.json').write_text(json.dumps(vars(args), indent=2, default=str) + '\n')
     (out / 'layout.json').write_text(json.dumps(layout, indent=2) + '\n')
     (out / 'source_layout.json').write_text(json.dumps(layout, indent=2) + '\n')
     import hashlib
     (out/'provenance.json').write_text(json.dumps(dict(seed=args.seed,layout_id=args.layout_id,
-        profile='clean',robot='dual_franka',layout_sha256=hashlib.sha256((out/'layout.json').read_bytes()).hexdigest(),
+        profile=episode_spec['split'] if episode_spec else 'clean',robot='dual_franka',layout_sha256=hashlib.sha256((out/'layout.json').read_bytes()).hexdigest(),
         shared_runtime=str(Path(__import__('shared_runtime').__file__).parent),
         franka_config_sha256=hashlib.sha256((out/'franka_config_used.yml').read_bytes()).hexdigest()),indent=2)+'\n')
     def git_revision(path):
@@ -113,7 +118,7 @@ def main():
     provenance_path=out/'provenance.json'
     provenance=json.loads(provenance_path.read_text())
     provenance.update(robodojo_root=str(REPO),robodojo_commit=git_revision(REPO),
-        ego2sim_commit=git_revision(Path('/data0/ouziyi/workspace/Ego2SimSkill')),
+        ego2sim_commit=git_revision(Path('/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo')),
         code_sha256={f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in (out/'code').glob('*.py')})
     provenance_path.write_text(json.dumps(provenance,indent=2)+'\n')
     report = {'task': 'organize_table', 'robot': 'dual_franka', 'seed': args.seed,
@@ -181,7 +186,7 @@ def main():
         stand_stage=Usd.Stage.Open(str(assets/'Object/RoboDojo/Geometry/camera_stand/00000/object.usd'))
         stand_meshes=sum(1 for prim in Usd.PrimRange(stand_stage.GetPseudoRoot(),Usd.TraverseInstanceProxies()) if prim.IsA(UsdGeom.Mesh))
         scene_objects=sum(len(items) for kind in ('Rigid','Geometry') for category,items in layout[kind].items() if category!='camera_stand')
-        required=1+scene_objects+stand_meshes+3  # table + objects + stand + mount
+        required=1+scene_objects+stand_meshes+3+(len(episode_spec.get('clutter',[])) if episode_spec else 0)  # table + objects + stand + mount
         capacity=1 << (max(64,required+32)-1).bit_length()
         report['collision_capacity']=dict(capacity=capacity,estimated_required=required,
             stand_meshes=stand_meshes,head_mount_parts=3,scene_objects=scene_objects,spare_slots=capacity-required)
@@ -212,6 +217,9 @@ def main():
             (out/filename).write_text(json.dumps(layout,indent=2)+'\n')
         provenance['layout_sha256']=hashlib.sha256((out/'layout.json').read_bytes()).hexdigest()
         provenance_path.write_text(json.dumps(provenance,indent=2)+'\n')
+        if episode_spec:
+            from native_collection_variation import apply_variation
+            report['collection_variation']=apply_variation(env,common,episode_spec,out,visuals)
         apply_native_home(env,common,['left','right'])
         env.robot_manager.set_origin_endpose()
         env.robot_manager.set_robot_init_state()

@@ -12,7 +12,7 @@ launch_module.app_config=local_app_config
 launch_app=launch_module.launch_app
 import faulthandler
 faulthandler.enable()
-faulthandler.dump_traceback_later(180,repeat=True)
+faulthandler.dump_traceback_later(180,repeat=False)
 start=time.monotonic()
 app=launch_app(Path(os.environ['ROBODOJO_ROOT']),int(os.environ.get('ICL030_GPU','0')),RUNTIME/'kit.log')
 state={'start_ticks':Path('/proc/self/stat').read_text().split()[21],'pid':os.getpid(),'status':'ready','launch_s':time.monotonic()-start}

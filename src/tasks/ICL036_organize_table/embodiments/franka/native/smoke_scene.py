@@ -15,7 +15,7 @@ from task_spec import INSTRUCTION, task_factory
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = Path('/data0/ouziyi/workspace/RoboDojo')
-FRANKA = Path('/data0/ouziyi/workspace/franka_validation_kn/t01_franka')
+FRANKA = Path('/data0/kangning/icl036_pilot196_20261115/runtime/deps/t01_franka')
 sys.path.insert(0,str(ROOT))
 from franka_config import load_config,save_snapshot,native_camera_profile,apply_native_home,install_native_robot_factory
 sys.path.insert(0, str(FRANKA))

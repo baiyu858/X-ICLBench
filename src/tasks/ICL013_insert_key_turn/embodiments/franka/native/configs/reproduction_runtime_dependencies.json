@@ -1,0 +1,20 @@
+{
+  "recorded_unix": 1795282410.9109464,
+  "worker": {
+    "pid": 250926,
+    "start_ticks": "3395863842",
+    "token": "ec4995cb835b48a08b461c668c383a01"
+  },
+  "environment_whitelist": {
+    "ROBODOJO_ROOT": "/autodl-fs/data/ouziyi/workspace/RoboDojo",
+    "ROBODOJO_TASK_ROOT": "/autodl-fs/data/ouziyi/workspace/robodojo",
+    "ROBODOJO_KIT_EXTENSIONS": "/root/autodl-fs/ouziyi/isaac51/lib/python3.11/site-packages/isaacsim/kit/data/Kit/Isaac-Sim/5.1/exts/3",
+    "ROBODOJO_PYTHON": "/root/autodl-fs/ouziyi/isaac51/bin/python",
+    "LD_LIBRARY_PATH": "/root/autodl-fs/ouziyi/isaac51/lib:/root/autodl-fs/ouziyi/cuda-12.8/lib64",
+    "PYTHONPATH": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/code:/autodl-fs/data/kangning:/autodl-fs/data/kangning/icl061_solve_equation_x5_20261113:/autodl-fs/data/kangning/icl061_solve_equation_x5_20261113/code:/autodl-fs/data/ouziyi/workspace/robodojo:/autodl-fs/data/ouziyi/workspace/RoboDojo:/autodl-fs/data/ouziyi/workspace/RoboDojo/third_party/curobo:/autodl-fs/data/ouziyi/workspace/RoboDojo/third_party/IsaacLab/source/isaaclab:/autodl-fs/data/ouziyi/workspace/RoboDojo/third_party/IsaacLab/source/isaaclab_assets:/autodl-fs/data/ouziyi/workspace/RoboDojo/third_party/IsaacLab/source/isaaclab_contrib:/autodl-fs/data/ouziyi/workspace/RoboDojo/third_party/IsaacLab/source/isaaclab_mimic:/autodl-fs/data/ouziyi/workspace/RoboDojo/third_party/IsaacLab/source/isaaclab_rl:/autodl-fs/data/ouziyi/workspace/RoboDojo/third_party/IsaacLab/source/isaaclab_tasks",
+    "ROBODOJO_ASSET_ROOT": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/assets/shared/Assets",
+    "ICL013_GPU": "1"
+  },
+  "external_runtime": "Existing Isaac51 and approved RoboDojo + shared Franka configuration; environment install itself is not redistributed.",
+  "asset_archive_path_policy": "shared_assets.tar.gz dereferences task Assets/hard links. Rebind effective_scene asset paths and common hardware roots when relocating. Original and effective source inputs remain separate."
+}

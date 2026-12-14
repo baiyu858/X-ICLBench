@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 
-TASK_ROOT = Path(__file__).resolve().parents[1]
+TASK_ROOT = Path('/root/autodl-fs/ljx-f/official/ICL053_put_object_cabinet')
 BUNDLE = TASK_ROOT / "assets/shared"
 MANIFEST = TASK_ROOT / "inputs/franka/manifest.json"
 
