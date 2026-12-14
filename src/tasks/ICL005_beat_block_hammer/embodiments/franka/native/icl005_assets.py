@@ -4,17 +4,16 @@ from pathlib import Path
 
 HAMMER_SCALE = 2.0
 HAMMER_EXTENTS_M = tuple(value * HAMMER_SCALE for value in (0.0587, 0.1588, 0.0145))
-ROOT = Path('/autodl-fs/data/kangning/icl005_beat_block_hammer/ICL005_beat_block_hammer')
-HAMMER_VARIANT_DIR = Path('/autodl-fs/data/kangning/icl005_beat_block_hammer/assets/hammer_variant/00000')
+ROOT = Path(__file__).resolve().parents[3]
+HAMMER_VARIANT_DIR = ROOT / 'assets/variants/hammer_red_head_200/00000'
 HAMMER_FACE_FILE = HAMMER_VARIANT_DIR / 'strike_face.json'
 
 
-def prepare_assets(repo, *, upright=False):
-    overlay=Path(__file__).resolve().parents[1]/'assets/shared/legacy_assets'
-    for rel in ('Robots/franka/Franka.usd','Object/RoboDojo/Rigid/hammer/00000/object.usdz','Object/RoboDojo/Rigid/block/00001/object.usdz'):
-        if not (overlay/rel).is_file():raise FileNotFoundError(overlay/rel)
-    os.environ['ROBODOJO_ASSET_ROOT']=str(overlay)
-    return overlay
+def prepare_assets(repo, overlay):
+    """Build this episode's asset view with the task-calibrated hammer model."""
+    from tasks.ICL005_beat_block_hammer.collection_tools.t05_assets import prepare_t05_assets
+    os.environ['XICLBENCH_TASK_ASSET_ROOT'] = str(overlay)
+    return prepare_t05_assets(repo)
 
 
 def prepare_rack_assets(overlay):

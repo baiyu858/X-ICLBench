@@ -11,11 +11,11 @@ import sys
 import traceback
 
 HERE = Path(__file__).resolve().parent
-REPO = Path('/autodl-fs/data/ouziyi/workspace/RoboDojo')
-SHARED = Path('/autodl-fs/data/ouziyi/workspace/robodojo')
-sys.path.insert(0,'/autodl-fs/data/kangning')
+from collection_pipeline.resource_paths import configure as configure_resources
+from core.common.franka.collection_tools.frozen_case import runtime_paths
+
 from franka_config import load_task_bundle, save_task_bundle, apply_scene_config, native_camera_profile, apply_native_home, install_native_robot_factory, physics_dt
-sys.path[:0] = [str(HERE), str(SHARED), str(REPO)]
+sys.path.insert(0, str(HERE))
 from icl005_reporting import json_default
 
 
@@ -32,6 +32,8 @@ def main():
     parser.add_argument('--plan',type=Path,help='Frozen plan.json with layout hashes')
     parser.add_argument('--case',help='clean:000 or hard:000')
     args = parser.parse_args()
+    configure_resources(HERE.parents[2].name)
+    REPO = runtime_paths()
     plan_row=None
     if args.plan:
         if not args.case:parser.error('--plan requires --case clean:000 or hard:000')
@@ -53,7 +55,7 @@ def main():
     pass  # hardware values come from the central franka.yml
     common['_task_physics_override']={'source':bundle['collection_profile'].get('_source',str(HERE.parent/'franka_config/collection_profile.yml')),'dt_s':common['physics']['dt_s'],'reason':'User requested T32/ICL032 250 Hz synchronization; shared input unchanged'}
     from icl005_assets import prepare_assets
-    prepare_assets(REPO)
+    prepare_assets(REPO, out / 'Assets')
     if plan_row and common['_sha256']!=plan['franka_config_sha256']:
         raise ValueError('Shared Franka config changed; regenerate the layout plan or explicitly replay its snapshot')
     # Construct both profiles during preflight, before any GPU/Isaac startup.
