@@ -1,0 +1,34 @@
+{
+  "package_structure_version": 1,
+  "task": "ICL025_pour_to_target_level",
+  "task_id": "ICL025",
+  "task_name": "Pour to a target level",
+  "purpose": "Pour liquid into the target cup and verify the final level, containment, and synchronized recording.",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "runner": {
+    "clean": [
+      "native/tools/collect_episode.py",
+      "{output}",
+      "--seed",
+      "{seed}"
+    ],
+    "hard": [
+      "native/tools/collect_episode.py",
+      "{output}",
+      "--hard",
+      "--hard-variant",
+      "{episode}"
+    ]
+  },
+  "required_files": [
+    "collection_tools/collect.py",
+    "configs/collection.json",
+    "native/tools/collect_episode.py",
+    "task_manifest.json"
+  ],
+  "entry_note": "The task-level episode entry preserves the target-level contract used by the final recordings.",
+  "source_origin": "local simulation implementation for ICL025_pour_to_target_level"
+}

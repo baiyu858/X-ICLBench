@@ -1,0 +1,292 @@
+{
+  "Room": {
+    "default": "Simple_Room_nolight",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "default_ori": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "Table": {
+    "default": "material_0122",
+    "scale": [
+      1.4,
+      1.1,
+      0.05
+    ],
+    "default_pos": [
+      0.0,
+      -0.05,
+      0.74
+    ],
+    "default_ori": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "Ground": {
+    "geometry": "cube",
+    "thickness": 0.1,
+    "axis": "Z",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": {
+      "type": "mdl",
+      "default": "material_0564"
+    },
+    "physics_material": {
+      "static_friction": 1.0,
+      "dynamic_friction": 1.0,
+      "restitution": 0.0,
+      "friction_combine_mode": "multiply",
+      "restitution_combine_mode": "multiply",
+      "compliant_contact_stiffness": 0.0,
+      "compliant_contact_damping": 0.0
+    }
+  },
+  "Background": {
+    "intensity": 1000,
+    "category_name": "brown_photostudio_02_4k.hdr"
+  },
+  "Geometry": {
+    "camera_stand": [
+      {
+        "category": "camera_stand",
+        "category_idx": 0,
+        "label": "camera_stand",
+        "default_pos": [
+          0.0,
+          -0.47,
+          0.715
+        ],
+        "default_ori": [
+          0.707,
+          -0.707,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "relative_plane": "Ground",
+        "physics": {
+          "type": "geometry",
+          "collision": false
+        },
+        "visual": {
+          "visible": true
+        }
+      }
+    ]
+  },
+  "Articulation": {
+    "laptop": [
+      {
+        "category": "laptop",
+        "category_idx": 0,
+        "label": "laptop",
+        "default_pos": [
+          -0.06748893108463896,
+          0.027870602847633635,
+          0.765
+        ],
+        "default_ori": [
+          0.9870874641655988,
+          0.0,
+          0.0,
+          0.16018220277898448
+        ],
+        "qpos": [
+          0.9870874641655988,
+          0.0,
+          0.0,
+          0.16018220277898448
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "xlim": [
+          -0.06748893108463896,
+          -0.06748893108463896
+        ],
+        "ylim": [
+          0.027870602847633635,
+          0.027870602847633635
+        ],
+        "zlim": [
+          0.765,
+          0.765
+        ],
+        "relative_plane": "Ground",
+        "rotate_rand": false,
+        "need_check_stable": false,
+        "physics": {
+          "type": "articulation",
+          "friction": 0.65,
+          "collision": true,
+          "fixed_base": false
+        },
+        "visual": {
+          "visible": true
+        }
+      }
+    ]
+  },
+  "_icl018": {
+    "session": "session_056",
+    "preview_id": "c6d9df977e34eae475da",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL018_open_close_laptop/hard/session_056/head/chunk_000.mp4",
+    "frames": [
+      0,
+      56,
+      113,
+      170,
+      226
+    ],
+    "seed": 28056,
+    "profile": "hard",
+    "center_px": [
+      556.7000122070312,
+      325.5999755859375
+    ],
+    "corners_px": [
+      [
+        330.9000549316406,
+        272.699951171875
+      ],
+      [
+        705.5999755859375,
+        147.8000030517578
+      ],
+      [
+        782.5,
+        378.5
+      ],
+      [
+        407.800048828125,
+        503.39996337890625
+      ]
+    ],
+    "long_side_px": 394.9684143066406,
+    "lid_axis_deg": -18.43494415283203,
+    "initial_hinge_deg": 0.0,
+    "workflow": "open_then_close",
+    "table_style": "purple",
+    "observed_lighting": "green",
+    "assigned_lighting": "native",
+    "episode_index": 56,
+    "batch_seed": 18075,
+    "clutter_observations": [
+      {
+        "asset_id": "pumpkin",
+        "center_px": [
+          345,
+          150
+        ],
+        "xy_m": [
+          -0.23900645363178563,
+          0.17014018733110164
+        ]
+      },
+      {
+        "asset_id": "green_long_pepper",
+        "center_px": [
+          645,
+          140
+        ],
+        "xy_m": [
+          0.004050956841216705,
+          0.17824210101353505
+        ]
+      },
+      {
+        "asset_id": "xylophone",
+        "center_px": [
+          1130,
+          110
+        ],
+        "xy_m": [
+          0.39699377043923717,
+          0.2025478420608353
+        ]
+      },
+      {
+        "asset_id": "mango",
+        "center_px": [
+          175,
+          335
+        ],
+        "xy_m": [
+          -0.3767389862331536,
+          0.020254784206083527
+        ]
+      },
+      {
+        "asset_id": "strawberry",
+        "center_px": [
+          295,
+          380
+        ],
+        "xy_m": [
+          -0.2795160220439527,
+          -0.01620382736486682
+        ]
+      },
+      {
+        "asset_id": "button_green",
+        "center_px": [
+          210,
+          500
+        ],
+        "xy_m": [
+          -0.3483822883446367,
+          -0.11342679155406776
+        ]
+      },
+      {
+        "asset_id": "button_yellow",
+        "center_px": [
+          525,
+          565
+        ],
+        "xy_m": [
+          -0.09317200734798423,
+          -0.16608923048988494
+        ]
+      },
+      {
+        "asset_id": "starfruit",
+        "center_px": [
+          1230,
+          505
+        ],
+        "xy_m": [
+          0.47801290726357126,
+          -0.11747774839528446
+        ]
+      }
+    ],
+    "clutter_reference_frame_group": 51,
+    "clutter_observation_method": "reviewed_group_anchors_excluding_this_session_laptop"
+  }
+}

@@ -1,0 +1,6305 @@
+{
+  "profile": "hard",
+  "records": [
+    {
+      "session_id": "session_000",
+      "candidate_episode_id": "episode000",
+      "seed": 71000,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_000/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.006934447011692417,
+          -0.39147428337124407,
+          -0.920162919761285
+        ],
+        "offset": -0.8112006705388757,
+        "right": [
+          0.9999759564332744,
+          -0.00271472294610045,
+          -0.006380974430593307
+        ],
+        "away": [
+          -4.336808689942018e-19,
+          -0.9201850442917971,
+          0.3914836960356117
+        ],
+        "support": 0.7502540134119081,
+        "session": "session_000",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            425.0,
+            400.0
+          ],
+          "table_xy_m": [
+            -0.20711101682814276,
+            -0.04184572244130076
+          ],
+          "center_patch_red_fraction": 0.0064
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            1065.0,
+            570.0
+          ],
+          "table_xy_m": [
+            0.3788512329588083,
+            -0.20693229489562562
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.6087736316399571,
+      "plane_inlier_fraction": 0.7502540134119081,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 0,
+      "table_style": "red_white_diamond",
+      "human_catalog_id": "de4aaab44496c6ae2138",
+      "human_head_stream": "f133d4bb033fb1083f6da865"
+    },
+    {
+      "session_id": "session_001",
+      "candidate_episode_id": "episode001",
+      "seed": 71001,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_001/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.002109848436913104,
+          -0.3958895012332886,
+          -0.9182957319691905
+        ],
+        "offset": -0.8107876365276068,
+        "right": [
+          0.9999977742673096,
+          -0.0008352687044522229,
+          -0.0019374691270075434
+        ],
+        "away": [
+          0.0,
+          -0.9182977758545696,
+          0.3958903823794544
+        ],
+        "support": 0.7436363636363637,
+        "session": "session_001",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            1095.0,
+            480.0
+          ],
+          "table_xy_m": [
+            0.4227105025758758,
+            -0.12336517615161927
+          ],
+          "center_patch_red_fraction": 1.0
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            585.0,
+            425.0
+          ],
+          "table_xy_m": [
+            -0.05206118174921986,
+            -0.06834117958454049
+          ],
+          "center_patch_red_fraction": 0.0048
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.4779495710167571,
+      "plane_inlier_fraction": 0.7436363636363637,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 1,
+      "table_style": "red_white_diamond",
+      "human_catalog_id": "df585726d28e6855a939",
+      "human_head_stream": "153cc47f429aac3c8109d789"
+    },
+    {
+      "session_id": "session_002",
+      "candidate_episode_id": "episode002",
+      "seed": 71002,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_002/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.0002182659999253195,
+          -0.39257964786757565,
+          -0.9197179852759886
+        ],
+        "offset": -0.8118799504287779,
+        "right": [
+          0.9999999761799765,
+          -8.568679143320763e-05,
+          -0.00020074317048727103
+        ],
+        "away": [
+          0.0,
+          -0.9197180071836935,
+          0.3925796572188324
+        ],
+        "support": 0.6703752181500873,
+        "session": "session_002",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            600.0,
+            455.0
+          ],
+          "table_xy_m": [
+            -0.03709961248501231,
+            -0.09840841583252437
+          ],
+          "center_patch_red_fraction": 0.592
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            710.0,
+            230.0
+          ],
+          "table_xy_m": [
+            0.0725401094828941,
+            0.15003609382466637
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.27156130617597524,
+      "plane_inlier_fraction": 0.6703752181500873,
+      "review_source": false,
+      "review_initial_grasp": true,
+      "episode_index": 2,
+      "table_style": "red_white_diamond",
+      "human_catalog_id": "5ab3c9d7747f4358b8fa",
+      "human_head_stream": "145105d3dc457419f8b2015c"
+    },
+    {
+      "session_id": "session_003",
+      "candidate_episode_id": "episode003",
+      "seed": 71003,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_003/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.005274872964307305,
+          -0.39147252714677044,
+          -0.9201746770067797
+        ],
+        "offset": -0.8121181101511586,
+        "right": [
+          0.9999860877608301,
+          -0.0020649965784418417,
+          -0.00485387205441219
+        ],
+        "away": [
+          -2.168404344971009e-19,
+          -0.9201874788750671,
+          0.39147797348196733
+        ],
+        "support": 0.7450317965023847,
+        "session": "session_003",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            705.0,
+            245.0
+          ],
+          "table_xy_m": [
+            0.06683714108616011,
+            0.13139183554000003
+          ],
+          "center_patch_red_fraction": 0.6952
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            1095.0,
+            475.0
+          ],
+          "table_xy_m": [
+            0.4230438934452924,
+            -0.11868469118852484
+          ],
+          "center_patch_red_fraction": 0.0016
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.43522582603384513,
+      "plane_inlier_fraction": 0.7450317965023847,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 3,
+      "table_style": "red_white_diamond",
+      "human_catalog_id": "fccc3ff42dc9267c1c34",
+      "human_head_stream": "ce6c5293574b4944529f349d"
+    },
+    {
+      "session_id": "session_004",
+      "candidate_episode_id": "episode004",
+      "seed": 71004,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_004/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.0020439228414853936,
+          -0.39354535600249024,
+          -0.9193029289349031
+        ],
+        "offset": -0.8118509716978861,
+        "right": [
+          0.9999979111875275,
+          -0.0008043780224888367,
+          -0.001878988179548417
+        ],
+        "away": [
+          -1.0842021724855044e-19,
+          -0.9193048491903382,
+          0.3935461780466555
+        ],
+        "support": 0.7545271629778671,
+        "session": "session_004",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            1100.0,
+            475.0
+          ],
+          "table_xy_m": [
+            0.4285182727101714,
+            -0.11842371378548794
+          ],
+          "center_patch_red_fraction": 0.9984
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            870.0,
+            290.0
+          ],
+          "table_xy_m": [
+            0.233258750299546,
+            0.07822428214928331
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.2771222030029123,
+      "plane_inlier_fraction": 0.7545271629778671,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 4,
+      "table_style": "red_white_diamond",
+      "human_catalog_id": "c8539e5d0c6829ca2d51",
+      "human_head_stream": "b317c9402051513acf833997"
+    },
+    {
+      "session_id": "session_005",
+      "candidate_episode_id": "episode005",
+      "seed": 71005,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_005/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.0011246671068144524,
+          -0.4022535091094524,
+          -0.9155276344999261
+        ],
+        "offset": -0.8080387151029824,
+        "right": [
+          0.9999993675617493,
+          -0.00045240157641215033,
+          -0.0010296644671009055
+        ],
+        "away": [
+          -5.421010862427522e-20,
+          -0.9155282135149877,
+          0.4022537635101189
+        ],
+        "support": 0.7421989528795812,
+        "session": "session_005",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            630.0,
+            505.0
+          ],
+          "table_xy_m": [
+            -0.008434056447090391,
+            -0.1473228708688242
+          ],
+          "center_patch_red_fraction": 0.9808
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            630.0,
+            180.0
+          ],
+          "table_xy_m": [
+            -0.011845006782553475,
+            0.21485653878271535
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.3621954711999153,
+      "plane_inlier_fraction": 0.7421989528795812,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 5,
+      "table_style": "red_white_diamond",
+      "human_catalog_id": "fd14f040faf05a851aec",
+      "human_head_stream": "5c96deeb88a3577441b5f1cf"
+    },
+    {
+      "session_id": "session_006",
+      "candidate_episode_id": "episode006",
+      "seed": 71006,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_006/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.0015178335484809249,
+          -0.3964526411829366,
+          -0.9180539197021015
+        ],
+        "offset": -0.8099679929791436,
+        "right": [
+          0.9999988480899961,
+          0.0006017498123329602,
+          0.001393454643772607
+        ],
+        "away": [
+          0.0,
+          -0.9180549772188138,
+          0.39645309786122607
+        ],
+        "support": 0.7018368218709953,
+        "session": "session_006",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            635.0,
+            205.0
+          ],
+          "table_xy_m": [
+            -0.006197419131771148,
+            0.1816381479722137
+          ],
+          "center_patch_red_fraction": 0.44
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            870.0,
+            340.0
+          ],
+          "table_xy_m": [
+            0.2279335912449395,
+            0.02206854278438911
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.2833368823852935,
+      "plane_inlier_fraction": 0.7018368218709953,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 6,
+      "table_style": "red_white_diamond",
+      "human_catalog_id": "31f2d7f67658ad897e6f",
+      "human_head_stream": "42bc5f5f548faf604ef32678"
+    },
+    {
+      "session_id": "session_007",
+      "candidate_episode_id": "episode007",
+      "seed": 71007,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_007/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.00208304160861059,
+          -0.397859725147096,
+          -0.917443894766069
+        ],
+        "offset": -0.8103192943031552,
+        "right": [
+          0.9999978304664748,
+          -0.0008287601598947252,
+          -0.001911077952511164
+        ],
+        "away": [
+          -1.0842021724855044e-19,
+          -0.9174458851956743,
+          0.3978605883189806
+        ],
+        "support": 0.7516611295681063,
+        "session": "session_007",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            825.0,
+            345.0
+          ],
+          "table_xy_m": [
+            0.1829680567197615,
+            0.016231040908221087
+          ],
+          "center_patch_red_fraction": 0.768
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            970.0,
+            180.0
+          ],
+          "table_xy_m": [
+            0.3538588329288014,
+            0.21368105181249922
+          ],
+          "center_patch_red_fraction": 0.0008
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.261132464851515,
+      "plane_inlier_fraction": 0.7516611295681063,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 7,
+      "table_style": "red_white_diamond",
+      "human_catalog_id": "e45b14727b17135f2e5a",
+      "human_head_stream": "27aa1bf6ec6f5d0ddc43c532"
+    },
+    {
+      "session_id": "session_008",
+      "candidate_episode_id": "episode008",
+      "seed": 71008,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_008/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.004257095379652008,
+          -0.39437384874093523,
+          -0.918940229050938
+        ],
+        "offset": -0.8124849529406843,
+        "right": [
+          0.9999909385284091,
+          -0.0016789023026561349,
+          -0.003912051652214015
+        ],
+        "away": [
+          0.0,
+          -0.9189485560771723,
+          0.39437742238074425
+        ],
+        "support": 0.7397346809854706,
+        "session": "session_008",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            960.0,
+            190.0
+          ],
+          "table_xy_m": [
+            0.3410797523618191,
+            0.1998720512924106
+          ],
+          "center_patch_red_fraction": 0.8072
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            335.0,
+            440.0
+          ],
+          "table_xy_m": [
+            -0.28899073959842775,
+            -0.08320349603244469
+          ],
+          "center_patch_red_fraction": 0.0008
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.6907391622981094,
+      "plane_inlier_fraction": 0.7397346809854706,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 8,
+      "table_style": "red_white_diamond",
+      "human_catalog_id": "41c91f4cc1304157fdb8",
+      "human_head_stream": "90a760494cdb7742228b72dd"
+    },
+    {
+      "session_id": "session_009",
+      "candidate_episode_id": "episode009",
+      "seed": 71009,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_009/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.0024488145124909426,
+          -0.39448597169691996,
+          -0.9188987003156661
+        ],
+        "offset": -0.8114755075529478,
+        "right": [
+          0.9999970016492467,
+          -0.0009660258689499008,
+          -0.0022502192197885614
+        ],
+        "away": [
+          -1.0842021724855044e-19,
+          -0.9189014555045375,
+          0.3944871545077768
+        ],
+        "support": 0.8254553339115351,
+        "session": "session_009",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            345.0,
+            460.0
+          ],
+          "table_xy_m": [
+            -0.2763087788000216,
+            -0.10325156864692814
+          ],
+          "center_patch_red_fraction": 0.9168
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            620.0,
+            555.0
+          ],
+          "table_xy_m": [
+            -0.017025179583612958,
+            -0.19337521628921023
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.27450001218026465,
+      "plane_inlier_fraction": 0.8254553339115351,
+      "review_source": false,
+      "review_initial_grasp": true,
+      "episode_index": 9,
+      "table_style": "red_white_diamond",
+      "human_catalog_id": "a09b8190ec2b49c0b3d1",
+      "human_head_stream": "33b4fb18a3dc3d93e516dd1d"
+    },
+    {
+      "session_id": "session_010",
+      "candidate_episode_id": "episode010",
+      "seed": 71010,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_010/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.004816886587403888,
+          -0.39466048278900157,
+          -0.9188143996087329
+        ],
+        "offset": -0.8116910259431022,
+        "right": [
+          0.9999883987345074,
+          -0.0019010568407898112,
+          -0.004425876103552576
+        ],
+        "away": [
+          -2.168404344971009e-19,
+          -0.9188250591421854,
+          0.3946650614031596
+        ],
+        "support": 0.8217946036394059,
+        "session": "session_010",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            615.0,
+            570.0
+          ],
+          "table_xy_m": [
+            -0.021314723439001072,
+            -0.20696991928855082
+          ],
+          "center_patch_red_fraction": 0.9976
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            270.0,
+            425.0
+          ],
+          "table_xy_m": [
+            -0.35309404568796265,
+            -0.06774457995670265
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.3598071897336802,
+      "plane_inlier_fraction": 0.8217946036394059,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 10,
+      "table_style": "red_white_diamond",
+      "human_catalog_id": "d2af80406aa8a67fc6c5",
+      "human_head_stream": "0a20d12ba2c14a7a9c09c015"
+    },
+    {
+      "session_id": "session_011",
+      "candidate_episode_id": "episode011",
+      "seed": 71011,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_011/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.00881606170770821,
+          -0.3949696146108126,
+          -0.918651882156757
+        ],
+        "offset": -0.8116562761678405,
+        "right": [
+          0.9999611377728467,
+          -0.003482211821585461,
+          -0.008099206434196468
+        ],
+        "away": [
+          -4.336808689942018e-19,
+          -0.9186875844023451,
+          0.39498496460622934
+        ],
+        "support": 0.8020810752221982,
+        "session": "session_011",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            265.0,
+            430.0
+          ],
+          "table_xy_m": [
+            -0.35774161846592634,
+            -0.07232943842899385
+          ],
+          "center_patch_red_fraction": 0.854
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            875.0,
+            340.0
+          ],
+          "table_xy_m": [
+            0.23258927237669194,
+            0.02091341064810695
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.5976493868373448,
+      "plane_inlier_fraction": 0.8020810752221982,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 11,
+      "table_style": "red_white_diamond",
+      "human_catalog_id": "0afde87f11bc02f4f169",
+      "human_head_stream": "857b2da30f19abe1e6fe024b"
+    },
+    {
+      "session_id": "session_012",
+      "candidate_episode_id": "episode012",
+      "seed": 71012,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_012/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.0096987896299027,
+          -0.3974478820651413,
+          -0.917573492708703
+        ],
+        "offset": -0.8098361040873019,
+        "right": [
+          0.9999529656337416,
+          -0.0038549447118816685,
+          -0.008899770870839525
+        ],
+        "away": [
+          0.0,
+          -0.9176166522264085,
+          0.39746657665368307
+        ],
+        "support": 0.7316919191919192,
+        "session": "session_012",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            875.0,
+            360.0
+          ],
+          "table_xy_m": [
+            0.23019179023543562,
+            -0.0010376371907195813
+          ],
+          "center_patch_red_fraction": 0.5488
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            650.0,
+            185.0
+          ],
+          "table_xy_m": [
+            0.009704663353577753,
+            0.2074514279592714
+          ],
+          "center_patch_red_fraction": 0.0008
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.3034505946735542,
+      "plane_inlier_fraction": 0.7316919191919192,
+      "review_source": false,
+      "review_initial_grasp": true,
+      "episode_index": 12,
+      "table_style": "red_white_diamond",
+      "human_catalog_id": "9f10c83d8b9611b10f24",
+      "human_head_stream": "1175357b503f18661b0a6006"
+    },
+    {
+      "session_id": "session_013",
+      "candidate_episode_id": "episode013",
+      "seed": 71013,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_013/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.01034530434161225,
+          -0.3870716835664765,
+          -0.9219915869784783
+        ],
+        "offset": -0.8132993530074065,
+        "right": [
+          0.9999464859071607,
+          -0.004004588670445326,
+          -0.009538794027607588
+        ],
+        "away": [
+          -4.336808689942018e-19,
+          -0.9220409291623632,
+          0.38709239846502536
+        ],
+        "support": 0.6518518518518519,
+        "session": "session_013",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            650.0,
+            190.0
+          ],
+          "table_xy_m": [
+            0.009703618490693863,
+            0.1992223342508578
+          ],
+          "center_patch_red_fraction": 0.8276
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            470.0,
+            605.0
+          ],
+          "table_xy_m": [
+            -0.1488102682557328,
+            -0.236906154769011
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.4640417128084638,
+      "plane_inlier_fraction": 0.6518518518518519,
+      "review_source": false,
+      "review_initial_grasp": true,
+      "episode_index": 13,
+      "table_style": "red_white_diamond",
+      "human_catalog_id": "ba96a7c826f43a8b559e",
+      "human_head_stream": "1253a489821080d0ba403fc2"
+    },
+    {
+      "session_id": "session_014",
+      "candidate_episode_id": "episode014",
+      "seed": 71014,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_014/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.006158718584014222,
+          -0.39335559802251346,
+          -0.9193657834016629
+        ],
+        "offset": -0.8121674841324036,
+        "right": [
+          0.9999810349128643,
+          -0.0024226123767221025,
+          -0.005662222520286094
+        ],
+        "away": [
+          0.0,
+          -0.9193832195845335,
+          0.39336305818718803
+        ],
+        "support": 0.8071400079776625,
+        "session": "session_014",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            465.0,
+            615.0
+          ],
+          "table_xy_m": [
+            -0.15231634659116505,
+            -0.24630623420164882
+          ],
+          "center_patch_red_fraction": 0.9472
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            935.0,
+            205.0
+          ],
+          "table_xy_m": [
+            0.31149235208146353,
+            0.18014928570805414
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.6300657262745311,
+      "plane_inlier_fraction": 0.8071400079776625,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 14,
+      "table_style": "red_white_diamond",
+      "human_catalog_id": "5600f13a353591e53c57",
+      "human_head_stream": "7fe43b37cff60eae77b3c110"
+    },
+    {
+      "session_id": "session_015",
+      "candidate_episode_id": "episode015",
+      "seed": 71015,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_015/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.02700287844326505,
+          -0.3516226782190369,
+          -0.9357522838432456
+        ],
+        "offset": -0.811528955342615,
+        "right": [
+          0.999635355795191,
+          -0.00949828793349451,
+          -0.02527722236627634
+        ],
+        "away": [
+          0.0,
+          -0.9360936249587453,
+          0.3517509421616322
+        ],
+        "support": 0.7927472064094455,
+        "session": "session_015",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            460.0,
+            595.0
+          ],
+          "table_xy_m": [
+            -0.15790473891127732,
+            -0.22252533364795765
+          ],
+          "center_patch_red_fraction": 1.0
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            865.0,
+            440.0
+          ],
+          "table_xy_m": [
+            0.20886315703445107,
+            -0.08244138878441407
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.39260947658581674,
+      "plane_inlier_fraction": 0.7927472064094455,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 15,
+      "table_style": "yellow_white_woven",
+      "human_catalog_id": "4e7e36a532a7663dfb02",
+      "human_head_stream": "254f35c8e5adb5dda2fff426"
+    },
+    {
+      "session_id": "session_016",
+      "candidate_episode_id": "episode016",
+      "seed": 71016,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_016/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.027649666371828335,
+          -0.3516531517619401,
+          -0.9357219441722101
+        ],
+        "offset": -0.811947843031824,
+        "right": [
+          0.9996176748885178,
+          -0.00972681112896881,
+          -0.025882295024490843
+        ],
+        "away": [
+          1.734723475976807e-18,
+          -0.9360798309979526,
+          0.3517876490140675
+        ],
+        "support": 0.7953924248340491,
+        "session": "session_016",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            885.0,
+            455.0
+          ],
+          "table_xy_m": [
+            0.22605077850508543,
+            -0.09712577782060931
+          ],
+          "center_patch_red_fraction": 0.8128
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            1210.0,
+            625.0
+          ],
+          "table_xy_m": [
+            0.48798078461864236,
+            -0.2502086327516384
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.303383731561998,
+      "plane_inlier_fraction": 0.7953924248340491,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 16,
+      "table_style": "yellow_white_woven",
+      "human_catalog_id": "3f0411f868503e912105",
+      "human_head_stream": "b19fa9e1bcd0b20c4766bd6a"
+    },
+    {
+      "session_id": "session_017",
+      "candidate_episode_id": "episode017",
+      "seed": 71017,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_017/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.02758892133814823,
+          -0.35237464384271705,
+          -0.9354522765999961
+        ],
+        "offset": -0.8110380847809848,
+        "right": [
+          0.9996193532637299,
+          -0.009725338248798248,
+          -0.0258179467918925
+        ],
+        "away": [
+          0.0,
+          -0.9358084890471259,
+          0.35250882517652693
+        ],
+        "support": 0.7981784309666735,
+        "session": "session_017",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            850.0,
+            455.0
+          ],
+          "table_xy_m": [
+            0.1938580608216304,
+            -0.09681377762599994
+          ],
+          "center_patch_red_fraction": 0.8512
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            210.0,
+            255.0
+          ],
+          "table_xy_m": [
+            -0.4407373485844994,
+            0.1212013067332104
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.6710006785745355,
+      "plane_inlier_fraction": 0.7981784309666735,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 17,
+      "table_style": "yellow_white_woven",
+      "human_catalog_id": "c2b06a1050abcbea9aa5",
+      "human_head_stream": "05a7122082b48002e6b484b3"
+    },
+    {
+      "session_id": "session_018",
+      "candidate_episode_id": "episode018",
+      "seed": 71018,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_018/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.02683679970795909,
+          -0.351381726115668,
+          -0.9358475670393169
+        ],
+        "offset": -0.8112649553023763,
+        "right": [
+          0.9996398282288651,
+          -0.009433358634290182,
+          -0.02512420274241505
+        ],
+        "away": [
+          0.0,
+          -0.9361847543604045,
+          0.35150832949327027
+        ],
+        "support": 0.7961246840775064,
+        "session": "session_018",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            400.0,
+            570.0
+          ],
+          "table_xy_m": [
+            -0.21330101080062652,
+            -0.2002699533028674
+          ],
+          "center_patch_red_fraction": 0.8572
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            910.0,
+            240.0
+          ],
+          "table_xy_m": [
+            0.2710158148581387,
+            0.12753034282402473
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.5848211878489535,
+      "plane_inlier_fraction": 0.7961246840775064,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 18,
+      "table_style": "yellow_white_woven",
+      "human_catalog_id": "c734101b47bc9ab1f2d8",
+      "human_head_stream": "3f122aac4bf278efbfe8c15f"
+    },
+    {
+      "session_id": "session_019",
+      "candidate_episode_id": "episode019",
+      "seed": 71019,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_019/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.028714199725073507,
+          -0.3473539369712116,
+          -0.9372943706246974
+        ],
+        "offset": -0.8127316311232315,
+        "right": [
+          0.9995876623559079,
+          -0.009978104669653954,
+          -0.026924759851349483
+        ],
+        "away": [
+          0.0,
+          -0.9376810118040146,
+          0.3474972231575369
+        ],
+        "support": 0.7927264614011602,
+        "session": "session_019",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            675.0,
+            450.0
+          ],
+          "table_xy_m": [
+            0.03289152205345078,
+            -0.09056262404770382
+          ],
+          "center_patch_red_fraction": 0.5464
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            885.0,
+            280.0
+          ],
+          "table_xy_m": [
+            0.24185410765736254,
+            0.08256202173125099
+          ],
+          "center_patch_red_fraction": 0.0016
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.2713623134452548,
+      "plane_inlier_fraction": 0.7927264614011602,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 19,
+      "table_style": "yellow_white_woven",
+      "human_catalog_id": "dfd5b454795ea80be533",
+      "human_head_stream": "6dec2712c200bdee8c14e53b"
+    },
+    {
+      "session_id": "session_020",
+      "candidate_episode_id": "episode020",
+      "seed": 71020,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_020/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.030366973166034327,
+          -0.35101774947031317,
+          -0.9358762666600376
+        ],
+        "offset": -0.8116108600872264,
+        "right": [
+          0.9995388171255448,
+          -0.010664264755240533,
+          -0.02843284221629599
+        ],
+        "away": [
+          0.0,
+          -0.9363080759098613,
+          0.3511797075372855
+        ],
+        "support": 0.8453815261044176,
+        "session": "session_020",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            925.0,
+            275.0
+          ],
+          "table_xy_m": [
+            0.2816313504253454,
+            0.08743337129990575
+          ],
+          "center_patch_red_fraction": 0.7736
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            375.0,
+            425.0
+          ],
+          "table_xy_m": [
+            -0.25090082562415483,
+            -0.06349556176194991
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.5535070562903476,
+      "plane_inlier_fraction": 0.8453815261044176,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 20,
+      "table_style": "yellow_white_woven",
+      "human_catalog_id": "5a79a0e38b4cdc1e60ce",
+      "human_head_stream": "f6f710ce2abb6c30539134e1"
+    },
+    {
+      "session_id": "session_021",
+      "candidate_episode_id": "episode021",
+      "seed": 71021,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_021/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.029751958294910324,
+          -0.35003949267822804,
+          -0.9362623427988476
+        ],
+        "offset": -0.8120803328861399,
+        "right": [
+          0.9995573125026989,
+          -0.010418972736699467,
+          -0.027867974980145156
+        ],
+        "away": [
+          -1.734723475976807e-18,
+          -0.9366769979948695,
+          0.3501945194135958
+        ],
+        "support": 0.8502606882168926,
+        "session": "session_021",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            635.0,
+            610.0
+          ],
+          "table_xy_m": [
+            -0.0033424105550122958,
+            -0.23594836062417754
+          ],
+          "center_patch_red_fraction": 0.6568
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            895.0,
+            280.0
+          ],
+          "table_xy_m": [
+            0.2517544215748286,
+            0.08241916893203227
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.40796112270460816,
+      "plane_inlier_fraction": 0.8502606882168926,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 21,
+      "table_style": "yellow_white_woven",
+      "human_catalog_id": "cb073eaa2f8403cd84bf",
+      "human_head_stream": "a0d507f956393c626f09209d"
+    },
+    {
+      "session_id": "session_022",
+      "candidate_episode_id": "episode022",
+      "seed": 71022,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_022/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.029279113917593007,
+          -0.3479691353313507,
+          -0.9370486723457605
+        ],
+        "offset": -0.8123700517142662,
+        "right": [
+          0.9995712748414695,
+          -0.010192597776270424,
+          -0.02744772235305792
+        ],
+        "away": [
+          0.0,
+          -0.9374505809947119,
+          0.34811838244004967
+        ],
+        "support": 0.758188005104211,
+        "session": "session_022",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            895.0,
+            285.0
+          ],
+          "table_xy_m": [
+            0.2510827469950008,
+            0.07686228583951923
+          ],
+          "center_patch_red_fraction": 0.872
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            865.0,
+            585.0
+          ],
+          "table_xy_m": [
+            0.1979642528375274,
+            -0.2150004807234549
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.2966571235068369,
+      "plane_inlier_fraction": 0.758188005104211,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 22,
+      "table_style": "yellow_white_woven",
+      "human_catalog_id": "e0a263c305040e9eeea6",
+      "human_head_stream": "d81a9b6ca9e7c691a790bbbf"
+    },
+    {
+      "session_id": "session_023",
+      "candidate_episode_id": "episode023",
+      "seed": 71023,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_023/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.030023152617661815,
+          -0.35142899972875885,
+          -0.9357330113106734
+        ],
+        "offset": -0.8116876016182999,
+        "right": [
+          0.9995492035447262,
+          -0.010555764994571015,
+          -0.02810632523975347
+        ],
+        "away": [
+          0.0,
+          -0.9361550266782867,
+          0.3515874941248289
+        ],
+        "support": 0.7760781814319099,
+        "session": "session_023",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            865.0,
+            585.0
+          ],
+          "table_xy_m": [
+            0.19788728869274932,
+            -0.21530139161353384
+          ],
+          "center_patch_red_fraction": 0.9936
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            915.0,
+            310.0
+          ],
+          "table_xy_m": [
+            0.26807837475934704,
+            0.049462747022357194
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.27391027302898635,
+      "plane_inlier_fraction": 0.7760781814319099,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 23,
+      "table_style": "yellow_white_woven",
+      "human_catalog_id": "3304e2d4236ef810c31b",
+      "human_head_stream": "2f02ed43a728015bbbd6aaf6"
+    },
+    {
+      "session_id": "session_024",
+      "candidate_episode_id": "episode024",
+      "seed": 71024,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_024/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.030535915173118926,
+          -0.35021404995120764,
+          -0.9361718202879816
+        ],
+        "offset": -0.8117783243915712,
+        "right": [
+          0.9995336702105337,
+          -0.010699095828849857,
+          -0.0286002004172174
+        ],
+        "away": [
+          1.734723475976807e-18,
+          -0.9366085887739969,
+          0.3503774413896846
+        ],
+        "support": 0.7792748167228056,
+        "session": "session_024",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            915.0,
+            285.0
+          ],
+          "table_xy_m": [
+            0.27065132662611513,
+            0.07650176833332735
+          ],
+          "center_patch_red_fraction": 0.576
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            130.0,
+            245.0
+          ],
+          "table_xy_m": [
+            -0.5274330203124759,
+            0.13485845909377792
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.800215051211178,
+      "plane_inlier_fraction": 0.7792748167228056,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 24,
+      "table_style": "yellow_white_woven",
+      "human_catalog_id": "21c07916204c40bcd8eb",
+      "human_head_stream": "cbbd4c6d2d55e53fb1c92446"
+    },
+    {
+      "session_id": "session_025",
+      "candidate_episode_id": "episode025",
+      "seed": 71025,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_025/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.029755546614386837,
+          -0.35187203682558965,
+          -0.9355750515837251
+        ],
+        "offset": -0.8106836104858715,
+        "right": [
+          0.9995572056894388,
+          -0.01047478296836583,
+          -0.027850879269541585
+        ],
+        "away": [
+          1.734723475976807e-18,
+          -0.9359895024101375,
+          0.3520279127825285
+        ],
+        "support": 0.7713455520786768,
+        "session": "session_025",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            440.0,
+            485.0
+          ],
+          "table_xy_m": [
+            -0.1838553483205707,
+            -0.12237481113354744
+          ],
+          "center_patch_red_fraction": 0.9604
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            905.0,
+            370.0
+          ],
+          "table_xy_m": [
+            0.2520321625653124,
+            -0.013328327235532646
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.4493206625527151,
+      "plane_inlier_fraction": 0.7713455520786768,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 25,
+      "table_style": "yellow_white_woven",
+      "human_catalog_id": "f6df13f5fe647847ebbf",
+      "human_head_stream": "531988db0d09e58a9262aec2"
+    },
+    {
+      "session_id": "session_026",
+      "candidate_episode_id": "episode026",
+      "seed": 71026,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_026/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.03105199133488346,
+          -0.34998365797702263,
+          -0.9362410015499002
+        ],
+        "offset": -0.8120817630530442,
+        "right": [
+          0.9995177706444934,
+          -0.010872932762211709,
+          -0.02908617367427521
+        ],
+        "away": [
+          1.734723475976807e-18,
+          -0.9366927022680225,
+          0.35015251179711554
+        ],
+        "support": 0.8298253470667264,
+        "session": "session_026",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            905.0,
+            390.0
+          ],
+          "table_xy_m": [
+            0.25023027654455754,
+            -0.033722877221198606
+          ],
+          "center_patch_red_fraction": 0.8184
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            375.0,
+            360.0
+          ],
+          "table_xy_m": [
+            -0.25818712401300614,
+            0.0032398755946233464
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.5097592552229274,
+      "plane_inlier_fraction": 0.8298253470667264,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 26,
+      "table_style": "yellow_white_woven",
+      "human_catalog_id": "3460e4175c97ad81a090",
+      "human_head_stream": "2d13bb291f06bcbbcaa34178"
+    },
+    {
+      "session_id": "session_027",
+      "candidate_episode_id": "episode027",
+      "seed": 71027,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_027/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.03145280785027131,
+          -0.34990734295970266,
+          -0.9362561466934223
+        ],
+        "offset": -0.8117244766371019,
+        "right": [
+          0.9995052380444706,
+          -0.011011016255445422,
+          -0.029462461585692483
+        ],
+        "away": [
+          -1.734723475976807e-18,
+          -0.9367195999144586,
+          0.35008054949696454
+        ],
+        "support": 0.835715856608753,
+        "session": "session_027",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            435.0,
+            400.0
+          ],
+          "table_xy_m": [
+            -0.19574882361281207,
+            -0.03880543834338773
+          ],
+          "center_patch_red_fraction": 0.0096
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            975.0,
+            350.0
+          ],
+          "table_xy_m": [
+            0.3203413739101916,
+            0.006259220628144259
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.5180539696475198,
+      "plane_inlier_fraction": 0.835715856608753,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 27,
+      "table_style": "yellow_white_woven",
+      "human_catalog_id": "2b1eaed0a62677b17baa",
+      "human_head_stream": "03526fd3bc3b954067a3fb3d"
+    },
+    {
+      "session_id": "session_028",
+      "candidate_episode_id": "episode028",
+      "seed": 71028,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_028/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.030960468050602,
+          -0.3533084069304396,
+          -0.934994448652163
+        ],
+        "offset": -0.810740699626327,
+        "right": [
+          0.9995206098015627,
+          -0.01094384001441514,
+          -0.02896174973393757
+        ],
+        "away": [
+          1.734723475976807e-18,
+          -0.9354428908052129,
+          0.3534778607522488
+        ],
+        "support": 0.7563419313579194,
+        "session": "session_028",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            950.0,
+            370.0
+          ],
+          "table_xy_m": [
+            0.2944618188902847,
+            -0.013995508286394391
+          ],
+          "center_patch_red_fraction": 0.9272
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            540.0,
+            575.0
+          ],
+          "table_xy_m": [
+            -0.08784148003094934,
+            -0.20529396411787817
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.42749375617612073,
+      "plane_inlier_fraction": 0.7563419313579194,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 28,
+      "table_style": "yellow_white_woven",
+      "human_catalog_id": "b3b75152f5476ca649b6",
+      "human_head_stream": "11878c3b4882ba4eab5503ce"
+    },
+    {
+      "session_id": "session_029",
+      "candidate_episode_id": "episode029",
+      "seed": 71029,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_029/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          -0.031312304049410655,
+          -0.35141166142424984,
+          -0.935697271466667
+        ],
+        "offset": -0.8111763778359985,
+        "right": [
+          0.9995096495857942,
+          -0.011008907011137528,
+          -0.02931321120762558
+        ],
+        "away": [
+          0.0,
+          -0.9361563161040299,
+          0.3515840608140982
+        ],
+        "support": 0.7568838146406984,
+        "session": "session_029",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            510.0,
+            415.0
+          ],
+          "table_xy_m": [
+            -0.12287670799644966,
+            -0.05473911709666145
+          ],
+          "center_patch_red_fraction": 0.6196
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            925.0,
+            325.0
+          ],
+          "table_xy_m": [
+            0.2757882338491529,
+            0.033122455862876925
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.4082320318883392,
+      "plane_inlier_fraction": 0.7568838146406984,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 29,
+      "table_style": "yellow_white_woven",
+      "human_catalog_id": "0a121dd644934ada5bc4",
+      "human_head_stream": "fe3e30d8914f9c213cbd58a0"
+    },
+    {
+      "session_id": "session_030",
+      "candidate_episode_id": "episode030",
+      "seed": 71030,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_030/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.02225002260986658,
+          -0.3310954990121933,
+          -0.9433348859380357
+        ],
+        "offset": -0.810684043484115,
+        "right": [
+          0.9997524376033601,
+          0.007368706553700929,
+          0.020994419969720974
+        ],
+        "away": [
+          -8.673617379884035e-19,
+          -0.9435684780118462,
+          0.3311774861043665
+        ],
+        "support": 0.7241456332365424,
+        "session": "session_030",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            850.0,
+            370.0
+          ],
+          "table_xy_m": [
+            0.20064038249368799,
+            -0.00854634325552897
+          ],
+          "center_patch_red_fraction": 0.1188
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            485.0,
+            310.0
+          ],
+          "table_xy_m": [
+            -0.15036174109971842,
+            0.050680429824000055
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.35596390465396205,
+      "plane_inlier_fraction": 0.7241456332365424,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 30,
+      "table_style": "beige",
+      "human_catalog_id": "f51e62ea7d743c6e280f",
+      "human_head_stream": "4e5c386625611db258765bbd"
+    },
+    {
+      "session_id": "session_031",
+      "candidate_episode_id": "episode031",
+      "seed": 71031,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_031/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.025145954585077596,
+          -0.33168809361315116,
+          -0.9430539165515821
+        ],
+        "offset": -0.810232899033217,
+        "right": [
+          0.9996837904897754,
+          0.008343251954021327,
+          0.0237214919182269
+        ],
+        "away": [
+          0.0,
+          -0.9433522134929799,
+          0.3317930097182501
+        ],
+        "support": 0.7259793412590139,
+        "session": "session_031",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            490.0,
+            330.0
+          ],
+          "table_xy_m": [
+            -0.1442005753782233,
+            0.029531674179789
+          ],
+          "center_patch_red_fraction": 0.3776
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            1210.0,
+            560.0
+          ],
+          "table_xy_m": [
+            0.5128283069097339,
+            -0.18783814337501634
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.6920524472497527,
+      "plane_inlier_fraction": 0.7259793412590139,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 31,
+      "table_style": "beige",
+      "human_catalog_id": "3af0a58cf682ce2e9908",
+      "human_head_stream": "c1196ebb5d747780e5ec6357"
+    },
+    {
+      "session_id": "session_032",
+      "candidate_episode_id": "episode032",
+      "seed": 71032,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_032/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.021459698633797576,
+          -0.3251321958936743,
+          -0.9454250560080918
+        ],
+        "offset": -0.8111730697474535,
+        "right": [
+          0.9997697141514873,
+          0.006978846069511845,
+          0.020293210021863777
+        ],
+        "away": [
+          0.0,
+          -0.9456428241682454,
+          0.32520708648352753
+        ],
+        "support": 0.6887068461088356,
+        "session": "session_032",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            1200.0,
+            580.0
+          ],
+          "table_xy_m": [
+            0.49905319867190623,
+            -0.20544731394187943
+          ],
+          "center_patch_red_fraction": 0.994
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            540.0,
+            285.0
+          ],
+          "table_xy_m": [
+            -0.09807612849684938,
+            0.07767431914074421
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.6608489180473723,
+      "plane_inlier_fraction": 0.6887068461088356,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 32,
+      "table_style": "beige",
+      "human_catalog_id": "578cfee9b59b896e16f0",
+      "human_head_stream": "9401a6ce38385915451a6195"
+    },
+    {
+      "session_id": "session_033",
+      "candidate_episode_id": "episode033",
+      "seed": 71033,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_033/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.016625752659760542,
+          -0.33258235656711194,
+          -0.9429276538784737
+        ],
+        "offset": -0.8097736951390284,
+        "right": [
+          0.9998617826222264,
+          0.00553019636852572,
+          0.01567904906647975
+        ],
+        "away": [
+          8.673617379884035e-19,
+          -0.9430580008824438,
+          0.33262833158287647
+        ],
+        "support": 0.6946241356234665,
+        "session": "session_033",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            540.0,
+            310.0
+          ],
+          "table_xy_m": [
+            -0.09724278175181074,
+            0.05145307143932327
+          ],
+          "center_patch_red_fraction": 0.634
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            850.0,
+            280.0
+          ],
+          "table_xy_m": [
+            0.20717774924766155,
+            0.08617377825266913
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.30639416961753535,
+      "plane_inlier_fraction": 0.6946241356234665,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 33,
+      "table_style": "beige",
+      "human_catalog_id": "2d7d04af1427c7a044fa",
+      "human_head_stream": "36a47508e7f507fdd5686ec5"
+    },
+    {
+      "session_id": "session_034",
+      "candidate_episode_id": "episode034",
+      "seed": 71034,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_034/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.014280102676676312,
+          -0.3326337827247107,
+          -0.9429479546919829
+        ],
+        "offset": -0.809823259625502,
+        "right": [
+          0.999898034135253,
+          0.00475052896283381,
+          0.0134667667622817
+        ],
+        "away": [
+          8.673617379884035e-19,
+          -0.9430441130004595,
+          0.3326677034747689
+        ],
+        "support": 0.6935771632471008,
+        "session": "session_034",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            850.0,
+            285.0
+          ],
+          "table_xy_m": [
+            0.2066696953577594,
+            0.08047994093610543
+          ],
+          "center_patch_red_fraction": 0.5224
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            390.0,
+            505.0
+          ],
+          "table_xy_m": [
+            -0.22399288513927615,
+            -0.14102932528294193
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.4842898029705627,
+      "plane_inlier_fraction": 0.6935771632471008,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 34,
+      "table_style": "beige",
+      "human_catalog_id": "eff58ba2ff2c8db09e2e",
+      "human_head_stream": "8cb4a3a4d55730d1a43b8301"
+    },
+    {
+      "session_id": "session_035",
+      "candidate_episode_id": "episode035",
+      "seed": 71035,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_035/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.016414609002746383,
+          -0.31854225428027244,
+          -0.9477665286605818
+        ],
+        "offset": -0.8138480830235933,
+        "right": [
+          0.9998652712297227,
+          0.005229451112381683,
+          0.015559313280998383
+        ],
+        "away": [
+          -8.673617379884035e-19,
+          -0.9478942372855241,
+          0.3185851768693806
+        ],
+        "support": 0.6544546211490425,
+        "session": "session_035",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            400.0,
+            515.0
+          ],
+          "table_xy_m": [
+            -0.21458001703933982,
+            -0.14961371055320014
+          ],
+          "center_patch_red_fraction": 0.9928
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            505.0,
+            175.0
+          ],
+          "table_xy_m": [
+            -0.13857378976971582,
+            0.20069644358073194
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.35846080772254724,
+      "plane_inlier_fraction": 0.6544546211490425,
+      "review_source": false,
+      "review_initial_grasp": true,
+      "episode_index": 35,
+      "table_style": "beige",
+      "human_catalog_id": "0cff1469d012335afe2b",
+      "human_head_stream": "79bbcb44dfc1f17f30ed93f0"
+    },
+    {
+      "session_id": "session_036",
+      "candidate_episode_id": "episode036",
+      "seed": 71036,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_036/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.016683600391750476,
+          -0.3246762790319514,
+          -0.9456780484456299
+        ],
+        "offset": -0.8117993092176558,
+        "right": [
+          0.9998608190533163,
+          0.0054175233120728064,
+          0.015779510866777983
+        ],
+        "away": [
+          -8.673617379884035e-19,
+          -0.9458096871332677,
+          0.3247214740741216
+        ],
+        "support": 0.6766859344894027,
+        "session": "session_036",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            515.0,
+            200.0
+          ],
+          "table_xy_m": [
+            -0.1271824014296087,
+            0.17243213419368178
+          ],
+          "center_patch_red_fraction": 0.4688
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            1100.0,
+            390.0
+          ],
+          "table_xy_m": [
+            0.43719997956488266,
+            -0.02777794728460788
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.5988418394722889,
+      "plane_inlier_fraction": 0.6766859344894027,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 36,
+      "table_style": "beige",
+      "human_catalog_id": "ac16aea86da34c4a2146",
+      "human_head_stream": "9453c2d62f93fa5de50dfe61"
+    },
+    {
+      "session_id": "session_037",
+      "candidate_episode_id": "episode037",
+      "seed": 71037,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_037/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.016198294830132257,
+          -0.3350949707899224,
+          -0.9420451028458761
+        ],
+        "offset": -0.8099647650702088,
+        "right": [
+          0.9998687990154488,
+          0.005428679381029322,
+          0.015261526646501537
+        ],
+        "away": [
+          0.0,
+          -0.942168716309069,
+          0.3351389413489888
+        ],
+        "support": 0.6882113821138212,
+        "session": "session_037",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            1085.0,
+            400.0
+          ],
+          "table_xy_m": [
+            0.42175017980220136,
+            -0.03808102218654708
+          ],
+          "center_patch_red_fraction": 0.9872
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            810.0,
+            370.0
+          ],
+          "table_xy_m": [
+            0.16216284403672795,
+            -0.009233336919913952
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.26118532469313693,
+      "plane_inlier_fraction": 0.6882113821138212,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 37,
+      "table_style": "beige",
+      "human_catalog_id": "789e88bd637cbc591985",
+      "human_head_stream": "1919fbef60a56f90e361cb8b"
+    },
+    {
+      "session_id": "session_038",
+      "candidate_episode_id": "episode038",
+      "seed": 71038,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_038/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.018851858704423755,
+          -0.32787163992121954,
+          -0.9445341683384243
+        ],
+        "offset": -0.8113477246039638,
+        "right": [
+          0.9998222879209028,
+          0.006182088460776061,
+          0.017809389626674384
+        ],
+        "away": [
+          0.0,
+          -0.9447020533044446,
+          0.32792991702857294
+        ],
+        "support": 0.6654867256637168,
+        "session": "session_038",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            800.0,
+            390.0
+          ],
+          "table_xy_m": [
+            0.15141879345716944,
+            -0.029314497422074298
+          ],
+          "center_patch_red_fraction": 0.0876
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            500.0,
+            525.0
+          ],
+          "table_xy_m": [
+            -0.12444484357611238,
+            -0.15881974456848308
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.3047496600091339,
+      "plane_inlier_fraction": 0.6654867256637168,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 38,
+      "table_style": "beige",
+      "human_catalog_id": "579e0a433f581af9b1c0",
+      "human_head_stream": "9c0efeb7ca99d1ffac4c7190"
+    },
+    {
+      "session_id": "session_039",
+      "candidate_episode_id": "episode039",
+      "seed": 71039,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_039/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.020784387005402433,
+          -0.33820340276038835,
+          -0.9408434873123714
+        ],
+        "offset": -0.8086071651145915,
+        "right": [
+          0.9997839812963647,
+          0.007030869208767809,
+          0.019559080278978926
+        ],
+        "away": [
+          0.0,
+          -0.9410467710159066,
+          0.3382764768063784
+        ],
+        "support": 0.7426926483613817,
+        "session": "session_039",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            500.0,
+            525.0
+          ],
+          "table_xy_m": [
+            -0.12422194916178637,
+            -0.15935006292644968
+          ],
+          "center_patch_red_fraction": 1.0
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            590.0,
+            285.0
+          ],
+          "table_xy_m": [
+            -0.049446775009812545,
+            0.07885478692177365
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.24966553058176177,
+      "plane_inlier_fraction": 0.7426926483613817,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 39,
+      "table_style": "beige",
+      "human_catalog_id": "dbfe226c2b4b08ce2732",
+      "human_head_stream": "b2570cd6da7eddd86f2bc182"
+    },
+    {
+      "session_id": "session_040",
+      "candidate_episode_id": "episode040",
+      "seed": 71040,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_040/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.013476919023345312,
+          -0.3496386940901125,
+          -0.9367876793855687
+        ],
+        "offset": -0.8029479676495174,
+        "right": [
+          0.9999091822028829,
+          0.004712480344764518,
+          0.012626158377036734
+        ],
+        "away": [
+          0.0,
+          -0.9368727641061838,
+          0.34967045039013384
+        ],
+        "support": 0.7293802942487739,
+        "session": "session_040",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            945.0,
+            390.0
+          ],
+          "table_xy_m": [
+            0.2882565144179382,
+            -0.029068453671529822
+          ],
+          "center_patch_red_fraction": 0.9528
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            500.0,
+            290.0
+          ],
+          "table_xy_m": [
+            -0.13725717062153378,
+            0.07326859019652442
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.43764685158643946,
+      "plane_inlier_fraction": 0.7293802942487739,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 40,
+      "table_style": "beige",
+      "human_catalog_id": "c2868e10d012bb8e3d58",
+      "human_head_stream": "46d396fad8f3af32bdc8f2b3"
+    },
+    {
+      "session_id": "session_041",
+      "candidate_episode_id": "episode041",
+      "seed": 71041,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_041/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.008928360824768434,
+          -0.3487405383059182,
+          -0.9371767823175525
+        ],
+        "offset": -0.8044120905195876,
+        "right": [
+          0.9999601413921371,
+          0.0031138054721704922,
+          0.008367785997427322
+        ],
+        "away": [
+          0.0,
+          -0.9372141383683774,
+          0.34875443917234966
+        ],
+        "support": 0.700495582848524,
+        "session": "session_041",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            500.0,
+            310.0
+          ],
+          "table_xy_m": [
+            -0.13629635954037714,
+            0.052022313085981126
+          ],
+          "center_patch_red_fraction": 0.0032
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            1005.0,
+            405.0
+          ],
+          "table_xy_m": [
+            0.34305412619907244,
+            -0.04444363723622024
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.4889607016419742,
+      "plane_inlier_fraction": 0.700495582848524,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 41,
+      "table_style": "beige",
+      "human_catalog_id": "1f497d0e040c42223d8c",
+      "human_head_stream": "715bce2027a82b666eabcca2"
+    },
+    {
+      "session_id": "session_042",
+      "candidate_episode_id": "episode042",
+      "seed": 71042,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_042/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.00756435914053734,
+          -0.34414181768587376,
+          -0.9388872082367807
+        ],
+        "offset": -0.8062778689771544,
+        "right": [
+          0.9999713898261254,
+          0.0026032867847408307,
+          0.007102283233117682
+        ],
+        "away": [
+          0.0,
+          -0.9389140707315975,
+          0.34415166392481783
+        ],
+        "support": 0.7321735395189003,
+        "session": "session_042",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            1005.0,
+            410.0
+          ],
+          "table_xy_m": [
+            0.34240526086758843,
+            -0.04952544480317384
+          ],
+          "center_patch_red_fraction": 0.9036
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            590.0,
+            275.0
+          ],
+          "table_xy_m": [
+            -0.04975614047158011,
+            0.09036351905554962
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.4163646081378287,
+      "plane_inlier_fraction": 0.7321735395189003,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 42,
+      "table_style": "beige",
+      "human_catalog_id": "e362145faec4e0c12a07",
+      "human_head_stream": "22d2d743b4f954b919287d73"
+    },
+    {
+      "session_id": "session_043",
+      "candidate_episode_id": "episode043",
+      "seed": 71043,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_043/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.006500084227084295,
+          -0.34886269445416584,
+          -0.9371513054588464
+        ],
+        "offset": -0.803575471946459,
+        "right": [
+          0.9999788742293713,
+          0.002267684804228683,
+          0.006091691110673647
+        ],
+        "away": [
+          0.0,
+          -0.9371711039206275,
+          0.34887006460312986
+        ],
+        "support": 0.7318792685613571,
+        "session": "session_043",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            535.0,
+            310.0
+          ],
+          "table_xy_m": [
+            -0.10225169312400016,
+            0.05223220570954686
+          ],
+          "center_patch_red_fraction": 0.1088
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            510.0,
+            535.0
+          ],
+          "table_xy_m": [
+            -0.11459101937285476,
+            -0.16804971380369838
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.22062724908024287,
+      "plane_inlier_fraction": 0.7318792685613571,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 43,
+      "table_style": "beige",
+      "human_catalog_id": "c6dca629fe7c09638874",
+      "human_head_stream": "a36768db5c8110b7a305460d"
+    },
+    {
+      "session_id": "session_044",
+      "candidate_episode_id": "episode044",
+      "seed": 71044,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_044/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.012786892677547547,
+          -0.34927977873779165,
+          -0.9369312309558968
+        ],
+        "offset": -0.8017685000496407,
+        "right": [
+          0.9999182443458329,
+          0.004466568212363779,
+          0.011981418645194752
+        ],
+        "away": [
+          8.673617379884035e-19,
+          -0.9370078366445413,
+          0.34930833666936206
+        ],
+        "support": 0.7047812817904374,
+        "session": "session_044",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            510.0,
+            550.0
+          ],
+          "table_xy_m": [
+            -0.11351488844225151,
+            -0.18114126276450712
+          ],
+          "center_patch_red_fraction": 1.0
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            265.0,
+            585.0
+          ],
+          "table_xy_m": [
+            -0.32332053100494446,
+            -0.21193380428779182
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.21205326751693238,
+      "plane_inlier_fraction": 0.7047812817904374,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 44,
+      "table_style": "beige",
+      "human_catalog_id": "834c1398be3825116c0e",
+      "human_head_stream": "4d29c183b5d9672ab8e6a5ec"
+    },
+    {
+      "session_id": "session_045",
+      "candidate_episode_id": "episode045",
+      "seed": 71045,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_045/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.012786892677547547,
+          -0.34927977873779165,
+          -0.9369312309558968
+        ],
+        "offset": -0.8017685000496407,
+        "right": [
+          0.9999182443458329,
+          0.004466568212363779,
+          0.011981418645194752
+        ],
+        "away": [
+          8.673617379884035e-19,
+          -0.9370078366445413,
+          0.34930833666936206
+        ],
+        "support": 0.7047812817904374,
+        "session": "session_044",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            865.0,
+            375.0
+          ],
+          "table_xy_m": [
+            0.21328289149229218,
+            -0.01426437268067916
+          ],
+          "center_patch_red_fraction": 0.9376
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            425.0,
+            470.0
+          ],
+          "table_xy_m": [
+            -0.19431697303395193,
+            -0.10871548814157764
+          ],
+          "center_patch_red_fraction": 0.0016
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.4184001228174061,
+      "plane_inlier_fraction": 0.7047812817904374,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 45,
+      "table_style": "blue",
+      "human_catalog_id": "250f588b138608c8e841",
+      "human_head_stream": "a196f7f89a673467445f16a0"
+    },
+    {
+      "session_id": "session_046",
+      "candidate_episode_id": "episode046",
+      "seed": 71046,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_046/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.022705408932064842,
+          -0.3321411912931672,
+          -0.9429563581903373
+        ],
+        "offset": -0.8106631094042656,
+        "right": [
+          0.9997421989719288,
+          0.007543346253913892,
+          0.021415730715197492
+        ],
+        "away": [
+          -8.673617379884035e-19,
+          -0.9431995159952371,
+          0.3322268397139983
+        ],
+        "support": 0.868103448275862,
+        "session": "session_046",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            790.0,
+            215.0
+          ],
+          "table_xy_m": [
+            0.15173521251577135,
+            0.1593946869357996
+          ],
+          "center_patch_red_fraction": 0.6976
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            405.0,
+            480.0
+          ],
+          "table_xy_m": [
+            -0.21238217619748992,
+            -0.11848623869451827
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.4580385154029369,
+      "plane_inlier_fraction": 0.868103448275862,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 46,
+      "table_style": "blue",
+      "human_catalog_id": "07f41062bcd0747961d6",
+      "human_head_stream": "bd0dd38ffafdef349b095f19"
+    },
+    {
+      "session_id": "session_047",
+      "candidate_episode_id": "episode047",
+      "seed": 71047,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_047/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.02397329108593926,
+          -0.33794813822240316,
+          -0.9408593610027592
+        ],
+        "offset": -0.8083868988254217,
+        "right": [
+          0.9997125993576899,
+          0.00810405820108922,
+          0.022561979659695943
+        ],
+        "away": [
+          1.734723475976807e-18,
+          -0.9411298423239405,
+          0.3380452926566426
+        ],
+        "support": 0.8888888888888888,
+        "session": "session_047",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            970.0,
+            410.0
+          ],
+          "table_xy_m": [
+            0.3116188289570991,
+            -0.04784524611365914
+          ],
+          "center_patch_red_fraction": 0.9172
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            475.0,
+            460.0
+          ],
+          "table_xy_m": [
+            -0.15022460186489736,
+            -0.09960425237070235
+          ],
+          "center_patch_red_fraction": 0.002
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.46473470854041965,
+      "plane_inlier_fraction": 0.8888888888888888,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 47,
+      "table_style": "blue",
+      "human_catalog_id": "75fecb47497bb721fee6",
+      "human_head_stream": "6091cd9ea79c22695c12b29e"
+    },
+    {
+      "session_id": "session_048",
+      "candidate_episode_id": "episode048",
+      "seed": 71048,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_048/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.023019323289354354,
+          -0.3343904339946024,
+          -0.942153463300009
+        ],
+        "offset": -0.8092664132657968,
+        "right": [
+          0.9997350202705215,
+          0.007699481711570316,
+          0.021693483493275253
+        ],
+        "away": [
+          -8.673617379884035e-19,
+          -0.9424031810399806,
+          0.3344790641665414
+        ],
+        "support": 0.8953722334004024,
+        "session": "session_048",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            495.0,
+            310.0
+          ],
+          "table_xy_m": [
+            -0.14067090820461073,
+            0.050775343479755077
+          ],
+          "center_patch_red_fraction": 0.9788
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            855.0,
+            450.0
+          ],
+          "table_xy_m": [
+            0.19942204010743061,
+            -0.08773093614021611
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.36721547214917627,
+      "plane_inlier_fraction": 0.8953722334004024,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 48,
+      "table_style": "blue",
+      "human_catalog_id": "2e1b89bc74f8dab17101",
+      "human_head_stream": "fe5185cb5f9e263e70f29eca"
+    },
+    {
+      "session_id": "session_049",
+      "candidate_episode_id": "episode049",
+      "seed": 71049,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_049/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.024901320885994522,
+          -0.3385609672308808,
+          -0.9406149029681717
+        ],
+        "offset": -0.8090215537597785,
+        "right": [
+          0.9996899140324127,
+          0.008433230310869672,
+          0.023429818786988004
+        ],
+        "away": [
+          0.0,
+          -0.9409066649217733,
+          0.33866598279984617
+        ],
+        "support": 0.853197365625664,
+        "session": "session_049",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            825.0,
+            350.0
+          ],
+          "table_xy_m": [
+            0.1782640540693278,
+            0.012101065297258616
+          ],
+          "center_patch_red_fraction": 0.9316
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            410.0,
+            585.0
+          ],
+          "table_xy_m": [
+            -0.19930207321539956,
+            -0.2126407890849623
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.43939171770067126,
+      "plane_inlier_fraction": 0.853197365625664,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 49,
+      "table_style": "blue",
+      "human_catalog_id": "d634a7bdc013488b3b01",
+      "human_head_stream": "386d4e33d6a779cbe50ba0fa"
+    },
+    {
+      "session_id": "session_050",
+      "candidate_episode_id": "episode050",
+      "seed": 71050,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_050/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.02404334246119204,
+          -0.33363716763810614,
+          -0.9423949055750015
+        ],
+        "offset": -0.8097045609024045,
+        "right": [
+          0.999710917057173,
+          0.008024072301739568,
+          0.022664875477324292
+        ],
+        "away": [
+          -8.673617379884035e-19,
+          -0.9426674146453342,
+          0.33373364434213293
+        ],
+        "support": 0.8764764764764765,
+        "session": "session_050",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            415.0,
+            590.0
+          ],
+          "table_xy_m": [
+            -0.19469549414337944,
+            -0.21647532507451206
+          ],
+          "center_patch_red_fraction": 0.9488
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            685.0,
+            185.0
+          ],
+          "table_xy_m": [
+            0.04535372853456407,
+            0.19313748006067924
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.47476971200678453,
+      "plane_inlier_fraction": 0.8764764764764765,
+      "review_source": false,
+      "review_initial_grasp": true,
+      "episode_index": 50,
+      "table_style": "blue",
+      "human_catalog_id": "845c56a85df977005c18",
+      "human_head_stream": "b4de123524bb5a56972b5fa9"
+    },
+    {
+      "session_id": "session_051",
+      "candidate_episode_id": "episode051",
+      "seed": 71051,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_051/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.025943902345639407,
+          -0.3332689178278023,
+          -0.9424747966608792
+        ],
+        "offset": -0.8107519364052319,
+        "right": [
+          0.9996634003158663,
+          0.008649207579500695,
+          0.024459707217519628
+        ],
+        "away": [
+          0.0,
+          -0.9427921401974735,
+          0.3333811338121397
+        ],
+        "support": 0.7932059447983015,
+        "session": "session_051",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            685.0,
+            195.0
+          ],
+          "table_xy_m": [
+            0.04526369053662003,
+            0.1815800765367071
+          ],
+          "center_patch_red_fraction": 0.8708
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            375.0,
+            385.0
+          ],
+          "table_xy_m": [
+            -0.24843856766674238,
+            -0.027644578033610485
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.3606050090525966,
+      "plane_inlier_fraction": 0.7932059447983015,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 51,
+      "table_style": "blue",
+      "human_catalog_id": "430015d2ef3434a99cc6",
+      "human_head_stream": "de3c1b69137bf37930cd620e"
+    },
+    {
+      "session_id": "session_052",
+      "candidate_episode_id": "episode052",
+      "seed": 71052,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_052/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.028409083233638183,
+          -0.33863465030736994,
+          -0.9404889672936251
+        ],
+        "offset": -0.8085694295526356,
+        "right": [
+          0.9995963805405781,
+          0.009624184474511013,
+          0.026729217784596002
+        ],
+        "away": [
+          1.734723475976807e-18,
+          -0.9408687202178664,
+          0.3387713850306636
+        ],
+        "support": 0.8088266496923403,
+        "session": "session_052",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            385.0,
+            400.0
+          ],
+          "table_xy_m": [
+            -0.2373451806646017,
+            -0.04271602806842678
+          ],
+          "center_patch_red_fraction": 0.9928
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            715.0,
+            195.0
+          ],
+          "table_xy_m": [
+            0.07608404931714649,
+            0.18274753622459733
+          ],
+          "center_patch_red_fraction": 0.0016
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.38609804587781354,
+      "plane_inlier_fraction": 0.8088266496923403,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 52,
+      "table_style": "blue",
+      "human_catalog_id": "902906c25b222122fed9",
+      "human_head_stream": "8b0cb2bb2eb18d728c51480a"
+    },
+    {
+      "session_id": "session_053",
+      "candidate_episode_id": "episode053",
+      "seed": 71053,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_053/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.029813699656226204,
+          -0.33199149736935585,
+          -0.9428111099192994
+        ],
+        "offset": -0.8098093577510483,
+        "right": [
+          0.9995554728542125,
+          0.00990229663064875,
+          0.028121187895078417
+        ],
+        "away": [
+          0.0,
+          -0.9432304014374704,
+          0.33213914223425756
+        ],
+        "support": 0.8442640461439863,
+        "session": "session_053",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            715.0,
+            205.0
+          ],
+          "table_xy_m": [
+            0.07563153734531965,
+            0.17012124876041043
+          ],
+          "center_patch_red_fraction": 0.844
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            405.0,
+            325.0
+          ],
+          "table_xy_m": [
+            -0.22539021312051397,
+            0.03342803076519879
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.3306041894764811,
+      "plane_inlier_fraction": 0.8442640461439863,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 53,
+      "table_style": "blue",
+      "human_catalog_id": "1ab32a20069559aae9cf",
+      "human_head_stream": "a8b88b50ad086a6c76cf1138"
+    },
+    {
+      "session_id": "session_054",
+      "candidate_episode_id": "episode054",
+      "seed": 71054,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_054/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.026894350386371845,
+          -0.3337356061468378,
+          -0.942282993111463
+        ],
+        "offset": -0.8104095796538524,
+        "right": [
+          0.9996382815385247,
+          0.008978850143981145,
+          0.0253512589982602
+        ],
+        "away": [
+          0.0,
+          -0.9426239575991553,
+          0.3338563681586818
+        ],
+        "support": 0.7999122422114963,
+        "session": "session_054",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            980.0,
+            380.0
+          ],
+          "table_xy_m": [
+            0.3255625648172251,
+            -0.01719532189925403
+          ],
+          "center_patch_red_fraction": 0.9364
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            350.0,
+            455.0
+          ],
+          "table_xy_m": [
+            -0.2640930942247562,
+            -0.09575948487340002
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.594866475727168,
+      "plane_inlier_fraction": 0.7999122422114963,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 54,
+      "table_style": "blue",
+      "human_catalog_id": "4bff9e58f6d6d2abb014",
+      "human_head_stream": "f1fe0df5f8fba03e1ca1a30d"
+    },
+    {
+      "session_id": "session_055",
+      "candidate_episode_id": "episode055",
+      "seed": 71055,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_055/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.024761446486441584,
+          -0.3281357051722234,
+          -0.9443060043010565
+        ],
+        "offset": -0.8106546724556318,
+        "right": [
+          0.9996933883786064,
+          0.008127606722588046,
+          0.023389554101432803
+        ],
+        "away": [
+          0.0,
+          -0.9445956282982104,
+          0.32823634625054765
+        ],
+        "support": 0.708432690223282,
+        "session": "session_055",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            365.0,
+            555.0
+          ],
+          "table_xy_m": [
+            -0.2410504746864391,
+            -0.18594657101091616
+          ],
+          "center_patch_red_fraction": 0.02
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            945.0,
+            410.0
+          ],
+          "table_xy_m": [
+            0.28774159009328537,
+            -0.047813383667780596
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.546536206686783,
+      "plane_inlier_fraction": 0.708432690223282,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 55,
+      "table_style": "blue",
+      "human_catalog_id": "3ef4b64f9ff50bdcdda1",
+      "human_head_stream": "034154797a9aa8ed8f597a68"
+    },
+    {
+      "session_id": "session_056",
+      "candidate_episode_id": "episode056",
+      "seed": 71056,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_056/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.025213780876562692,
+          -0.3409999199245453,
+          -0.9397251299530957
+        ],
+        "offset": -0.8073719562342616,
+        "right": [
+          0.9996820820910559,
+          0.00860063155470238,
+          0.023701558660804912
+        ],
+        "away": [
+          1.734723475976807e-18,
+          -0.9400239804113052,
+          0.3411083643824731
+        ],
+        "support": 0.7305070302513847,
+        "session": "session_056",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            945.0,
+            420.0
+          ],
+          "table_xy_m": [
+            0.2868099166936472,
+            -0.05787111179710147
+          ],
+          "center_patch_red_fraction": 0.078
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            380.0,
+            580.0
+          ],
+          "table_xy_m": [
+            -0.22525677212529877,
+            -0.20830889412645998
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.5337076167249019,
+      "plane_inlier_fraction": 0.7305070302513847,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 56,
+      "table_style": "blue",
+      "human_catalog_id": "923bd4aa2c1fff8394cd",
+      "human_head_stream": "85aeb3e187aaffe907f99059"
+    },
+    {
+      "session_id": "session_057",
+      "candidate_episode_id": "episode057",
+      "seed": 71057,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_057/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.02241571851905536,
+          -0.3375826170304588,
+          -0.941028964613811
+        ],
+        "offset": -0.8085624173191064,
+        "right": [
+          0.9997487362148925,
+          0.0075690587506322135,
+          0.02109914183930236
+        ],
+        "away": [
+          8.673617379884035e-19,
+          -0.9412654705387298,
+          0.3376674606347255
+        ],
+        "support": 0.7744972186563971,
+        "session": "session_057",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            380.0,
+            575.0
+          ],
+          "table_xy_m": [
+            -0.22608413402290709,
+            -0.2037937879461961
+          ],
+          "center_patch_red_fraction": 0.26
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            930.0,
+            390.0
+          ],
+          "table_xy_m": [
+            0.2755255210725367,
+            -0.028239811903937494
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.5314427952180892,
+      "plane_inlier_fraction": 0.7744972186563971,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 57,
+      "table_style": "blue",
+      "human_catalog_id": "4bd768527fdbac6dfd69",
+      "human_head_stream": "8d23afde89b592614fbb9495"
+    },
+    {
+      "session_id": "session_058",
+      "candidate_episode_id": "episode058",
+      "seed": 71058,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_058/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.02320923467758621,
+          -0.3347047482374754,
+          -0.9420371876592607
+        ],
+        "offset": -0.8097459406500205,
+        "right": [
+          0.9997306294325891,
+          0.007770334148864629,
+          0.021869853258178452
+        ],
+        "away": [
+          0.0,
+          -0.9422910131241321,
+          0.3347949321383118
+        ],
+        "support": 0.7438453713123092,
+        "session": "session_058",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            930.0,
+            400.0
+          ],
+          "table_xy_m": [
+            0.27467079579899195,
+            -0.038217260756139314
+          ],
+          "center_patch_red_fraction": 0.0268
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            435.0,
+            645.0
+          ],
+          "table_xy_m": [
+            -0.17379963837882784,
+            -0.2627356384754386
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.5015318855918816,
+      "plane_inlier_fraction": 0.7438453713123092,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 58,
+      "table_style": "blue",
+      "human_catalog_id": "af89de63e6e074d65835",
+      "human_head_stream": "0e7b0af8fa00ba00a4daa131"
+    },
+    {
+      "session_id": "session_059",
+      "candidate_episode_id": "episode059",
+      "seed": 71059,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_059/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.029802660529906853,
+          -0.3301707359054566,
+          -0.9434506275248263
+        ],
+        "offset": -0.8116442350605579,
+        "right": [
+          0.9995558020567631,
+          0.009844339194322493,
+          0.028129833993253386
+        ],
+        "away": [
+          0.0,
+          -0.9438698925897978,
+          0.3303174622428
+        ],
+        "support": 0.7371679648492111,
+        "session": "session_059",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            650.0,
+            665.0
+          ],
+          "table_xy_m": [
+            0.009680739330874575,
+            -0.2790365660207539
+          ],
+          "center_patch_red_fraction": 0.2712
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            955.0,
+            435.0
+          ],
+          "table_xy_m": [
+            0.29567257324469653,
+            -0.07205490103858134
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.35303362262564086,
+      "plane_inlier_fraction": 0.7371679648492111,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 59,
+      "table_style": "blue",
+      "human_catalog_id": "a60f331027924700135a",
+      "human_head_stream": "7e4a3c867a1e7e21c9f2a9b1"
+    },
+    {
+      "session_id": "session_060",
+      "candidate_episode_id": "episode060",
+      "seed": 71060,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_060/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.022969446206803225,
+          -0.36176119925023076,
+          -0.9319877892215045
+        ],
+        "offset": -0.81242001399171,
+        "right": [
+          0.9997361674666735,
+          0.00831164728884713,
+          0.021412892807676106
+        ],
+        "away": [
+          0.0,
+          -0.9322337428115227,
+          0.3618566688118644
+        ],
+        "support": 0.7313462692538508,
+        "session": "session_060",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            1110.0,
+            430.0
+          ],
+          "table_xy_m": [
+            0.44765918724594483,
+            -0.06809991617680673
+          ],
+          "center_patch_red_fraction": 0.9872
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            630.0,
+            325.0
+          ],
+          "table_xy_m": [
+            -0.00999734055519749,
+            0.037292220520107326
+          ],
+          "center_patch_red_fraction": 0.0108
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.46963496453792575,
+      "plane_inlier_fraction": 0.7313462692538508,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 60,
+      "table_style": "sage_white_woven",
+      "human_catalog_id": "50089c6e100a528bea86",
+      "human_head_stream": "a4ebecc93f9de5dbb5a5f1d9"
+    },
+    {
+      "session_id": "session_061",
+      "candidate_episode_id": "episode061",
+      "seed": 71061,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_061/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.02538529921439019,
+          -0.3665422164427997,
+          -0.9300550468380868
+        ],
+        "offset": -0.8117619048157007,
+        "right": [
+          0.9996777413665846,
+          0.009307783352649595,
+          0.023617336540436955
+        ],
+        "away": [
+          0.0,
+          -0.9303548617244176,
+          0.36666037591446954
+        ],
+        "support": 0.8083383930378466,
+        "session": "session_061",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            1090.0,
+            370.0
+          ],
+          "table_xy_m": [
+            0.4404928815692831,
+            -0.005909389643010926
+          ],
+          "center_patch_red_fraction": 0.9996
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            440.0,
+            500.0
+          ],
+          "table_xy_m": [
+            -0.18104173406307375,
+            -0.14045621871319483
+          ],
+          "center_patch_red_fraction": 0.0016
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.6359309142053898,
+      "plane_inlier_fraction": 0.8083383930378466,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 61,
+      "table_style": "sage_white_woven",
+      "human_catalog_id": "bdf1a45402d246fc9f22",
+      "human_head_stream": "50458d699d595dcf2a07985a"
+    },
+    {
+      "session_id": "session_062",
+      "candidate_episode_id": "episode062",
+      "seed": 71062,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_062/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.023544522620708625,
+          -0.3725767899993546,
+          -0.9277026414796608
+        ],
+        "offset": -0.8091093608405788,
+        "right": [
+          0.9997227893043966,
+          0.008774575066148524,
+          0.021848372430128174
+        ],
+        "away": [
+          1.734723475976807e-18,
+          -0.9279598818840099,
+          0.37268010090936526
+        ],
+        "support": 0.7726833043141806,
+        "session": "session_062",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            430.0,
+            525.0
+          ],
+          "table_xy_m": [
+            -0.18774534072815346,
+            -0.16366463508102735
+          ],
+          "center_patch_red_fraction": 1.0
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            1170.0,
+            345.0
+          ],
+          "table_xy_m": [
+            0.5249656064474659,
+            0.02157504995300582
+          ],
+          "center_patch_red_fraction": 0.0096
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.7363902736562159,
+      "plane_inlier_fraction": 0.7726833043141806,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 62,
+      "table_style": "sage_white_woven",
+      "human_catalog_id": "4c975a72ec712eecd3c7",
+      "human_head_stream": "1449562485fa1ea3c9660aa9"
+    },
+    {
+      "session_id": "session_063",
+      "candidate_episode_id": "episode063",
+      "seed": 71063,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_063/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.02530331432311583,
+          -0.37075317038615246,
+          -0.9283866807170827
+        ],
+        "offset": -0.810561570848056,
+        "right": [
+          0.9996798198844796,
+          0.009384288669202719,
+          0.02349878383890265
+        ],
+        "away": [
+          1.734723475976807e-18,
+          -0.9286840268760899,
+          0.37087191619912435
+        ],
+        "support": 0.7967280932681459,
+        "session": "session_063",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            1175.0,
+            360.0
+          ],
+          "table_xy_m": [
+            0.5275766199614385,
+            0.005742851474700061
+          ],
+          "center_patch_red_fraction": 0.8136
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            455.0,
+            575.0
+          ],
+          "table_xy_m": [
+            -0.16202110385472465,
+            -0.20844366457115032
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.7220947890327782,
+      "plane_inlier_fraction": 0.7967280932681459,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 63,
+      "table_style": "sage_white_woven",
+      "human_catalog_id": "75e1aba74c900a00c639",
+      "human_head_stream": "1f6dfd860524746c4c579f54"
+    },
+    {
+      "session_id": "session_064",
+      "candidate_episode_id": "episode064",
+      "seed": 71064,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_064/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.02373883400936252,
+          -0.3727158967013584,
+          -0.9276418102403419
+        ],
+        "offset": -0.8093909384526818,
+        "right": [
+          0.9997181941726758,
+          0.008850334880387318,
+          0.022027342386885133
+        ],
+        "away": [
+          0.0,
+          -0.9279032987971363,
+          0.37282095982038443
+        ],
+        "support": 0.7746507806080526,
+        "session": "session_064",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            455.0,
+            585.0
+          ],
+          "table_xy_m": [
+            -0.16118576428121945,
+            -0.2170992834320768
+          ],
+          "center_patch_red_fraction": 1.0
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            880.0,
+            215.0
+          ],
+          "table_xy_m": [
+            0.24992150393364368,
+            0.16799424067645843
+          ],
+          "center_patch_red_fraction": 0.0264
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.5632993948953064,
+      "plane_inlier_fraction": 0.7746507806080526,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 64,
+      "table_style": "sage_white_woven",
+      "human_catalog_id": "be578c5db460c810f886",
+      "human_head_stream": "1cbb50320e79ac519e6bb63e"
+    },
+    {
+      "session_id": "session_065",
+      "candidate_episode_id": "episode065",
+      "seed": 71065,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_065/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.02475724050429163,
+          -0.36297629459374814,
+          -0.9314694244072671
+        ],
+        "offset": -0.8126019325414743,
+        "right": [
+          0.9996934925478972,
+          0.00898904663239416,
+          0.023067682979180666
+        ],
+        "away": [
+          0.0,
+          -0.9317550142626727,
+          0.363087583643901
+        ],
+        "support": 0.7555511102220445,
+        "session": "session_065",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            525.0,
+            225.0
+          ],
+          "table_xy_m": [
+            -0.1186400862428325,
+            0.14933946063027395
+          ],
+          "center_patch_red_fraction": 0.9844
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            285.0,
+            620.0
+          ],
+          "table_xy_m": [
+            -0.3051637068949132,
+            -0.24707637950259861
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.4381056714645594,
+      "plane_inlier_fraction": 0.7555511102220445,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 65,
+      "table_style": "sage_white_woven",
+      "human_catalog_id": "93ee532d4b2598115b4d",
+      "human_head_stream": "f16200823c105f83ecbdfc28"
+    },
+    {
+      "session_id": "session_066",
+      "candidate_episode_id": "episode066",
+      "seed": 71066,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_066/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.025233850885247804,
+          -0.3617817067010159,
+          -0.9319212678472367
+        ],
+        "offset": -0.8132709168117228,
+        "right": [
+          0.9996815756877293,
+          0.009132053507761721,
+          0.023523452748912058
+        ],
+        "away": [
+          0.0,
+          -0.9322181087574042,
+          0.3618969434863584
+        ],
+        "support": 0.7999183340138832,
+        "session": "session_066",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            465.0,
+            495.0
+          ],
+          "table_xy_m": [
+            -0.15889590144255475,
+            -0.13539599330421379
+          ],
+          "center_patch_red_fraction": 0.9508
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            1080.0,
+            340.0
+          ],
+          "table_xy_m": [
+            0.43598794211760095,
+            0.02614964912052003
+          ],
+          "center_patch_red_fraction": 0.002
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.6164282455528167,
+      "plane_inlier_fraction": 0.7999183340138832,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 66,
+      "table_style": "sage_white_woven",
+      "human_catalog_id": "1bd21e729f5f156d6074",
+      "human_head_stream": "4cd94e199fb1341c2193c097"
+    },
+    {
+      "session_id": "session_067",
+      "candidate_episode_id": "episode067",
+      "seed": 71067,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_067/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.026918953748325092,
+          -0.36127515786816317,
+          -0.9320706144045252
+        ],
+        "offset": -0.8124443181216024,
+        "right": [
+          0.9996376193046635,
+          0.009728674748992172,
+          0.025099461319573923
+        ],
+        "away": [
+          0.0,
+          -0.9324085012455441,
+          0.3614061244708477
+        ],
+        "support": 0.7896800825593395,
+        "session": "session_067",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            1065.0,
+            370.0
+          ],
+          "table_xy_m": [
+            0.4154264688798525,
+            -0.005942562915246934
+          ],
+          "center_patch_red_fraction": 0.9676
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            445.0,
+            430.0
+          ],
+          "table_xy_m": [
+            -0.1818461640832245,
+            -0.07309673432389954
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.6010360062627107,
+      "plane_inlier_fraction": 0.7896800825593395,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 67,
+      "table_style": "sage_white_woven",
+      "human_catalog_id": "4fa2597e044d8aa4ba88",
+      "human_head_stream": "bd8ef490a427373d7361db39"
+    },
+    {
+      "session_id": "session_069",
+      "candidate_episode_id": "episode069",
+      "seed": 71069,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_069/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.009663119961501656,
+          -0.3375265827433072,
+          -0.9412663969643423
+        ],
+        "offset": -0.8135127752001897,
+        "right": [
+          0.9999533109663719,
+          0.0032617121454323354,
+          0.009095994792803638
+        ],
+        "away": [
+          4.336808689942018e-19,
+          -0.9413103458347335,
+          0.3375423422690763
+        ],
+        "support": 0.743020304568528,
+        "session": "session_069",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            1020.0,
+            525.0
+          ],
+          "table_xy_m": [
+            0.3441319184467125,
+            -0.1591004269359739
+          ],
+          "center_patch_red_fraction": 1.0
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            770.0,
+            315.0
+          ],
+          "table_xy_m": [
+            0.12700522997735275,
+            0.04783305518103081
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.29994243592186004,
+      "plane_inlier_fraction": 0.743020304568528,
+      "review_source": false,
+      "review_initial_grasp": true,
+      "episode_index": 68,
+      "table_style": "sage_white_woven",
+      "human_catalog_id": "e014b9a56dd47ad370d9",
+      "human_head_stream": "96ebb18bed96ecff5dae2b4f"
+    },
+    {
+      "session_id": "session_070",
+      "candidate_episode_id": "episode070",
+      "seed": 71070,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_070/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.004695659396268096,
+          -0.3382335933501475,
+          -0.9410504700133151
+        ],
+        "offset": -0.8129401944864875,
+        "right": [
+          0.9999889753306455,
+          0.0015882472606490443,
+          0.004418901198805158
+        ],
+        "away": [
+          0.0,
+          -0.9410608448979726,
+          0.3382373223047893
+        ],
+        "support": 0.7338662507311366,
+        "session": "session_070",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            475.0,
+            350.0
+          ],
+          "table_xy_m": [
+            -0.15878846357340407,
+            0.010059523234861471
+          ],
+          "center_patch_red_fraction": 0.9256
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            1175.0,
+            515.0
+          ],
+          "table_xy_m": [
+            0.4851472893769854,
+            -0.15012191895716132
+          ],
+          "center_patch_red_fraction": 0.0028
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.6635596042184164,
+      "plane_inlier_fraction": 0.7338662507311366,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 69,
+      "table_style": "sage_white_woven",
+      "human_catalog_id": "bc9b7a768b76d2e7bf28",
+      "human_head_stream": "c78a6acf03a6210292898602"
+    },
+    {
+      "session_id": "session_071",
+      "candidate_episode_id": "episode071",
+      "seed": 71071,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_071/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.006868441961064438,
+          -0.3439835250500118,
+          -0.9389505625959205
+        ],
+        "offset": -0.8098171872434548,
+        "right": [
+          0.9999764119743163,
+          0.0023626866084807646,
+          0.006449279569271003
+        ],
+        "away": [
+          0.0,
+          -0.9389727111083465,
+          0.3439916391336307
+        ],
+        "support": 0.693422519509476,
+        "session": "session_071",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            425.0,
+            395.0
+          ],
+          "table_xy_m": [
+            -0.20250720368710448,
+            -0.036128294943557286
+          ],
+          "center_patch_red_fraction": 0.9376
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            945.0,
+            490.0
+          ],
+          "table_xy_m": [
+            0.2785892894314306,
+            -0.12704040516105852
+          ],
+          "center_patch_red_fraction": 0.0016
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.4896109143750288,
+      "plane_inlier_fraction": 0.693422519509476,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 70,
+      "table_style": "sage_white_woven",
+      "human_catalog_id": "f96079e951f4ff6f6485",
+      "human_head_stream": "ca835581ff2eb11542d924f3"
+    },
+    {
+      "session_id": "session_072",
+      "candidate_episode_id": "episode072",
+      "seed": 71072,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_072/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.003766829193635889,
+          -0.3480019205829235,
+          -0.937486252842367
+        ],
+        "offset": -0.8080366480961263,
+        "right": [
+          0.9999929054737469,
+          0.0013108730939166938,
+          0.003531375639276127
+        ],
+        "away": [
+          0.0,
+          -0.937492903910386,
+          0.3480043895092011
+        ],
+        "support": 0.6789544235924933,
+        "session": "session_072",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            945.0,
+            445.0
+          ],
+          "table_xy_m": [
+            0.2827969418400312,
+            -0.08459429209396425
+          ],
+          "center_patch_red_fraction": 0.9924
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            375.0,
+            480.0
+          ],
+          "table_xy_m": [
+            -0.24090647274228702,
+            -0.11845182448096726
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.5247967215451297,
+      "plane_inlier_fraction": 0.6789544235924933,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 71,
+      "table_style": "sage_white_woven",
+      "human_catalog_id": "4cc0e71ddae0336b41b4",
+      "human_head_stream": "936f3d7cf918351da5fe063b"
+    },
+    {
+      "session_id": "session_073",
+      "candidate_episode_id": "episode073",
+      "seed": 71073,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_073/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.0100690852010237,
+          -0.33747255269479,
+          -0.9412815145857678
+        ],
+        "offset": -0.8117449718670767,
+        "right": [
+          0.9999493054766398,
+          0.0033982121568363675,
+          0.009478324267643728
+        ],
+        "away": [
+          0.0,
+          -0.9413292348226521,
+          0.33748966157232235
+        ],
+        "support": 0.7102212855637513,
+        "session": "session_073",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            380.0,
+            480.0
+          ],
+          "table_xy_m": [
+            -0.23634469897153115,
+            -0.11848380965636471
+          ],
+          "center_patch_red_fraction": 0.9816
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            1035.0,
+            440.0
+          ],
+          "table_xy_m": [
+            0.3684630182436004,
+            -0.07874296664836937
+          ],
+          "center_patch_red_fraction": 0.0036
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.6061119611144171,
+      "plane_inlier_fraction": 0.7102212855637513,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 72,
+      "table_style": "sage_white_woven",
+      "human_catalog_id": "9781740838a2eb78bb34",
+      "human_head_stream": "68236a2297d9d4ce0bfa6b74"
+    },
+    {
+      "session_id": "session_074",
+      "candidate_episode_id": "episode074",
+      "seed": 71074,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_074/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.009352812757091279,
+          -0.3313724027513008,
+          -0.9434536849195938
+        ],
+        "offset": -0.8143263101499024,
+        "right": [
+          0.9999562614902368,
+          0.0030993995989199727,
+          0.008824331623155606
+        ],
+        "away": [
+          -4.336808689942018e-19,
+          -0.9434949519827627,
+          0.3313868971203359
+        ],
+        "support": 0.7548125633232016,
+        "session": "session_074",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "ivory",
+          "center_px": [
+            1035.0,
+            445.0
+          ],
+          "table_xy_m": [
+            0.3681414102413869,
+            -0.08359419616511148
+          ],
+          "center_patch_red_fraction": 0.9964
+        },
+        "target": {
+          "appearance": "green",
+          "center_px": [
+            520.0,
+            575.0
+          ],
+          "table_xy_m": [
+            -0.10508160125355491,
+            -0.20395996072286446
+          ],
+          "center_patch_red_fraction": 0.0
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.4882908312531726,
+      "plane_inlier_fraction": 0.7548125633232016,
+      "review_source": false,
+      "review_initial_grasp": false,
+      "episode_index": 73,
+      "table_style": "sage_white_woven",
+      "human_catalog_id": "ca0386f6e92d32bd149d",
+      "human_head_stream": "48c0a288023ad5a62904c69d"
+    },
+    {
+      "session_id": "session_075",
+      "candidate_episode_id": "episode075",
+      "seed": 71075,
+      "video": "${XICLBENCH_DATA_ROOT}/ICL007_dump_bin_bigbin/hard/session_075/head/chunk_000.mp4",
+      "frame_idx": 0,
+      "table_plane": {
+        "normal": [
+          0.008200494303928588,
+          -0.33413047799954815,
+          -0.9424911541043582
+        ],
+        "offset": -0.8138710097189747,
+        "right": [
+          0.9999663753812782,
+          0.002740127217337163,
+          0.007729153230566292
+        ],
+        "away": [
+          -4.336808689942018e-19,
+          -0.9425228460756943,
+          0.3341417133872599
+        ],
+        "support": 0.7992177314211213,
+        "session": "session_075",
+        "frame_idx": 0,
+        "intrinsics": [
+          [
+            909.182373046875,
+            0.0,
+            651.285888671875
+          ],
+          [
+            0.0,
+            906.701416015625,
+            383.8647155761719
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rgb_size_wh": [
+        1280,
+        720
+      ],
+      "containers": {
+        "source": {
+          "appearance": "green",
+          "center_px": [
+            520.0,
+            590.0
+          ],
+          "table_xy_m": [
+            -0.10444390364626503,
+            -0.21717574559168892
+          ],
+          "center_patch_red_fraction": 1.0
+        },
+        "target": {
+          "appearance": "ivory",
+          "center_px": [
+            1160.0,
+            400.0
+          ],
+          "table_xy_m": [
+            0.4933118329452187,
+            -0.039185536902815794
+          ],
+          "center_patch_red_fraction": 0.0096
+        }
+      },
+      "material_visual": "red_liquid",
+      "center_distance_m": 0.6236925805371873,
+      "plane_inlier_fraction": 0.7992177314211213,
+      "review_source": false,
+      "review_initial_grasp": true,
+      "episode_index": 74,
+      "table_style": "sage_white_woven",
+      "human_catalog_id": "0684d0717dab5174f9e8",
+      "human_head_stream": "d83adaa5c215d6828f91d570"
+    }
+  ]
+}

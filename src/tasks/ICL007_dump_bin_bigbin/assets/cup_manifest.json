@@ -1,0 +1,20 @@
+[
+  {
+    "category": "icl007_ivory_source_cup",
+    "kind": "Rigid",
+    "model_index": 0,
+    "usd": "assets/Object/RoboDojo/Rigid/icl007_ivory_source_cup/00000/object.usdz",
+    "sha256": "85d0c56f29bfa67eae02562cb9ce3819fcbe8f1cf3d67f3d7ecb312bff1d9250",
+    "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/cup/00007/object.usdz",
+    "status": "official_usdz_reused"
+  },
+  {
+    "category": "icl007_green_source_cup",
+    "kind": "Rigid",
+    "model_index": 0,
+    "usd": "assets/Object/RoboDojo/Rigid/icl007_green_source_cup/00000/object.usdz",
+    "sha256": "85d0c56f29bfa67eae02562cb9ce3819fcbe8f1cf3d67f3d7ecb312bff1d9250",
+    "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/cup/00007/object.usdz",
+    "status": "official_usdz_reused"
+  }
+]

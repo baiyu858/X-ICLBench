@@ -1,0 +1,129 @@
+{
+  "063": {
+    "object": "broom_shovel",
+    "translation_m": [
+      -0.048,
+      0.006
+    ],
+    "yaw_degrees": 0,
+    "evidence": "reports/hard_batch/attempts/063_1796141290536650112/physics/result.json"
+  },
+  "005": {
+    "object": null,
+    "translation_m": [
+      -0.039,
+      -0.022
+    ],
+    "yaw_degrees": 0,
+    "evidence": "reports/hard_batch/attempts/005_1796141936290028417/physics/result.json"
+  },
+  "024": {
+    "object": "cube_red",
+    "translation_m": [
+      -0.028,
+      -0.024
+    ],
+    "yaw_degrees": 0,
+    "evidence": "reports/hard_batch/attempts/024_1796141720517050555/physics/result.json"
+  },
+  "058": {
+    "object": null,
+    "translation_m": [
+      0.042,
+      -0.015
+    ],
+    "yaw_degrees": 0,
+    "evidence": "reports/hard_batch/attempts/058_1796141915747469714/physics/result.json"
+  },
+  "074": {
+    "object_translations_m": {
+      "cube_teal": [
+        -0.045,
+        -0.032,
+        0.0
+      ],
+      "cube_red": [
+        -0.055,
+        -0.016,
+        0.0
+      ],
+      "cube_yellow": [
+        0.014,
+        -0.05,
+        0.0
+      ],
+      "broom_shovel": [
+        0.035,
+        -0.018,
+        0.0
+      ]
+    },
+    "yaw_degrees": 0,
+    "evidence": "reports/hard_batch/attempts/074_1796141061264833411/physics/result.json"
+  },
+  "067": {
+    "object": "cube_red",
+    "translation_m": [
+      -0.043,
+      -0.013
+    ],
+    "yaw_degrees": 0,
+    "evidence": "reports/hard_batch/attempts/067_1796142809301885094/physics/result.json"
+  },
+  "068": {
+    "object": null,
+    "translation_m": [
+      0.037,
+      -0.022
+    ],
+    "yaw_degrees": 0,
+    "evidence": "reports/hard_batch/attempts/068_1796143077276836516/physics/result.json"
+  },
+  "071": {
+    "object_translations_m": {
+      "cube_teal": [
+        -0.054,
+        -0.013,
+        0.0
+      ],
+      "cube_yellow": [
+        0.006,
+        -0.024,
+        0.0
+      ],
+      "broom_shovel": [
+        0.027,
+        -0.014,
+        0.0
+      ]
+    },
+    "yaw_degrees": 0,
+    "evidence": "reports/hard_batch/attempts/071_1796146103563503428/physics/result.json"
+  },
+  "001": {
+    "object_translations_m": {
+      "cube_red": [
+        -0.02,
+        -0.039,
+        0.0
+      ],
+      "cube_yellow": [
+        -0.051,
+        -0.016,
+        0.0
+      ],
+      "cube_teal": [
+        0.007,
+        -0.041,
+        0.0
+      ],
+      "broom_shovel": [
+        -0.035,
+        0.008,
+        0.0
+      ]
+    },
+    "yaw_degrees": 0,
+    "evidence": "reports/hard_batch/attempts/001_1796148374179950078/physics/result.json"
+  }
+}

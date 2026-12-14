@@ -1,0 +1,42 @@
+[
+  {
+    "category": "icl007_ivory_tab_bowl",
+    "kind": "Rigid",
+    "model_index": 0,
+    "usd": "assets/Object/RoboDojo/Rigid/icl007_ivory_tab_bowl/00000/object.usd",
+    "sha256": "702a7d0d054d8aa5addc509d74bf1d77bc571cdb7ede4c9b305b6c5194207c6b",
+    "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/bowl/00014/object.usdz",
+    "source_sha256": "5f6fe31c497843e4c30f16927093c4f00995ffe52c8c1fb6944c748d4af09ee1",
+    "extents_m": [
+      0.16,
+      0.16,
+      0.06
+    ],
+    "ceramic_srgb": [
+      0.84,
+      0.75,
+      0.68
+    ],
+    "status": "usd_validated_pending_physx"
+  },
+  {
+    "category": "icl007_green_tab_bowl",
+    "kind": "Rigid",
+    "model_index": 0,
+    "usd": "assets/Object/RoboDojo/Rigid/icl007_green_tab_bowl/00000/object.usd",
+    "sha256": "31a76276d8b578044cb87c537080250825dc82e6c6039b476021d2d46fd5aa08",
+    "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/bowl/00014/object.usdz",
+    "source_sha256": "5f6fe31c497843e4c30f16927093c4f00995ffe52c8c1fb6944c748d4af09ee1",
+    "extents_m": [
+      0.16,
+      0.16,
+      0.06
+    ],
+    "ceramic_srgb": [
+      0.52,
+      0.71,
+      0.61
+    ],
+    "status": "usd_validated_pending_physx"
+  }
+]

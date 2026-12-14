@@ -1,0 +1,26 @@
+[
+  {
+    "object": "Articulation/toaster/00001",
+    "layer": "assets/usd/Articulation/toaster/00001/object.usd",
+    "package_sha256": "796bc70d0edf20ca2959cf848c506097e2358931c110eec6612f9e27006ab305",
+    "root_layer_sha256": "56e247fb3816c33aae78ec97669d6f1a1e234e78904e83213297d729d9f1ccc9"
+  },
+  {
+    "object": "Geometry/bread_shelf/00000",
+    "layer": "assets/usd/Geometry/bread_shelf/00000/object.usd",
+    "package_sha256": "c4b7c56c5f609485808e6fd0db4fbdf09393b4b5f8aa8a214f11ce894b2a3b7e",
+    "root_layer_sha256": "a70470704f58a784d87846a513131fb8e61c5ec2c7cf07f8e793d2434e504b66"
+  },
+  {
+    "object": "Rigid/bread/00000",
+    "layer": "assets/usd/Rigid/bread/00000/object.usd",
+    "package_sha256": "e3a1e5796c033de3c1b29e28e1a13e03e2e60725884d9a071326cd9397f33839",
+    "root_layer_sha256": "579055b326ddcb3b0287e6cdb94ca64c93db65e2d5bddeea56a771b7417809b4"
+  },
+  {
+    "object": "Rigid/plate/00002",
+    "layer": "assets/usd/Rigid/plate/00002/object.usd",
+    "package_sha256": "c63472e16a20fb12e856d89c4f92e33546677285124838766c6555f8abfbf473",
+    "root_layer_sha256": "b6bd71b85c50200832ac20baccb839f26899b2f1e7ecc24f0fe6ef9b47762604"
+  }
+]

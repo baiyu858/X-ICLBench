@@ -1,0 +1,35 @@
+{
+  "profiles": [
+    "hard"
+  ],
+  "gpus": [
+    5,
+    3,
+    1,
+    2
+  ],
+  "target": 75,
+  "max_attempts": 2000,
+  "layout_version": "hard_final_half_source",
+  "hard_status": "recollect_half_clutter_source_side",
+  "runtime_recovery": {
+    "date": "2026-10-29",
+    "previous_gpus": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "reason": "Repeated GPU4 SDK startup crashes; GPU5 has little remaining VRAM. Use less loaded GPUs3/7; isolate caches per GPU and detect fatal SDK logs early."
+  },
+  "clutter_distribution": {
+    "policy_version": "icl030_clutter_half_source_final",
+    "minimum_front": "ceil(total_count/2)",
+    "minimum_back": 1,
+    "minimum_front_visible": 2,
+    "visible_front_center_y_min": -0.23,
+    "visible_front_center_abs_x_max": 0.4,
+    "minimum_front_fraction": 0.5,
+    "note": "Both sides remain populated; no minimum-three restriction on other side."
+  }
+}

@@ -1,0 +1,2777 @@
+[
+  {
+    "id": "44d4941194db2eb92dac",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_000",
+    "path": "ICL025_pour_to_target_level/hard/session_000",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_000/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793187600.3683238,
+    "frames": 109,
+    "fps": 15.0,
+    "streams": [
+      {
+        "id": "1406e693b4be0e912e926683",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 7.205121994018555,
+        "bytes": 6322572,
+        "version": "4a6ce3f71f61e757b087cfe5",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_000/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "486e706b7c76a684d5fe",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_001",
+    "path": "ICL025_pour_to_target_level/hard/session_001",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_001/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793187610.7431772,
+    "frames": 123,
+    "fps": 15.0,
+    "streams": [
+      {
+        "id": "64d310d35e1ab542b146526a",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 8.13919448852539,
+        "bytes": 6937924,
+        "version": "5520aeb1ab411c720e6fd0d9",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_001/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "4a6132b155aeb540144b",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_002",
+    "path": "ICL025_pour_to_target_level/hard/session_002",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_002/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793187646.817459,
+    "frames": 126,
+    "fps": 15.0,
+    "streams": [
+      {
+        "id": "0c870bf7969cf176197a2c84",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 8.339313983917236,
+        "bytes": 7050831,
+        "version": "be6f81e18be280b4eb42e3ae",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_002/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "2ea40aeb68c9d082ce69",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_003",
+    "path": "ICL025_pour_to_target_level/hard/session_003",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_003/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793187662.3001232,
+    "frames": 132,
+    "fps": 15.0,
+    "streams": [
+      {
+        "id": "088fa66368c2770c3b79b495",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 8.73952603340149,
+        "bytes": 7359987,
+        "version": "17faee2ba9c9b90370aeb8fb",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_003/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "29de015ceb656cff5f18",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_004",
+    "path": "ICL025_pour_to_target_level/hard/session_004",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_004/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793187679.9501677,
+    "frames": 120,
+    "fps": 15.0,
+    "streams": [
+      {
+        "id": "543250a6e69ea33f0df0086c",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 7.939003944396973,
+        "bytes": 6767847,
+        "version": "98c82999fe468b8b5489caab",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_004/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "cb8da5a9caabab0efe59",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_005",
+    "path": "ICL025_pour_to_target_level/hard/session_005",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_005/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793187699.2284293,
+    "frames": 135,
+    "fps": 15.0,
+    "streams": [
+      {
+        "id": "9e43ec714395344ce3c07268",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 8.939667463302612,
+        "bytes": 7566577,
+        "version": "aa516345cf41927cd8fa1162",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_005/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "e140de05a4ad0b2f5430",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_006",
+    "path": "ICL025_pour_to_target_level/hard/session_006",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_006/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793187715.5531468,
+    "frames": 129,
+    "fps": 15.0,
+    "streams": [
+      {
+        "id": "12cb530564b8fb42fbfd1d13",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 8.539400577545166,
+        "bytes": 6878990,
+        "version": "defeaf59dba8e40b579a0dbf",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_006/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "e47ad91879bd83fdbe1f",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_007",
+    "path": "ICL025_pour_to_target_level/hard/session_007",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_007/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793187812.8417578,
+    "frames": 138,
+    "fps": 15.0,
+    "streams": [
+      {
+        "id": "fa1a49ae6717d5d89c1eb9c6",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 9.139910221099854,
+        "bytes": 7504052,
+        "version": "ab62c807fdce5b6f0c3e7b69",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_007/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "3e0e9c47c7f1e8faa09c",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_008",
+    "path": "ICL025_pour_to_target_level/hard/session_008",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_008/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793187833.1862562,
+    "frames": 133,
+    "fps": 15.0,
+    "streams": [
+      {
+        "id": "ef5b6ff85080c56a4a683e5a",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 8.806314706802368,
+        "bytes": 7315686,
+        "version": "61a4841fa06009bedd190afe",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_008/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "cbad2f66b7d80860e402",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_009",
+    "path": "ICL025_pour_to_target_level/hard/session_009",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_009/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793187858.018992,
+    "frames": 127,
+    "fps": 15.0,
+    "streams": [
+      {
+        "id": "3e0135f2d523fcec58951850",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 8.40602707862854,
+        "bytes": 6836229,
+        "version": "c96b79f1eb2ef18a244f25a8",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_009/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "c0e8c44f133477278b94",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_010",
+    "path": "ICL025_pour_to_target_level/hard/session_010",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_010/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793187875.9586608,
+    "frames": 118,
+    "fps": 15.0,
+    "streams": [
+      {
+        "id": "ac35793f4b0c9d93e52fec70",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 7.805671691894531,
+        "bytes": 6316897,
+        "version": "dd32eecba833e25d2d968e04",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_010/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "b2320e2843422dcc4097",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_011",
+    "path": "ICL025_pour_to_target_level/hard/session_011",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_011/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793188170.6403575,
+    "frames": 112,
+    "fps": 15.0,
+    "streams": [
+      {
+        "id": "e79a56652a72f38db456cacd",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 7.4054553508758545,
+        "bytes": 6107247,
+        "version": "089a6d1231492b80e13fff8d",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_011/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "35d8d7d5e06c3df2968e",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_012",
+    "path": "ICL025_pour_to_target_level/hard/session_012",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_012/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793257778.8284128,
+    "frames": 244,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "5611dda924eadfbb6f34167e",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 8.104180812835693,
+        "bytes": 8176357,
+        "version": "134592cdf346c13a1f52b1fb",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_012/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "a97876e69aaaabe1b1ef",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_013",
+    "path": "ICL025_pour_to_target_level/hard/session_013",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_013/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793257791.4851458,
+    "frames": 268,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "41ee722db32df5a847f2fb57",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 8.938199520111084,
+        "bytes": 8905328,
+        "version": "cacc0dee2eba93fd6a956472",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_013/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "962cf7366d60525dd3f9",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_014",
+    "path": "ICL025_pour_to_target_level/hard/session_014",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_014/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793257809.568406,
+    "frames": 296,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "6f0424df37fb25c8e951df44",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 9.838971614837646,
+        "bytes": 9939341,
+        "version": "4f55c6b64aaac7055d36fe4a",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_014/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "4dbf962a9de4304d50e8",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_015",
+    "path": "ICL025_pour_to_target_level/hard/session_015",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_015/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793257834.0134661,
+    "frames": 280,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "02cf28ec59c171893f04a10c",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 9.305625677108765,
+        "bytes": 9330947,
+        "version": "4f936279a1c319f81c68f2cd",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_015/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "559963753e2a5d70c0cb",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_016",
+    "path": "ICL025_pour_to_target_level/hard/session_016",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_016/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793257886.0609837,
+    "frames": 285,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "85ebaf63889bebcb2c50dc12",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 9.472514390945435,
+        "bytes": 9363154,
+        "version": "a0fe0ddc81f8c9bc53e68f23",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_016/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "8820230f11af310afd1e",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_017",
+    "path": "ICL025_pour_to_target_level/hard/session_017",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_017/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793257913.5567153,
+    "frames": 205,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "49f96aea1a7393072504fb1d",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.804402828216553,
+        "bytes": 6781444,
+        "version": "8d924dd7736321144b3c3c84",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_017/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "1cfe001f77c88e20a2d5",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_018",
+    "path": "ICL025_pour_to_target_level/hard/session_018",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_018/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793257945.5172236,
+    "frames": 256,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "bbfdf5caed3a306761eaa6ae",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 8.63889741897583,
+        "bytes": 8622791,
+        "version": "944f90b9570c2adf2b46be4b",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_018/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "6436b75f1c4aeff52464",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_019",
+    "path": "ICL025_pour_to_target_level/hard/session_019",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_019/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793257969.1816828,
+    "frames": 316,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "fd2c08c0d066916a4b73b571",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 10.707056522369385,
+        "bytes": 10479705,
+        "version": "e18d28009dfc1b137b67883e",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_019/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "a736dca1982fc4dbe5be",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_020",
+    "path": "ICL025_pour_to_target_level/hard/session_020",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_020/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793257990.306542,
+    "frames": 265,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "8baacf3e6bda2b226ae91c49",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 8.805798292160034,
+        "bytes": 9199065,
+        "version": "466610243f76a12cd5e1754d",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_020/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "8710f7c9026ad0a4ed25",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_021",
+    "path": "ICL025_pour_to_target_level/hard/session_021",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_021/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793258011.8545134,
+    "frames": 274,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "65ed6ee9548419489d386eaa",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 9.110515356063843,
+        "bytes": 9396741,
+        "version": "6c75367886076632a5064381",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_021/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "e50ea59dc7facb8e22f2",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_022",
+    "path": "ICL025_pour_to_target_level/hard/session_022",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_022/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793258031.4817228,
+    "frames": 320,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "a7cefc9735b8dd4602758d41",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 10.645019292831421,
+        "bytes": 10881997,
+        "version": "ab3f3e93922fb994fbd7cb49",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_022/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "d1e422080b96a8bd45e3",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_023",
+    "path": "ICL025_pour_to_target_level/hard/session_023",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_023/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793258054.297586,
+    "frames": 288,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "1611d2a539d05937897c3c02",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 9.576552629470825,
+        "bytes": 9920365,
+        "version": "c6b59d787e17d12f44400b10",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_023/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "a61b8e896ecf251477c3",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_024",
+    "path": "ICL025_pour_to_target_level/hard/session_024",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_024/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793258079.4717202,
+    "frames": 287,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "efe406c84d1fa2915c054417",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 9.542475461959839,
+        "bytes": 9357396,
+        "version": "e3bf221d7ca46694a3aa60fa",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_024/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "9cb1563aa29a9c535c01",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_025",
+    "path": "ICL025_pour_to_target_level/hard/session_025",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_025/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793261864.6577532,
+    "frames": 225,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "2509034374543ca59e9d0397",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 7.472346782684326,
+        "bytes": 9264879,
+        "version": "94c44529e93020d9e9c70056",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_025/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "44d650f80367632bcab8",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_026",
+    "path": "ICL025_pour_to_target_level/hard/session_026",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_026/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793261877.1225464,
+    "frames": 218,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "82d300e6e99c5c4f4c16a442",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 7.238739013671875,
+        "bytes": 8951972,
+        "version": "654e2c7f2aaa8aaa3628133c",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_026/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "fb389a12716e7d1ddfc7",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_027",
+    "path": "ICL025_pour_to_target_level/hard/session_027",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_027/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793261904.026697,
+    "frames": 226,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "c1c7fe12d995eb459fe664db",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 7.505598783493042,
+        "bytes": 9291283,
+        "version": "240ee54cd7492b59252cba62",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_027/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "9654968d2fab72d98448",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_028",
+    "path": "ICL025_pour_to_target_level/hard/session_028",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_028/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793261916.3510146,
+    "frames": 231,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "91802f7466900ee99c8df237",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 7.672487258911133,
+        "bytes": 9503515,
+        "version": "5f408b26ea8325ee72f3a996",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_028/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "9694a3512520983fc72c",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_029",
+    "path": "ICL025_pour_to_target_level/hard/session_029",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_029/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793261932.864987,
+    "frames": 206,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "958905b47a54883a3c918bd9",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.871870040893555,
+        "bytes": 9419449,
+        "version": "f495b1c98e8fda9437995e1c",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_029/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "2da3a689b29c8d821106",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_030",
+    "path": "ICL025_pour_to_target_level/hard/session_030",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_030/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793261955.5810728,
+    "frames": 228,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "fc35449092069573389cd4a9",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 7.572420835494995,
+        "bytes": 10453685,
+        "version": "63860a4c548c508c532803fd",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_030/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "d84182b55a7719b6c3ed",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_031",
+    "path": "ICL025_pour_to_target_level/hard/session_031",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_031/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793261973.135123,
+    "frames": 224,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "aa059efe9fd4b644d6a651be",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 7.438926696777344,
+        "bytes": 10228237,
+        "version": "2e0513cad0df42f04d6c584d",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_031/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "dec96b36bd87a8cd6e9c",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_032",
+    "path": "ICL025_pour_to_target_level/hard/session_032",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_032/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793261989.1593783,
+    "frames": 205,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "cca6b6a4640120ab4b14d5a0",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.805123567581177,
+        "bytes": 8587839,
+        "version": "83000fc42583baf29c0ad3b2",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_032/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "380e5631ae230fc3c867",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_033",
+    "path": "ICL025_pour_to_target_level/hard/session_033",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_033/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793262006.253782,
+    "frames": 194,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "28e4e644a8286744f127ec6d",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.43812370300293,
+        "bytes": 8151380,
+        "version": "576eb6d3c505044898f00202",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_033/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "b4083a78dfd06cca196d",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_034",
+    "path": "ICL025_pour_to_target_level/hard/session_034",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_034/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793262020.140646,
+    "frames": 228,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "271072a04bcc9f7b2f9b9c52",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 7.572435617446899,
+        "bytes": 9270932,
+        "version": "5aaf2c993b38c5f1dadcb9f1",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_034/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "f11f6eeaeac387e72dec",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_035",
+    "path": "ICL025_pour_to_target_level/hard/session_035",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_035/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793262036.0608122,
+    "frames": 229,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "bc52d6092087628eb34f429a",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 7.605712413787842,
+        "bytes": 9592837,
+        "version": "51d5fa5aaf178ac8d6d5a9eb",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_035/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "8ae5ca83234d97b05c45",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_036",
+    "path": "ICL025_pour_to_target_level/hard/session_036",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_036/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793262054.4621656,
+    "frames": 218,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "5a2de0a765bd8678d612039a",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 7.272095441818237,
+        "bytes": 9015471,
+        "version": "4e624d9b1f2c9de98c36dfa4",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_036/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "0823701a1cdaacf40bb2",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_037",
+    "path": "ICL025_pour_to_target_level/hard/session_037",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_037/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793262069.9903634,
+    "frames": 206,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "5926ef3a7e1d48344e5fef2d",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.8383824825286865,
+        "bytes": 9378347,
+        "version": "bee7498ad8ae8a9c68b43ce1",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_037/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "494e14f425899e1f21e2",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_038",
+    "path": "ICL025_pour_to_target_level/hard/session_038",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_038/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793262090.1835313,
+    "frames": 227,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "122c157028caaea0d78c7e56",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 7.538903474807739,
+        "bytes": 10253103,
+        "version": "c7689bbc0d0554a210a7c14e",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_038/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "ab90d6000196daa5257f",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_039",
+    "path": "ICL025_pour_to_target_level/hard/session_039",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_039/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793263632.790816,
+    "frames": 190,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "b700524f5a0ed1c1d0567bf8",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.304307222366333,
+        "bytes": 4256804,
+        "version": "98d34cf0e159c09f955bc4c0",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_039/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "552fe9b87a0b4731c9b5",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_040",
+    "path": "ICL025_pour_to_target_level/hard/session_040",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_040/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793263643.23971,
+    "frames": 197,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "034caa4fad03baa05447efb5",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.537785530090332,
+        "bytes": 4409558,
+        "version": "295d80e28060c7126a4e4bf1",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_040/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "bfc1c04d94e4a1d969db",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_041",
+    "path": "ICL025_pour_to_target_level/hard/session_041",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_041/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793263656.5708134,
+    "frames": 207,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "b86a685df63dcf91883c3b9d",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.871440410614014,
+        "bytes": 4505774,
+        "version": "91bde0bb0b837f78d74ac073",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_041/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "6ea51afb055594844cb1",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_042",
+    "path": "ICL025_pour_to_target_level/hard/session_042",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_042/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793263676.2074027,
+    "frames": 206,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "2d80ed9cc5e379e0a166d7ec",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.838007211685181,
+        "bytes": 4461876,
+        "version": "001de7cdb72d92e5fe5f8f12",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_042/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "8770313ca7ac1eed32db",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_043",
+    "path": "ICL025_pour_to_target_level/hard/session_043",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_043/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793263690.7506914,
+    "frames": 213,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "ce623ce97f46890f21394854",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 7.0715742111206055,
+        "bytes": 4611408,
+        "version": "db77a59a8cff12e064d6c5c3",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_043/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "32303dd9459c88faad57",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_044",
+    "path": "ICL025_pour_to_target_level/hard/session_044",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_044/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793263708.574109,
+    "frames": 209,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "62e45a4eb2e11e177061deeb",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.938182830810547,
+        "bytes": 4473475,
+        "version": "21c761b978b81ae9a814c11e",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_044/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "0867321066bfcf00beba",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_045",
+    "path": "ICL025_pour_to_target_level/hard/session_045",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_045/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793263727.1762483,
+    "frames": 206,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "68056325540f7f1a219e9871",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.838178634643555,
+        "bytes": 4369275,
+        "version": "a7908c0df9b39cf2f4a0db1d",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_045/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "e2b99e77cabae64a2b20",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_046",
+    "path": "ICL025_pour_to_target_level/hard/session_046",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_046/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793263740.7192202,
+    "frames": 204,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "def3a2aa96496315a56b9f5c",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.771390438079834,
+        "bytes": 4300734,
+        "version": "54932385aa8f36154fe6059e",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_046/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "90bec5939e01e8dd8444",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_047",
+    "path": "ICL025_pour_to_target_level/hard/session_047",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_047/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793263756.047599,
+    "frames": 206,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "ea58a3455227d5de0b6993eb",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.838118553161621,
+        "bytes": 4519530,
+        "version": "be5859309249e80e1b1b3fdc",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_047/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "d7afce7e19028eb92f41",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_048",
+    "path": "ICL025_pour_to_target_level/hard/session_048",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_048/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793263774.6576283,
+    "frames": 214,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "432b92d3f45a12a9565fb98e",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 7.105053901672363,
+        "bytes": 4605076,
+        "version": "b83f4fac63fd8bb63c89285f",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_048/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "22a68ba49de7ee63caed",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_049",
+    "path": "ICL025_pour_to_target_level/hard/session_049",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_049/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793263789.719934,
+    "frames": 223,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "75c0ee161863fa45e0248fa5",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 7.4051172733306885,
+        "bytes": 4682289,
+        "version": "cb29568c9bdfd8a74acbe50a",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_049/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "09d44f627d7d06cf57c7",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_050",
+    "path": "ICL025_pour_to_target_level/hard/session_050",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_050/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793263808.7335458,
+    "frames": 218,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "9407d78565b3109687f07492",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 7.238261461257935,
+        "bytes": 4693601,
+        "version": "54961810f491a243e50b59eb",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_050/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "873745c0572dde3decae",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_051",
+    "path": "ICL025_pour_to_target_level/hard/session_051",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_051/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793265652.1598804,
+    "frames": 192,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "7a09de1b0397578f7f8ad98a",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.371788263320923,
+        "bytes": 5045195,
+        "version": "a36a313bedfcf1269e7aa6b3",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_051/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "22974f95c25e1a0cff6d",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_052",
+    "path": "ICL025_pour_to_target_level/hard/session_052",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_052/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793265665.5297284,
+    "frames": 207,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "c3311416ad9278eb10206ebf",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.87227201461792,
+        "bytes": 5440396,
+        "version": "4a83c951d75c00b75d13f6e3",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_052/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "1b3dba40e0e2089e444c",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_053",
+    "path": "ICL025_pour_to_target_level/hard/session_053",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_053/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793265680.1129298,
+    "frames": 199,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "511cca1c22c1d4aa6a289bd8",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.604893922805786,
+        "bytes": 5220365,
+        "version": "7bcf88c0c24e1b691cad87a7",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_053/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "d0c2429cf1c7cdd9fe78",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_054",
+    "path": "ICL025_pour_to_target_level/hard/session_054",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_054/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793265693.6983166,
+    "frames": 188,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "2534b08caa791c96f183c5d2",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.238358020782471,
+        "bytes": 4964306,
+        "version": "2e369083be3cc44758f486d9",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_054/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "4ad7eab4b9bf34a90b1f",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_055",
+    "path": "ICL025_pour_to_target_level/hard/session_055",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_055/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793265708.798389,
+    "frames": 183,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "a002e24c74cea6cd0998e7d7",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.071573972702026,
+        "bytes": 5200717,
+        "version": "f2e39e6d6160a5f1e718ad7a",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_055/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "53a28a7c90e30cc2887f",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_056",
+    "path": "ICL025_pour_to_target_level/hard/session_056",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_056/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793265726.2465475,
+    "frames": 188,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "a74d66a446dddce0469a8962",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.238283395767212,
+        "bytes": 5350939,
+        "version": "274d57ab794ad9c97d96890d",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_056/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "e5ba248852b98db6221a",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_057",
+    "path": "ICL025_pour_to_target_level/hard/session_057",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_057/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793265740.2518935,
+    "frames": 197,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "81180e6dc0daa3b5abcc8786",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.538431882858276,
+        "bytes": 5674348,
+        "version": "6001b742685717fb20108426",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_057/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "ff11d21d63dd1508b315",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_058",
+    "path": "ICL025_pour_to_target_level/hard/session_058",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_058/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793265754.8039687,
+    "frames": 205,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "1293a312466d7fd588642cef",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.805244445800781,
+        "bytes": 6218435,
+        "version": "9a09ae6390d4a155af28d752",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_058/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "6db6deb4f575075237fd",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_059",
+    "path": "ICL025_pour_to_target_level/hard/session_059",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_059/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793265771.2903054,
+    "frames": 194,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "0f1e53e80359d7fb34618de1",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.438192367553711,
+        "bytes": 5876194,
+        "version": "f263863f099c184008f27c17",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_059/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "7821d5a1e0422e960224",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_060",
+    "path": "ICL025_pour_to_target_level/hard/session_060",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_060/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793265785.59025,
+    "frames": 190,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "bd692935dd705657afe47b1f",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.305000066757202,
+        "bytes": 5595777,
+        "version": "4acadb3b8358409573407af2",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_060/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "ef4a43fb7a1e2d966174",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_061",
+    "path": "ICL025_pour_to_target_level/hard/session_061",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_061/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793265799.1385262,
+    "frames": 224,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "25c742095cb0592a72251ccd",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 7.439242362976074,
+        "bytes": 6716770,
+        "version": "5bccd760265c2017721693cd",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_061/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "bfd206311e4af0c06661",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_062",
+    "path": "ICL025_pour_to_target_level/hard/session_062",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_062/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793267316.0722811,
+    "frames": 192,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "4fa50ddd5393ad2bff33d4d1",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.371099472045898,
+        "bytes": 4445679,
+        "version": "7b3f94bfa59de7cb1288c0b5",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_062/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "8052ad0d96716f824a03",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_063",
+    "path": "ICL025_pour_to_target_level/hard/session_063",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_063/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793267326.7237642,
+    "frames": 204,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "ef95c6012548da7a80c2c2fa",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.77081561088562,
+        "bytes": 4764406,
+        "version": "26ebdbba5db31a3408f1111f",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_063/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "fbde50b06dd3c2a59d6d",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_064",
+    "path": "ICL025_pour_to_target_level/hard/session_064",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_064/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793267363.6289957,
+    "frames": 192,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "d71af6f9747a09a4eb907309",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.371094465255737,
+        "bytes": 4502915,
+        "version": "d376b1e7fdb063a56fe0b72a",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_064/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "eeb6a890737b9652694b",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_065",
+    "path": "ICL025_pour_to_target_level/hard/session_065",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_065/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793267377.5045922,
+    "frames": 194,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "632bb53349b7af1c79784d06",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.4377501010894775,
+        "bytes": 4556228,
+        "version": "d9487d2d30c867884988de81",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_065/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "6bc9ec1b0a13d688f591",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_066",
+    "path": "ICL025_pour_to_target_level/hard/session_066",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_066/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793267394.793245,
+    "frames": 190,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "587155d3de4f73e2e44acc34",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.304517984390259,
+        "bytes": 4446465,
+        "version": "c984e3f3d34c8f00ece3cdda",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_066/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "457dfc9643b678aff459",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_067",
+    "path": "ICL025_pour_to_target_level/hard/session_067",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_067/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793267731.6570044,
+    "frames": 188,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "5199281507d8e5916f67977c",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.237937688827515,
+        "bytes": 4374142,
+        "version": "a4a6b84be14c647d03b0fa24",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_067/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "4c0c3e0e30edcb79cd3d",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_068",
+    "path": "ICL025_pour_to_target_level/hard/session_068",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_068/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793267748.7436347,
+    "frames": 187,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "a6cc5443726bd470fa83c4b1",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.237816572189331,
+        "bytes": 4346207,
+        "version": "899e47d37241c3625ae12e65",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_068/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "f8ed0e717643bd26e3b0",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_069",
+    "path": "ICL025_pour_to_target_level/hard/session_069",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_069/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793267763.7009032,
+    "frames": 207,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "174095dd7309389d9f8ee6c3",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.8716089725494385,
+        "bytes": 4770978,
+        "version": "6a58a80b8fd6d12cb7add648",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_069/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "0fc0a05113aaaed2c259",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_070",
+    "path": "ICL025_pour_to_target_level/hard/session_070",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_070/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793267778.5572796,
+    "frames": 194,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "94cffd097f3e9f7f3a49f29d",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.47151780128479,
+        "bytes": 4579209,
+        "version": "af59a868e3c4d488956740be",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_070/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "e2933541becabe5ac837",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_071",
+    "path": "ICL025_pour_to_target_level/hard/session_071",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_071/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793267792.7430432,
+    "frames": 193,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "d9f2c2234ab7cecfcc9d74f2",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.404578447341919,
+        "bytes": 4510518,
+        "version": "a36dc543f5015627b48af544",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_071/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "3d48258c8853f6f19868",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_072",
+    "path": "ICL025_pour_to_target_level/hard/session_072",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_072/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793267830.6087062,
+    "frames": 187,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "cf0f83b1238a8a5a34943b26",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.204281806945801,
+        "bytes": 4388294,
+        "version": "54161a0fc3a095e79df0a805",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_072/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "aed77acee209ed4a1c4d",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_073",
+    "path": "ICL025_pour_to_target_level/hard/session_073",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_073/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793267844.438455,
+    "frames": 197,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "12bfec6c91c8f475ee93dab3",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.538093090057373,
+        "bytes": 4567273,
+        "version": "985ee98c8ec2047a40b7c1f7",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_073/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "id": "a68a4eea6bfc909650b0",
+    "task_key": "ICL025",
+    "task_id": "ICL025",
+    "task": "pour_to_target_level",
+    "task_title": "pour to target level",
+    "source": "real",
+    "group": "hard",
+    "suite": "hard",
+    "session": "session_074",
+    "path": "ICL025_pour_to_target_level/hard/session_074",
+    "instruction": "Pour the liquid from the bottle into the target cup, following the amount_rule to either fully transfer or stop at the target level.",
+    "instruction_source": "ICL025_pour_to_target_level/hard/session_074/meta.json",
+    "outcome": "success",
+    "seed": null,
+    "participant": "p00",
+    "created": 1793267858.162182,
+    "frames": 198,
+    "fps": 30.0,
+    "streams": [
+      {
+        "id": "0847162050d030afabba41ed",
+        "camera": "head",
+        "role": "main",
+        "priority": 1,
+        "segments": 1,
+        "duration": 6.571347951889038,
+        "bytes": 4614816,
+        "version": "f6127ebca287b073a9686b6e",
+        "files": [
+          "ICL025_pour_to_target_level/hard/session_074/head/chunk_000.mp4"
+        ],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  }
+]

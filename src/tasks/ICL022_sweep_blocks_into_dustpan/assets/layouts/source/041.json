@@ -1,0 +1,103 @@
+{
+  "index": 41,
+  "source_id": "3717b47a5b6ef69b5bec",
+  "session": "session_041",
+  "source_clip": "${XICLBENCH_DATA_ROOT}/ICL022_sweep_blocks_into_dustpan/clean/session_041/head/chunk_000.mp4",
+  "clip_sha256": "2e038aa5ccaf5a2f54337981de4575efb44558a809ecc1a772892254523c8253",
+  "reference_sha256": "98f2aa86666af768650e1469164840e3ab586423bf31a0c1c72f55770c1fdfcc",
+  "frame_idx": 0,
+  "source_depth": "${XICLBENCH_DATA_ROOT}/ICL022_sweep_blocks_into_dustpan/clean/session_041/depth.parquet",
+  "tabletop_camera_normal": [
+    -0.013243541007387631,
+    -0.289276213144015,
+    -0.9571540529771808
+  ],
+  "tabletop_camera_offset_m": -0.818952940925184,
+  "tabletop_median_error_m": 0.0027733527596004197,
+  "anchor_pixel": [
+    640,
+    440
+  ],
+  "poses": {
+    "cube_red": {
+      "position_m": [
+        0.07480343343606366,
+        0.1155086823613051
+      ],
+      "yaw_rad": -0.8987077173699457,
+      "source_pixel": [
+        719.4158935546875,
+        321.260986328125
+      ],
+      "axis_pixel": [
+        730.9999389648438,
+        334.49993896484375
+      ],
+      "template_score": null
+    },
+    "cube_yellow": {
+      "position_m": [
+        0.03834603066896909,
+        0.05483047905549035
+      ],
+      "yaw_rad": 1.3286790812852682,
+      "source_pixel": [
+        681.5,
+        382.5
+      ],
+      "axis_pixel": [
+        686.1764526367188,
+        363.79412841796875
+      ],
+      "template_score": null
+    },
+    "cube_teal": {
+      "position_m": [
+        0.18640596934343157,
+        0.08569208190857139
+      ],
+      "yaw_rad": 1.137623418485089,
+      "source_pixel": [
+        839.086181640625,
+        350.46551513671875
+      ],
+      "axis_pixel": [
+        845.5516967773438,
+        335.3793029785156
+      ],
+      "template_score": null
+    },
+    "broom_shovel": {
+      "position_m": [
+        0.21642910801864473,
+        -0.059936267654211894
+      ],
+      "yaw_rad": 1.59096275423863,
+      "source_pixel": [
+        882.2155505022392,
+        504.7031406526262
+      ],
+      "axis_pixel": [
+        874.3076232218781,
+        418.6132766375837
+      ],
+      "template_score": 0.9647853374481201
+    },
+    "broom": {
+      "position_m": [
+        -0.3781432319192825,
+        0.11621876186856286
+      ],
+      "yaw_rad": 1.958997962306014,
+      "source_pixel": [
+        245.0656298828125,
+        322.76768188476564
+      ],
+      "axis_pixel": [
+        230.8256298828125,
+        274.70768188476563
+      ],
+      "template_score": 0.9718896150588989
+    }
+  }
+}

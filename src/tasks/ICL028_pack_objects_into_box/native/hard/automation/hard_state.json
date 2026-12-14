@@ -1,0 +1,18 @@
+{
+  "at": "2026-11-05T20:46:26.713965+08:00",
+  "phase": "complete",
+  "pid": 2479443,
+  "counts": {
+    "clean": 75,
+    "hard": 75
+  },
+  "running": [],
+  "gpus": [
+    3,
+    6,
+    1,
+    5
+  ],
+  "can_disconnect": true,
+  "stop_file": "${XICLBENCH_TASK_ROOT}/revisions/hard_final_between/automation/HARD_STOP"
+}

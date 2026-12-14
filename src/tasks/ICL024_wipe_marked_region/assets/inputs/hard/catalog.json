@@ -1,0 +1,2780 @@
+{
+  "root": "${XICLBENCH_DATA_ROOT}",
+  "sessions": [
+    {
+      "id": "be31eccd04a4c5b599c0",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_000",
+      "path": "ICL024_wipe_marked_region/hard/session_000",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_000/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793258676.0474932,
+      "frames": 214,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "9566c627bcc7c862690842f0",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.1035754680633545,
+          "bytes": 7121252,
+          "version": "aac48a511c262720474146be",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_000/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "e60198b56700e504d228",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_001",
+      "path": "ICL024_wipe_marked_region/hard/session_001",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_001/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793258737.4490943,
+      "frames": 216,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "e96d79e87beae5a98fe5ae74",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.170461177825928,
+          "bytes": 7107545,
+          "version": "64cf5180409d717f6d6776c7",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_001/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "bbd8ed1e81ed925b5196",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_002",
+      "path": "ICL024_wipe_marked_region/hard/session_002",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_002/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793258767.090939,
+      "frames": 202,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "c010985474b5d38e1df24e6f",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.703827381134033,
+          "bytes": 6677546,
+          "version": "1c53f1cb00fc75d49bc9ac8c",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_002/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "6a2a8ec27e72f4b46666",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_003",
+      "path": "ICL024_wipe_marked_region/hard/session_003",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_003/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793258778.824735,
+      "frames": 213,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "35f125bbb510b8f69e998486",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.070981740951538,
+          "bytes": 7175204,
+          "version": "0f07eb7ee879738840658c1b",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_003/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "ef2521557228f594b42a",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_004",
+      "path": "ICL024_wipe_marked_region/hard/session_004",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_004/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793258804.6783102,
+      "frames": 228,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "3a4fa9a8fda3985163f16fd7",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.571143388748169,
+          "bytes": 7532107,
+          "version": "84e600cd46592d60da200dbe",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_004/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "b32cc9f6b04f98d93a9f",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_005",
+      "path": "ICL024_wipe_marked_region/hard/session_005",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_005/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793258888.9705703,
+      "frames": 226,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "aa8310a0da13d1e4e7141dc4",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.5046374797821045,
+          "bytes": 7581278,
+          "version": "a7f4abff8ac60356023da302",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_005/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "128e130dbda68a972aca",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_006",
+      "path": "ICL024_wipe_marked_region/hard/session_006",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_006/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793258901.5614433,
+      "frames": 240,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "7347e70ea4f4b46ab54e393f",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.971883773803711,
+          "bytes": 8022091,
+          "version": "ee4d4a90bd67b53dfea03ac1",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_006/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "273ce14064794d1d5948",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_007",
+      "path": "ICL024_wipe_marked_region/hard/session_007",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_007/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793258957.8655434,
+      "frames": 226,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "8fbae83df6f1d9d180f55553",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.504873037338257,
+          "bytes": 7918977,
+          "version": "a9ea0559c4f10633d3441abc",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_007/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "3eaedffb84c411958286",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_008",
+      "path": "ICL024_wipe_marked_region/hard/session_008",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_008/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793258988.4945312,
+      "frames": 196,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "1ac2b6f8884d5176fd9fad33",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.504333972930908,
+          "bytes": 6910312,
+          "version": "8f4c5f8798f9d22e480b76da",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_008/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "b320f56c28b5bed320a8",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_009",
+      "path": "ICL024_wipe_marked_region/hard/session_009",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_009/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793259014.4189975,
+      "frames": 201,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "8ed25dcb3c29bf3b57db9d63",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.670910358428955,
+          "bytes": 7080954,
+          "version": "334da0e06dc7391d41fa47be",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_009/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "a82c55f300de05febf97",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_010",
+      "path": "ICL024_wipe_marked_region/hard/session_010",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_010/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793259043.6080604,
+      "frames": 225,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "094dd5e8b8b57691b5d8ea4c",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.471948623657227,
+          "bytes": 8025831,
+          "version": "d1908b5991d217e023f41243",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_010/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "ccfdee5a41424205e56c",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_011",
+      "path": "ICL024_wipe_marked_region/hard/session_011",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_011/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793259067.904992,
+      "frames": 218,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "0bea11b899e42458a9f93985",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.238531112670898,
+          "bytes": 7835944,
+          "version": "ecdff07f8348cee32191e136",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_011/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "9f7e5a57b2e0ceecf502",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_012",
+      "path": "ICL024_wipe_marked_region/hard/session_012",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_012/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793259087.9898357,
+      "frames": 186,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "e5958230f03d179ec0189028",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.170959234237671,
+          "bytes": 6753415,
+          "version": "460f164eff10dfb06803aba2",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_012/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "c77464c552a4b0f91c5d",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_013",
+      "path": "ICL024_wipe_marked_region/hard/session_013",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_013/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793259107.6647525,
+      "frames": 202,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "aa2c97b9a3b932218c8a0640",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.704701662063599,
+          "bytes": 7166015,
+          "version": "39b6afe3551cbb103e1a25df",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_013/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "af79846613e13d12aa2f",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_014",
+      "path": "ICL024_wipe_marked_region/hard/session_014",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_014/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793260909.8430302,
+      "frames": 213,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "74118addbf2695ac67b32fcb",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.071842432022095,
+          "bytes": 8909917,
+          "version": "921ed26678710baf3ff9f724",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_014/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "c63da0114775b4dc9d0d",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_015",
+      "path": "ICL024_wipe_marked_region/hard/session_015",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_015/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793260946.8501878,
+      "frames": 216,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "c4ca0d770e053f48fb5a9c82",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.171738624572754,
+          "bytes": 8949044,
+          "version": "77e09e52358d12f1cec46478",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_015/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "21caa26a618c294f3ab3",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_016",
+      "path": "ICL024_wipe_marked_region/hard/session_016",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_016/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793260966.3947062,
+      "frames": 222,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "9d90a714e04b5be25ba82dab",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.37191915512085,
+          "bytes": 9249232,
+          "version": "66450308c4fc355cff6cf16a",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_016/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "129330d8fe5a3860777f",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_017",
+      "path": "ICL024_wipe_marked_region/hard/session_017",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_017/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793261009.8594613,
+      "frames": 226,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "79c0654d2d3d0f7df6e78a54",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.505494594573975,
+          "bytes": 9403474,
+          "version": "b736353fe50e6ac43e08c5cf",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_017/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "a74a77f1289cab95fa9c",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_018",
+      "path": "ICL024_wipe_marked_region/hard/session_018",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_018/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793261034.0171707,
+      "frames": 210,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "d06729b47b968c67431155ad",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.971747636795044,
+          "bytes": 8722644,
+          "version": "55401aa9beb3a73410d1ea62",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_018/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "9204de50536c3b53c277",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_019",
+      "path": "ICL024_wipe_marked_region/hard/session_019",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_019/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793261053.8113062,
+      "frames": 235,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "383d15b05b66e9113e178271",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.805590391159058,
+          "bytes": 9691990,
+          "version": "5b2bfed1e847944f52cf9424",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_019/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "1e5e5efc97091fe5f6a7",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_020",
+      "path": "ICL024_wipe_marked_region/hard/session_020",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_020/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793261104.0954587,
+      "frames": 220,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "e90c9b26b32dcd72e3a24e74",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.306920051574707,
+          "bytes": 9388198,
+          "version": "98e86b8c60fc438fd5e23684",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_020/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "e28764aa821f66bb38af",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_021",
+      "path": "ICL024_wipe_marked_region/hard/session_021",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_021/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793261128.7285798,
+      "frames": 220,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "5ed399e7e9c74092978cb3b2",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.306787729263306,
+          "bytes": 10332935,
+          "version": "11a505d3aac7958197042191",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_021/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "251d6248840dc73e3969",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_022",
+      "path": "ICL024_wipe_marked_region/hard/session_022",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_022/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793261159.3262513,
+      "frames": 193,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "87d7ffae8beba0e069752ef9",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.405933856964111,
+          "bytes": 9131592,
+          "version": "cc18d7c20f6ac77e7e72dc92",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_022/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "31832c60c0f377afc100",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_023",
+      "path": "ICL024_wipe_marked_region/hard/session_023",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_023/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793261180.83686,
+      "frames": 234,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "4af44b1fa8341ed6ed62c859",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.773664712905884,
+          "bytes": 11023742,
+          "version": "493fe0e8da27d7e38cee3e3b",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_023/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "bc5a863acb1c80bb9191",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_024",
+      "path": "ICL024_wipe_marked_region/hard/session_024",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_024/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793261202.1722312,
+      "frames": 220,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "b5e01085e5469db8e848a067",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.306477785110474,
+          "bytes": 10409892,
+          "version": "9d871ae76060591117069a6c",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_024/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "54fd0561579a5cb3ad32",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_025",
+      "path": "ICL024_wipe_marked_region/hard/session_025",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_025/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793263140.7011995,
+      "frames": 229,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "3da7a4791c4e9f5cfbc9c640",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.605011940002441,
+          "bytes": 4967880,
+          "version": "d2f06d249efe87e900df0c3e",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_025/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "e2c88bc31d9baa3540f1",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_026",
+      "path": "ICL024_wipe_marked_region/hard/session_026",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_026/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793263179.8840697,
+      "frames": 220,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "471ad90559dc6f0977ba1ee8",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.30496883392334,
+          "bytes": 4704423,
+          "version": "34cc4fec0a166a2f652ec372",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_026/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "27f51d4e3c60908025d1",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_027",
+      "path": "ICL024_wipe_marked_region/hard/session_027",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_027/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793263199.7805946,
+      "frames": 225,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "3c5fff28f8a27698363c6779",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.471895217895508,
+          "bytes": 4897185,
+          "version": "b0c0c488285b2170793e74d6",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_027/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "0e9bc2708ff5436c2ca2",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_028",
+      "path": "ICL024_wipe_marked_region/hard/session_028",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_028/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793263218.7782195,
+      "frames": 221,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "f53c08b11dff152d9d325429",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.338197708129883,
+          "bytes": 4733850,
+          "version": "7c95b90a687aea6c6e74d239",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_028/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "95e87ef68343e7bfa4e8",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_029",
+      "path": "ICL024_wipe_marked_region/hard/session_029",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_029/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793263263.7730792,
+      "frames": 215,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "6642be482b48b91bdd77baa2",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.138251304626465,
+          "bytes": 4733117,
+          "version": "30915a6b7948d916a4f02d83",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_029/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "c8479d5c105ad78ffad5",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_030",
+      "path": "ICL024_wipe_marked_region/hard/session_030",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_030/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793263325.1930437,
+      "frames": 230,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "d33ed4b7329d8c10d7ce47fc",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.638537406921387,
+          "bytes": 4887717,
+          "version": "4b5859a9a43c4f588ba354a4",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_030/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "e47abc83363c6050cf17",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_031",
+      "path": "ICL024_wipe_marked_region/hard/session_031",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_031/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793263345.650083,
+      "frames": 166,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "2ef6adacb757a28618574a8a",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.503828287124634,
+          "bytes": 3640085,
+          "version": "0c01b44ddeaff7409ffedbef",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_031/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "f2d5ad90b0fd967100a0",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_032",
+      "path": "ICL024_wipe_marked_region/hard/session_032",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_032/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793263397.5366793,
+      "frames": 212,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "1d4752d2d4b3c94e1a620f18",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.0381669998168945,
+          "bytes": 4578101,
+          "version": "90168f928f3cb4a5fb7c8303",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_032/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "3a079f6c4e5d59484bea",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_033",
+      "path": "ICL024_wipe_marked_region/hard/session_033",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_033/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793263412.8104203,
+      "frames": 188,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "6f5aeaec9e71b9f701050b84",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.2374584674835205,
+          "bytes": 4068613,
+          "version": "157f6252413a66790c58e3dd",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_033/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "8c61b7e28a851e616243",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_034",
+      "path": "ICL024_wipe_marked_region/hard/session_034",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_034/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793263452.0711107,
+      "frames": 187,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "f1570f7f1828747353ccdce8",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.204230785369873,
+          "bytes": 3984606,
+          "version": "6b0386f8fd0f7a3a5ac9072d",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_034/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "f03ebc418a7888c1dd7e",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_035",
+      "path": "ICL024_wipe_marked_region/hard/session_035",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_035/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793263486.1437256,
+      "frames": 177,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "afb1f54635596e2bc94f5735",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.870772838592529,
+          "bytes": 3819991,
+          "version": "3f759d34409787c9d51f97f8",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_035/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "de9a00e85ced89a2765d",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_036",
+      "path": "ICL024_wipe_marked_region/hard/session_036",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_036/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793263506.1584384,
+      "frames": 172,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "24bdf41867b9fc709d332cfb",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.704023361206055,
+          "bytes": 3875640,
+          "version": "54e54203fc2ed77a66769a2c",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_036/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "c5a01cbbfbfdd9f0fe8b",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_037",
+      "path": "ICL024_wipe_marked_region/hard/session_037",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_037/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793263551.573987,
+      "frames": 149,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "d410bafd433524279b15bd83",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 4.937023401260376,
+          "bytes": 3259974,
+          "version": "dc88b2f669db695be923bc6e",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_037/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "9c86fa6db6c66e6a4a59",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_038",
+      "path": "ICL024_wipe_marked_region/hard/session_038",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_038/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793263570.284652,
+      "frames": 133,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "11dbaf4ef66211a18865aea5",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 4.402966260910034,
+          "bytes": 2927879,
+          "version": "5abb5514ed774484e1042ee5",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_038/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "d02493f733a8fedb2b92",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_039",
+      "path": "ICL024_wipe_marked_region/hard/session_039",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_039/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793263582.9293332,
+      "frames": 133,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "86df89612e2494bbe619a870",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 4.40302848815918,
+          "bytes": 2951269,
+          "version": "6d64fabdfb4f2502bd844b13",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_039/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "f08ae0c5dc45e514e123",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_040",
+      "path": "ICL024_wipe_marked_region/hard/session_040",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_040/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793265230.1684234,
+      "frames": 172,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "bd55491355d74cfc3245a65c",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.7049877643585205,
+          "bytes": 4490513,
+          "version": "11eab76ee902559754f79fa1",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_040/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "a77a5594e2a04f1ca975",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_041",
+      "path": "ICL024_wipe_marked_region/hard/session_041",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_041/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793265292.8579392,
+      "frames": 157,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "89eadd42c271685ab6516800",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.20452880859375,
+          "bytes": 4052686,
+          "version": "5f20f08c3d2c5c0fe990032a",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_041/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "2981c843129acb10a5d7",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_042",
+      "path": "ICL024_wipe_marked_region/hard/session_042",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_042/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793265330.9155636,
+      "frames": 223,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "96c3b61b0a644c425490e275",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.40640664100647,
+          "bytes": 5763198,
+          "version": "32a153c81dccd7dd01e5772d",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_042/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "79a611025100667acca8",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_043",
+      "path": "ICL024_wipe_marked_region/hard/session_043",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_043/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793265356.18526,
+      "frames": 165,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "3f4d8d2f0c6652fc8327d7c4",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.471320390701294,
+          "bytes": 4166816,
+          "version": "a9815b94ac3dcbe6a22e838b",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_043/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "d37dbe49f8b2575991a2",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_044",
+      "path": "ICL024_wipe_marked_region/hard/session_044",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_044/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793265375.5471566,
+      "frames": 159,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "d44db56b28ae4a0131dd9b4d",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.2711639404296875,
+          "bytes": 4114664,
+          "version": "63c0db564140b227da1f262f",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_044/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "4aa9045bd448d2475083",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_045",
+      "path": "ICL024_wipe_marked_region/hard/session_045",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_045/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793265451.66586,
+      "frames": 192,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "877d9f3716bfd4594bd2a60b",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.372134447097778,
+          "bytes": 4969796,
+          "version": "948ca616c0098401be4adcca",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_045/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "22fbb4dbf47a28bdb050",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_046",
+      "path": "ICL024_wipe_marked_region/hard/session_046",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_046/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793265476.3067474,
+      "frames": 145,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "7db5c01e687f439ca89d7609",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 4.804373025894165,
+          "bytes": 3792617,
+          "version": "e4cde7ab04ead95605b34dc0",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_046/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "6d3735d5d939800db001",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_047",
+      "path": "ICL024_wipe_marked_region/hard/session_047",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_047/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793265519.9239907,
+      "frames": 144,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "97f5ed1199433847fb17ee24",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 4.770806074142456,
+          "bytes": 3647901,
+          "version": "c7a16187a8a9aa18c522d961",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_047/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "63777d8e7f41132abc12",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_048",
+      "path": "ICL024_wipe_marked_region/hard/session_048",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_048/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793265533.9659927,
+      "frames": 131,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "3d892a882246cb385d5701b0",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 4.33695650100708,
+          "bytes": 3336206,
+          "version": "492a9270ce33dd5fc05e8428",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_048/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "b309cd8696b771c77e06",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_049",
+      "path": "ICL024_wipe_marked_region/hard/session_049",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_049/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793265551.5367699,
+      "frames": 137,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "636077422c7db5c838819c37",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 4.537146091461182,
+          "bytes": 3759518,
+          "version": "56e4583ccf71f4231c8261b1",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_049/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "307a4947dad6406fcf05",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_050",
+      "path": "ICL024_wipe_marked_region/hard/session_050",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_050/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793265573.6129928,
+      "frames": 136,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "bbf5340700e50d856e16f0be",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 4.503771781921387,
+          "bytes": 3903086,
+          "version": "0f4631f2387292a93781682f",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_050/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "1c87962712ab55767e7e",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_051",
+      "path": "ICL024_wipe_marked_region/hard/session_051",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_051/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793265614.786553,
+      "frames": 134,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "5f27bf844dde5a40f28a42b0",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 4.436864137649536,
+          "bytes": 3857902,
+          "version": "382650a34b5fed763546d03f",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_051/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "944872c4defbd470f08b",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_052",
+      "path": "ICL024_wipe_marked_region/hard/session_052",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_052/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793266941.4295785,
+      "frames": 172,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "e2d072067bc49b78673aa6d3",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.704302549362183,
+          "bytes": 4070328,
+          "version": "9f9ca9fdf2e3a4349e28213c",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_052/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "2e78b007287f2f038ae5",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_053",
+      "path": "ICL024_wipe_marked_region/hard/session_053",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_053/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793267013.354724,
+      "frames": 260,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "d84ed8a65d9df0437778c2d6",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.639709949493408,
+          "bytes": 5968392,
+          "version": "fca24963c4433aae11dcf496",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_053/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "df47e5c8ec17e3cd6df2",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_054",
+      "path": "ICL024_wipe_marked_region/hard/session_054",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_054/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793267043.1068552,
+      "frames": 177,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "13bc48dd8b79acab1fa30719",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.871045351028442,
+          "bytes": 4173366,
+          "version": "70732d04dfd77e8c098580e4",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_054/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "2a993a125ef87b445c29",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_055",
+      "path": "ICL024_wipe_marked_region/hard/session_055",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_055/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793267068.4121203,
+      "frames": 150,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "9b7518f22aae1a834b126023",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 4.970387697219849,
+          "bytes": 3536649,
+          "version": "1a385cbc36de10bf9a511680",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_055/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "4e144324d198763cd1bd",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_056",
+      "path": "ICL024_wipe_marked_region/hard/session_056",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_056/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793267085.263452,
+      "frames": 197,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "ae064c77a5b9e937e8d5acf4",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.538283586502075,
+          "bytes": 4680579,
+          "version": "5b09cedb29c769e122640793",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_056/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "45a7c74c5d9d99635be3",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_057",
+      "path": "ICL024_wipe_marked_region/hard/session_057",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_057/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793267115.6493015,
+      "frames": 212,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "6c2f445fe7edd7668787d9fa",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.0385942459106445,
+          "bytes": 5078204,
+          "version": "b2cf9d2e5aba4842b444d59e",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_057/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "33f26be055b87d3ec8e0",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_058",
+      "path": "ICL024_wipe_marked_region/hard/session_058",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_058/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793267135.69592,
+      "frames": 161,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "0ff757772483732f7529125d",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.3372721672058105,
+          "bytes": 3847383,
+          "version": "d1bb4ec873f9b7ea83abe386",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_058/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "0d59989cb0b0aef2bd21",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_059",
+      "path": "ICL024_wipe_marked_region/hard/session_059",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_059/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793267180.7829301,
+      "frames": 182,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "00a127588339ae1db1a9de83",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.037800073623657,
+          "bytes": 4335622,
+          "version": "14acc0b3e7660fd828905d8e",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_059/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "9a2163e5cb0ca4213319",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_060",
+      "path": "ICL024_wipe_marked_region/hard/session_060",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_060/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793267202.5435712,
+      "frames": 149,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "548f24e8c3d1011f273b2c75",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 4.9371137619018555,
+          "bytes": 3537718,
+          "version": "ca13b58acb3c455b2696eb57",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_060/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "31fb758c8098d60076f5",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_061",
+      "path": "ICL024_wipe_marked_region/hard/session_061",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_061/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793267218.423698,
+      "frames": 180,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "c2943c0277ce23fa955a7cb7",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.971011400222778,
+          "bytes": 4239897,
+          "version": "68fba53c20fb7b6a277114da",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_061/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "b3a4a4a77d93304dcc0f",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_062",
+      "path": "ICL024_wipe_marked_region/hard/session_062",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_062/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793267258.5398355,
+      "frames": 147,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "428c6e500cc2d30e1b2b1056",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 4.8702311515808105,
+          "bytes": 3507645,
+          "version": "079b58b31500a03006431c65",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_062/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "faf917b461620373886f",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_063",
+      "path": "ICL024_wipe_marked_region/hard/session_063",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_063/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793268540.2858467,
+      "frames": 179,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "a819509accd9f16f45877ad2",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.937685012817383,
+          "bytes": 10133514,
+          "version": "fc8ab99bc67461874a7ac5b2",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_063/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "6c722a4ac1a169d615bb",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_064",
+      "path": "ICL024_wipe_marked_region/hard/session_064",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_064/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793268563.5033615,
+      "frames": 191,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "20e955f5d824663a2f00e262",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.3378002643585205,
+          "bytes": 10786277,
+          "version": "0fd34d5811fc5681c549bac4",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_064/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "a4391f9778a4aa24790f",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_065",
+      "path": "ICL024_wipe_marked_region/hard/session_065",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_065/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793268580.9985976,
+      "frames": 171,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "739cfa3bff5de28bece4f72b",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.67075252532959,
+          "bytes": 9976132,
+          "version": "9df84a66273c345f49f8efab",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_065/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "ab979a6785e9f0aae1fe",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_066",
+      "path": "ICL024_wipe_marked_region/hard/session_066",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_066/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793268603.0981789,
+      "frames": 176,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "bc9839ed46b4a9f65087050d",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.8375303745269775,
+          "bytes": 10052449,
+          "version": "50f417d0269b3b271bc4ce38",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_066/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "29b9ee890bdced2c8c09",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_067",
+      "path": "ICL024_wipe_marked_region/hard/session_067",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_067/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793268622.8082125,
+      "frames": 171,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "973d49eb363fe7a764826c71",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.670726299285889,
+          "bytes": 9744132,
+          "version": "a7466f678594539f0b9802e4",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_067/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "f59ebe006f63af8b9a2c",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_068",
+      "path": "ICL024_wipe_marked_region/hard/session_068",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_068/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793268656.9995875,
+      "frames": 221,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "1904322f9b5545587e572316",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.3386969566345215,
+          "bytes": 12558278,
+          "version": "eed0d4fe15a60b9456473229",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_068/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "3d2e714cfd2e53c69df0",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_069",
+      "path": "ICL024_wipe_marked_region/hard/session_069",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_069/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793268679.3162057,
+      "frames": 173,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "decd7f79751d5b7967eda2af",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.7374372482299805,
+          "bytes": 9814410,
+          "version": "8b1a387f89f5266d927b0b3a",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_069/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "b4b2fb8c83e0113a5f54",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_070",
+      "path": "ICL024_wipe_marked_region/hard/session_070",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_070/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793268699.0219371,
+      "frames": 156,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "b9ee683455a4aa783962c2ea",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.17043924331665,
+          "bytes": 8705671,
+          "version": "f0a50380ed6fb39a2e9ad2a6",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_070/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "c6d1f2751ed3d7c6700a",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_071",
+      "path": "ICL024_wipe_marked_region/hard/session_071",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_071/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793268718.7105374,
+      "frames": 167,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "bf90a9abaee9d8747b7a0bd4",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.537402629852295,
+          "bytes": 9468872,
+          "version": "52cf1d5da61932db566b5585",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_071/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "139d93159d246a793ee7",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_072",
+      "path": "ICL024_wipe_marked_region/hard/session_072",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_072/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793268745.6866112,
+      "frames": 187,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "84910989469511739ec74b9d",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.204465389251709,
+          "bytes": 10531042,
+          "version": "b166eb7402e1c354a00dbc37",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_072/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "a48480a6be9a9766fb45",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_073",
+      "path": "ICL024_wipe_marked_region/hard/session_073",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_073/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793268766.80754,
+      "frames": 147,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "554746229de8c68d6f7dad7f",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 4.870262861251831,
+          "bytes": 8492356,
+          "version": "951f3c163c91cb9a6cc079e0",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_073/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "7d7ba16edd6ccf1e8a5f",
+      "task_key": "ICL024",
+      "task_id": "ICL024",
+      "task": "wipe_marked_region",
+      "task_title": "擦拭标记区域",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_074",
+      "path": "ICL024_wipe_marked_region/hard/session_074",
+      "instruction": "Use the cloth to wipe completely over the marked dirty region.",
+      "instruction_source": "ICL024_wipe_marked_region/hard/session_074/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793268782.3319101,
+      "frames": 152,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "48a3e6bfad5ec4e43c1aafd9",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.036884784698486,
+          "bytes": 8659061,
+          "version": "22aa10008568b52333b6a7c3",
+          "files": [
+            "ICL024_wipe_marked_region/hard/session_074/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    }
+  ]
+}

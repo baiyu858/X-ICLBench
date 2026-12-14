@@ -1,0 +1,2002 @@
+[
+  {
+    "session_id": "session_000",
+    "preview_id": "e507473ffd8c0fb2889f",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_000/raw/head/color.mp4",
+    "seed": 16000,
+    "frame_index": 0,
+    "label_px": [
+      637.8042024832856,
+      398.3772683858644
+    ],
+    "cap_px": [
+      541.6124137931034,
+      348.5889655172414
+    ],
+    "bottle_axis_image_rad": -2.6639690344239657,
+    "video_bytes": 3479497,
+    "catalog_bytes": 3479497,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_001",
+    "preview_id": "cb3676505b630243c2e9",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_001/raw/head/color.mp4",
+    "seed": 16001,
+    "frame_index": 0,
+    "label_px": [
+      825.3679710621506,
+      374.37553436369615
+    ],
+    "cap_px": [
+      808.3590062111801,
+      278.30683229813667
+    ],
+    "bottle_axis_image_rad": -1.7460303943907656,
+    "video_bytes": 3235662,
+    "catalog_bytes": 3235662,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_002",
+    "preview_id": "7bd53f48fa0f29fa0f2c",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_002/raw/head/color.mp4",
+    "seed": 16002,
+    "frame_index": 0,
+    "label_px": [
+      408.05233968804157,
+      361.11403812824955
+    ],
+    "cap_px": [
+      328.80535966149506,
+      453.92383638928067
+    ],
+    "bottle_axis_image_rad": 2.277529583813248,
+    "video_bytes": 3268993,
+    "catalog_bytes": 3268993,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_003",
+    "preview_id": "45ceba4e9ecd6280ea18",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_003/raw/head/color.mp4",
+    "seed": 16003,
+    "frame_index": 0,
+    "label_px": [
+      567.6229965156795,
+      318.78745644599303
+    ],
+    "cap_px": [
+      488.93487698986974,
+      403.397973950796
+    ],
+    "bottle_axis_image_rad": 2.3199430950433393,
+    "video_bytes": 3730112,
+    "catalog_bytes": 3730112,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_004",
+    "preview_id": "0ea9c3a116fbc25a96f3",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_004/raw/head/color.mp4",
+    "seed": 16004,
+    "frame_index": 0,
+    "label_px": [
+      935.6474985623922,
+      465.42265669925246
+    ],
+    "cap_px": [
+      892.3850415512466,
+      362.7049861495845
+    ],
+    "bottle_axis_image_rad": -1.969425537937386,
+    "video_bytes": 3279969,
+    "catalog_bytes": 3279969,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_005",
+    "preview_id": "9fe83345b0ec39121fbe",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_005/raw/head/color.mp4",
+    "seed": 16005,
+    "frame_index": 0,
+    "label_px": [
+      208.25468622656888,
+      290.81418092909536
+    ],
+    "cap_px": [
+      162.86898395721926,
+      402.5307486631016
+    ],
+    "bottle_axis_image_rad": 1.9566855009803517,
+    "video_bytes": 3554343,
+    "catalog_bytes": 3554343,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_006",
+    "preview_id": "8a16dfe3473d8c61ba94",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_006/raw/head/color.mp4",
+    "seed": 16006,
+    "frame_index": 0,
+    "label_px": [
+      177.231822971549,
+      544.4882332279592
+    ],
+    "cap_px": [
+      59.785166240409204,
+      579.854219948849
+    ],
+    "bottle_axis_image_rad": 2.8491051445171096,
+    "video_bytes": 3573851,
+    "catalog_bytes": 3573851,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_007",
+    "preview_id": "31578fb8772b4bc3486f",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_007/raw/head/color.mp4",
+    "seed": 16007,
+    "frame_index": 0,
+    "label_px": [
+      1019.8268067494429,
+      425.50366125437756
+    ],
+    "cap_px": [
+      1055.8324468085107,
+      339.40824468085106
+    ],
+    "bottle_axis_image_rad": -1.1746941025217328,
+    "video_bytes": 3270098,
+    "catalog_bytes": 3270098,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_008",
+    "preview_id": "48f6f66e6db04e74237e",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_008/raw/head/color.mp4",
+    "seed": 16008,
+    "frame_index": 0,
+    "label_px": [
+      164.90376782077394,
+      435.9791242362526
+    ],
+    "cap_px": [
+      175.30733944954127,
+      559.2924311926605
+    ],
+    "bottle_axis_image_rad": 1.4866286623686786,
+    "video_bytes": 3320915,
+    "catalog_bytes": 3320915,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_009",
+    "preview_id": "155ceb0d86247c56c965",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_009/raw/head/color.mp4",
+    "seed": 16009,
+    "frame_index": 0,
+    "label_px": [
+      534.1751736635457,
+      523.3286016309272
+    ],
+    "cap_px": [
+      427.3259532595326,
+      585.9532595325953
+    ],
+    "bottle_axis_image_rad": 2.6114541444854757,
+    "video_bytes": 3026839,
+    "catalog_bytes": 3026839,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_010",
+    "preview_id": "9a253956ec8c7cc3c7c2",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_010/raw/head/color.mp4",
+    "seed": 16010,
+    "frame_index": 0,
+    "label_px": [
+      481.8631932773109,
+      226.66588235294117
+    ],
+    "cap_px": [
+      425.74517906336087,
+      324.5055096418733
+    ],
+    "bottle_axis_image_rad": 2.0915563300377404,
+    "video_bytes": 2960628,
+    "catalog_bytes": 2960628,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_011",
+    "preview_id": "3273638678f53b9df137",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_011/raw/head/color.mp4",
+    "seed": 16011,
+    "frame_index": 0,
+    "label_px": [
+      323.2892004153686,
+      253.7528556593977
+    ],
+    "cap_px": [
+      266.65485564304464,
+      357.2703412073491
+    ],
+    "bottle_axis_image_rad": 2.0714097919451935,
+    "video_bytes": 3070600,
+    "catalog_bytes": 3070600,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_012",
+    "preview_id": "e2855b11827359cbe562",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_012/raw/head/color.mp4",
+    "seed": 16012,
+    "frame_index": 0,
+    "label_px": [
+      754.6464577656676,
+      291.80449591280654
+    ],
+    "cap_px": [
+      657.2016574585635,
+      346.96270718232046
+    ],
+    "bottle_axis_image_rad": 2.6265137966628447,
+    "video_bytes": 3035140,
+    "catalog_bytes": 3035140,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_013",
+    "preview_id": "aaa7830661fb36f5e347",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_013/raw/head/color.mp4",
+    "seed": 16013,
+    "frame_index": 0,
+    "label_px": [
+      822.0380364109233,
+      375.4574122236671
+    ],
+    "cap_px": [
+      708.7138686131386,
+      362.84963503649635
+    ],
+    "bottle_axis_image_rad": -3.0307941991816447,
+    "video_bytes": 3110065,
+    "catalog_bytes": 3110065,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_014",
+    "preview_id": "e9ee028332d9b734df16",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_014/raw/head/color.mp4",
+    "seed": 16014,
+    "frame_index": 0,
+    "label_px": [
+      231.085183836913,
+      345.3793228977066
+    ],
+    "cap_px": [
+      357.81168831168833,
+      322.674025974026
+    ],
+    "bottle_axis_image_rad": -0.17728664612181677,
+    "video_bytes": 2734553,
+    "catalog_bytes": 2734553,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_015",
+    "preview_id": "86f908d2a686e0698cf5",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_015/raw/head/color.mp4",
+    "seed": 16015,
+    "frame_index": 0,
+    "label_px": [
+      201.88420518029457,
+      343.1107160995429
+    ],
+    "cap_px": [
+      321.26946721311475,
+      395.234631147541
+    ],
+    "bottle_axis_image_rad": 0.4116569605736592,
+    "video_bytes": 2903969,
+    "catalog_bytes": 2903969,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_016",
+    "preview_id": "ec953b4e9e9833b2fd3c",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_016/raw/head/color.mp4",
+    "seed": 16016,
+    "frame_index": 0,
+    "label_px": [
+      562.8053231939164,
+      260.55399239543726
+    ],
+    "cap_px": [
+      620.5943060498221,
+      357.65954922894423
+    ],
+    "bottle_axis_image_rad": 1.0339764090669243,
+    "video_bytes": 3021062,
+    "catalog_bytes": 3021062,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_017",
+    "preview_id": "291e514a17736d9c11b4",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_017/raw/head/color.mp4",
+    "seed": 16017,
+    "frame_index": 0,
+    "label_px": [
+      425.21060746222633,
+      470.7388220783225
+    ],
+    "cap_px": [
+      496.0,
+      380.0
+    ],
+    "bottle_axis_image_rad": -0.9082802014573261,
+    "video_bytes": 2673812,
+    "catalog_bytes": 2673812,
+    "status": "reviewed",
+    "manual_cap_correction": true
+  },
+  {
+    "session_id": "session_018",
+    "preview_id": "552c5871a1841b1c90b6",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_018/raw/head/color.mp4",
+    "seed": 16018,
+    "frame_index": 0,
+    "label_px": [
+      275.17669376693766,
+      271.03739837398376
+    ],
+    "cap_px": [
+      285.5568181818182,
+      174.1060606060606
+    ],
+    "bottle_axis_image_rad": -1.464115487567458,
+    "video_bytes": 2853507,
+    "catalog_bytes": 2853507,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_019",
+    "preview_id": "dc77294ce391c139ba17",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_019/raw/head/color.mp4",
+    "seed": 16019,
+    "frame_index": 0,
+    "label_px": [
+      476.897226173542,
+      486.7642247510669
+    ],
+    "cap_px": [
+      555.6148491879351,
+      581.5812064965197
+    ],
+    "bottle_axis_image_rad": 0.8779065566649529,
+    "video_bytes": 2692411,
+    "catalog_bytes": 2692411,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_020",
+    "preview_id": "9a55f0bc2dad121fab9b",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_020/raw/head/color.mp4",
+    "seed": 16020,
+    "frame_index": 0,
+    "label_px": [
+      376.39976791412823,
+      463.6948070786191
+    ],
+    "cap_px": [
+      479.0601173020528,
+      396.1568914956012
+    ],
+    "bottle_axis_image_rad": -0.5818929628410141,
+    "video_bytes": 2471890,
+    "catalog_bytes": 2471890,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_021",
+    "preview_id": "a39e7659aa6ae7932313",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_021/raw/head/color.mp4",
+    "seed": 16021,
+    "frame_index": 0,
+    "label_px": [
+      844.956495649565,
+      457.88718871887187
+    ],
+    "cap_px": [
+      763.3455344070278,
+      378.0966325036603
+    ],
+    "bottle_axis_image_rad": -2.367472747489573,
+    "video_bytes": 2568588,
+    "catalog_bytes": 2568588,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_022",
+    "preview_id": "0daab6df1f08970f1a1b",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_022/raw/head/color.mp4",
+    "seed": 16022,
+    "frame_index": 0,
+    "label_px": [
+      604.291703572483,
+      504.6194272217301
+    ],
+    "cap_px": [
+      496.3532934131737,
+      469.07784431137725
+    ],
+    "bottle_axis_image_rad": -2.8234976736186788,
+    "video_bytes": 2814152,
+    "catalog_bytes": 2814152,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_023",
+    "preview_id": "03cacfb499b72556475f",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_023/raw/head/color.mp4",
+    "seed": 16023,
+    "frame_index": 0,
+    "label_px": [
+      861.3232383808096,
+      438.6116941529235
+    ],
+    "cap_px": [
+      920.6263871763256,
+      540.9494451294698
+    ],
+    "bottle_axis_image_rad": 1.0455982963405042,
+    "video_bytes": 3127563,
+    "catalog_bytes": 3127563,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_024",
+    "preview_id": "7418b89e4cafb8e2a3e4",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_024/raw/head/color.mp4",
+    "seed": 16024,
+    "frame_index": 0,
+    "label_px": [
+      575.2866379310345,
+      253.52227011494253
+    ],
+    "cap_px": [
+      524.1206434316354,
+      355.28418230563005
+    ],
+    "bottle_axis_image_rad": 2.0366822500658914,
+    "video_bytes": 2887789,
+    "catalog_bytes": 2887789,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_025",
+    "preview_id": "bc358f87e007f5d6ae1c",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_025/raw/head/color.mp4",
+    "seed": 16025,
+    "frame_index": 0,
+    "label_px": [
+      221.48754448398577,
+      264.98457888493476
+    ],
+    "cap_px": [
+      193.14949748743717,
+      382.106783919598
+    ],
+    "bottle_axis_image_rad": 1.8081869447890373,
+    "video_bytes": 2661864,
+    "catalog_bytes": 2661864,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_026",
+    "preview_id": "eedbea18570f86eff382",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_026/raw/head/color.mp4",
+    "seed": 16026,
+    "frame_index": 0,
+    "label_px": [
+      814.4782757440985,
+      313.0906602805337
+    ],
+    "cap_px": [
+      705.7727272727273,
+      347.54403409090907
+    ],
+    "bottle_axis_image_rad": 2.834665948108035,
+    "video_bytes": 3006411,
+    "catalog_bytes": 3006411,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_027",
+    "preview_id": "bea0439ceec0d20c929e",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_027/raw/head/color.mp4",
+    "seed": 16027,
+    "frame_index": 0,
+    "label_px": [
+      311.482799061767,
+      319.66536356528536
+    ],
+    "cap_px": [
+      372.53426124197,
+      426.3233404710921
+    ],
+    "bottle_axis_image_rad": 1.0509151308809668,
+    "video_bytes": 2881192,
+    "catalog_bytes": 2881192,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_028",
+    "preview_id": "548a6ebe8fe83d4cf12a",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_028/raw/head/color.mp4",
+    "seed": 16028,
+    "frame_index": 0,
+    "label_px": [
+      256.1305188527232,
+      563.2739284563326
+    ],
+    "cap_px": [
+      392.3043043043043,
+      555.5115115115115
+    ],
+    "bottle_axis_image_rad": -0.05694213073849771,
+    "video_bytes": 3024794,
+    "catalog_bytes": 3024794,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_029",
+    "preview_id": "6a34ce0605dbc72243aa",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_029/raw/head/color.mp4",
+    "seed": 16029,
+    "frame_index": 0,
+    "label_px": [
+      173.98103448275862,
+      369.4798850574713
+    ],
+    "cap_px": [
+      283.7487684729064,
+      436.81871921182267
+    ],
+    "bottle_axis_image_rad": 0.5502625836997009,
+    "video_bytes": 3092862,
+    "catalog_bytes": 3092862,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_030",
+    "preview_id": "eb333373763ab812ab95",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_030/raw/head/color.mp4",
+    "seed": 16030,
+    "frame_index": 0,
+    "label_px": [
+      885.8022801302932,
+      379.48175895765473
+    ],
+    "cap_px": [
+      770.7007194244604,
+      368.54820143884893
+    ],
+    "bottle_axis_image_rad": -3.046886299248578,
+    "video_bytes": 3006451,
+    "catalog_bytes": 3006451,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_031",
+    "preview_id": "2e57d6c87f83640c7ca3",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_031/raw/head/color.mp4",
+    "seed": 16031,
+    "frame_index": 0,
+    "label_px": [
+      853.266369047619,
+      236.98846726190476
+    ],
+    "cap_px": [
+      813.2444933920705,
+      340.3480176211454
+    ],
+    "bottle_axis_image_rad": 1.9402286545815484,
+    "video_bytes": 2951333,
+    "catalog_bytes": 2951333,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_032",
+    "preview_id": "7f6f5b314574ef78d79c",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_032/raw/head/color.mp4",
+    "seed": 16032,
+    "frame_index": 0,
+    "label_px": [
+      619.3164857530529,
+      441.7835820895522
+    ],
+    "cap_px": [
+      508.6350777934936,
+      413.55162659123056
+    ],
+    "bottle_axis_image_rad": -2.8918441405705,
+    "video_bytes": 2616197,
+    "catalog_bytes": 2616197,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_033",
+    "preview_id": "e5d0e1c752b6962cd443",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_033/raw/head/color.mp4",
+    "seed": 16033,
+    "frame_index": 0,
+    "label_px": [
+      915.8844993968637,
+      443.5141737032569
+    ],
+    "cap_px": [
+      907.3066502463054,
+      341.320197044335
+    ],
+    "bottle_axis_image_rad": -1.6545369673164143,
+    "video_bytes": 2837227,
+    "catalog_bytes": 2837227,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_034",
+    "preview_id": "f845d80c31dddb4c28c0",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_034/raw/head/color.mp4",
+    "seed": 16034,
+    "frame_index": 0,
+    "label_px": [
+      603.6029106029106,
+      246.18399168399168
+    ],
+    "cap_px": [
+      525.9171428571428,
+      326.66714285714284
+    ],
+    "bottle_axis_image_rad": 2.338510283770692,
+    "video_bytes": 2897997,
+    "catalog_bytes": 2897997,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_035",
+    "preview_id": "718031e975db864f399a",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_035/raw/head/color.mp4",
+    "seed": 16035,
+    "frame_index": 0,
+    "label_px": [
+      437.01957475531555,
+      421.1380357745528
+    ],
+    "cap_px": [
+      515.4139590854393,
+      514.2093862815884
+    ],
+    "bottle_axis_image_rad": 0.8707871047626857,
+    "video_bytes": 2585131,
+    "catalog_bytes": 2585131,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_036",
+    "preview_id": "2f16e34467bacafe161a",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_036/raw/head/color.mp4",
+    "seed": 16036,
+    "frame_index": 0,
+    "label_px": [
+      319.00702106318954,
+      370.33199598796386
+    ],
+    "cap_px": [
+      397.2682563338301,
+      284.6974664679583
+    ],
+    "bottle_axis_image_rad": -0.8303555546773046,
+    "video_bytes": 2992704,
+    "catalog_bytes": 2992704,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_037",
+    "preview_id": "57f93b391aa49fc9b435",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_037/raw/head/color.mp4",
+    "seed": 16037,
+    "frame_index": 0,
+    "label_px": [
+      754.2917628945343,
+      312.73017705927634
+    ],
+    "cap_px": [
+      768.2295673076923,
+      427.70552884615387
+    ],
+    "bottle_axis_image_rad": 1.4501606739987416,
+    "video_bytes": 2898640,
+    "catalog_bytes": 2898640,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_038",
+    "preview_id": "f6ffde74b7eb9172aff4",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_038/raw/head/color.mp4",
+    "seed": 16038,
+    "frame_index": 0,
+    "label_px": [
+      738.4722464399883,
+      517.8064516129032
+    ],
+    "cap_px": [
+      816.0,
+      612.0
+    ],
+    "bottle_axis_image_rad": 0.8821465776104679,
+    "video_bytes": 2830054,
+    "catalog_bytes": 2830054,
+    "status": "reviewed",
+    "manual_cap_correction": true
+  },
+  {
+    "session_id": "session_039",
+    "preview_id": "85deba115135b420259e",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_039/raw/head/color.mp4",
+    "seed": 16039,
+    "frame_index": 0,
+    "label_px": [
+      157.35424354243543,
+      433.03075030750307
+    ],
+    "cap_px": [
+      192.978231292517,
+      324.96598639455783
+    ],
+    "bottle_axis_image_rad": -1.2523607687766565,
+    "video_bytes": 2559514,
+    "catalog_bytes": 2559514,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_040",
+    "preview_id": "995026bc9128d4ff37e3",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_040/raw/head/color.mp4",
+    "seed": 16040,
+    "frame_index": 0,
+    "label_px": [
+      974.40888252149,
+      481.76361031518627
+    ],
+    "cap_px": [
+      877.8565340909091,
+      408.0738636363636
+    ],
+    "bottle_axis_image_rad": -2.4896904236147743,
+    "video_bytes": 2699593,
+    "catalog_bytes": 2699593,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_041",
+    "preview_id": "a08a175aa06296c62bb7",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_041/raw/head/color.mp4",
+    "seed": 16041,
+    "frame_index": 0,
+    "label_px": [
+      974.6610398379473,
+      399.3983794733288
+    ],
+    "cap_px": [
+      856.5601750547046,
+      418.49015317286654
+    ],
+    "bottle_axis_image_rad": 2.9813226476587875,
+    "video_bytes": 2492315,
+    "catalog_bytes": 2492315,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_042",
+    "preview_id": "e04737835bb4d10c528a",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_042/raw/head/color.mp4",
+    "seed": 16042,
+    "frame_index": 0,
+    "label_px": [
+      840.9256150506512,
+      495.20086830680174
+    ],
+    "cap_px": [
+      764.4107648725212,
+      408.314447592068
+    ],
+    "bottle_axis_image_rad": -2.2928065150249863,
+    "video_bytes": 2491396,
+    "catalog_bytes": 2491396,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_043",
+    "preview_id": "285c8748e12c8bb9052f",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_043/raw/head/color.mp4",
+    "seed": 16043,
+    "frame_index": 0,
+    "label_px": [
+      865.7371829465732,
+      532.0434430652995
+    ],
+    "cap_px": [
+      873.969422423556,
+      655.2876557191393
+    ],
+    "bottle_axis_image_rad": 1.5040992491902154,
+    "video_bytes": 2522829,
+    "catalog_bytes": 2522829,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_044",
+    "preview_id": "92481f2dcaa398920f68",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_044/raw/head/color.mp4",
+    "seed": 16044,
+    "frame_index": 0,
+    "label_px": [
+      990.2025586353944,
+      316.2050461975835
+    ],
+    "cap_px": [
+      910.9561224489796,
+      398.8326530612245
+    ],
+    "bottle_axis_image_rad": 2.335309862777955,
+    "video_bytes": 2842734,
+    "catalog_bytes": 2842734,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_045",
+    "preview_id": "7fca636ac4d9ea5e12f3",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_045/raw/head/color.mp4",
+    "seed": 16045,
+    "frame_index": 0,
+    "label_px": [
+      882.8844184345281,
+      262.39904901243597
+    ],
+    "cap_px": [
+      893.9630057803469,
+      375.01965317919075
+    ],
+    "bottle_axis_image_rad": 1.4727409284268256,
+    "video_bytes": 2513306,
+    "catalog_bytes": 2513306,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_046",
+    "preview_id": "2bfa4aef6aa28a69c348",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_046/raw/head/color.mp4",
+    "seed": 16046,
+    "frame_index": 0,
+    "label_px": [
+      762.5623162845385,
+      532.957671957672
+    ],
+    "cap_px": [
+      831.6989737742304,
+      635.2896237172178
+    ],
+    "bottle_axis_image_rad": 0.9766265903778455,
+    "video_bytes": 2460923,
+    "catalog_bytes": 2460923,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_047",
+    "preview_id": "e40b276512350cc63d0f",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_047/raw/head/color.mp4",
+    "seed": 16047,
+    "frame_index": 0,
+    "label_px": [
+      461.6998746867168,
+      401.3392857142857
+    ],
+    "cap_px": [
+      507.0065019505852,
+      306.4863459037711
+    ],
+    "bottle_axis_image_rad": -1.1251870149574863,
+    "video_bytes": 2369347,
+    "catalog_bytes": 2369347,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_048",
+    "preview_id": "2bb6ade4294cf9f33125",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_048/raw/head/color.mp4",
+    "seed": 16048,
+    "frame_index": 0,
+    "label_px": [
+      722.5838376646493,
+      295.2435030259879
+    ],
+    "cap_px": [
+      696.111633372503,
+      405.84136310223266
+    ],
+    "bottle_axis_image_rad": 1.8057318043728665,
+    "video_bytes": 2463495,
+    "catalog_bytes": 2463495,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_049",
+    "preview_id": "f6db3f5d3417b0dde8e0",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_049/raw/head/color.mp4",
+    "seed": 16049,
+    "frame_index": 0,
+    "label_px": [
+      417.70958279009125,
+      418.6782920469361
+    ],
+    "cap_px": [
+      454.1142857142857,
+      532.9634285714286
+    ],
+    "bottle_axis_image_rad": 1.262415819547117,
+    "video_bytes": 2643324,
+    "catalog_bytes": 2643324,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_050",
+    "preview_id": "c7b290ee91fd1c492c11",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_050/raw/head/color.mp4",
+    "seed": 16050,
+    "frame_index": 0,
+    "label_px": [
+      679.7174342105263,
+      401.8575657894737
+    ],
+    "cap_px": [
+      668.5878634639697,
+      302.77117572692794
+    ],
+    "bottle_axis_image_rad": -1.6826494031836983,
+    "video_bytes": 2506352,
+    "catalog_bytes": 2506352,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_051",
+    "preview_id": "0b8b438b7f38e4baaea8",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_051/raw/head/color.mp4",
+    "seed": 16051,
+    "frame_index": 0,
+    "label_px": [
+      843.3749515316014,
+      312.1706087630865
+    ],
+    "cap_px": [
+      833.7692307692307,
+      220.92194570135746
+    ],
+    "bottle_axis_image_rad": -1.6756797508510788,
+    "video_bytes": 2948252,
+    "catalog_bytes": 2948252,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_052",
+    "preview_id": "b8da577ffaf6a8c5c65f",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_052/raw/head/color.mp4",
+    "seed": 16052,
+    "frame_index": 0,
+    "label_px": [
+      555.6864085041761,
+      291.02657555049353
+    ],
+    "cap_px": [
+      523.7855297157623,
+      402.97545219638243
+    ],
+    "bottle_axis_image_rad": 1.8483978845087055,
+    "video_bytes": 2812807,
+    "catalog_bytes": 2812807,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_053",
+    "preview_id": "374780c156a7a9ec2b7c",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_053/raw/head/color.mp4",
+    "seed": 16053,
+    "frame_index": 0,
+    "label_px": [
+      498.01767015706804,
+      472.7447643979058
+    ],
+    "cap_px": [
+      547.1149110807114,
+      371.56908344733245
+    ],
+    "bottle_axis_image_rad": -1.1190042596243595,
+    "video_bytes": 2196046,
+    "catalog_bytes": 2196046,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_054",
+    "preview_id": "92bc2f11e7ff00802e17",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_054/raw/head/color.mp4",
+    "seed": 16054,
+    "frame_index": 0,
+    "label_px": [
+      808.7906569343065,
+      492.0963503649635
+    ],
+    "cap_px": [
+      727.2524544179523,
+      410.73772791023845
+    ],
+    "bottle_axis_image_rad": -2.3572969057177056,
+    "video_bytes": 2725688,
+    "catalog_bytes": 2725688,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_055",
+    "preview_id": "c19b7078a9fead82fd9c",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_055/raw/head/color.mp4",
+    "seed": 16055,
+    "frame_index": 0,
+    "label_px": [
+      289.97797214123744,
+      438.2831227729187
+    ],
+    "cap_px": [
+      393.54572713643176,
+      365.6686656671664
+    ],
+    "bottle_axis_image_rad": -0.6114839319890092,
+    "video_bytes": 2384122,
+    "catalog_bytes": 2384122,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_056",
+    "preview_id": "e4ffe346f9222912a362",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_056/raw/head/color.mp4",
+    "seed": 16056,
+    "frame_index": 0,
+    "label_px": [
+      469.3340156943023,
+      494.2142613442511
+    ],
+    "cap_px": [
+      540.9258343634116,
+      594.9147095179234
+    ],
+    "bottle_axis_image_rad": 0.9527667957984359,
+    "video_bytes": 2547915,
+    "catalog_bytes": 2547915,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_057",
+    "preview_id": "0308876c7f683eaf5bab",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_057/raw/head/color.mp4",
+    "seed": 16057,
+    "frame_index": 0,
+    "label_px": [
+      199.08256457564576,
+      261.40359778597787
+    ],
+    "cap_px": [
+      181.81040268456377,
+      170.33389261744966
+    ],
+    "bottle_axis_image_rad": -1.7582288443379936,
+    "video_bytes": 2468001,
+    "catalog_bytes": 2468001,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_058",
+    "preview_id": "9b9babe7cbd1eee7c7fe",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_058/raw/head/color.mp4",
+    "seed": 16058,
+    "frame_index": 0,
+    "label_px": [
+      595.704137392662,
+      251.42661982825916
+    ],
+    "cap_px": [
+      644.877962085308,
+      355.04976303317534
+    ],
+    "bottle_axis_image_rad": 1.1277194509501092,
+    "video_bytes": 2537869,
+    "catalog_bytes": 2537869,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_059",
+    "preview_id": "1b59b3d7c885bfb80314",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_059/raw/head/color.mp4",
+    "seed": 16059,
+    "frame_index": 0,
+    "label_px": [
+      371.03791625453346,
+      374.2990438509726
+    ],
+    "cap_px": [
+      483.4804992199688,
+      329.6833073322933
+    ],
+    "bottle_axis_image_rad": -0.37773334116230023,
+    "video_bytes": 2766507,
+    "catalog_bytes": 2766507,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_060",
+    "preview_id": "40291e99b0e2bf307859",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_060/raw/head/color.mp4",
+    "seed": 16060,
+    "frame_index": 0,
+    "label_px": [
+      876.7197802197802,
+      381.8231456043956
+    ],
+    "cap_px": [
+      830.4685393258427,
+      489.39775280898874
+    ],
+    "bottle_axis_image_rad": 1.9768485661651147,
+    "video_bytes": 2547565,
+    "catalog_bytes": 2547565,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_061",
+    "preview_id": "094143be6b799500afa4",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_061/raw/head/color.mp4",
+    "seed": 16061,
+    "frame_index": 0,
+    "label_px": [
+      518.5904681568958,
+      536.1459299873471
+    ],
+    "cap_px": [
+      638.5722460658083,
+      518.0515021459228
+    ],
+    "bottle_axis_image_rad": -0.1496818330877531,
+    "video_bytes": 2239617,
+    "catalog_bytes": 2239617,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_062",
+    "preview_id": "07922c3040880d27c3cc",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_062/raw/head/color.mp4",
+    "seed": 16062,
+    "frame_index": 0,
+    "label_px": [
+      707.5680751173709,
+      431.5142410015649
+    ],
+    "cap_px": [
+      654.4805194805194,
+      339.874025974026
+    ],
+    "bottle_axis_image_rad": -2.0958592630900736,
+    "video_bytes": 2330794,
+    "catalog_bytes": 2330794,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_063",
+    "preview_id": "aaf3a04e86ca95e2dcf0",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_063/raw/head/color.mp4",
+    "seed": 16063,
+    "frame_index": 0,
+    "label_px": [
+      908.4872944693573,
+      440.5242899850523
+    ],
+    "cap_px": [
+      874.6205059920106,
+      336.78828229027965
+    ],
+    "bottle_axis_image_rad": -1.8863580348174145,
+    "video_bytes": 2519657,
+    "catalog_bytes": 2519657,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_064",
+    "preview_id": "bef7b6a24fdc6808c611",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_064/raw/head/color.mp4",
+    "seed": 16064,
+    "frame_index": 0,
+    "label_px": [
+      927.3161764705883,
+      408.2423273657289
+    ],
+    "cap_px": [
+      835.4268292682926,
+      336.7759146341463
+    ],
+    "bottle_axis_image_rad": -2.4805703665886267,
+    "video_bytes": 2967472,
+    "catalog_bytes": 2967472,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_065",
+    "preview_id": "fc861c52cbce206501e6",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_065/raw/head/color.mp4",
+    "seed": 16065,
+    "frame_index": 0,
+    "label_px": [
+      791.2424623115578,
+      504.678391959799
+    ],
+    "cap_px": [
+      722.760900140647,
+      410.63291139240505
+    ],
+    "bottle_axis_image_rad": -2.200182455906784,
+    "video_bytes": 2664613,
+    "catalog_bytes": 2664613,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_066",
+    "preview_id": "2c8f6dfcdf14ffc95130",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_066/raw/head/color.mp4",
+    "seed": 16066,
+    "frame_index": 0,
+    "label_px": [
+      209.4510124101894,
+      529.4931417374265
+    ],
+    "cap_px": [
+      338.6026252983294,
+      490.61336515513125
+    ],
+    "bottle_axis_image_rad": -0.2924104723854964,
+    "video_bytes": 2416818,
+    "catalog_bytes": 2416818,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_067",
+    "preview_id": "274484170c3a2156d026",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_067/raw/head/color.mp4",
+    "seed": 16067,
+    "frame_index": 0,
+    "label_px": [
+      631.8400284393886,
+      329.0575897618201
+    ],
+    "cap_px": [
+      593.0207792207792,
+      437.4116883116883
+    ],
+    "bottle_axis_image_rad": 1.9148132201699681,
+    "video_bytes": 2879374,
+    "catalog_bytes": 2879374,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_068",
+    "preview_id": "04a7cd37b21f1df66a0d",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_068/raw/head/color.mp4",
+    "seed": 16068,
+    "frame_index": 0,
+    "label_px": [
+      535.448588358313,
+      489.35029627047754
+    ],
+    "cap_px": [
+      652.2380239520958,
+      476.2694610778443
+    ],
+    "bottle_axis_image_rad": -0.11153872225776086,
+    "video_bytes": 2222973,
+    "catalog_bytes": 2222973,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_069",
+    "preview_id": "0665b3fe1f0c625dac8d",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_069/raw/head/color.mp4",
+    "seed": 16069,
+    "frame_index": 0,
+    "label_px": [
+      439.4807807807808,
+      488.7237237237237
+    ],
+    "cap_px": [
+      387.4502427184466,
+      604.867718446602
+    ],
+    "bottle_axis_image_rad": 1.9919716692231497,
+    "video_bytes": 2429715,
+    "catalog_bytes": 2429715,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_070",
+    "preview_id": "e981fcb44f94f57ed08b",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_070/raw/head/color.mp4",
+    "seed": 16070,
+    "frame_index": 0,
+    "label_px": [
+      582.4796893667861,
+      488.8620071684588
+    ],
+    "cap_px": [
+      667.9765625,
+      571.9231770833334
+    ],
+    "bottle_axis_image_rad": 0.7709489347337685,
+    "video_bytes": 2821688,
+    "catalog_bytes": 2821688,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_071",
+    "preview_id": "99f799d351a276bc3bd0",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_071/raw/head/color.mp4",
+    "seed": 16071,
+    "frame_index": 0,
+    "label_px": [
+      721.4666666666667,
+      460.17929824561406
+    ],
+    "cap_px": [
+      660.1322957198444,
+      368.21919584954605
+    ],
+    "bottle_axis_image_rad": -2.1590069550443824,
+    "video_bytes": 2514433,
+    "catalog_bytes": 2514433,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_072",
+    "preview_id": "9f1aab91c282bf9cf9ff",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_072/raw/head/color.mp4",
+    "seed": 16072,
+    "frame_index": 0,
+    "label_px": [
+      535.2910844976714,
+      333.74284763805724
+    ],
+    "cap_px": [
+      457.4146341463415,
+      422.6025824964132
+    ],
+    "bottle_axis_image_rad": 2.2904172884290106,
+    "video_bytes": 2939735,
+    "catalog_bytes": 2939735,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_073",
+    "preview_id": "8739480e10f738d978e5",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_073/raw/head/color.mp4",
+    "seed": 16073,
+    "frame_index": 0,
+    "label_px": [
+      210.48783359497645,
+      432.17072213500785
+    ],
+    "cap_px": [
+      335.3983957219251,
+      395.9919786096257
+    ],
+    "bottle_axis_image_rad": -0.28192271971259536,
+    "video_bytes": 2499467,
+    "catalog_bytes": 2499467,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_074",
+    "preview_id": "b7c0130b98cfc167fa7d",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_074/raw/head/color.mp4",
+    "seed": 16074,
+    "frame_index": 0,
+    "label_px": [
+      790.4288724973657,
+      259.9445029855989
+    ],
+    "cap_px": [
+      795.7349823321555,
+      371.5017667844523
+    ],
+    "bottle_axis_image_rad": 1.5232681454911174,
+    "video_bytes": 2773003,
+    "catalog_bytes": 2773003,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_075",
+    "preview_id": "b458624fa3f54d78d691",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_075/raw/head/color.mp4",
+    "seed": 16075,
+    "frame_index": 0,
+    "label_px": [
+      908.462482946794,
+      342.0729877216917
+    ],
+    "cap_px": [
+      886.9265536723163,
+      454.1141242937853
+    ],
+    "bottle_axis_image_rad": 1.7606947291568884,
+    "video_bytes": 2546986,
+    "catalog_bytes": 2546986,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_076",
+    "preview_id": "1302ef79aa545426caab",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_076/raw/head/color.mp4",
+    "seed": 16076,
+    "frame_index": 0,
+    "label_px": [
+      914.4481034989709,
+      438.1561305498383
+    ],
+    "cap_px": [
+      861.8666666666667,
+      340.82978723404256
+    ],
+    "bottle_axis_image_rad": -2.0661301261957257,
+    "video_bytes": 2665839,
+    "catalog_bytes": 2665839,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_077",
+    "preview_id": "5bc3002fcf64c0735a0e",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_077/raw/head/color.mp4",
+    "seed": 16077,
+    "frame_index": 0,
+    "label_px": [
+      564.6151624548736,
+      230.9985559566787
+    ],
+    "cap_px": [
+      487.45862068965516,
+      173.6735632183908
+    ],
+    "bottle_axis_image_rad": -2.5026059734960193,
+    "video_bytes": 2975438,
+    "catalog_bytes": 2975438,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_078",
+    "preview_id": "ce503a360a2d2ca928a3",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_078/raw/head/color.mp4",
+    "seed": 16078,
+    "frame_index": 0,
+    "label_px": [
+      768.5621060437524,
+      225.36484983314793
+    ],
+    "cap_px": [
+      738.051332675222,
+      143.8055281342547
+    ],
+    "bottle_axis_image_rad": -1.9287716038659504,
+    "video_bytes": 2750403,
+    "catalog_bytes": 2750403,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_079",
+    "preview_id": "43f370bc2693253b22b6",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_079/raw/head/color.mp4",
+    "seed": 16079,
+    "frame_index": 0,
+    "label_px": [
+      231.68166554734722,
+      291.1094694425789
+    ],
+    "cap_px": [
+      255.33082706766916,
+      191.78646616541354
+    ],
+    "bottle_axis_image_rad": -1.3370452623900217,
+    "video_bytes": 2473012,
+    "catalog_bytes": 2473012,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_080",
+    "preview_id": "52e50cc4b49863d82c25",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_080/raw/head/color.mp4",
+    "seed": 16080,
+    "frame_index": 0,
+    "label_px": [
+      920.4072426937738,
+      399.866581956798
+    ],
+    "cap_px": [
+      942.272049689441,
+      516.6360248447205
+    ],
+    "bottle_axis_image_rad": 1.3856921408931564,
+    "video_bytes": 2787563,
+    "catalog_bytes": 2787563,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_081",
+    "preview_id": "d91b26a7bf687d945674",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_081/raw/head/color.mp4",
+    "seed": 16081,
+    "frame_index": 0,
+    "label_px": [
+      593.1422539785644,
+      479.4998376096135
+    ],
+    "cap_px": [
+      708.8683127572017,
+      476.1426611796982
+    ],
+    "bottle_axis_image_rad": -0.029001550588102745,
+    "video_bytes": 2377080,
+    "catalog_bytes": 2377080,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_082",
+    "preview_id": "61458774262081baec88",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_082/raw/head/color.mp4",
+    "seed": 16082,
+    "frame_index": 0,
+    "label_px": [
+      209.82949932341,
+      307.4851150202977
+    ],
+    "cap_px": [
+      205.89086294416245,
+      208.73477157360406
+    ],
+    "bottle_axis_image_rad": -1.610659984078845,
+    "video_bytes": 2556923,
+    "catalog_bytes": 2556923,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_083",
+    "preview_id": "0d4295c544a6bd9270a4",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_083/raw/head/color.mp4",
+    "seed": 16083,
+    "frame_index": 0,
+    "label_px": [
+      506.52991162474507,
+      491.0839564921822
+    ],
+    "cap_px": [
+      625.9467455621302,
+      474.5724852071006
+    ],
+    "bottle_axis_image_rad": -0.1373963775420799,
+    "video_bytes": 2225573,
+    "catalog_bytes": 2225573,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_084",
+    "preview_id": "81f6c33865956ace7848",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_084/raw/head/color.mp4",
+    "seed": 16084,
+    "frame_index": 0,
+    "label_px": [
+      505.7691785471826,
+      470.5047522063815
+    ],
+    "cap_px": [
+      559.9706572769953,
+      581.0152582159625
+    ],
+    "bottle_axis_image_rad": 1.1148061855786064,
+    "video_bytes": 2341941,
+    "catalog_bytes": 2341941,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_085",
+    "preview_id": "dee632c8d98edc2a8843",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_085/raw/head/color.mp4",
+    "seed": 16085,
+    "frame_index": 0,
+    "label_px": [
+      753.4622248661511,
+      472.56543723973823
+    ],
+    "cap_px": [
+      695.2063914780293,
+      378.6711051930759
+    ],
+    "bottle_axis_image_rad": -2.12611008028546,
+    "video_bytes": 2774099,
+    "catalog_bytes": 2774099,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_086",
+    "preview_id": "f7ae5af136457a2d26f4",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_086/raw/head/color.mp4",
+    "seed": 16086,
+    "frame_index": 0,
+    "label_px": [
+      973.6037450921172,
+      380.663545756569
+    ],
+    "cap_px": [
+      920.9337931034482,
+      287.12275862068964
+    ],
+    "bottle_axis_image_rad": -2.0836181995763394,
+    "video_bytes": 2750793,
+    "catalog_bytes": 2750793,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_087",
+    "preview_id": "8f7998cb57f0b403c490",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_087/raw/head/color.mp4",
+    "seed": 16087,
+    "frame_index": 0,
+    "label_px": [
+      860.4030118321979,
+      284.80315525277877
+    ],
+    "cap_px": [
+      821.9251101321586,
+      390.34911894273125
+    ],
+    "bottle_axis_image_rad": 1.9203833997833126,
+    "video_bytes": 2572563,
+    "catalog_bytes": 2572563,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_088",
+    "preview_id": "0568b6fede0d730b6ef7",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_088/raw/head/color.mp4",
+    "seed": 16088,
+    "frame_index": 0,
+    "label_px": [
+      143.88103514870608,
+      342.23020471224413
+    ],
+    "cap_px": [
+      183.12260536398466,
+      243.59897828863348
+    ],
+    "bottle_axis_image_rad": -1.1921348204340874,
+    "video_bytes": 2423632,
+    "catalog_bytes": 2423632,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_089",
+    "preview_id": "13b5fb7453147eb67e0a",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_089/raw/head/color.mp4",
+    "seed": 16089,
+    "frame_index": 0,
+    "label_px": [
+      367.315296566077,
+      203.45404092958722
+    ],
+    "cap_px": [
+      372.762077294686,
+      115.84299516908213
+    ],
+    "bottle_axis_image_rad": -1.5087062165981278,
+    "video_bytes": 2634086,
+    "catalog_bytes": 2634086,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_090",
+    "preview_id": "e13e7253993b0097cf18",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_090/raw/head/color.mp4",
+    "seed": 16090,
+    "frame_index": 0,
+    "label_px": [
+      851.2623533594028,
+      319.4194809811589
+    ],
+    "cap_px": [
+      845.7584204413473,
+      434.4146341463415
+    ],
+    "bottle_axis_image_rad": 1.6186221327577117,
+    "video_bytes": 2457282,
+    "catalog_bytes": 2457282,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_091",
+    "preview_id": "f0f893cc59a3ef9c519f",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_091/raw/head/color.mp4",
+    "seed": 16091,
+    "frame_index": 0,
+    "label_px": [
+      388.3139341536415,
+      346.3126039241769
+    ],
+    "cap_px": [
+      408.51397326852975,
+      249.3523693803159
+    ],
+    "bottle_axis_image_rad": -1.3654010339632725,
+    "video_bytes": 2491838,
+    "catalog_bytes": 2491838,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_092",
+    "preview_id": "48bc1fda4d0f9a3b217d",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_092/raw/head/color.mp4",
+    "seed": 16092,
+    "frame_index": 0,
+    "label_px": [
+      688.2655407833273,
+      243.1584620912684
+    ],
+    "cap_px": [
+      693.0802752293578,
+      354.6330275229358
+    ],
+    "bottle_axis_image_rad": 1.5276318271037683,
+    "video_bytes": 2554705,
+    "catalog_bytes": 2554705,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_093",
+    "preview_id": "f6ce4c80a8268f4aaa68",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_093/raw/head/color.mp4",
+    "seed": 16093,
+    "frame_index": 0,
+    "label_px": [
+      204.71018756895919,
+      498.8937109231335
+    ],
+    "cap_px": [
+      322.018064516129,
+      436.40645161290325
+    ],
+    "bottle_axis_image_rad": -0.489446541773015,
+    "video_bytes": 2361046,
+    "catalog_bytes": 2361046,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_094",
+    "preview_id": "01a6066d39138bde548b",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_094/raw/head/color.mp4",
+    "seed": 16094,
+    "frame_index": 0,
+    "label_px": [
+      682.3759946949602,
+      433.1193633952255
+    ],
+    "cap_px": [
+      684.2848020434227,
+      330.06002554278416
+    ],
+    "bottle_axis_image_rad": -1.5522770041890106,
+    "video_bytes": 2744849,
+    "catalog_bytes": 2744849,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_095",
+    "preview_id": "08ac8494ce5cabf9eb09",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_095/raw/head/color.mp4",
+    "seed": 16095,
+    "frame_index": 0,
+    "label_px": [
+      891.2804709141275,
+      486.12292243767314
+    ],
+    "cap_px": [
+      850.5721784776903,
+      380.6023622047244
+    ],
+    "bottle_axis_image_rad": -1.938989008479264,
+    "video_bytes": 2917830,
+    "catalog_bytes": 2917830,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_096",
+    "preview_id": "4acd9bcfef32c00dd4e8",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_096/raw/head/color.mp4",
+    "seed": 16096,
+    "frame_index": 0,
+    "label_px": [
+      205.1759504862953,
+      270.02785145888595
+    ],
+    "cap_px": [
+      189.03470437017995,
+      390.0038560411311
+    ],
+    "bottle_axis_image_rad": 1.704530595530931,
+    "video_bytes": 2788964,
+    "catalog_bytes": 2788964,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_097",
+    "preview_id": "b36bca05c01ea57012f5",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_097/raw/head/color.mp4",
+    "seed": 16097,
+    "frame_index": 0,
+    "label_px": [
+      257.5884705098301,
+      304.4631789403532
+    ],
+    "cap_px": [
+      274.0528967254408,
+      207.1536523929471
+    ],
+    "bottle_axis_image_rad": -1.403187255149059,
+    "video_bytes": 2624848,
+    "catalog_bytes": 2624848,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_098",
+    "preview_id": "e17892881c70a7e482e5",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_098/raw/head/color.mp4",
+    "seed": 16098,
+    "frame_index": 0,
+    "label_px": [
+      702.8416988416989,
+      475.1740421740422
+    ],
+    "cap_px": [
+      612.9702127659574,
+      406.554609929078
+    ],
+    "bottle_axis_image_rad": -2.489489439310188,
+    "video_bytes": 2897628,
+    "catalog_bytes": 2897628,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  },
+  {
+    "session_id": "session_099",
+    "preview_id": "6ba8246fb6a0ac7e2c21",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL016_unscrew_bottle_cap/clean/session_099/raw/head/color.mp4",
+    "seed": 16099,
+    "frame_index": 0,
+    "label_px": [
+      725.2175452399686,
+      208.2462627852085
+    ],
+    "cap_px": [
+      706.5520317145689,
+      126.48761149653122
+    ],
+    "bottle_axis_image_rad": -1.7952496843032284,
+    "video_bytes": 2798470,
+    "catalog_bytes": 2798470,
+    "status": "reviewed",
+    "manual_cap_correction": false
+  }
+]

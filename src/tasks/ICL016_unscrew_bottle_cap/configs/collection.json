@@ -1,0 +1,10 @@
+{
+  "task": "ICL016_unscrew_bottle_cap",
+  "entry": "collection_tools/collect.py",
+  "hard_entry": "collection_tools/collect.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "legacy_name": "ICL016_unscrew_bottle_cap"
+}
