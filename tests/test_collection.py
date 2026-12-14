@@ -43,7 +43,7 @@ class CollectionContract(unittest.TestCase):
         self.assertEqual(report['verified_splits'], [])
 
     def test_franka_sample_routes_to_the_registered_expert_and_plan(self):
-        for task in ('ICL003', 'ICL020'):
+        for task in ('ICL003', 'ICL020', 'ICL028'):
             with self.subTest(task=task), contextlib.redirect_stdout(io.StringIO()) as output:
                 self.assertEqual(collection.main([
                     '--robot', 'franka', '--task', task, '--split', 'clean',

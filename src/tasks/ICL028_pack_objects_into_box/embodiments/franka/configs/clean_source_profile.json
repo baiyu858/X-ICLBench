@@ -1,0 +1,84 @@
+{
+  "table_path": "/World/envs/env_0/Table/material_0122/material_0122_0_8",
+  "color_rgb": [
+    0.352332,
+    0.250585,
+    0.149786
+  ],
+  "physics_modified": false,
+  "camera_profile": {
+    "position": [
+      0.0,
+      -0.34,
+      1.5150000000000001
+    ],
+    "quaternion_wxyz": [
+      0.9762960071,
+      0.2164396139,
+      0.0,
+      0.0
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "focal_length_mm": 16.0,
+    "horizontal_aperture_mm": 20.955,
+    "vertical_aperture_mm": 15.71625,
+    "clipping_range_m": [
+      0.03,
+      10.0
+    ],
+    "fps": null,
+    "camera_name": "cam_head",
+    "native_camera": false
+  },
+  "scene_query_support": false,
+  "scene_interface": {
+    "interface_version": "official_scene_v1",
+    "profile": {
+      "camera": {
+        "position": [
+          0.0,
+          -0.34,
+          1.5150000000000001
+        ],
+        "quaternion_wxyz": [
+          0.9762960071,
+          0.2164396139,
+          0.0,
+          0.0
+        ],
+        "resolution": [
+          640,
+          480
+        ],
+        "focal_length_mm": 16.0,
+        "horizontal_aperture_mm": 20.955,
+        "vertical_aperture_mm": 15.71625,
+        "clipping_range_m": [
+          0.03,
+          10.0
+        ],
+        "fps": null,
+        "camera_name": "cam_head",
+        "native_camera": false
+      },
+      "table_color_mode": "fixed",
+      "fixed_table_color": [
+        0.352332,
+        0.250585,
+        0.149786
+      ],
+      "embodiment": "arx_x5"
+    },
+    "seed": 28108,
+    "table_color_rgb": [
+      0.352332,
+      0.250585,
+      0.149786
+    ],
+    "color_policy": "t11_episode002_clean_fixed_v1",
+    "table_color_source": "T11_plug_in_charger/reports/expert/episode002/result.json:visual_overrides.color_rgb"
+  }
+}

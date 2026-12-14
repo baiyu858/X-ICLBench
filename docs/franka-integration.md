@@ -13,7 +13,7 @@ python scripts/collect.py --robot franka --task ICL020 --split clean --check
 python scripts/collect.py --robot franka --task ICL020 --split clean --franka-preflight --output /path/to/new-output
 ```
 
-ICL003 and ICL020 include a frozen Clean case 0 from the delivered NAS data.
+ICL003, ICL020 and ICL028 include a frozen Clean case 0 from the delivered NAS data.
 Their expert workers also accept a compatible frozen plan via native arguments
 after `--`. Use a hardware YAML with the SHA256 recorded in that plan.
 

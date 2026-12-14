@@ -67,19 +67,21 @@ This verifies the selected entry and its checked inputs before physics starts.
 | ICL003 | NAS `clean/episode_000/source_correspondence.json`, frozen hardware YAML, and three RoboDojo blocks with matching SHA256 | `scripts/collect.py --robot franka --task ICL003 --split clean --franka-preflight` |
 | ICL005 | NAS `clean/episode_000/layout.json` and `franka_config_input.yml`, with the repository's existing calibrated 200% hammer and RoboDojo block | Shared launcher with native `--layout`, `--franka-config`, `--out`, and `--preflight` flags after `--` |
 | ICL020 | NAS `clean/episode000/source_correspondence.json`, frozen hardware YAML, and four task-local button USDZs with matching SHA256 | `scripts/collect.py --robot franka --task ICL020 --split clean --franka-preflight` |
+| ICL028 | NAS Clean case 0, six recovered task-local USDs and the source scene profile matching the collection hashes. Task physics and instruction config are recovered from the ICL028 task workspace | `scripts/collect.py --robot franka --task ICL028 --split clean --franka-preflight` |
 | ICL059 | Bundled explicit layout, its source fixture, shared hardware and task-local T models | Shared launcher with `--franka-layout` |
 | ICL062 | NAS `clean/session_000/layout.json` and `franka_config_input.yml`. Three task-local bowls and their source USDZ match the NAS dependency hashes | Shared launcher with the native `--layout`, `--franka-config`, `--out`, and `--preflight` flags after `--` |
 
-The ICL020 GPU smoke test on 196kn timed out during simulator startup after
-110 seconds with zero recorded frames.
+ICL020 GPU verification reached simulator startup. After supplying the
+installed cuRobo version, it reached RoboDojo scene initialization and timed
+out with zero recorded frames.
 
-The Clean examples for ICL003 and ICL020 contain one published case each.
+The Clean examples for ICL003, ICL020 and ICL028 contain one published case each.
 The full Clean plans and the Hard scene dependencies remain separate inputs.
 
 | Tasks | Next input needed for collection |
 | --- | --- |
 | ICL001, ICL002, ICL005 Hard, ICL010, ICL011, ICL012, ICL013, ICL017 | Resolve the packaged worker's runtime paths and verify its required layouts, configs and models. ICL002 Hard and ICL011–013 use resident or pilot workflows. |
 | ICL014, ICL030, ICL049 Hard, ICL053 | NAS has separate shared-asset and reproduction archives. Restore their configs and assets into a task-local or configured root, then connect the worker and verify USD dependencies. |
-| ICL028 | NAS records the six source model hashes for `icl028/00000` through `00005`. The matching models have yet to be located in the inspected asset roots. |
+| ICL028 Hard | The six primary models match the NAS hashes. The Hard plan and its source-dependent distractors, lighting, and table assets still need verification. |
 | ICL032, ICL035, ICL036, ICL040, ICL049 Clean, ICL050, ICL057, ICL060, ICL061 | Connect the frozen input and asset paths for each registered split. Verify the selected worker produces a fresh expert episode. |
 | ICL007, ICL016, ICL018 | Locate the original controller. The NAS output contains source-binding evidence for ICL007 and controller hashes for ICL016/018. The nine distinct controller and strategy hashes queried for ICL016/018 did not match the AutoDL migration index. |

@@ -22,5 +22,11 @@
       "directory": "variants/hard",
       "entry": "variants/hard/run_franka.py"
     }
-  ]
+  ],
+  "sample_cases": {
+    "clean": {
+      "id": 0,
+      "plan": "configs/clean_sample.json"
+    }
+  }
 }
