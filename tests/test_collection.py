@@ -57,6 +57,17 @@ class CollectionContract(unittest.TestCase):
             self.assertTrue(Path(command[command.index('--plan') + 1]).is_file())
             self.assertTrue(command[1].endswith('/embodiments/franka/native/run_franka.py'))
 
+    def test_franka_class_entry_exposes_shared_native_arguments(self):
+        from collection_pipeline.franka import native_entry_contract
+        for task in ('ICL003', 'ICL020', 'ICL028'):
+            entry = next((ROOT / 'src/tasks').glob(task + '*/embodiments/franka/native/run_franka.py'))
+            contract = native_entry_contract(entry)
+            with self.subTest(task=task):
+                self.assertTrue(contract['main_guard'])
+                self.assertTrue(contract['cli'])
+                self.assertEqual(contract['flags'],
+                                 ['--case', '--franka-config', '--gpu', '--out', '--plan', '--preflight'])
+
     def test_franka_sample_rejects_failed_report_with_zero_exit(self):
         def worker(command, **kwargs):
             output = Path(command[command.index('--out') + 1])

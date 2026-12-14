@@ -31,9 +31,26 @@ def native_entry_contract(entry):
         and node.test.left.id == '__name__'
         for node in ast.walk(tree)
     )
+    delegated_classes = {
+        alias.asname or alias.name
+        for node in tree.body
+        if isinstance(node, ast.ImportFrom) and node.module
+        and node.module.startswith('tasks.') and node.module.endswith('.collector')
+        for alias in node.names
+    }
+    delegated_cli = any(
+        isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute)
+        and node.func.attr == 'cli' and isinstance(node.func.value, ast.Name)
+        and node.func.value.id in delegated_classes
+        for node in ast.walk(tree)
+    )
+    flag_tree = tree
+    if delegated_cli:
+        shared_entry = Path(__file__).parents[1] / 'core/common/franka/collection_tools/collector.py'
+        flag_tree = ast.parse(shared_entry.read_text())
     flags = sorted({
         argument.value
-        for node in ast.walk(tree)
+        for node in ast.walk(flag_tree)
         if isinstance(node, ast.Call)
         and isinstance(node.func, ast.Attribute)
         and node.func.attr == 'add_argument'

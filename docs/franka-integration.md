@@ -86,6 +86,37 @@ coherent local snapshot found and label it as a fallback.
 - Reuse task intent and layout data, not X5-specific kinematics, grasp transforms, joint limits, or motion commands. Convert layouts only through a documented frame mapping and record the source episode and source-layout hash.
 - Preserve honest maturity labels. A code path that initializes, replays an old trajectory, or plans one motion is not yet a fresh-episode collector.
 
+## Extending the Franka collector
+
+`FrankaCollector` in `src/core/common/franka/collection_tools/collector.py`
+loads a frozen case, starts the simulator, configures the two arms and cameras,
+records synchronized frames, runs the expert, returns the arms home, evaluates
+success, and closes the writers. A task keeps its subclass and configuration
+under `embodiments/franka/`. Reuse `move()`, `run_path()` and `tick()` when the
+native task uses the shared motion and capture conventions.
+
+| Task hook | Task responsibility |
+| --- | --- |
+| `prepare_source()` and `prepare_assets()` | Verify task-specific inputs and resolve any local asset overlay. |
+| `configure_task()` and `setup_scene()` | Set up fixtures, articulation, lighting and task evidence. |
+| `run_expert()` | Execute the task's expert strategy. Stacking and packing use the default strategy-module adapter. |
+| `check_success()` | Evaluate the task-specific conditions. The shared check handles the source duration and home-pose limits. |
+
+The Clean workers for ICL003, ICL020 and ICL028 currently use this base.
+Stacking adds lift evidence and collision clearance on the return path. The
+button task configures its articulation and captures evidence for each press.
+Packing configures its asset overlay, motion policy, and final geometry checks.
+ICL020 stores initial camera and joint synchronization diagnostics in the
+episode output directory. The other Franka workers and the Hard variants still
+use the entry and implementation listed in their task registration.
+
+Task-level `collection_tools/` holds helpers scoped to that task. Place
+behavior reused by several Franka tasks in the shared Franka directory.
+The lifecycle follows the division used by RLBench and robosuite, where tasks
+override scene setup and success conditions within a common runtime.
+See the [RLBench Task class](https://github.com/stepjam/RLBench/blob/master/rlbench/backend/task.py)
+and the [robosuite Stack environment](https://github.com/ARISE-Initiative/robosuite/blob/master/robosuite/environments/manipulation/stack.py).
+
 ## Repository layout
 
 \`\`\`text
@@ -100,7 +131,8 @@ src/
     └── embodiments/
         └── franka/
             ├── collection.json          source provenance, entry and pilot status
-            └── native/                  embodiment-specific implementation
+            ├── collector.py             task subclass, for migrated Franka workers
+            └── native/                  entry and source implementation
 \`\`\`
 
 The eventual task layout can also put X5-specific implementation in

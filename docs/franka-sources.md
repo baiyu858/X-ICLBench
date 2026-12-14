@@ -59,6 +59,12 @@ code snapshot in the inspected scope.
 
 ## Collection readiness on 196kn
 
+ICL003, ICL020 and ICL028 run their Clean sample through the shared
+[Franka collector lifecycle](franka-integration.md#extending-the-franka-collector).
+Their original task strategies and frozen inputs remain associated with the
+same NAS sources. Class migration and CPU preflight verify the entry and input
+preparation. A fresh accepted episode also requires a simulator run.
+
 The Clean sample for each of the following tasks completed CPU preflight.
 This verifies the selected entry and its checked inputs before physics starts.
 
