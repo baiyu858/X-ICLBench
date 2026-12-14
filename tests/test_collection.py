@@ -57,6 +57,21 @@ class CollectionContract(unittest.TestCase):
             self.assertTrue(Path(command[command.index('--plan') + 1]).is_file())
             self.assertTrue(command[1].endswith('/embodiments/franka/native/run_franka.py'))
 
+    def test_franka_sample_rejects_failed_report_with_zero_exit(self):
+        def worker(command, **kwargs):
+            output = Path(command[command.index('--out') + 1])
+            output.mkdir(parents=True)
+            (output / 'result.json').write_text('{"status":"failed","robot_task_success":false}')
+            return unittest.mock.Mock(wait=lambda **_kwargs: 0)
+
+        with tempfile.TemporaryDirectory() as directory, patch(
+            'collection_pipeline.franka.subprocess.Popen', side_effect=worker,
+        ), contextlib.redirect_stderr(io.StringIO()) as errors:
+            self.assertEqual(collection.main([
+                '--robot', 'franka', '--task', 'ICL020', '--split', 'clean', '--output', directory,
+            ]), 1)
+            self.assertIn('failed acceptance', errors.getvalue())
+
     def test_franka_source_candidate_does_not_fall_back_to_x5(self):
         with contextlib.redirect_stdout(io.StringIO()) as output:
             self.assertEqual(collection.main([

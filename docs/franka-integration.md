@@ -49,6 +49,14 @@ preserving the YAML hash. The pilot needs NumPy, PyYAML and OmegaConf for
 preflight, plus the simulator, planner and recording dependencies for
 physics. `--check` checks prerequisites and `--franka-preflight` prepares
 one explicit layout without starting physics.
+On 196kn, the installed cuRobo checkout can fail to derive its version from
+Git. Use the installed distribution's version in the collection process if
+that occurs:
+
+```sh
+export SETUPTOOLS_SCM_PRETEND_VERSION="$(python -c 'from importlib.metadata import version; print(version("nvidia-curobo"))')"
+```
+
 The included Push T layout and its matching source layout were checked in the
 CPU preflight on 196kn with locally resolved hardware paths. Regular pilot
 execution checks its native result for acceptance. Each pilot

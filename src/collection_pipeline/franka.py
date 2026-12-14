@@ -159,13 +159,15 @@ def run_franka(args, parser, resolve_task, stop_worker):
         if not entry_contract['main_guard'] or not entry_contract['cli']:
             parser.error(f'{task} Franka {split} entry is a helper, not a command-line collector; see --check')
         command = [sys.executable, str(entry), *native_arguments]
+        destination = None
         if sample and not native_arguments:
             if (args.gpu < 0 or args.episodes != 1 or args.start_episode != sample['id'] or args.timeout <= 0
                     or args.seed != 42 or args.batch_seed != 42 or args.attempts != 3 or args.franka_layout):
                 parser.error('This Franka sample runs its registered case. Pass native plan options after --.')
             output = (args.output or root / 'outputs' / task / 'franka' / split).expanduser().resolve()
+            destination = output / f"episode_{sample['id']:03d}"
             command += ['--case', str(sample['id']), '--plan', str(folder / sample['plan']),
-                        '--gpu', str(args.gpu), '--out', str(output / f"episode_{sample['id']:03d}"),
+                        '--gpu', str(args.gpu), '--out', str(destination),
                         '--franka-config', str(hardware)]
             if args.franka_preflight:
                 command.append('--preflight')
@@ -181,6 +183,8 @@ def run_franka(args, parser, resolve_task, stop_worker):
             return 0
         if not native_arguments and not sample:
             parser.error('Pass the selected Franka entry options after --')
+        if destination is not None and destination.exists():
+            parser.error('Refusing to overwrite existing episode: ' + str(destination))
         env = os.environ.copy()
         imports = [str(root / 'src/core/common/franka'), str(root / 'src')]
         if env.get('PYTHONPATH'):
@@ -188,13 +192,26 @@ def run_franka(args, parser, resolve_task, stop_worker):
         env['PYTHONPATH'] = os.pathsep.join(imports)
         process = subprocess.Popen(command, env=env, start_new_session=True)
         try:
-            return process.wait(timeout=args.timeout)
+            result = process.wait(timeout=args.timeout)
         except subprocess.TimeoutExpired:
             stop_worker(process)
             return 124
         except BaseException:
             stop_worker(process)
             raise
+        if result or destination is None or args.franka_preflight:
+            return result
+        report = destination / 'result.json'
+        try:
+            outcome = json.loads(report.read_text())
+        except (OSError, ValueError) as exc:
+            print(f'Franka worker did not write a readable result: {exc}', file=sys.stderr)
+            return 1
+        required = ('robot_task_success', 'independent_task_success', 'writers_closed')
+        if not isinstance(outcome, dict) or not all(outcome.get(key) is True for key in required):
+            print(f'Franka episode failed acceptance: {report}', file=sys.stderr)
+            return 1
+        return 0
     if entry is None:
         parser.error(f'{task} Franka {split} has no registered native entry; see --check')
     if (args.gpu < 0 or args.episodes != 1 or not 0 <= args.start_episode < 75 or args.timeout <= 0
