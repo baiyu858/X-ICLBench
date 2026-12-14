@@ -1,0 +1,229 @@
+{
+  "Background": {
+    "category_name": "brown_photostudio_02_4k.hdr",
+    "intensity": 1000
+  },
+  "Geometry": {},
+  "Ground": {
+    "axis": "Z",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "geometry": "cube",
+    "materials": {
+      "default": "material_0564",
+      "random": false,
+      "type": "mdl"
+    },
+    "physics_material": {
+      "compliant_contact_damping": 0.0,
+      "compliant_contact_stiffness": 0.0,
+      "dynamic_friction": 1.0,
+      "friction_combine_mode": "multiply",
+      "restitution": 0.0,
+      "restitution_combine_mode": "multiply",
+      "static_friction": 1.0
+    },
+    "thickness": 0.1
+  },
+  "Rigid": {
+    "block": [
+      {
+        "category": "block",
+        "category_idx": 19,
+        "check_mode": "bbox",
+        "default_ori": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "default_pos": [
+          0.06,
+          0.1,
+          0.7852004525916271
+        ],
+        "group": "size2",
+        "label": "block_0",
+        "margin": 0.01,
+        "need_check_stable": true,
+        "physics": {
+          "mass": 0.3,
+          "type": "rigid"
+        },
+        "place_tag": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "relative_plane": "Table",
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "visual": {},
+        "xlim": [
+          0.06,
+          0.06
+        ],
+        "ylim": [
+          0.1,
+          0.1
+        ],
+        "zlim": [
+          0.7852004525916271,
+          0.7852004525916271
+        ]
+      },
+      {
+        "category": "block",
+        "category_idx": 16,
+        "check_mode": "bbox",
+        "default_ori": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "default_pos": [
+          -0.12,
+          0.02,
+          0.7852004525916271
+        ],
+        "group": "size2",
+        "label": "block_1",
+        "margin": 0.01,
+        "need_check_stable": true,
+        "physics": {
+          "mass": 0.3,
+          "type": "rigid"
+        },
+        "place_tag": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "relative_plane": "Table",
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "visual": {},
+        "xlim": [
+          -0.12,
+          -0.12
+        ],
+        "ylim": [
+          0.02,
+          0.02
+        ],
+        "zlim": [
+          0.7852004525916271,
+          0.7852004525916271
+        ]
+      },
+      {
+        "category": "block",
+        "category_idx": 13,
+        "check_mode": "bbox",
+        "default_ori": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "default_pos": [
+          0.16,
+          0.0,
+          0.7852004525916271
+        ],
+        "group": "size2",
+        "label": "block_2",
+        "margin": 0.01,
+        "need_check_stable": true,
+        "physics": {
+          "mass": 0.3,
+          "type": "rigid"
+        },
+        "place_tag": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "relative_plane": "Table",
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "visual": {},
+        "xlim": [
+          0.16,
+          0.16
+        ],
+        "ylim": [
+          0.0,
+          0.0
+        ],
+        "zlim": [
+          0.7852004525916271,
+          0.7852004525916271
+        ]
+      }
+    ]
+  },
+  "Room": {
+    "default": "Simple_Room_nolight",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "default_rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "Table": {
+    "default": "material_0122",
+    "default_ori": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "default_pos": [
+      0.0,
+      -0.05,
+      0.74
+    ],
+    "scale": [
+      1.4,
+      1.1,
+      0.05
+    ]
+  }
+}

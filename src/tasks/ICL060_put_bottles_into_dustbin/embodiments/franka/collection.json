@@ -1,0 +1,5 @@
+{
+  "source": "AutoDL archive icl060_franka_clean75_20261116/deploy.zip",
+  "entry": "native/run_icl060_franka.py",
+  "verified_splits": []
+}

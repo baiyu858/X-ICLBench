@@ -1,0 +1,5 @@
+{
+  "source": "review/source/workspace/franka_validation_kn/ICL001_pick_place_block",
+  "entry": "native/run_icl001.py",
+  "verified_splits": []
+}

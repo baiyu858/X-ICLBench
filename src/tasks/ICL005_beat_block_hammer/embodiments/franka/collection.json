@@ -1,0 +1,5 @@
+{
+  "source": "review/source/workspace/franka_validation_kn/ICL005_beat_block_hammer",
+  "entry": "native/run_icl005.py",
+  "verified_splits": []
+}

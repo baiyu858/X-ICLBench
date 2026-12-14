@@ -1,0 +1,10 @@
+time_scale: 2.0
+pregrasp_height: 0.10
+lift_height: 0.18
+grasp_depth: 0.0
+table_clearance: 0.002
+release_clearance: 0.004
+planner_self_collision_buffer_m:
+  panda_link1: 0.035
+
+physics_dt_s: 0.004

@@ -1,0 +1,9 @@
+{
+  "source": "review/source/L20/ICL059_push_T/code",
+  "entry": "native/run_icl059.py",
+  "verified_splits": [],
+  "pilot_splits": [
+    "clean"
+  ],
+  "robot_config": "native/configs/franka.yml"
+}

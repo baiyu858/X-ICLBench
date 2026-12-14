@@ -1,0 +1,62 @@
+{
+  "view_status": "user_approved_composition",
+  "renderer_status": "Head view rendered in Isaac RTX; full physical task still under debugging",
+  "resolution": [
+    640,
+    480
+  ],
+  "position_m": [
+    0,
+    -0.29,
+    1.98
+  ],
+  "look_at_m": [
+    0,
+    -0.08,
+    0.74
+  ],
+  "quaternion_wxyz": [
+    0.9964840073431684,
+    0.08378319109045805,
+    0.0,
+    0.0
+  ],
+  "camera_to_world": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.985960786512228,
+      -0.1669772227636053,
+      -0.2899999808968967
+    ],
+    [
+      0.0,
+      0.16697722276360533,
+      0.985960786512228,
+      1.97999999250473
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "usd_axes": "-Z forward, +Y up",
+  "horizontal_aperture_mm": 20.955,
+  "vertical_aperture_mm": 15.716249999999999,
+  "focal_length_mm": 19.949012495117085,
+  "clipping_range_m": [
+    0.05,
+    10
+  ],
+  "scope": "head camera; other camera definitions remain separate",
+  "fps": 25,
+  "coordinate_frame": "world; X image-left/right, +Y toward far table edge, +Z up",
+  "reference_tabletop_z_m": 0.74
+}

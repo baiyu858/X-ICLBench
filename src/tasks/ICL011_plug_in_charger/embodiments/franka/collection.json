@@ -1,0 +1,5 @@
+{
+  "source": "sim_franka/ICL011_plug_in_charger/clean/episode000/task_code.zip",
+  "entry": "native/launch_pilot.py",
+  "verified_splits": []
+}

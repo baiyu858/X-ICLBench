@@ -1,0 +1,41 @@
+{
+  "task": "ICL036_organize_table",
+  "robot": "dual_franka",
+  "clean_success_count": 75,
+  "hard_success_count": 75,
+  "episode_numbering": "independent per split, starting at 1",
+  "hdf5": false,
+  "required_files": [
+    "video.mp4",
+    "video_left_wrist.mp4",
+    "video_right_wrist.mp4",
+    "video_left_front.mp4",
+    "video_right_front.mp4",
+    "depth.parquet",
+    "joint.parquet",
+    "ee_pose.parquet",
+    "ee_delta.parquet",
+    "source_layout.json",
+    "provenance.json",
+    "video_frames.jsonl"
+  ],
+  "additional_recordings": [
+    "action.parquet",
+    "camera_pose.parquet"
+  ],
+  "clean_variation": [
+    "reachable layout"
+  ],
+  "hard_variation": [
+    "reachable layout",
+    "background",
+    "lighting",
+    "clutter"
+  ],
+  "franka_parameters": "../franka_config/franka.yml",
+  "shared_runtime": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime",
+  "robodojo_root": "/data0/ouziyi/workspace/RoboDojo",
+  "status": "75 clean + 75 hard requested; physical pilot and batch acceptance pending",
+  "scope": "Data format alignment only; preserve existing Franka task design, scene, motion, cameras and Clean/Hard configuration",
+  "local_output_root": "/data0/kangning/workspace/franka_validation_kn/ICL036_organize_table"
+}

@@ -1,0 +1,5 @@
+{
+  "source": "sim_franka/ICL020_press_button_sequence/clean/episode000/task_code.zip",
+  "entry": "native/code/run_franka.py",
+  "verified_splits": []
+}

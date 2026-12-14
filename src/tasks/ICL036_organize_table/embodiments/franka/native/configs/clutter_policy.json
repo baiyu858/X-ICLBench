@@ -1,0 +1,6 @@
+{
+  "active_inventory": "clutter_inventory_episode039.json",
+  "proposal": "/data0/kangning/workspace/franka_validation_kn/ICL036_organize_table/out/episode039_clutter_proposal_20261102/plan.json",
+  "supersedes": "19-category rich_v3 candidate pool",
+  "count_per_hard": 3
+}

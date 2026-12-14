@@ -1,0 +1,5 @@
+{
+  "source": "review/source/workspace/franka_validation_kn/ICL062_stack_bowls",
+  "entry": "native/run_icl062.py",
+  "verified_splits": []
+}

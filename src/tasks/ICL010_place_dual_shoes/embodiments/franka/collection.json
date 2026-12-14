@@ -1,0 +1,5 @@
+{
+  "source": "review/source/workspace/franka_validation_kn/native_tasks/icl010_public",
+  "entry": "native/run_icl010.py",
+  "verified_splits": []
+}

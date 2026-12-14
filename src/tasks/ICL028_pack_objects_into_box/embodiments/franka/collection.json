@@ -1,0 +1,5 @@
+{
+  "source": "sim_franka/ICL028_pack_objects_into_box/clean/episode000/code_snapshot.tar.gz",
+  "entry": "native/run_franka.py",
+  "verified_splits": []
+}

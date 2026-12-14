@@ -1,0 +1,5 @@
+{
+  "source": "sim_franka/ICL030_classify_objects_bins/clean/episode000/source",
+  "entry": "native/capture_command.py",
+  "verified_splits": []
+}

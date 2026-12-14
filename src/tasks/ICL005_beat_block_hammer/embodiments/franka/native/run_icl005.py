@@ -1,0 +1,477 @@
+"""Franka hammer working-face strike. --preflight does not start simulation.
+Dual Franka pilot; GPU validation required before dataset acceptance.
+"""
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import traceback
+
+HERE = Path(__file__).resolve().parent
+REPO = Path('/data0/ouziyi/workspace/RoboDojo')
+SHARED = Path('/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo')
+sys.path.insert(0,str(HERE.parent))
+from franka_config import load_task_bundle, save_task_bundle, apply_scene_config, native_camera_profile, apply_native_home, install_native_robot_factory, physics_dt
+sys.path[:0] = [str(HERE), str(SHARED), str(REPO)]
+from icl005_reporting import json_default
+
+
+
+def main():
+    import yaml
+    parser = argparse.ArgumentParser(__doc__)
+    parser.add_argument('--gpu', default='auto', help='auto (default) or a physical GPU index')
+    parser.add_argument('--layout', type=Path, default=HERE/'configs/demo_centered.json')
+    parser.add_argument('--out', type=Path, required=True)
+    parser.add_argument('--preflight', action='store_true')
+    parser.add_argument('--preview-only',action='store_true',help='Render home scene without manipulation')
+    parser.add_argument('--franka-config',type=Path,default=None)
+    parser.add_argument('--plan',type=Path,help='Frozen plan.json with layout hashes')
+    parser.add_argument('--case',help='clean:000 or hard:000')
+    args = parser.parse_args()
+    plan_row=None
+    if args.plan:
+        if not args.case:parser.error('--plan requires --case clean:000 or hard:000')
+        split,index=args.case.split(':')
+        plan=json.loads(args.plan.read_text())
+        plan_row=next(row for row in plan['entries'] if row['split']==split and row['episode_id']==int(index))
+        args.layout=Path(plan_row['layout'])
+        if hashlib.sha256(args.layout.read_bytes()).hexdigest()!=plan_row['layout_sha256']:
+            raise ValueError('Frozen layout hash differs; regenerate the plan')
+
+    grasp_profile = yaml.safe_load((HERE/'configs/motion.yml').read_text())
+    out = args.out.resolve()
+    out.mkdir(parents=True, exist_ok=False)
+    bundle=load_task_bundle(config_path=args.franka_config)
+    common=bundle['common']
+    common['physics']['dt_s']=float(bundle['collection_profile']['physics_dt_s'])
+    common['_task_physics_override']={'source':bundle['collection_profile'].get('_source',str(HERE.parent/'franka_config/collection_profile.yml')),'dt_s':common['physics']['dt_s'],'reason':'User requested T32/ICL032 250 Hz synchronization; shared input unchanged'}
+    from icl005_assets import prepare_assets
+    prepare_assets(REPO)
+    if plan_row and common['_sha256']!=plan['franka_config_sha256']:
+        raise ValueError('Shared Franka config changed; regenerate the layout plan or explicitly replay its snapshot')
+    # Construct both profiles during preflight, before any GPU/Isaac startup.
+    head_profile = native_camera_profile(common, 'head')
+    wrist_profile = native_camera_profile(common, 'wrist')
+    save_task_bundle(out,bundle)
+    print('[FRANKA CONFIG] '+common['_source']+' sha256='+common['_sha256'],flush=True)
+    r=common['robot'];side=r['single_arm']
+    grasp_profile.update(tcp_offset=r['tcp_offset_m'],fingertip_offset=r['fingertip_offset_m'],gripper_open=r['gripper_open_m'],gripper_close=r['gripper_close_m'],wrist_camera=common['cameras']['wrist'])
+    scratch = out/'tmp'; scratch.mkdir()
+    os.environ['TMPDIR'] = str(scratch)
+    import tempfile
+    tempfile.tempdir = None
+    os.environ['SETUPTOOLS_SCM_PRETEND_VERSION'] = '0.0.0'
+    from shared_runtime.asset_paths import asset_root, official_object_paths
+    root = asset_root(REPO)
+    from icl005_scene import tabletop_layout, planner_table, validate_token_support
+    from icl005_grasp import world_bbox
+    source_layout = json.loads(args.layout.read_text())
+    from icl005_layout_policy import effective_layout,validate_layout
+    source_layout.setdefault('icl005_layout',{}).update(coordinate_frame='world');layout=effective_layout(source_layout,common)
+    visibility=validate_layout(layout,common)
+    appearance=layout['icl005_layout'].get('appearance',{'table_style':'clean','light_color':'native','seed':0})
+    if appearance['light_color']!='native':
+        appearance['light_color_rgb']=bundle['collection_profile']['lighting']['colors'][appearance['light_color']]
+    seed=int(layout['icl005_layout'].get('seed',0))
+    objects = {o['label']:o for section in ('Rigid','Geometry') for group in layout.get(section,{}).values() for o in group if o.get('label')}
+    answer = {'tool':'hammer','target':'block','working_face':'calibrated +X head end'}
+    planner_source = root/'Robots/franka/curobo_tmp.yml'
+    planner_text = planner_source.read_text().replace('${ASSETS_PATH}/Assets/Robots/franka', str(root/'Robots/franka'))
+    planner = yaml.safe_load(planner_text)
+    planner['robot_cfg']['kinematics']['asset_root_path'] = str(root/'Robots/franka')
+    planner['robot_cfg']['kinematics']['self_collision_buffer'].update(grasp_profile.get('planner_self_collision_buffer_m',{}))
+    planner_path = out/'franka_curobo.yml'
+    planner_path.write_text(yaml.safe_dump(planner, sort_keys=False))
+    for name in ('Franka.usd', 'panda.urdf', 'robot_config.yml'):
+        if not (root/'Robots/franka'/name).is_file():
+            raise FileNotFoundError(name)
+    for section in ('Rigid', 'Geometry'):
+        for group in layout.get(section, {}).values():
+            for obj in group:
+                official_object_paths(REPO, obj['category'], obj['category_idx'], object_type=section)
+    # Keep task XY and height above support; table/robot/cameras come from common config.
+    support_bounds = {}
+    for group in layout.get('Rigid', {}).values():
+        for obj in group:
+            asset = official_object_paths(REPO, obj['category'], obj['category_idx'])
+            vertices = json.loads(asset['metadata'].read_text())['geometry']['aligned_bbox']['vertices']
+            support_bounds[obj['label']] = world_bbox(vertices, obj.get('scale',[1,1,1]), obj['default_pos'], obj['default_ori'])
+    validate_token_support(layout, support_bounds)
+    config = {}
+    config=apply_scene_config(config,common)
+    config['robots']={**r,'type':'dual_franka','base_pos':r['arms'][side]['base_pos'],
+        'base_quat_wxyz':r['arms'][side]['base_quat_wxyz']}
+    config.pop('objects', None)
+    config['franka_grasp'] = grasp_profile
+    config['task'] = {'id': 'ICL005', 'official_task': 'sort_nesting_dolls_by_size', 'layout': str(args.layout), **answer}
+    (out/'scene_config_used.yml').write_text(yaml.safe_dump(config, sort_keys=False))
+    (out/'layout.json').write_text(json.dumps(layout, indent=2))
+    report = {'task': 'ICL005', 'robot': 'franka', 'accepted': False, 'robot_task_success': False,
+              'status': 'preflight_passed', 'answer': answer, 'robot_count':2,
+              'active_arm':side,'arm_bases':r['arms'],
+              'table_configuration':{'size_m':layout['Table']['scale'], 'center_m':layout['Table']['default_pos'],
+                  'object_support_checked':True, 'source':common['_source']},
+              'physics_dt_s':physics_dt(common), 'fps':common['cameras']['fps'],
+              'sim_seed':seed,'layout_visibility':visibility,'collection_plan':plan_row,'appearance_requested':appearance,
+              'forbidden_regions_xy_m':None,
+              'camera_types': {'head':head_profile.camera_type, 'wrist':wrist_profile.camera_type}, 'layout_sha256': hashlib.sha256(args.layout.read_bytes()).hexdigest(),
+              'limitations': ['dual Franka scene; active arm grasps and strikes; other arm holds home', 'wrist mount requires visual calibration',
+                              'planner covers self and table; full scene/carried-object collision planning pending']}
+    from icl005_camera_stand import stand_spec
+    report['camera_stand_requested']=stand_spec(common)
+    result_path = out/'result.json'
+    def save(): result_path.write_text(json.dumps(report, indent=2, default=json_default)+'\n')
+    save()
+    print(json.dumps(report, indent=2), flush=True)
+    if args.preflight:
+        return 0
+    app = env = recorder = wrist_recorder = modalities = None
+    front_recorders = {}
+    trace = []
+    try:
+        report['status'] = 'starting'; save()
+        from icl005_gpu import select_gpu
+        selection = select_gpu(args.gpu)
+        args.gpu = selection['index']
+        report['gpu_selection'] = selection
+        save()
+        print('[ICL005 GPU SELECT] '+json.dumps(selection), flush=True)
+        from icl005_launch import launch_app
+        app = launch_app(REPO, args.gpu, out/'kit.log')
+        import numpy as np
+        import h5py
+        from omegaconf import OmegaConf
+        from shared_runtime.official_environment import load_official_config, reset_official_environment, register_camera_type, CameraProfile
+        from shared_runtime.tiled_video_capture import RGBVideoRecorder
+        from icl005_control import ICL005MetaControl, install_gripper_name_fix
+        from icl005_task import BeatBlockHammer
+        from icl005_contact import install_contact_reporting, ContactAudit
+        install_contact_reporting()
+        from shared_runtime.render_sync import configure_render_sync, render_sync_diagnostics
+        cfg = configure_render_sync(load_official_config(REPO, 'sort_nesting_dolls_by_size', 0, seed,
+            camera_profile=head_profile, capture_depth=True))
+        cfg.sim.dt=physics_dt(common)
+        cfg.sim.render_interval = round(1/(physics_dt(common)*common['cameras']['fps']))
+        OmegaConf.update(cfg, 'sim.frequency_settings',
+            {'/app/runLoops/main/rateLimitFrequency':common['cameras']['fps']}, force_add=True)
+        arm_sides = ('left','right')
+        cfg.robot.robots = OmegaConf.create([{'robot_type':'arm','robot_name':'franka','coupled':False,
+            'default_root_pos':r['arms'][name]['base_pos'],
+            'default_root_rot':r['arms'][name]['base_quat_wxyz'],
+            'need_planner':name==side, 'grasp_perfect_direction':'top_down'} for name in arm_sides])
+        cfg.robot.planner_override_path = str(planner_path)
+        cfg.robot.support_surface_z_m=float(layout['Table']['default_pos'][2]+layout['Table']['scale'][2]/2)
+        cfg.robot.planner_scene_model = OmegaConf.create(planner_table(layout,
+            config['robots']['base_pos']+config['robots']['base_quat_wxyz']))
+        # Franka has no native wrist camera declaration.
+        for key in ('cam_left_wrist', 'cam_right_wrist'):
+            if key in cfg.camera.annotator: del cfg.camera.annotator[key]
+        wrist=common['cameras']['wrist']
+        register_camera_type(head_profile)
+        register_camera_type(wrist_profile)
+        for index, name in enumerate(arm_sides):
+            camera_name='cam_'+name+'_wrist'
+            cfg.camera[camera_name] = OmegaConf.create({'camera': {'type':wrist_profile.camera_type,'mesh':'pinhole',
+                'mount_link':f'robot{index}/'+wrist['mount_link'],'pos':wrist['pos'],'ori':wrist['quat_wxyz']}})
+            cfg.camera.annotator[camera_name] = OmegaConf.create({'enabled':True,
+                'rgb_capture':{'type':'rgb','device':'cpu'},
+                'distance_to_image_plane_capture':{'type':'distance_to_image_plane','device':'cpu'}})
+        for name, front in common['cameras']['front'].items():
+            profile = CameraProfile(position=tuple(front['pos']), quaternion_wxyz=tuple(front['quat_wxyz']),
+                resolution=tuple(front['resolution']), focal_length_mm=front['focal_length_mm'],
+                horizontal_aperture_mm=front['horizontal_aperture_mm'], vertical_aperture_mm=front['vertical_aperture_mm'],
+                clipping_range_m=tuple(front['clipping_range_m']), fps=common['cameras']['fps'], camera_name=name)
+            register_camera_type(profile)
+            cfg.camera[name] = OmegaConf.create({'camera':{'type':profile.camera_type,'mesh':'pinhole',
+                'pos':front['pos'],'ori':front['quat_wxyz']}})
+            cfg.camera.annotator[name] = OmegaConf.create({'enabled':True,
+                'rgb_capture':{'type':'rgb','device':'cpu'},
+                'distance_to_image_plane_capture':{'type':'distance_to_image_plane','device':'cpu'}})
+        # Fixtures used during initial setup match the exact saved effective layout.
+        cfg.scene.Table.scale = list(layout['Table']['scale'])
+        cfg.scene.Table.default_pos = list(layout['Table']['default_pos'])
+
+        (out/'native_config_used.yml').write_text(OmegaConf.to_yaml(cfg))
+        print('[ICL005] initializing hammer task with Franka', flush=True)
+        install_native_robot_factory(common)
+        env = BeatBlockHammer(cfg, app)
+        import carb.settings
+        carb.settings.get_settings().set_bool('/physics/disableContactProcessing',False)
+        install_gripper_name_fix(env.robot_manager)
+        native_layout={k:v for k,v in layout.items() if k in ('Rigid','Geometry','Light','Room','Ground','Background','Table')}
+        reset_official_environment(env, native_layout, seed)
+        from icl005_camera_stand import spawn_stand
+        import isaaclab.sim as sim_utils
+        report['camera_stand']=spawn_stand(env.scene_manager.stage,sim_utils,common)
+        (out/'layout.json').write_text(json.dumps(layout,indent=2))
+        apply_native_home(env,common,list(arm_sides))
+        if layout.get('icl005_layout',{}).get('shared_clutter'):
+            from icl005_shared_clutter import apply as apply_clutter
+            report['shared_clutter']=apply_clutter(env.scene_manager.stage,layout,out)
+        carb.settings.get_settings().set_bool('/physics/disableContactProcessing',False)
+        if appearance['table_style']!='clean':
+            from shared_runtime.table_appearance import sample_table_appearance,apply_table_appearance
+            table_appearance=sample_table_appearance(seed,{'styles':[appearance['table_style']]})
+            report['table_appearance']=apply_table_appearance(env.scene_manager.stage,
+                env.scene_manager._tables[0].prim_path,table_appearance,out)
+            from pxr import Gf,UsdLux
+            light_records=[]
+            for prim in env.scene_manager.stage.Traverse():
+                if not prim.HasAPI(UsdLux.LightAPI):continue
+                light=UsdLux.LightAPI(prim)
+                if float(light.GetIntensityAttr().Get() or 0.)<=0:continue
+                light.CreateColorAttr(Gf.Vec3f(*appearance['light_color_rgb']))
+                actual=list(light.GetColorAttr().Get())
+                if not np.allclose(actual,appearance['light_color_rgb']):raise RuntimeError('Light color readback differs')
+                light_records.append({'path':str(prim.GetPath()),'color_rgb':actual,'intensity':float(light.GetIntensityAttr().Get())})
+            if not light_records:raise RuntimeError('No native lights to tint')
+            report['hard_lighting']={'color':appearance['light_color'],'stage_readback':light_records}
+
+        report['render_sync'] = render_sync_diagnostics(env)
+        report['status'] = 'running'
+        save()
+        env.reward_manager.init_state()
+        rm = env.robot_manager
+        robots = dict(zip(arm_sides, rm.robot_list))
+        robot = robots[side]
+        home_by_side = {name:rm.get_joint(arm)[0].copy() for name,arm in robots.items()}
+        report['robot_count'] = len(robots)
+        report['active_arm'] = side
+        report['arm_order'] = list(arm_sides)
+        report['arm_bases'] = {name:r['arms'][name] for name in arm_sides}
+        report['limitations'].append('planner covers active-arm self and table; inactive arm collision planning pending')
+        save()
+        audit = ContactAudit(env, robots, side, common, out)
+        home = rm.get_joint(robot)[0].copy()
+        grip = r['gripper_open_m']
+        fps = int(config['cameras']['fps'])
+        from icl005_synchronization import capture_step
+        recording_step=0
+        from icl005_modalities import ICL005Modalities, VIDEO_FILES
+        modalities = ICL005Modalities(out, env, robots, rm, common, fps=fps)
+        recorder = RGBVideoRecorder(env, out/VIDEO_FILES['cam_head'], camera_name='cam_head',
+            fps=fps, every_steps=1, episode_writer=modalities)
+        recorder.warmup()
+        wrist_recorder = RGBVideoRecorder(env, out/VIDEO_FILES['cam_'+side+'_wrist'],
+            camera_name='cam_'+side+'_wrist', fps=fps, every_steps=1,
+            episode_writer=modalities)
+        wrist_recorder.warmup()
+        extra_camera_names = list(common['cameras']['front']) + ['cam_'+name+'_wrist' for name in arm_sides if name!=side]
+        for name in extra_camera_names:
+            front_recorders[name] = RGBVideoRecorder(env, out/VIDEO_FILES[name],
+                camera_name=name, fps=fps, every_steps=1, episode_writer=modalities)
+            front_recorders[name].warmup()
+        modalities.arm_after_warmup()
+        report['timeline_origin_sim_time_s']=float(env.sim.sim.current_time)
+        report['timeline_origin_sim_step']=int(env.sim.sim.current_time_step_index)
+        save()
+        from icl005_motion import action_targets
+        from icl005_grasp import world_bbox, grasp_center, release_tcp
+        tcp_offset = float(grasp_profile['tcp_offset'])
+        report['phases'] = []
+        trace_path = out/'action_trace.jsonl'
+        def execute(q, phase):
+            nonlocal recording_step
+            if not report['phases'] or report['phases'][-1] != phase:
+                report['phases'].append(phase)
+                report['current_phase'] = phase
+                save()
+                print('[ICL005 PHASE] '+phase, flush=True)
+            info = {}
+            for name,arm in robots.items():
+                arm_target = q if name==side else home_by_side[name]
+                finger_target = grip if name==side else r['gripper_open_m']
+                info[rm.process_name(arm.arm_name)] = {'position':arm_target.tolist(),'velocity':[0.0]*7}
+                info[rm.process_name(arm.gripper_name)] = {'position':[finger_target,finger_target],'velocity':[0.,0.]}
+
+            env.step([ICL005MetaControl(info)])
+            target_step=capture_step(len(trace),env.dt,fps)
+            while recording_step<target_step:
+                env.sim_step(render=recording_step+1==target_step)
+                recording_step+=1
+                audit.sample(phase)
+            timestamp=recording_step*env.dt
+            absolute_step=int(env.sim.sim.current_time_step_index)
+            if absolute_step-report['timeline_origin_sim_step']!=recording_step:raise RuntimeError('Recording step differs from native physics step')
+            # Flush measured articulation/rigid poses into Hydra before RGB reads.
+            env.sim.sim.forward()
+            modalities.set_context(frame=len(trace),phase=phase,step=recording_step,timestamp=timestamp,absolute_step=absolute_step,
+                targets={name:info[rm.process_name(robots[name].arm_name)]['position']
+                         for name in arm_sides},
+                gripper_targets={name:info[rm.process_name(robots[name].gripper_name)]['position']
+                                 for name in arm_sides})
+            recorder.capture(force=True)
+            wrist_recorder.capture(force=True)
+            for front_recorder in front_recorders.values():
+                front_recorder.capture(force=True)
+            if int(env.sim.sim.current_time_step_index)!=absolute_step:raise RuntimeError('Camera capture advanced physics')
+            if len(trace)==0:
+                import imageio.v2 as imageio
+                cameras={'cam_head':recorder,'cam_'+side+'_wrist':wrist_recorder,**front_recorders}
+                for camera_name,video in cameras.items():
+                    imageio.imwrite(out/('initial_'+camera_name+'.png'),video._previous_frame)
+                report['initial_camera_frames']=list(cameras)
+                save()
+            state = rm.get_joint(robot)[0].copy()
+            gripper_state = rm.get_end_effector_real_val(robot)[0].copy()
+            entry = {'frame':len(trace), 'timestamp_s':timestamp, 'step':recording_step, 'absolute_step':absolute_step, 'phase':phase,
+                     'state':state, 'action':q.copy(), 'gripper':grip, 'gripper_state':gripper_state}
+            entry['hammer_pose'] = audit.object_pose('hammer')
+            entry['block_pose'] = audit.object_pose('block')
+            entry['both_arm_joint_positions'] = [rm.get_joint(robots[name])[0].tolist() for name in arm_sides]
+            entry['both_gripper_positions'] = [rm.get_end_effector_real_val(robots[name])[0].tolist() for name in arm_sides]
+            entry['both_arm_targets'] = [info[rm.process_name(robots[name].arm_name)]['position'] for name in arm_sides]
+            trace.append(entry)
+            with trace_path.open('a') as stream:
+                stream.write(json.dumps(entry, default=json_default)+'\n')
+        def current(): return rm.get_joint(robot)[0]
+        active_quaternion = [0.,1.,0.,0.]
+        def move(position, phase, preplanned=None):
+            # panda_hand +Z points down; TCP follows the referenced Franka profile.
+            goal = list(position) + active_quaternion
+            goal[2] += tcp_offset
+            planner_obj = rm.planner[robot.robot_name]
+            path = preplanned if preplanned is not None else planner_obj.plan_path(current(), goal, robot.entity_origin_pose)
+            report.setdefault('motion_plans', []).append({'phase':phase,'goal_hand_world':goal,
+                'start_joint_pos':current().tolist(),'status':path['status'],'diagnostics':path.get('diagnostics')})
+            save()
+            if path['status'] != 'Success':
+                raise RuntimeError('Planning failed at '+phase+'; see motion_plans in result.json')
+            positions = np.asarray(path['position'])
+            effective_time_scale=float(grasp_profile['time_scale'])*(1.5 if phase.startswith('strike') else 1.)
+            for q in action_targets(positions, env.dt*effective_time_scale, fps):
+                execute(q, phase)
+            for _ in range(10): execute(positions[-1], phase+'_settle')
+            measured = rm.get_real_endpose(robot, is_relative=False)[0]
+            if np.linalg.norm(np.asarray(measured[:3])-goal[:3]) > .015: raise RuntimeError('Tracking failed at '+phase)
+        lm = env.scene_manager.layout_manager
+        def pose(label):
+            name = lm.get_instance_name(label=label, env_idx=0)
+            return np.asarray(lm.get_instance_pose(inst_name=name, env_idx=0)[0])
+        def bounds(label):
+            spec = objects[label]
+            kind = 'Geometry' if label.startswith('mat') else 'Rigid'
+            asset = official_object_paths(REPO, spec['category'], spec['category_idx'], object_type=kind)
+            metadata = json.loads(asset['metadata'].read_text())
+            vertices = metadata['geometry']['aligned_bbox']['vertices']
+            inst = lm.get_instance_name(label=label, env_idx=0)
+            pos, quat = lm.get_instance_pose(inst_name=inst, env_idx=0)
+            return world_bbox(vertices, spec.get('scale',[1,1,1]), pos, quat)
+        for _ in range(15): execute(home, 'start')
+        # Recheck full footprints after physics settling; grasp-time occlusion is expected.
+        import copy
+        settled=copy.deepcopy(layout)
+        for group in settled['Rigid'].values():
+            for obj in group:
+                inst=lm.get_instance_name(label=obj['label'],env_idx=0)
+                pos,quat=lm.get_instance_pose(inst_name=inst,env_idx=0)
+                obj['default_pos']=np.asarray(pos).tolist();obj['default_ori']=np.asarray(quat).tolist()
+        report['settled_layout_visibility']=validate_layout(settled,common,check_gap=False)
+        (out/'settled_layout.json').write_text(json.dumps(settled,indent=2)+'\n')
+        if args.preview_only:
+            report.update(status='preview_completed',frames=len(trace),accepted=False)
+            save()
+            return 0
+        table_z = float(layout['Table']['default_pos'][2]+layout['Table']['scale'][2]/2)
+        from icl005_manipulation import perform_hammer_task
+        def set_grip(value):
+            nonlocal grip
+            grip=value
+        def set_orientation(value):
+            nonlocal active_quaternion
+            active_quaternion=value
+        perform_hammer_task(audit, rm, robot, r, move, execute, current,
+                            set_grip, set_orientation, report, save, table_z)
+        path = rm.planner[robot.robot_name].plan_joint(current(), home)
+        if path['status'] != 'Success': raise RuntimeError('Home planning failed')
+        # Home uses the same time resampling as Cartesian plans.
+        positions = np.asarray(path['position'])
+        for q in action_targets(positions, env.dt*float(grasp_profile['time_scale']), fps):
+            execute(q, 'home')
+        for _ in range(25): execute(home, 'final_settle')
+        report.update(status='checking_reward', current_phase='reward_check')
+        report['video_motion'] = {name: {'frames': rec.frame_count, 'changed_frames':rec.changed_frame_count,
+            'identical_frames':rec.identical_frame_count} for name,rec in [('head',recorder),('wrist',wrist_recorder),*front_recorders.items()]}
+        save()
+        print('[ICL005 PHASE] reward_check', flush=True)
+        if recorder.changed_frame_count == 0:
+            raise RuntimeError('Head video remained frozen during the rollout; see render_sync diagnostics')
+        home_errors={name:float(np.max(np.abs(rm.get_joint(arm)[0]-home_by_side[name]))) for name,arm in robots.items()}
+        passed=bool(audit.impact_passed and report['hammer_lift_m']>.04 and max(home_errors.values())<.03)
+        report['evaluation']={'success':passed,'impact':audit.best_impact,'home_joint_max_errors':home_errors,
+                              'grasp_contact':audit.grasp_validation,'placement':report.get('placement')}
+        report.update(status='completed',robot_task_success=passed,accepted=passed,frames=len(trace))
+        save()
+        print('[ICL005 RESULT] '+json.dumps(report['evaluation']),flush=True)
+        return 0 if passed else 2
+    except Exception as exc:
+        report.update(status='failed', error=f'{type(exc).__name__}: {exc}', traceback=traceback.format_exc())
+        traceback.print_exc()
+        return 1
+    finally:
+        # Persist outcome before native shutdown, which may block in Kit.
+        report['shutdown_started'] = True
+        save()
+        cleanup_errors = []
+        for name, resource in [('head_video', recorder), ('wrist_video', wrist_recorder),*front_recorders.items()]:
+            if resource is not None:
+                try:
+                    resource.close()
+                except Exception as exc:
+                    cleanup_errors.append({'resource':name, 'error':repr(exc)})
+        if trace:
+            try:
+                report['modalities'] = modalities.close(expected_frames=len(trace))
+                report['frames'] = len(trace)
+            except Exception as exc:
+                cleanup_errors.append({'resource':'parquet_modalities', 'error':repr(exc)})
+        elif modalities is not None:
+            try:
+                modalities.close()
+            except Exception as exc:
+                cleanup_errors.append({'resource':'parquet_modalities', 'error':repr(exc)})
+        if cleanup_errors:
+            report['output_complete'] = False
+            report['cleanup_errors'] = cleanup_errors
+            print('[ICL005 CLEANUP] '+json.dumps(cleanup_errors), flush=True)
+        if any(e['resource'] in ('head_video', 'wrist_video', 'parquet_modalities', *front_recorders) for e in cleanup_errors):
+            report['status'] = 'failed_output_finalization'
+        if trace and not cleanup_errors:
+            try:
+                from icl005_finalize import finalize
+                report['video_alignment']=finalize(out,len(trace))
+                save()
+                from validate_output import validate
+                validation={'passed':True,'scope':'visual preview only'} if args.preview_only else validate(out)
+                if not args.preview_only:
+                    from validate_storage_v2 import validate_storage
+                    report['storage_validation']=validate_storage(out)
+                report['output_complete']=bool(validation['passed'])
+                report['accepted']=bool(report['robot_task_success'] and validation['passed'])
+            except Exception as exc:
+                report.update(status='failed_output_finalization',accepted=False,output_complete=False,
+                              finalization_error=repr(exc))
+                save()
+                raise
+        elif cleanup_errors:
+            report['accepted']=False
+        save()
+        (out/f"ICL005_episode_{plan_row['episode_id'] if plan_row else 0:03d}.json").write_text(json.dumps(report, indent=2, default=json_default)+'\n')
+        # Save alignment and validation before Kit fast shutdown can exit Python.
+        # Preserve the original failure if native environment shutdown also fails.
+        for name, resource in [('environment', env), ('application', app)]:
+            if resource is not None:
+                try:
+                    resource.close()
+                except Exception as exc:
+                    cleanup_errors.append({'resource':name, 'error':repr(exc)})
+        if report.get('output_complete') is False:
+            raise RuntimeError('ICL005 output finalization failed; see result.json')
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

@@ -27,6 +27,30 @@ class CollectionContract(unittest.TestCase):
                     self.assertTrue((ROOT / 'src/tasks' / task / entry).is_file())
                     self.assertFalse(any('/nas/' in arg or '/autodl-fs/' in arg for arg in command))
 
+    def test_franka_pilot_command_targets_the_franka_implementation(self):
+        layout = (ROOT / 'src/tasks/ICL059_push_T/embodiments/franka/native'
+                  / 'configs/pilot_layout.json')
+        with contextlib.redirect_stdout(io.StringIO()) as output:
+            self.assertEqual(collection.main([
+                '--robot', 'franka', '--task', 'ICL059', '--franka-layout',
+                str(layout), '--dry-run',
+            ]), 0)
+        report = json.loads(output.getvalue())
+        command = report['commands'][0]
+        self.assertEqual(report['robot'], 'franka')
+        self.assertTrue(command[1].endswith('embodiments/franka/native/run_icl059.py'))
+        self.assertEqual(command[command.index('--layout') + 1], str(layout))
+        self.assertEqual(report['verified_splits'], [])
+
+    def test_franka_source_candidate_does_not_fall_back_to_x5(self):
+        with contextlib.redirect_stdout(io.StringIO()) as output:
+            self.assertEqual(collection.main([
+                '--robot', 'franka', '--task', 'ICL001', '--check',
+            ]), 2)
+        self.assertFalse(json.loads(output.getvalue())['ready'])
+        with contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
+            collection.main(['--robot', 'franka', '--task', 'ICL001', '--dry-run'])
+
     def test_renamed_task_ids_resolve_to_the_same_collector(self):
         configs = collection.task_configs()
         for task in configs:

@@ -1,0 +1,5 @@
+{
+  "source": "sim_franka/ICL012_insert_tubes/clean/episode072/source",
+  "entry": "native/run_case.py",
+  "verified_splits": []
+}

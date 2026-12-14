@@ -1,0 +1,5 @@
+{
+  "source": "review/source/workspace/franka_validation_kn/native_tasks/icl002_hanging_mug_franka",
+  "entry": "native/run_icl002.py",
+  "verified_splits": []
+}

@@ -1,0 +1,5 @@
+{
+  "source": "review/source/workspace/franka_validation_kn/ICL003_stack_blocks_three",
+  "entry": "native/run_icl003.py",
+  "verified_splits": []
+}

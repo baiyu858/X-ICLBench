@@ -1,0 +1,254 @@
+{
+  "Rigid": {
+    "t": [
+      {
+        "category": "t",
+        "category_idx": 0,
+        "group": null,
+        "xlim": [
+          -0.008481641206088379,
+          -0.008481641206088379
+        ],
+        "ylim": [
+          -0.14917364513525072,
+          -0.14917364513525072
+        ],
+        "zlim": null,
+        "qpos": [
+          0.6903383919066204,
+          0.0,
+          0.0,
+          -0.7234866306019632
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.01,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "t",
+        "default_pos": [
+          -0.008481641206088379,
+          -0.14917364513525072,
+          0.7725
+        ],
+        "default_ori": [
+          0.6903383919066204,
+          0.0,
+          0.0,
+          -0.7234866306019632
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.35,
+          "friction": 0.45,
+          "type": "rigid"
+        },
+        "visual": {
+          "color": [
+            0.16,
+            0.52,
+            0.12
+          ]
+        },
+        "asset_override": "assets/t/00000/object.usda"
+      }
+    ]
+  },
+  "Geometry": {
+    "t_cushion": [
+      {
+        "category": "t_cushion",
+        "category_idx": 0,
+        "group": null,
+        "xlim": [
+          0.19158070661189522,
+          0.19158070661189522
+        ],
+        "ylim": [
+          -0.06287672830341656,
+          -0.06287672830341656
+        ],
+        "zlim": null,
+        "qpos": [
+          0.6124048971587756,
+          0.0,
+          0.0,
+          -0.7905442694346406
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.01,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "target_t",
+        "default_pos": [
+          0.19158070661189522,
+          -0.06287672830341656,
+          0.7651
+        ],
+        "default_ori": [
+          0.6124048971587756,
+          0.0,
+          0.0,
+          -0.7905442694346406
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.45,
+          "friction": 0.25,
+          "type": "geometry"
+        },
+        "visual": {
+          "color": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "asset_override": "assets/t_cushion/00000/object.usda"
+      }
+    ]
+  },
+  "Room": {
+    "default": "Simple_Room_nolight",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "default_rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "Table": {
+    "default": "material_0122",
+    "scale": [
+      1.7,
+      1.4,
+      0.05
+    ],
+    "default_pos": [
+      0.0,
+      -0.1,
+      0.74
+    ],
+    "default_ori": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "color": [
+      0.352332,
+      0.250585,
+      0.149786
+    ]
+  },
+  "Ground": {
+    "geometry": "cube",
+    "thickness": 0.1,
+    "axis": "Z",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": {
+      "type": "mdl",
+      "default": "material_0564",
+      "random": false
+    },
+    "physics_material": {
+      "static_friction": 1.0,
+      "dynamic_friction": 1.0,
+      "restitution": 0.0,
+      "friction_combine_mode": "multiply",
+      "restitution_combine_mode": "multiply",
+      "compliant_contact_stiffness": 0.0,
+      "compliant_contact_damping": 0.0
+    }
+  },
+  "Background": {
+    "intensity": 1000,
+    "category_name": "brown_photostudio_02_4k.hdr"
+  },
+  "_icl059": {
+    "split": "clean",
+    "episode_id": 0,
+    "source_video": "/nas/ouziyi/datasets/ICL059_push_T/clean/clean/session_000/head/chunk_000.mp4",
+    "mapping": "shared_head_view_pixel_registration_v2",
+    "metric_calibrated": false,
+    "asset_overrides_require_task_loader": true,
+    "head_view_alignment": true
+  },
+  "icl059_layout": {
+    "strict_reference": true,
+    "coordinate_frame": "world",
+    "exact_reference_file": "pilot_source_layout.json",
+    "reference_source": {
+      "path": "/nas/ouziyi/datasets/sim/ICL059_push_T/clean/episode000/source_layout.json",
+      "sha256": "9df8176af3b0a4ae3e2ad40cc127cbdb38f60d3fd7b705745cfa6d5d8143622f"
+    },
+    "appearance": {
+      "table_style": "clean",
+      "light_color": "native"
+    },
+    "seed": 590000,
+    "head_stand_required": true,
+    "head_stand_instance": {
+      "usd": "/autodl-fs/data/kangning/franka_config/robot_assets/camera_stand/object.usd",
+      "source": "RoboDojo env_cfg/scene/default.yml Geometry.camera_stand",
+      "anchor_pos_m": [
+        0.0,
+        -0.65,
+        0.715
+      ],
+      "quat_wxyz": [
+        0.7071067811865476,
+        -0.7071067811865476,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.6961520624122626,
+        1.0
+      ],
+      "extension": "native vertical rail adjusted to camera height; no added top mount",
+      "rail_top_z_m": 1.755,
+      "collision": "visual-only, matching default RoboDojo GeometryObject collision=False",
+      "style": "level_table_native_flat_base",
+      "native_prim": "/World/CameraStand",
+      "extra_top_mount": false,
+      "extra_head_housing": false,
+      "added_clamp": false,
+      "base_lift_m": 0.05000002776576418,
+      "rail_shortened_m": 0.05000002776576418,
+      "support_surface_z_m": 0.765,
+      "base_bottom_z_m": 0.7649999999999999,
+      "upper_camera_geometry_unchanged": true,
+      "head_sensor_pose_changed": false,
+      "disabled_source_colliders": 12
+    }
+  }
+}

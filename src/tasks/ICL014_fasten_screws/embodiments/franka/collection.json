@@ -1,0 +1,5 @@
+{
+  "source": "sim_franka/ICL014_fasten_screws/clean/episode000/source/code.tar.gz",
+  "entry": "native/launch_resident.py",
+  "verified_splits": []
+}

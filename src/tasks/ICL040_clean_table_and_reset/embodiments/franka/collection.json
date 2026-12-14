@@ -1,0 +1,5 @@
+{
+  "source": "review/source/workspace/franka_validation_kn/ICL040_clean_table_and_reset",
+  "entry": "native/run_icl040_episode.py",
+  "verified_splits": []
+}

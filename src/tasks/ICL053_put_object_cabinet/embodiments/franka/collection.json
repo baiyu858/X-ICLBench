@@ -1,0 +1,5 @@
+{
+  "source": "sim_franka/ICL053_put_object_cabinet/clean/episode002/source",
+  "entry": "native/initialize_pilot.py",
+  "verified_splits": []
+}
