@@ -28,3 +28,12 @@ copy of the historical FS ratchet collector. The public entry supports seeded Cl
 `collection_tools/check_success.py --episode-dir <directory>` independently checks the
 recorded active contract. Complete synchronized RGB/depth data and measured
 trajectory quality are also required by the collection entry.
+
+## Franka
+
+See [the source inventory](../../../docs/franka-sources.md) for the selection policy.
+
+- clean `sim_franka/ICL014_fasten_screws/clean/episode000/source/code.tar.gz` → `native`.
+- hard `sim_franka/ICL014_fasten_screws/hard/episode000/source/code.tar.gz` → `native`.
+
+These are source candidates. Check local dependencies, assets, and launch paths before running collection or policy evaluation.

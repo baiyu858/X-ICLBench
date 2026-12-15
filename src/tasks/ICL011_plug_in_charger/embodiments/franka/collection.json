@@ -1,0 +1,25 @@
+{
+  "source": "sim_franka/ICL011_plug_in_charger/clean/episode000/task_code.zip",
+  "entry": "native/launch_pilot.py",
+  "verified_splits": [],
+  "source_selection": "nas_delivery",
+  "source_variants": [
+    {
+      "scope": "clean",
+      "artifact": "sim_franka/ICL011_plug_in_charger/clean/episode000/task_code.zip",
+      "source_file_count": 18,
+      "imported_content_sha256": "9d90b00fc977cf6892925f9b75ffe0ae509fcde31dbfdd6d9db9a5620eaa10e9",
+      "artifact_sha256": "0cf8e8c1f6ac3908f99024ae9ff1015a6f27b636e3d9c903557b10c75cd53952",
+      "directory": "native",
+      "entry": "native/launch_pilot.py"
+    },
+    {
+      "scope": "hard",
+      "artifact": "sim_franka/ICL011_plug_in_charger/hard/episode000/task_code.zip",
+      "source_file_count": 5,
+      "imported_content_sha256": "5c03054dd44daec51bd3672f92d8c5037d166997dec0bfb96d490152eed1b154",
+      "artifact_sha256": "0783ce2a53066b4c6849f14363edbe5e14b7c5ca81b9877ce84073f241f33f7d",
+      "directory": "variants/hard"
+    }
+  ]
+}

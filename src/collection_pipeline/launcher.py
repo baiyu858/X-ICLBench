@@ -8,6 +8,7 @@ import subprocess
 import sys
 
 from .dependency_check import check_runtime
+from .franka import run_franka
 from .resource_paths import configure, repository_root
 
 
@@ -120,6 +121,10 @@ def stop_worker(process):
 def main(argv=None, task=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--task', default=task)
+    parser.add_argument('--robot', choices=['x5', 'franka'], default='x5')
+    parser.add_argument('--franka-layout', type=Path, help='Explicit layout JSON for a Franka pilot')
+    parser.add_argument('--franka-config', type=Path, help='Franka hardware YAML with locally resolved assets')
+    parser.add_argument('--franka-preflight', action='store_true', help='Prepare a Franka pilot without starting physics')
     parser.add_argument('--list', action='store_true')
     parser.add_argument('--check', action='store_true', help='Check runtime dependencies; do not launch physics')
     parser.add_argument('--dry-run', action='store_true', help='Print native commands without starting workers')
@@ -134,6 +139,10 @@ def main(argv=None, task=None):
     parser.add_argument('--output', type=Path)
     parser.add_argument('native_arguments', nargs=argparse.REMAINDER, help='Native options after --')
     args = parser.parse_args(argv)
+    if args.robot == 'franka':
+        return run_franka(args, parser, resolve_task, stop_worker)
+    if args.franka_layout or args.franka_config or args.franka_preflight:
+        parser.error('Franka pilot options require --robot franka')
     configs = task_configs()
     if args.list:
         for name, config in sorted(configs.items()):

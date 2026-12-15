@@ -1,0 +1,192 @@
+
+version: 1
+robot:
+  usd_path: /autodl-fs/data/kangning/franka_config/robot_assets/franka/Franka.usd
+  arm_joint_names:
+  - panda_joint1
+  - panda_joint2
+  - panda_joint3
+  - panda_joint4
+  - panda_joint5
+  - panda_joint6
+  - panda_joint7
+  finger_joint_names:
+  - panda_finger_joint1
+  - panda_finger_joint2
+  tcp_parent_link: panda_hand
+  tcp_offset_m: 0.1034
+  fingertip_offset_m: 0.1034
+  gripper_open_m: 0.04
+  gripper_close_m: 0.0
+  initial_joint_pos:
+  - -0.4627126619983589
+  - -1.2125111094681724
+  - 0.25518614217230157
+  - -2.672792741127844
+  - 0.23447820369642616
+  - 1.4704977267393218
+  - 1.9630860629943623
+  single_arm: left
+  arms:
+    left:
+      base_pos:
+      - -0.35
+      - -0.45
+      - 0.765
+      base_quat_wxyz:
+      - 0.7071067811865476
+      - 0
+      - 0
+      - 0.7071067811865476
+      initial_joint_pos:
+      - -1.625291642393368
+      - -1.4508256475244008
+      - 0.12939793123648471
+      - -2.7138354047857627
+      - 0.12928436936677867
+      - 1.270513489100559
+      - 0.7407597944903386
+    right:
+      base_pos:
+      - 0.35
+      - -0.45
+      - 0.765
+      base_quat_wxyz:
+      - 0.7071067811865476
+      - 0
+      - 0
+      - 0.7071067811865476
+      initial_joint_pos:
+      - 1.6252791510932851
+      - -1.4508241333589178
+      - -0.12939356774275157
+      - -2.713835749381367
+      - -0.12927969214038518
+      - 1.2705150450351985
+      - 0.8300260004149244
+table:
+  size_m:
+  - 1.7
+  - 1.4
+  - 0.05
+  center_m:
+  - 0.0
+  - -0.1
+  - 0.74
+camera_stand:
+  usd: /autodl-fs/data/kangning/franka_config/robot_assets/camera_stand/object.usd
+  source: RoboDojo env_cfg/scene/default.yml Geometry.camera_stand
+  anchor_pos_m:
+  - 0.0
+  - -0.65
+  - 0.715
+  quat_wxyz:
+  - 0.7071067811865476
+  - -0.7071067811865476
+  - 0.0
+  - 0.0
+  native_height_m: 0.6131525722528174
+  top_clearance_above_optical_center_m: 0.055
+  mounting_style: level_table_native_flat_base
+physics:
+  dt_s: 0.004
+cameras:
+  fps: 30
+  head:
+    pos:
+    - 0.0
+    - -0.5
+    - 1.7
+    look_at:
+    - 0.0
+    - 0.04
+    - 0.765
+    up:
+    - 0.0
+    - 0.0
+    - 1.0
+    resolution:
+    - 640
+    - 480
+    focal_length_mm: 19.0
+    horizontal_aperture_mm: 20.955
+    vertical_aperture_mm: 15.71625
+    clipping_range_m:
+    - 0.05
+    - 10.0
+  wrist:
+    mount_link: panda_hand
+    pos:
+    - 0.045000000000000005
+    - -4.329869796038111e-18
+    - 0.042
+    quat_wxyz:
+    - -9.813077866773596e-17
+    - 0.7071067811865477
+    - 0.7071067811865475
+    - 3.925231146709437e-17
+    resolution:
+    - 640
+    - 480
+    focal_length_mm: 13.0
+    horizontal_aperture_mm: 20.955
+    vertical_aperture_mm: 15.71625
+    clipping_range_m:
+    - 0.0001
+    - 10.0
+    visual:
+      enabled: true
+      usd_path: /autodl-fs/data/kangning/franka_config/assets/d435_robotwin/robotwin_d435_with_mount.usdc
+      model: RealSense D435 — RoboTwin Franka mount
+      mount_anchor_m:
+      - 0.0
+      - 0.0
+      - 0.0
+      bracket_width_m: 0.018
+      bracket_thickness_m: 0.006
+      bracket_enabled: false
+  front:
+    cam_left_front:
+      pos:
+      - -0.9140826900810081
+      - 0.7661507563968648
+      - 1.2744558081116855
+      look_at:
+      - 0.0
+      - -0.2
+      - 1.03
+      up:
+      - 0.0
+      - 0.0
+      - 1.0
+      resolution:
+      - 640
+      - 480
+      focal_length_mm: 16.0
+      horizontal_aperture_mm: 20.955
+      vertical_aperture_mm: 15.71625
+      clipping_range_m:
+      - 0.03
+      - 10.0
+    cam_right_front:
+      pos:
+      - 0.9140826900810081
+      - 0.7661507563968648
+      - 1.2744558081116855
+      look_at:
+      - 0.0
+      - -0.2
+      - 1.03
+      up:
+      - 0.0
+      - 0.0
+      - 1.0
+      resolution:
+      - 640
+      - 480
+      focal_length_mm: 16.0
+      horizontal_aperture_mm: 20.955
+      vertical_aperture_mm: 15.71625
+      clipping_range_m:
+      - 0.03
+      - 10.0

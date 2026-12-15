@@ -14,3 +14,11 @@ python src/tasks/ICL057_play_Xylophone/collect.py --split clean --gpu 0 --seed 4
 `--dry-run` prints the exact native command. Pass task-specific options after `--`.
 See the root installation guide for the pinned simulator, robot assets and configuration.
 Fresh attempts run locally. Only episodes passing the native task's success checks enter the output episode directory; failed attempts and logs remain under `.attempts/` for debugging.
+
+## Franka
+
+See [the source inventory](../../../docs/franka-sources.md) for the selection policy.
+
+- task `AutoDL archive icl057_franka_x5_20261117/code_bounded_repair_v1` → `native` [local fallback]. Some NAS code hashes match the recovered local source; an exact complete NAS-source match has not been confirmed.
+
+These are source candidates. Check local dependencies, assets, and launch paths before running collection or policy evaluation.

@@ -1,0 +1,4910 @@
+{
+  "version": "source_pose_local_contact_and_measured_table_release_v17",
+  "status": "candidate",
+  "slot_grip_offset_local_m": [
+    0.028,
+    0,
+    0.041
+  ],
+  "key_grip_offset_local_m": [
+    0,
+    0,
+    0.01
+  ],
+  "far_alignment_depth_m": -0.12,
+  "contact_sample_stride": 8,
+  "rationale": "28mm lateral body grip,41mm high for upright /3mm for inverted44mm body;20deg wrist away from keyhole. Measured physical hold, actual mechanism and full <=80s task required. Source003v11 formally delivered; new source orientations require qualification.",
+  "unchanged": "source scene/assets, canonical Franka/cameras, source mechanism success,250Hz physics,30FPS recording,80second limit",
+  "lock_wrist_back_tilt_deg": 20.0,
+  "insertion_depth_m": 0.032,
+  "trial_lift_command_m": 0.025,
+  "grasp_final_measured_servo": true,
+  "free_motion_speed_rad_s": 1.6,
+  "operation_presentation_speed_by_source": {
+    "clean/episode030": 0.8,
+    "clean/episode031": 0.8
+  },
+  "phase_speed_by_source": {
+    "clean/episode031": {
+      "lift_slot": 0.6
+    },
+    "clean/episode032": {
+      "key_align_far": 0.4,
+      "return_above_key": 0.8
+    },
+    "clean/episode038": {
+      "key_align_far": 0.4
+    }
+  },
+  "empty_home_speed_rad_s": 1.8,
+  "operation_reference": "After measured stable transport and fresh two-finger contacts, before insertion. Frozen throughout actual operation.",
+  "empty_hand_retreat": "Reverse the four executed placement joint starts with fresh plan_joint checks; no Cartesian IK jump",
+  "planner_self_sphere_radius_tolerance_m": 0.00025,
+  "empty_retreat_speed_rad_s": 1.7,
+  "key_return_yaw_by_source_deg": {
+    "clean/episode003": 180
+  },
+  "planner_tolerance_scope": "after key withdrawal, during return and empty-hand retreat/home only",
+  "planner_answer_reuse": "source-bound successful physical preflight; start/goal checked; no change to real physics or independent acceptance",
+  "clear_approach_lift_speed_rad_s": 1.2,
+  "source_pose_lock_grasp": "Use measured source up axis; mirror local grip height across44mm body and back-tilt sign for upside-down source locks. Source pose unchanged.",
+  "operation_pose_policy": "Keep inverted source locks inverted during transport/operation; reverse yaw sign so hole still faces key. Normal locks unchanged.",
+  "preoperation_transport_policy": "Large earlier settling is warning if actual closed double-finger contact, lifted geometry, steady relative pose and reserved insertion segment all pass; freeze reference before operation and keep source operation limits.",
+  "optional_refinement_policy": "Measured monotonic improvement; restore best checked joint pose and stop on worsening, out-of-range is warning; actual trial lift and two-finger hold gates remain mandatory",
+  "slot_return_policy": "operation_projection_on_source_table",
+  "qualification_scope": {
+    "group": "clean/side/key_left",
+    "minimum_closed_loop_sources": 1,
+    "verified_sources": [],
+    "physical_motion_signature": "e1bb1fb2875e03129c38dbc58febb6cc5296d35e368cd62a03e25941116f278e",
+    "scope": "this source orientation, key hand and clean/hard split only",
+    "known_source_failure_requires_preflight": true
+  },
+  "slot_grasp_by_source": {
+    "clean/episode006": {
+      "offset_local_m": [
+        0.028,
+        0,
+        0.041
+      ],
+      "wrist_back_tilt_deg": 25.0,
+      "reason": "Measured palm-palm contact during clockwise turn; body grasp 10mm further from hole and extra wrist clearance; full physical qualification required"
+    },
+    "clean/episode007": {
+      "offset_local_m": [
+        0.028,
+        0,
+        0.041
+      ],
+      "wrist_back_tilt_deg": 25.0,
+      "reason": "Previous actual settled tilt12.6deg with measured palm contact and radial engagement loss. Source00625deg wrist completed physical preflight and formal. Preserve source007 initial layout; full physical qualification required."
+    },
+    "clean/episode010": {
+      "offset_local_m": [
+        0.028,
+        0,
+        0.041
+      ],
+      "wrist_back_tilt_deg": 30.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode011": {
+      "wrist_back_tilt_deg": 30.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode015": {
+      "wrist_back_tilt_deg": 30.0,
+      "reason": "Pinch-axis wrist tilt corrected from perpendicular-axis tilt; native X5 balanced grip candidates, exact initial source unchanged",
+      "offset_local_m": [
+        0.024,
+        0.0,
+        0.04
+      ]
+    },
+    "clean/episode017": {
+      "wrist_back_tilt_deg": 30.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained",
+      "offset_local_m": [
+        0.024,
+        0.0,
+        0.04
+      ]
+    },
+    "clean/episode018": {
+      "wrist_back_tilt_deg": 35.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained",
+      "offset_local_m": [
+        0.024,
+        0.0,
+        0.04
+      ]
+    },
+    "clean/episode020": {
+      "offset_local_m": [
+        0.024,
+        0.0,
+        0.04
+      ],
+      "wrist_back_tilt_deg": 30.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode025": {
+      "offset_local_m": [
+        0.024,
+        0.0,
+        0.04
+      ],
+      "wrist_back_tilt_deg": 30.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode048": {
+      "offset_local_m": [
+        0.024,
+        0.0,
+        0.04
+      ],
+      "wrist_back_tilt_deg": 35.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode049": {
+      "offset_local_m": [
+        0.024,
+        0.0,
+        0.04
+      ],
+      "wrist_back_tilt_deg": 25.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode050": {
+      "offset_local_m": [
+        0.024,
+        0.0,
+        0.04
+      ],
+      "wrist_back_tilt_deg": 30.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode051": {
+      "offset_local_m": [
+        0.028,
+        0.0,
+        0.04
+      ],
+      "wrist_back_tilt_deg": 25.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode052": {
+      "offset_local_m": [
+        0.024,
+        0.0,
+        0.04
+      ],
+      "wrist_back_tilt_deg": 30.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode053": {
+      "offset_local_m": [
+        0.024,
+        0.0,
+        0.04
+      ],
+      "wrist_back_tilt_deg": 30.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode055": {
+      "offset_local_m": [
+        0.024,
+        0.0,
+        0.04
+      ],
+      "wrist_back_tilt_deg": 25.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode056": {
+      "offset_local_m": [
+        0.024,
+        0.0,
+        0.04
+      ],
+      "wrist_back_tilt_deg": 25.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode073": {
+      "offset_local_m": [
+        0.024,
+        0.0,
+        0.04
+      ],
+      "wrist_back_tilt_deg": 30.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode074": {
+      "offset_local_m": [
+        0.024,
+        0.0,
+        0.04
+      ],
+      "wrist_back_tilt_deg": 30.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "hard/episode003": {
+      "offset_local_m": [
+        0.024,
+        0.0,
+        0.04
+      ],
+      "wrist_back_tilt_deg": 30.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "hard/episode005": {
+      "offset_local_m": [
+        0.024,
+        0.0,
+        0.04
+      ],
+      "wrist_back_tilt_deg": 25.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "hard/episode014": {
+      "offset_local_m": [
+        0.024,
+        0.0,
+        0.04
+      ],
+      "wrist_back_tilt_deg": 25.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "hard/episode016": {
+      "offset_local_m": [
+        0.024,
+        0.0,
+        0.04
+      ],
+      "wrist_back_tilt_deg": 30.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "hard/episode026": {
+      "offset_local_m": [
+        0.024,
+        0.0,
+        0.04
+      ],
+      "wrist_back_tilt_deg": 35.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "hard/episode034": {
+      "offset_local_m": [
+        0.024,
+        0.0,
+        0.04
+      ],
+      "wrist_back_tilt_deg": 35.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "hard/episode051": {
+      "offset_local_m": [
+        0.024,
+        0.0,
+        0.04
+      ],
+      "wrist_back_tilt_deg": 35.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode021": {
+      "wrist_back_tilt_deg": -25.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained",
+      "offset_local_m": [
+        0.04,
+        0.0,
+        0.0375
+      ]
+    },
+    "clean/episode026": {
+      "offset_local_m": [
+        0.04,
+        0.0,
+        0.0375
+      ],
+      "wrist_back_tilt_deg": -25.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode027": {
+      "offset_local_m": [
+        0.04,
+        0.0,
+        0.0375
+      ],
+      "wrist_back_tilt_deg": -25.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode028": {
+      "offset_local_m": [
+        0.04,
+        0.0,
+        0.0375
+      ],
+      "wrist_back_tilt_deg": -25.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode029": {
+      "offset_local_m": [
+        0.04,
+        0.0,
+        0.0375
+      ],
+      "wrist_back_tilt_deg": -25.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode030": {
+      "offset_local_m": [
+        0.04,
+        0.0,
+        0.0375
+      ],
+      "wrist_back_tilt_deg": -30.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode031": {
+      "offset_local_m": [
+        0.04,
+        0.0,
+        0.0375
+      ],
+      "wrist_back_tilt_deg": -30.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode032": {
+      "offset_local_m": [
+        0.04,
+        0.0,
+        0.0375
+      ],
+      "wrist_back_tilt_deg": -25.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode043": {
+      "offset_local_m": [
+        0.04,
+        0.0,
+        0.0375
+      ],
+      "wrist_back_tilt_deg": -25.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode044": {
+      "offset_local_m": [
+        0.04,
+        0.0,
+        0.0375
+      ],
+      "wrist_back_tilt_deg": -25.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode045": {
+      "offset_local_m": [
+        0.04,
+        0.0,
+        0.0375
+      ],
+      "wrist_back_tilt_deg": -50.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode047": {
+      "offset_local_m": [
+        0.04,
+        0.0,
+        0.0375
+      ],
+      "wrist_back_tilt_deg": -35.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode054": {
+      "offset_local_m": [
+        0.04,
+        0.0,
+        0.0375
+      ],
+      "wrist_back_tilt_deg": -30.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode058": {
+      "offset_local_m": [
+        0.04,
+        0.0,
+        0.0375
+      ],
+      "wrist_back_tilt_deg": -30.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "hard/episode020": {
+      "offset_local_m": [
+        0.04,
+        0.0,
+        0.0375
+      ],
+      "wrist_back_tilt_deg": -25.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "hard/episode021": {
+      "offset_local_m": [
+        0.04,
+        0.0,
+        0.0375
+      ],
+      "wrist_back_tilt_deg": -35.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "hard/episode029": {
+      "offset_local_m": [
+        0.04,
+        0.0,
+        0.0375
+      ],
+      "wrist_back_tilt_deg": -25.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "hard/episode045": {
+      "offset_local_m": [
+        0.04,
+        0.0,
+        0.0375
+      ],
+      "wrist_back_tilt_deg": -35.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "hard/episode046": {
+      "offset_local_m": [
+        0.04,
+        0.0,
+        0.0375
+      ],
+      "wrist_back_tilt_deg": -35.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "hard/episode047": {
+      "offset_local_m": [
+        0.04,
+        0.0,
+        0.0375
+      ],
+      "wrist_back_tilt_deg": -35.0,
+      "reason": "Finite measured upright-lock grasp/transport clearance calibration; source desktop and initial poses retained"
+    },
+    "clean/episode024": {
+      "offset_local_m": [
+        0.03,
+        0.015,
+        0.022
+      ],
+      "reason": "Side body-edge grip38mm slipped during90degree presentation and contacted palm/shackle; move pinch8mm inward, retain original scene and native mechanism"
+    },
+    "hard/episode008": {
+      "wrist_back_tilt_deg": 20.0
+    },
+    "hard/episode038": {
+      "wrist_back_tilt_deg": 20.0
+    },
+    "clean/episode068": {
+      "wrist_back_tilt_deg": 20.0
+    }
+  },
+  "key_return_policy": "operation_projection_on_source_table",
+  "key_return_rationale": "Actual source008 full preflight reached80s during final stability. Source task requires released key on table, not original stand coordinate. Use reachable operation-region table projection and exact source-table top/readback, retain source key orientation; full physical task and <=80s still required.",
+  "upright_lock_wrist_back_tilt_deg": 25.0,
+  "upright_wrist_policy_evidence": "Source006 and00725deg completed formal deliveries; source01020deg settled at3.64deg and physically collided. Generalize25deg to upright source locks only; inverted sources retain20deg baseline. Measured full preflight still required.",
+  "contact_planning": "Current-seeded IK maximum joint delta0.12rad/path excursion0.15rad; otherwise measured-world-Jacobian0.06rad step with fresh plan_joint collision check. No global branch fallback during insertion/turn.",
+  "return_grasp_policy": "After completed operation only, target return/placement from actual object-to-hand transform; operating grasp reference remains frozen.",
+  "low_table_release_policy": "Release at measured table support instead of commanding further downward; bounded <=35mm gravity release on failed final planning, then real support/stability/home acceptance.",
+  "key_grip_offset_by_source": {
+    "clean/episode010": [
+      0,
+      0,
+      0.014
+    ],
+    "clean/episode045": [
+      0.0,
+      0.0,
+      0.013
+    ],
+    "clean/episode047": [
+      0.0,
+      0.0,
+      0.013
+    ],
+    "clean/episode048": [
+      0.0,
+      0.0,
+      0.013
+    ],
+    "clean/episode049": [
+      0.0,
+      0.0,
+      0.013000000000000001
+    ],
+    "clean/episode050": [
+      0.0,
+      0.0,
+      0.012
+    ],
+    "clean/episode051": [
+      0.0,
+      0.0,
+      0.012
+    ],
+    "clean/episode052": [
+      0.0,
+      0.0,
+      0.013
+    ],
+    "clean/episode053": [
+      0.0,
+      0.0,
+      0.013
+    ],
+    "clean/episode055": [
+      0.0,
+      0.0,
+      0.013
+    ],
+    "clean/episode056": [
+      0.0,
+      0.0,
+      0.013
+    ],
+    "clean/episode073": [
+      0.0,
+      0.0,
+      0.013
+    ],
+    "clean/episode074": [
+      0.0,
+      0.0,
+      0.013
+    ],
+    "clean/episode054": [
+      0.0,
+      0.0,
+      0.011
+    ],
+    "clean/episode058": [
+      0.0,
+      0.0,
+      0.012
+    ],
+    "clean/episode059": [
+      0.0,
+      0.0,
+      0.012
+    ],
+    "clean/episode060": [
+      0.0,
+      0.0,
+      0.012
+    ],
+    "clean/episode062": [
+      0.0,
+      0.0,
+      0.012
+    ],
+    "clean/episode063": [
+      0.0,
+      0.0,
+      0.012
+    ],
+    "clean/episode065": [
+      0.0,
+      0.0,
+      0.012
+    ],
+    "clean/episode070": [
+      0.0,
+      0.0,
+      0.012
+    ],
+    "clean/episode068": [
+      0.0,
+      0.0,
+      0.013
+    ],
+    "hard/episode003": [
+      0.0,
+      0.0,
+      0.012
+    ],
+    "hard/episode005": [
+      0.0,
+      0.0,
+      0.013
+    ],
+    "hard/episode007": [
+      0.0,
+      0.0,
+      0.012
+    ],
+    "hard/episode008": [
+      0.0,
+      0.0,
+      0.013
+    ],
+    "hard/episode014": [
+      0.0,
+      0.0,
+      0.013
+    ],
+    "hard/episode016": [
+      0.0,
+      0.0,
+      0.012
+    ],
+    "hard/episode020": [
+      0.0,
+      0.0,
+      0.011
+    ],
+    "hard/episode021": [
+      0.0,
+      0.0,
+      0.013
+    ],
+    "hard/episode026": [
+      0.0,
+      0.0,
+      0.012
+    ],
+    "hard/episode029": [
+      0.0,
+      0.0,
+      0.01
+    ],
+    "hard/episode033": [
+      0.0,
+      0.0,
+      0.016
+    ],
+    "hard/episode034": [
+      0.0,
+      0.0,
+      0.012
+    ],
+    "hard/episode038": [
+      0.0,
+      0.0,
+      0.012
+    ],
+    "hard/episode045": [
+      0.0,
+      0.0,
+      0.016
+    ],
+    "hard/episode046": [
+      0.0,
+      0.0,
+      0.016
+    ],
+    "hard/episode047": [
+      0.0,
+      0.0,
+      0.016
+    ],
+    "hard/episode048": [
+      0.0,
+      0.0,
+      0.016
+    ],
+    "hard/episode049": [
+      0.0,
+      0.0,
+      0.011
+    ],
+    "hard/episode050": [
+      0.0,
+      0.0,
+      0.012
+    ],
+    "hard/episode051": [
+      0.0,
+      0.0,
+      0.013
+    ]
+  },
+  "operation_lock_yaw_by_source_deg": {
+    "clean/episode011": 15.0
+  },
+  "grasp_branch_by_source": {
+    "clean/episode012": {
+      "key": 1.0
+    },
+    "clean/episode014": {
+      "key": 1.0
+    },
+    "clean/episode015": {
+      "key": -1.0,
+      "slot": 1.0
+    },
+    "clean/episode017": {
+      "key": -1.0,
+      "slot": 1.0
+    },
+    "clean/episode020": {
+      "key": -1.0,
+      "slot": 1.0
+    },
+    "clean/episode025": {
+      "key": -1.0,
+      "slot": 1.0
+    },
+    "clean/episode048": {
+      "key": -1.0,
+      "slot": 1.0
+    },
+    "clean/episode049": {
+      "key": -1.0,
+      "slot": 1.0
+    },
+    "clean/episode050": {
+      "key": 1.0,
+      "slot": 1.0
+    },
+    "clean/episode051": {
+      "key": -1.0,
+      "slot": 1.0
+    },
+    "clean/episode052": {
+      "key": -1.0,
+      "slot": 1.0
+    },
+    "clean/episode053": {
+      "key": -1.0,
+      "slot": 1.0
+    },
+    "clean/episode055": {
+      "key": -1.0,
+      "slot": 1.0
+    },
+    "clean/episode056": {
+      "key": 1.0,
+      "slot": 1.0
+    },
+    "clean/episode073": {
+      "key": -1.0,
+      "slot": 1.0
+    },
+    "clean/episode074": {
+      "key": 1.0,
+      "slot": 1.0
+    },
+    "hard/episode003": {
+      "key": -1.0,
+      "slot": 1.0
+    },
+    "hard/episode005": {
+      "key": -1.0,
+      "slot": 1.0
+    },
+    "hard/episode014": {
+      "key": 1.0,
+      "slot": 1.0
+    },
+    "hard/episode016": {
+      "key": -1.0,
+      "slot": 1.0
+    },
+    "hard/episode026": {
+      "key": 1.0,
+      "slot": 1.0
+    },
+    "hard/episode034": {
+      "key": 1.0,
+      "slot": 1.0
+    },
+    "hard/episode051": {
+      "key": -1.0,
+      "slot": 1.0
+    },
+    "clean/episode018": {
+      "key": -1.0,
+      "slot": 1.0
+    },
+    "clean/episode019": {
+      "slot": -1.0,
+      "key": -1.0
+    },
+    "clean/episode021": {
+      "slot": 1.0,
+      "key": 1.0
+    },
+    "clean/episode026": {
+      "slot": 1.0,
+      "key": 1.0
+    },
+    "clean/episode027": {
+      "slot": 1.0
+    },
+    "clean/episode028": {
+      "slot": 1.0
+    },
+    "clean/episode029": {
+      "slot": 1.0,
+      "key": 1.0
+    },
+    "clean/episode030": {
+      "slot": 1.0,
+      "key": 1.0
+    },
+    "clean/episode031": {
+      "slot": 1.0,
+      "key": 1.0
+    },
+    "clean/episode032": {
+      "slot": 1.0,
+      "key": -1.0
+    },
+    "clean/episode043": {
+      "slot": 1.0,
+      "key": 1.0
+    },
+    "clean/episode044": {
+      "slot": 1.0,
+      "key": -1.0
+    },
+    "clean/episode045": {
+      "slot": -1.0,
+      "key": -1.0
+    },
+    "clean/episode047": {
+      "slot": 1.0,
+      "key": 1.0
+    },
+    "clean/episode054": {
+      "slot": -1.0,
+      "key": -1.0
+    },
+    "clean/episode058": {
+      "slot": -1.0,
+      "key": -1.0
+    },
+    "hard/episode020": {
+      "slot": -1.0,
+      "key": -1.0
+    },
+    "hard/episode021": {
+      "slot": 1.0,
+      "key": 1.0
+    },
+    "hard/episode029": {
+      "slot": -1.0,
+      "key": 1.0
+    },
+    "hard/episode045": {
+      "slot": 1.0,
+      "key": 1.0
+    },
+    "hard/episode046": {
+      "slot": 1.0,
+      "key": 1.0
+    },
+    "hard/episode047": {
+      "slot": 1.0,
+      "key": 1.0
+    },
+    "clean/episode024": {
+      "key": 1.0,
+      "slot": -1.0
+    },
+    "clean/episode033": {
+      "key": -1.0,
+      "slot": -1.0
+    },
+    "clean/episode034": {
+      "slot": -1.0,
+      "key": 1.0
+    },
+    "clean/episode035": {
+      "key": 1.0,
+      "slot": -1.0
+    },
+    "clean/episode037": {
+      "slot": -1.0,
+      "key": 1.0
+    },
+    "clean/episode038": {
+      "slot": 1.0,
+      "key": 1.0
+    },
+    "clean/episode040": {
+      "slot": -1.0,
+      "key": -1.0
+    },
+    "clean/episode041": {
+      "slot": -1.0,
+      "key": 1.0
+    },
+    "clean/episode042": {
+      "slot": 1.0,
+      "key": -1.0
+    },
+    "clean/episode046": {
+      "slot": 1.0,
+      "key": -1.0
+    },
+    "clean/episode057": {
+      "slot": 1.0,
+      "key": -1.0
+    },
+    "clean/episode059": {
+      "key": 1.0,
+      "slot": -1.0
+    },
+    "clean/episode061": {
+      "slot": 1.0,
+      "key": 1.0
+    },
+    "clean/episode062": {
+      "key": -1.0,
+      "slot": -1.0
+    },
+    "clean/episode063": {
+      "key": 1.0,
+      "slot": -1.0
+    },
+    "clean/episode064": {
+      "slot": -1.0,
+      "key": 1.0
+    },
+    "clean/episode065": {
+      "key": 1.0,
+      "slot": -1.0
+    },
+    "clean/episode066": {
+      "slot": -1.0,
+      "key": 1.0
+    },
+    "clean/episode067": {
+      "slot": 1.0,
+      "key": 1.0
+    },
+    "clean/episode068": {
+      "key": 1.0,
+      "slot": -1.0
+    },
+    "clean/episode069": {
+      "slot": 1.0,
+      "key": -1.0
+    },
+    "clean/episode070": {
+      "key": -1.0,
+      "slot": -1.0
+    },
+    "clean/episode071": {
+      "slot": -1.0,
+      "key": 1.0
+    },
+    "clean/episode072": {
+      "slot": 1.0,
+      "key": 1.0
+    },
+    "hard/episode007": {
+      "key": 1.0,
+      "slot": 1.0
+    },
+    "hard/episode008": {
+      "slot": 1.0,
+      "key": -1.0
+    },
+    "hard/episode012": {
+      "slot": 1.0,
+      "key": -1.0
+    },
+    "hard/episode015": {
+      "slot": -1.0,
+      "key": 1.0
+    },
+    "hard/episode033": {
+      "key": -1.0,
+      "slot": 1.0
+    },
+    "hard/episode037": {
+      "slot": 1.0,
+      "key": 1.0
+    },
+    "hard/episode038": {
+      "key": 1.0,
+      "slot": 1.0
+    },
+    "hard/episode040": {
+      "slot": -1.0,
+      "key": -1.0
+    },
+    "hard/episode048": {
+      "key": 1.0,
+      "slot": -1.0
+    },
+    "hard/episode049": {
+      "key": -1.0,
+      "slot": -1.0
+    },
+    "hard/episode050": {
+      "key": -1.0,
+      "slot": -1.0
+    }
+  },
+  "side_lock_grasp_policy": {
+    "version": "native_attained_pose_live_side_grasp_v1",
+    "offset_local_m": [
+      0.038,
+      0.015,
+      0.022
+    ],
+    "slope_deg": 30.0,
+    "grasp_native_joint_step_limit_rad": 0.65,
+    "grasp_native_path_excursion_limit_rad": 0.7,
+    "minimum_joint_limit_margin_rad": 0.03,
+    "source_layout_policy": "Original side source poses unchanged; no added support or physical parameter changes",
+    "approach_signs": [
+      1.0,
+      -1.0
+    ]
+  },
+  "side_operation_presentation_by_source": {
+    "clean/episode030": {
+      "position": [
+        -0.2135106921195984,
+        -0.11035944521427155,
+        0.9386922717094421
+      ],
+      "rotation": [
+        [
+          0.5,
+          -0.8660254037844386,
+          0.0
+        ],
+        [
+          0.8660254037844386,
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "key_branch_hints": {},
+      "provenance": "Source030 collision repair candidate: operation orientation faces the right key hand; source tabletop and initial object layout unchanged; fresh full physical qualification required."
+    },
+    "clean/episode031": {
+      "position": [
+        -0.2135106921195984,
+        -0.11035944521427155,
+        0.9386922717094421
+      ],
+      "rotation": [
+        [
+          0.5,
+          -0.8660254037844386,
+          0.0
+        ],
+        [
+          0.8660254037844386,
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "key_branch_hints": {},
+      "provenance": "Source030 physically qualified low side presentation reused as a fresh candidate for source031 to shorten the object transfer; source031 start layout and tabletop remain unchanged; require new native full-chain and physical qualification."
+    },
+    "clean/episode013": {
+      "position": [
+        0.0,
+        -0.02,
+        1.1
+      ],
+      "rotation": [
+        [
+          -0.5078367829992487,
+          -0.7307025941316647,
+          -0.4562625568269104
+        ],
+        [
+          -0.8589583623983247,
+          0.46979094650238445,
+          0.2036835738354512
+        ],
+        [
+          0.06551590264173954,
+          0.49534854952210106,
+          -0.8662202266094856
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          -0.6563952565193176,
+          0.5919746160507202,
+          0.5392999053001404,
+          -2.8252499103546143,
+          1.8495961427688599,
+          1.2667319774627686,
+          -1.0257972478866577
+        ],
+        "key_align": [
+          -0.6155969500541687,
+          0.4731144607067108,
+          0.8100095987319946,
+          -2.767813205718994,
+          2.1998648643493652,
+          1.3427577018737793,
+          -0.9067562222480774
+        ]
+      },
+      "provenance": "clean_episode013/20261119T180652Z full physical passed; hints only, always fresh native checks"
+    },
+    "clean/episode014": {
+      "position": [
+        0.0,
+        -0.02,
+        1.1
+      ],
+      "rotation": [
+        [
+          0.7152011062505799,
+          -0.6984401803792547,
+          -0.02585908060509443
+        ],
+        [
+          0.409012402290754,
+          0.448256042916146,
+          -0.7948429874896705
+        ],
+        [
+          0.5667417687009606,
+          0.5578958992688086,
+          0.6062639138104416
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          -0.2570234537124634,
+          0.496726393699646,
+          0.21580377221107483,
+          -2.8749592304229736,
+          1.9231582880020142,
+          0.9802854061126709,
+          1.3133137226104736
+        ],
+        "key_align": [
+          -0.21169961988925934,
+          0.287320077419281,
+          0.47948992252349854,
+          -2.851557493209839,
+          2.349036455154419,
+          1.0946382284164429,
+          1.5236634016036987
+        ]
+      },
+      "provenance": "Source014 passed physical qualification77.5s; runtime bytecode audited; native seeded solve/check still fresh"
+    },
+    "clean/episode024": {
+      "position": [
+        0.0,
+        -0.02,
+        1.1
+      ],
+      "rotation": [
+        [
+          0.3039189340008396,
+          -0.9516755518455629,
+          0.04412397959428369
+        ],
+        [
+          0.9216948256780516,
+          0.30543233225761407,
+          0.23914376163717901
+        ],
+        [
+          -0.24106416132245562,
+          -0.03201147342934719,
+          0.9699811006894841
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          1.2044340372085571,
+          -1.569260597229004,
+          -1.4947824478149414,
+          -3.0030829906463623,
+          -0.13268834352493286,
+          2.9473211765289307,
+          -1.9049792289733887
+        ],
+        "key_align": [
+          1.667630672454834,
+          -1.4868055582046509,
+          -1.5092236995697021,
+          -2.8956031799316406,
+          -0.12660709023475647,
+          3.3102610111236572,
+          -1.896212100982666
+        ]
+      },
+      "provenance": {
+        "diagnostic": "reports/source024_attained_presentation.json",
+        "time": 1795147123.6759639,
+        "not_a_delivery": true,
+        "policy": "Preferred candidate only; fresh native holder/key full-turn preview and actual physical task required"
+      }
+    },
+    "clean/episode026": {
+      "position": [
+        -0.2135106921195984,
+        -0.11035944521427155,
+        0.9386922717094421
+      ],
+      "rotation": [
+        [
+          0.5000000000000001,
+          -0.8660254037844386,
+          0.0
+        ],
+        [
+          0.8660254037844386,
+          0.5000000000000001,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          2.295509099960327,
+          -1.0971099138259888,
+          -1.878732681274414,
+          -2.883721113204956,
+          2.630103826522827,
+          2.0847508907318115,
+          1.4032723903656006
+        ],
+        "key_align": [
+          2.5701510906219482,
+          -1.152024745941162,
+          -1.8826160430908203,
+          -2.6077122688293457,
+          2.7506144046783447,
+          2.11527681350708,
+          1.391589879989624
+        ]
+      },
+      "provenance": "Planning-only actual held prefix probe, complete native0..65 chain81.4mrad; fresh physical qualification required"
+    },
+    "clean/episode029": {
+      "position": [
+        -0.2135106921195984,
+        -0.11035944521427155,
+        0.9386922717094421
+      ],
+      "rotation": [
+        [
+          0.5,
+          -0.8660254037844386,
+          0
+        ],
+        [
+          0.8660254037844386,
+          0.5,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "key_branch_hints": {},
+      "provenance": "Source029 collision repair candidate: hole toward right key workspace; original source tabletop and initial layout untouched; fresh IK/native paths plus whole physical qualification mandatory."
+    },
+    "clean/episode043": {
+      "position": [
+        0.0,
+        -0.02,
+        1.1
+      ],
+      "rotation": [
+        [
+          0.9147700671492897,
+          -0.23276327833703536,
+          -0.3301771956169596
+        ],
+        [
+          0.22094349507808536,
+          0.9725163947454976,
+          -0.0734563403247094
+        ],
+        [
+          0.3382006744972048,
+          -0.005754842223316249,
+          0.9410564199667417
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          1.2987663745880127,
+          -0.6662318110466003,
+          0.1163962110877037,
+          -3.0063538551330566,
+          -1.816467523574829,
+          1.917327642440796,
+          1.2704910039901733
+        ],
+        "key_align": [
+          0.9935968518257141,
+          -0.44696226716041565,
+          0.09443198144435883,
+          -2.8306543827056885,
+          -2.1200172901153564,
+          2.075268030166626,
+          1.4133434295654297
+        ]
+      },
+      "provenance": "Fresh actual both-held prefix plus finite full-chain native scan after source043link4/link5collision. Full contact proximal actual-collider bounds gap44.45mm; free carried-key/palm screening passed. Original source initial scene unchanged; new whole physical qualification required."
+    },
+    "clean/episode047": {
+      "position": [
+        0.04,
+        0.02,
+        1.12
+      ],
+      "rotation": [
+        [
+          -0.7071067811865475,
+          -0.7071067811865476,
+          0.0
+        ],
+        [
+          0.7071067811865476,
+          -0.7071067811865475,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          2.6975183486938477,
+          -1.6072441339492798,
+          -1.377800464630127,
+          -0.6920830011367798,
+          -0.09906259924173355,
+          1.0213946104049683,
+          -2.300028085708618
+        ],
+        "key_align": [
+          2.468604803085327,
+          -1.153295636177063,
+          -1.9161521196365356,
+          -1.3629627227783203,
+          0.45353013277053833,
+          1.3440748453140259,
+          -2.6425764560699463
+        ]
+      },
+      "provenance": "Source047 real physical unlock prefix passed; only post-unlock return failed. Preferred planning inputs only; fresh exact-source reset/native full-chain/whole physical qualification remain mandatory."
+    },
+    "clean/episode050": {
+      "position": [
+        0.0,
+        -0.02,
+        1.1
+      ],
+      "rotation": [
+        [
+          0.7071067811865477,
+          0.7071067811865474,
+          0.0
+        ],
+        [
+          -0.7071067811865474,
+          0.7071067811865477,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "provenance": {
+        "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/qualifications/clean_episode050/20261120T173857Z/result.json",
+        "basis": "Original low presentation led held key into holder link5. Try central higher operating pose; fresh complete native and physical qualification required"
+      }
+    },
+    "clean/episode051": {
+      "position": [
+        0.0,
+        -0.02,
+        1.1
+      ],
+      "rotation": [
+        [
+          -0.2588190451025205,
+          0.9659258262890683,
+          0.0
+        ],
+        [
+          -0.9659258262890683,
+          -0.2588190451025205,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          -0.7265378832817078,
+          0.38246333599090576,
+          0.9776418805122375,
+          -2.098414659500122,
+          -1.4517515897750854,
+          1.0149558782577515,
+          -1.4992060661315918
+        ],
+        "key_align": [
+          -0.9201543927192688,
+          0.2437543421983719,
+          0.9401625394821167,
+          -2.2182278633117676,
+          -1.5225598812103271,
+          1.2415664196014404,
+          -1.530271053314209
+        ]
+      },
+      "provenance": {
+        "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/attempts/clean_episode051_20261120T182300Z_c44604/result.json",
+        "basis": "Formal successful unlock prefix only; failed home not accepted; exact source reset and full new preflight mandatory"
+      }
+    },
+    "clean/episode054": {
+      "position": [
+        -0.3528701663017273,
+        -0.07472154498100281,
+        0.9412577152252197
+      ],
+      "rotation": [
+        [
+          0.8202933165006056,
+          -0.46622321908869635,
+          -0.3312925970905644
+        ],
+        [
+          0.434373298994635,
+          0.8846534453150096,
+          -0.1694347036849325
+        ],
+        [
+          0.37207353040085367,
+          -0.004918503314718228,
+          0.9281902263545917
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          1.2958359718322754,
+          0.5350532531738281,
+          0.26142558455467224,
+          -2.1586129665374756,
+          -2.1048762798309326,
+          1.67826247215271,
+          -1.858120083808899
+        ],
+        "key_align": [
+          1.2175318002700806,
+          0.6290295720100403,
+          0.18213889002799988,
+          -1.9631890058517456,
+          -2.221503496170044,
+          1.822582483291626,
+          -1.897491216659546
+        ]
+      },
+      "provenance": {
+        "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/qualifications/clean_episode054/20261120T194204Z/result.json",
+        "basis": "Real unlock prefix passed; failed release is not full qualification or delivery; fresh full native and physical checks required"
+      }
+    },
+    "clean/episode058": {
+      "position": [
+        -0.04006820544600487,
+        -0.26938700675964355,
+        0.9425393342971802
+      ],
+      "rotation": [
+        [
+          -0.2588190451025205,
+          -0.9659258262890683,
+          0.0
+        ],
+        [
+          0.9659258262890683,
+          -0.2588190451025205,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          1.2844092845916748,
+          -1.3862581253051758,
+          -2.024005651473999,
+          -2.9298620223999023,
+          -0.11314850300550461,
+          2.3560264110565186,
+          0.1171688586473465
+        ],
+        "key_align": [
+          1.5891915559768677,
+          -1.538435459136963,
+          -2.121870279312134,
+          -2.9855213165283203,
+          -0.24266317486763,
+          2.7486774921417236,
+          0.19770292937755585
+        ]
+      },
+      "provenance": {
+        "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/qualifications/clean_episode058/20261120T212842Z/result.json",
+        "basis": "Real unlock prefix passed; failed release is not full qualification or delivery; fresh full native and physical checks required"
+      }
+    },
+    "clean/episode061": {
+      "position": [
+        0.0,
+        -0.02,
+        1.1
+      ],
+      "rotation": [
+        [
+          -0.14698820560590836,
+          0.8833661775468215,
+          0.44503782286348753
+        ],
+        [
+          0.9723060686541449,
+          0.04638674968076442,
+          0.2290615164369063
+        ],
+        [
+          0.1817013381103073,
+          0.4663823172252265,
+          -0.8657206003720556
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          -0.21392448246479034,
+          0.6496149897575378,
+          0.3394850194454193,
+          -2.3046417236328125,
+          -1.684077262878418,
+          0.8865429162979126,
+          -0.8195159435272217
+        ],
+        "key_align": [
+          -0.3232111930847168,
+          0.4933842718601227,
+          0.24760574102401733,
+          -2.3784000873565674,
+          -1.8670920133590698,
+          1.0265477895736694,
+          -0.9002202749252319
+        ]
+      },
+      "provenance": {
+        "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/qualifications/clean_episode061/20261120T223756Z/result.json",
+        "basis": "Real unlock prefix passed; failed release is not full qualification or delivery; fresh full native and physical checks required"
+      }
+    },
+    "clean/episode064": {
+      "position": [
+        0.0,
+        -0.02,
+        1.1
+      ],
+      "rotation": [
+        [
+          2.220446049250313e-16,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          2.220446049250313e-16,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          1.2796849012374878,
+          -1.5179649591445923,
+          -1.4891252517700195,
+          -2.8088104724884033,
+          0.16587939858436584,
+          2.664424419403076,
+          -2.4286763668060303
+        ],
+        "key_align": [
+          1.6308430433273315,
+          -1.535868525505066,
+          -1.4852672815322876,
+          -2.7796623706817627,
+          0.1868075430393219,
+          2.9873580932617188,
+          -2.44821834564209
+        ]
+      },
+      "provenance": {
+        "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/qualifications/clean_episode064/20261121T003859Z/result.json",
+        "basis": "Real unlock prefix passed; failed release is not full qualification or delivery; fresh full native and physical checks required"
+      }
+    },
+    "clean/episode067": {
+      "position": [
+        0.0,
+        -0.02,
+        1.1
+      ],
+      "rotation": [
+        [
+          -0.16111928736151743,
+          0.8657882772713922,
+          0.47376284592562956
+        ],
+        [
+          0.9663294420170834,
+          0.04081193342299345,
+          0.2540507736284809
+        ],
+        [
+          0.2006190039130622,
+          0.49874346615240195,
+          -0.8432122925095545
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          0.5357259511947632,
+          0.7068994045257568,
+          -0.40480244159698486,
+          -2.292637348175049,
+          -1.4369386434555054,
+          1.2702767848968506,
+          -0.792190432548523
+        ],
+        "key_align": [
+          0.46292901039123535,
+          0.5944869518280029,
+          -0.5415176153182983,
+          -2.353032350540161,
+          -1.6420034170150757,
+          1.3496159315109253,
+          -0.8152936697006226
+        ]
+      },
+      "provenance": {
+        "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/qualifications/clean_episode067/20261121T171326Z/result.json",
+        "basis": "Complete physical preflight passed; preferred candidate only, fresh native and attained geometry checks remain mandatory"
+      }
+    },
+    "hard/episode005": {
+      "position": [
+        0.17450785636901855,
+        -0.08089809864759445,
+        0.9537983536720276
+      ],
+      "rotation": [
+        [
+          0.9494674489452577,
+          0.313859963502379,
+          -0.0018672717181450475
+        ],
+        [
+          -0.3138520777999019,
+          0.9494650452959376,
+          0.0036056929801858394
+        ],
+        [
+          0.002904591893610323,
+          -0.002837441007020057,
+          0.9999917561032505
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          1.2079652547836304,
+          -0.2342272847890854,
+          -2.856938362121582,
+          -2.5532798767089844,
+          1.765848159790039,
+          1.7088690996170044,
+          -0.4481600821018219
+        ],
+        "key_align": [
+          1.33744478225708,
+          -0.31463703513145447,
+          -2.748455047607422,
+          -2.4387056827545166,
+          1.958940029144287,
+          1.8456600904464722,
+          -0.4618564248085022
+        ]
+      },
+      "provenance": {
+        "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/qualifications/hard_episode005/20261121T055618Z/result.json",
+        "basis": "Real unlock prefix passed; failed release is not full qualification or delivery; fresh full native and physical checks required"
+      }
+    },
+    "hard/episode021": {
+      "position": [
+        -0.08,
+        0.02,
+        1.1
+      ],
+      "rotation": [
+        [
+          0.47553588609847675,
+          -0.8693169974340947,
+          -0.1347352181306247
+        ],
+        [
+          0.8441798564545469,
+          0.49403337701816563,
+          -0.20806583657200445
+        ],
+        [
+          0.24743886313373958,
+          -0.014797985139793808,
+          0.9687904978099678
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          1.4136608839035034,
+          -0.9600324630737305,
+          -1.0479376316070557,
+          -2.7932791709899902,
+          2.343353748321533,
+          2.7497193813323975,
+          1.7491917610168457
+        ],
+        "key_align": [
+          1.7338908910751343,
+          -0.6424880027770996,
+          -1.185799241065979,
+          -2.5842676162719727,
+          2.495823383331299,
+          2.565246343612671,
+          1.7553319931030273
+        ]
+      },
+      "provenance": {
+        "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/qualifications/hard_episode021/20261121T100423Z/result.json",
+        "basis": "Real unlock prefix passed; failed release is not full qualification or delivery; fresh full native and physical checks required"
+      }
+    },
+    "hard/episode029": {
+      "position": [
+        -0.06356237828731537,
+        -0.08877391368150711,
+        0.9367098808288574
+      ],
+      "rotation": [
+        [
+          0.22484705804211666,
+          -0.9667493298093373,
+          -0.12181762517387297
+        ],
+        [
+          0.825955220115274,
+          0.25542601654196195,
+          -0.5025490268996993
+        ],
+        [
+          0.516954325694383,
+          0.012380766805919735,
+          0.855923443865842
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          1.6879963874816895,
+          -0.5224610567092896,
+          -1.7807570695877075,
+          -2.9355709552764893,
+          1.6804640293121338,
+          2.0687851905822754,
+          1.8339449167251587
+        ],
+        "key_align": [
+          2.122352361679077,
+          -0.6153547763824463,
+          -1.8702577352523804,
+          -2.7792158126831055,
+          2.0084633827209473,
+          2.1451668739318848,
+          1.6962575912475586
+        ]
+      },
+      "provenance": {
+        "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/qualifications/hard_episode029/20261121T110706Z/result.json",
+        "basis": "Real unlock prefix passed; failed release is not full qualification or delivery; fresh full native and physical checks required"
+      }
+    },
+    "hard/episode034": {
+      "position": [
+        0.24011018872261047,
+        -0.180395245552063,
+        0.9538567662239075
+      ],
+      "rotation": [
+        [
+          0.4483618282917502,
+          0.8938497119624121,
+          -0.002088864665829755
+        ],
+        [
+          -0.8938442555011665,
+          0.4483664661311797,
+          0.00315578145683061
+        ],
+        [
+          0.003757371214648736,
+          0.00045218773839751517,
+          0.9999928388182611
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          0.038779113441705704,
+          -1.0617001056671143,
+          -1.8014297485351562,
+          -2.924248456954956,
+          2.646660566329956,
+          2.1286861896514893,
+          1.4378852844238281
+        ],
+        "key_align": [
+          0.3457649350166321,
+          -1.1004939079284668,
+          -1.8319091796875,
+          -2.6495273113250732,
+          2.7699148654937744,
+          2.1361777782440186,
+          1.4253638982772827
+        ]
+      },
+      "provenance": {
+        "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/qualifications/hard_episode034/20261121T120720Z/result.json",
+        "basis": "Complete physical preflight passed; preferred candidate only, fresh native and attained geometry checks remain mandatory"
+      }
+    },
+    "hard/episode037": {
+      "position": [
+        0.0,
+        -0.02,
+        1.1
+      ],
+      "rotation": [
+        [
+          2.220446049250313e-16,
+          1.0,
+          0.0
+        ],
+        [
+          -1.0,
+          2.220446049250313e-16,
+          -0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          0.32678771018981934,
+          -0.0492403544485569,
+          -0.13133291900157928,
+          -2.471281051635742,
+          -1.4249603748321533,
+          1.431750774383545,
+          1.643170714378357
+        ],
+        "key_align": [
+          0.20510214567184448,
+          -0.07123104482889175,
+          -0.25846347212791443,
+          -2.495728015899658,
+          -1.6206018924713135,
+          1.5857536792755127,
+          1.63707435131073
+        ]
+      },
+      "provenance": {
+        "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/qualifications/hard_episode037/20261121T122709Z/result.json",
+        "basis": "Complete physical preflight passed; preferred candidate only, fresh native and attained geometry checks remain mandatory"
+      }
+    },
+    "hard/episode038": {
+      "position": [
+        -0.10421828180551529,
+        -0.12019245326519012,
+        0.9971566200256348
+      ],
+      "rotation": [
+        [
+          -0.3164041578823041,
+          -0.9486191172783334,
+          -0.003190487245831526
+        ],
+        [
+          -0.9485855132647618,
+          0.3164198556884787,
+          -0.007999934394172525
+        ],
+        [
+          0.00859842421718646,
+          0.0004952374765499357,
+          -0.9999629102325861
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          1.5961213111877441,
+          -0.8813104629516602,
+          -1.5934560298919678,
+          -3.018808364868164,
+          1.9514342546463013,
+          2.4329495429992676,
+          -1.0083401203155518
+        ],
+        "key_align": [
+          2.095961093902588,
+          -0.816184401512146,
+          -1.71345853805542,
+          -2.8041391372680664,
+          2.2912206649780273,
+          2.315519094467163,
+          -1.1643474102020264
+        ]
+      },
+      "provenance": {
+        "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/qualifications/hard_episode038/20261121T133720Z/result.json",
+        "basis": "Complete physical preflight passed; preferred candidate only, fresh native and attained geometry checks remain mandatory"
+      }
+    },
+    "hard/episode040": {
+      "position": [
+        0.0,
+        -0.02,
+        1.1
+      ],
+      "rotation": [
+        [
+          2.220446049250313e-16,
+          1.0,
+          0.0
+        ],
+        [
+          -1.0,
+          2.220446049250313e-16,
+          -0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          0.8384642601013184,
+          -0.04863620549440384,
+          -0.6353684067726135,
+          -2.465961217880249,
+          -1.431105375289917,
+          1.4061994552612305,
+          -1.4944039583206177
+        ],
+        "key_align": [
+          0.7195339798927307,
+          -0.08769607543945312,
+          -0.7604240775108337,
+          -2.4943928718566895,
+          -1.6364822387695312,
+          1.5403903722763062,
+          -1.506286382675171
+        ]
+      },
+      "provenance": {
+        "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/qualifications/hard_episode040/20261121T135758Z/result.json",
+        "basis": "Complete physical preflight passed; preferred candidate only, fresh native and attained geometry checks remain mandatory"
+      }
+    },
+    "hard/episode045": {
+      "position": [
+        -0.1,
+        0.05,
+        1.02
+      ],
+      "rotation": [
+        [
+          0.43057165427360694,
+          -0.8560944541068749,
+          -0.2858501988516735
+        ],
+        [
+          0.7066079995142496,
+          0.5167829350945881,
+          -0.4833637688299495
+        ],
+        [
+          0.5615275465714568,
+          0.006138700389705237,
+          0.8274352728757494
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          2.5446414947509766,
+          0.39591678977012634,
+          -2.078758478164673,
+          -2.9106016159057617,
+          2.578524112701416,
+          1.7389010190963745,
+          2.2589478492736816
+        ],
+        "key_align": [
+          2.371181011199951,
+          -0.05475416034460068,
+          -1.8311868906021118,
+          -2.61222243309021,
+          2.5893216133117676,
+          2.037491798400879,
+          1.9556950330734253
+        ]
+      },
+      "provenance": {
+        "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/qualifications/hard_episode045/20261121T142750Z/result.json",
+        "basis": "Complete physical preflight passed; preferred candidate only, fresh native and attained geometry checks remain mandatory"
+      }
+    },
+    "hard/episode046": {
+      "position": [
+        -0.1,
+        0.05,
+        1.02
+      ],
+      "rotation": [
+        [
+          0.43057165427360694,
+          -0.8560944541068749,
+          -0.2858501988516735
+        ],
+        [
+          0.7066079995142496,
+          0.5167829350945881,
+          -0.4833637688299495
+        ],
+        [
+          0.5615275465714568,
+          0.006138700389705237,
+          0.8274352728757494
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          2.5446414947509766,
+          0.39591678977012634,
+          -2.078758478164673,
+          -2.9106016159057617,
+          2.578524112701416,
+          1.7389010190963745,
+          2.2589478492736816
+        ],
+        "key_align": [
+          2.371181011199951,
+          -0.05475416034460068,
+          -1.8311868906021118,
+          -2.61222243309021,
+          2.5893216133117676,
+          2.037491798400879,
+          1.9556950330734253
+        ]
+      },
+      "provenance": {
+        "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/attempts/hard_episode045_20261121T143412Z_7e1bfb/result.json",
+        "basis": "Identical key/slot geometry and initial transforms to successful source045 formal; candidate only, fresh native and real physics checks required"
+      }
+    },
+    "hard/episode047": {
+      "position": [
+        -0.08,
+        0.02,
+        1.1
+      ],
+      "rotation": [
+        [
+          0.33826804404328953,
+          -0.9235143089110477,
+          -0.1808204955630785
+        ],
+        [
+          0.8410791572061165,
+          0.38288343692308574,
+          -0.38208130684896663
+        ],
+        [
+          0.42209072684978044,
+          -0.0228384536804825,
+          0.9062658679112375
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          1.4406840801239014,
+          -1.0213096141815186,
+          -1.0828965902328491,
+          -2.7619595527648926,
+          1.9398709535598755,
+          2.8110780715942383,
+          2.1757986545562744
+        ],
+        "key_align": [
+          1.7442684173583984,
+          -0.6975309252738953,
+          -1.2047501802444458,
+          -2.5561347007751465,
+          2.2196552753448486,
+          2.6242117881774902,
+          2.045898675918579
+        ]
+      },
+      "provenance": {
+        "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/qualifications/hard_episode047/20261121T152545Z/result.json",
+        "basis": "Complete physical preflight passed; preferred candidate only, fresh native and attained geometry checks remain mandatory"
+      }
+    },
+    "hard/episode048": {
+      "position": [
+        0.024407967925071716,
+        -0.20371796190738678,
+        0.9969971179962158
+      ],
+      "rotation": [
+        [
+          0.10992681867137982,
+          -0.9939373515480421,
+          -0.0021530755799329788
+        ],
+        [
+          -0.9938527195307473,
+          -0.10988828820339148,
+          -0.01346610548992095
+        ],
+        [
+          0.01314786743646722,
+          0.0036201261568718454,
+          -0.9999070098106528
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          0.1367022544145584,
+          0.10662823170423508,
+          -0.49574729800224304,
+          -2.784018039703369,
+          1.1351306438446045,
+          1.4012444019317627,
+          -0.560835599899292
+        ],
+        "key_align": [
+          0.2997155785560608,
+          0.035740625113248825,
+          -0.3340875804424286,
+          -2.8763303756713867,
+          1.4398365020751953,
+          1.5186847448349,
+          -0.5492680072784424
+        ]
+      },
+      "provenance": {
+        "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/qualifications/hard_episode048/20261121T154642Z/result.json",
+        "basis": "Complete physical preflight passed; preferred candidate only, fresh native and attained geometry checks remain mandatory"
+      }
+    },
+    "hard/episode049": {
+      "position": [
+        -0.1,
+        0.05,
+        1.02
+      ],
+      "rotation": [
+        [
+          -0.3659471774814581,
+          -0.9305236797767032,
+          -0.014434149374927683
+        ],
+        [
+          -0.9296735595928475,
+          0.3662299592461363,
+          -0.03978303086163333
+        ],
+        [
+          0.0423052702073696,
+          -0.0011394408263885637,
+          -0.9991040815587157
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          1.8243470191955566,
+          -1.6173617839813232,
+          -1.622660517692566,
+          -2.505650043487549,
+          1.9677979946136475,
+          3.1538829803466797,
+          1.9378955364227295
+        ],
+        "key_align": [
+          2.153141975402832,
+          -1.4229521751403809,
+          -1.6762745380401611,
+          -2.3051798343658447,
+          2.184265375137329,
+          2.936967134475708,
+          1.8410190343856812
+        ]
+      },
+      "provenance": {
+        "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/qualifications/hard_episode049/20261121T155940Z/result.json",
+        "basis": "Complete physical preflight passed; preferred candidate only, fresh native and attained geometry checks remain mandatory"
+      }
+    },
+    "hard/episode050": {
+      "position": [
+        -0.1,
+        0.05,
+        1.02
+      ],
+      "rotation": [
+        [
+          -0.6447691767648774,
+          -0.7643662050518039,
+          -0.004124714371471394
+        ],
+        [
+          -0.7643716528413041,
+          0.6447758019958174,
+          -0.0003761559565755021
+        ],
+        [
+          0.002947036917904389,
+          0.002910280975163478,
+          -0.9999914225822392
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          1.8823063373565674,
+          -0.6663246750831604,
+          -1.5682435035705566,
+          -2.8515000343322754,
+          2.617403030395508,
+          2.1633553504943848,
+          1.9288944005966187
+        ],
+        "key_align": [
+          2.2450926303863525,
+          -0.9190806746482849,
+          -1.7738962173461914,
+          -2.5531225204467773,
+          2.715822696685791,
+          2.27908992767334,
+          1.6889255046844482
+        ]
+      },
+      "provenance": {
+        "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/qualifications/hard_episode050/20261121T161346Z/result.json",
+        "basis": "Complete physical preflight passed; preferred candidate only, fresh native and attained geometry checks remain mandatory"
+      }
+    },
+    "hard/episode051": {
+      "position": [
+        0.11959182471036911,
+        -0.07429797202348709,
+        0.9537484645843506
+      ],
+      "rotation": [
+        [
+          0.8432313411203368,
+          0.537537893400333,
+          -0.0037307520864292656
+        ],
+        [
+          -0.5375328188995465,
+          0.8432395934063669,
+          0.0023359618516734498
+        ],
+        [
+          0.004401585885272655,
+          3.564544064113941e-05,
+          0.9999903123386231
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          -1.502808690071106,
+          -0.05960695073008537,
+          0.04379177838563919,
+          -2.9883668422698975,
+          2.2554259300231934,
+          1.6986379623413086,
+          -0.6239176988601685
+        ],
+        "key_align": [
+          -1.3776649236679077,
+          0.08423976600170135,
+          0.16762377321720123,
+          -2.7750277519226074,
+          2.493863105773926,
+          1.8015329837799072,
+          -0.6316908597946167
+        ]
+      },
+      "provenance": {
+        "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/qualifications/hard_episode051/20261121T163518Z/result.json",
+        "basis": "Complete physical preflight passed; preferred candidate only, fresh native and attained geometry checks remain mandatory"
+      }
+    },
+    "clean/episode068": {
+      "position": [
+        0.2699376046657562,
+        -0.1395094096660614,
+        0.9971275925636292
+      ],
+      "rotation": [
+        [
+          -0.657314630901205,
+          0.7534649099484989,
+          -0.015103161242366936
+        ],
+        [
+          0.7528508087798067,
+          0.6574181492462967,
+          0.03189101379957049
+        ],
+        [
+          0.03395785215238499,
+          0.009592002808282131,
+          -0.9993772349615146
+        ]
+      ],
+      "key_branch_hints": {
+        "key_align_far": [
+          -1.8576767444610596,
+          0.08695356547832489,
+          0.4221660792827606,
+          -2.786766767501831,
+          2.5457451343536377,
+          1.817359447479248,
+          -0.6282345652580261
+        ],
+        "key_align": [
+          -1.6902897357940674,
+          0.2582826316356659,
+          0.3909212350845337,
+          -2.5172040462493896,
+          2.655510902404785,
+          1.9548238515853882,
+          -0.6630463600158691
+        ]
+      },
+      "provenance": {
+        "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/qualifications/clean_episode068/20261121T165149Z/result.json",
+        "basis": "Complete physical preflight passed; preferred candidate only, fresh native and attained geometry checks remain mandatory"
+      }
+    }
+  },
+  "grasp_joint_seed_by_source": {
+    "clean/episode013": {
+      "key": {
+        "1.0": [
+          0.8583903312683105,
+          -0.3216196298599243,
+          -0.3929627239704132,
+          -2.9107859134674072,
+          -0.23692648112773895,
+          2.5997612476348877,
+          -0.22121772170066833
+        ]
+      },
+      "slot": {
+        "1.0": [
+          -2.298414707183838,
+          -1.1319457292556763,
+          2.0095608234405518,
+          -2.263678550720215,
+          0.12988883256912231,
+          2.2205793857574463,
+          -0.39254772663116455
+        ],
+        "-1.0": [
+          -2.0754215717315674,
+          -1.7592744827270508,
+          1.843021035194397,
+          -2.2053356170654297,
+          0.8266801238059998,
+          1.9362465143203735,
+          2.258136510848999
+        ]
+      }
+    },
+    "clean/episode015": {
+      "key": {
+        "-1.0": [
+          0.6140861511230469,
+          -0.1821901798248291,
+          -0.2660767436027527,
+          -2.786144733428955,
+          -0.09388494491577148,
+          2.6083085536956787,
+          2.8897974491119385
+        ]
+      },
+      "slot": {
+        "1.0": [
+          -0.781595766544342,
+          -0.062044259160757065,
+          0.5140411853790283,
+          -2.7662770748138428,
+          -1.2410036325454712,
+          2.6970508098602295,
+          -0.15380437672138214
+        ]
+      }
+    },
+    "clean/episode019": {
+      "slot": {
+        "-1.0": [
+          -0.150848850607872,
+          0.21534502506256104,
+          0.6930645108222961,
+          -2.8083856105804443,
+          2.7543036937713623,
+          2.272824764251709,
+          -2.442920207977295
+        ]
+      }
+    },
+    "clean/episode020": {
+      "slot": {
+        "1.0": [
+          2.6832802295684814,
+          -1.1008862257003784,
+          -1.7724310159683228,
+          -1.989149808883667,
+          -1.1976840496063232,
+          1.401695966720581,
+          0.7867659330368042
+        ]
+      }
+    },
+    "clean/episode021": {
+      "key": {
+        "1.0": [
+          0.2566823959350586,
+          -0.9561560153961182,
+          1.1325043439865112,
+          -3.045384407043457,
+          1.074572205543518,
+          2.1420557498931885,
+          2.3692235946655273
+        ]
+      },
+      "slot": {
+        "1.0": [
+          -1.2846252918243408,
+          0.3579685688018799,
+          0.7407876253128052,
+          -2.254683494567871,
+          -0.026481352746486664,
+          2.1409130096435547,
+          -1.8045897483825684
+        ]
+      }
+    },
+    "clean/episode024": {
+      "key": {
+        "1.0": [
+          1.1566128730773926,
+          -0.26115140318870544,
+          -0.42911821603775024,
+          -2.8517873287200928,
+          -0.2111966907978058,
+          2.603550672531128,
+          0.8046011924743652
+        ]
+      },
+      "slot": {
+        "side:-1.0:-1.0": [
+          -0.9815691709518433,
+          0.7071119546890259,
+          0.04820231348276138,
+          -1.7552448511123657,
+          0.17983289062976837,
+          1.4352034330368042,
+          0.9630763530731201
+        ]
+      }
+    },
+    "clean/episode025": {
+      "slot": {
+        "1.0": [
+          2.669574499130249,
+          -0.931502103805542,
+          -1.8990309238433838,
+          -1.9721448421478271,
+          -1.0384435653686523,
+          1.537882924079895,
+          0.7842932939529419
+        ]
+      },
+      "key": {
+        "-1.0": [
+          -1.5784600973129272,
+          -0.045045461505651474,
+          0.18657220900058746,
+          -2.6316030025482178,
+          0.01586970128118992,
+          2.5872817039489746,
+          0.2778033912181854
+        ]
+      }
+    },
+    "clean/episode026": {
+      "slot": {
+        "1.0": [
+          -1.4500060081481934,
+          -0.8354735374450684,
+          1.6837061643600464,
+          -2.8989040851593018,
+          1.7767643928527832,
+          2.7051706314086914,
+          0.21243438124656677
+        ]
+      },
+      "key": {
+        "1.0": [
+          1.6439510583877563,
+          -0.45747119188308716,
+          -1.3615820407867432,
+          -2.6872825622558594,
+          -0.7368826866149902,
+          2.4432520866394043,
+          0.30038222670555115
+        ]
+      }
+    },
+    "clean/episode027": {
+      "slot": {
+        "1.0": [
+          -0.6267292499542236,
+          0.7901806235313416,
+          0.5954717397689819,
+          -1.5351756811141968,
+          -0.2470741868019104,
+          1.7991101741790771,
+          -1.8381158113479614
+        ]
+      }
+    },
+    "clean/episode028": {
+      "slot": {
+        "1.0": [
+          -0.6841639876365662,
+          -0.4067721664905548,
+          0.9588353633880615,
+          -3.0688681602478027,
+          2.128445625305176,
+          2.9710354804992676,
+          -0.8682125806808472
+        ]
+      }
+    },
+    "clean/episode029": {
+      "slot": {
+        "1.0": [
+          -2.1096580028533936,
+          -1.7592744827270508,
+          1.5829195976257324,
+          -2.768965005874634,
+          2.0628223419189453,
+          1.2177820205688477,
+          -1.1547598838806152
+        ]
+      },
+      "key": {
+        "1.0": [
+          1.4515156745910645,
+          -1.2196553945541382,
+          -1.4609390497207642,
+          -2.68456768989563,
+          -1.314918875694275,
+          1.837174892425537,
+          0.6889340281486511
+        ]
+      }
+    },
+    "clean/episode030": {
+      "slot": {
+        "1.0": [
+          0.282449334859848,
+          -0.7573751211166382,
+          -1.552565336227417,
+          -2.755842924118042,
+          2.5988540649414062,
+          3.606379747390747,
+          2.8469364643096924
+        ]
+      },
+      "key": {
+        "1.0": [
+          1.5786852836608887,
+          -1.1909064054489136,
+          -1.4546327590942383,
+          -2.698728322982788,
+          -1.2999235391616821,
+          1.863892912864685,
+          0.5109968781471252
+        ]
+      }
+    },
+    "clean/episode031": {
+      "slot": {
+        "1.0": [
+          0.4251249432563782,
+          -0.6799799799919128,
+          -1.6385012865066528,
+          -2.6667749881744385,
+          2.7390334606170654,
+          3.5490903854370117,
+          2.7944953441619873
+        ]
+      },
+      "key": {
+        "1.0": [
+          1.1331253051757812,
+          0.21756525337696075,
+          -0.21781191229820251,
+          -2.2770884037017822,
+          0.07681243121623993,
+          2.488243579864502,
+          -0.4742755591869354
+        ]
+      }
+    },
+    "clean/episode032": {
+      "slot": {
+        "1.0": [
+          -0.3073166012763977,
+          0.3129027485847473,
+          -0.46152162551879883,
+          -2.2171061038970947,
+          0.20770418643951416,
+          2.0504674911499023,
+          -2.383953332901001
+        ]
+      },
+      "key": {
+        "-1.0": [
+          0.485523521900177,
+          -0.19952668249607086,
+          0.744688093662262,
+          -2.753591775894165,
+          0.2596207559108734,
+          2.590902090072632,
+          1.671383261680603
+        ]
+      }
+    },
+    "clean/episode033": {
+      "key": {
+        "-1.0": [
+          -1.5172885656356812,
+          -0.8099865913391113,
+          1.1110988855361938,
+          -2.989278554916382,
+          0.9940595626831055,
+          2.25592041015625,
+          0.2908523380756378
+        ]
+      },
+      "slot": {
+        "-1.0": [
+          0.4496135413646698,
+          0.04404028132557869,
+          0.41381892561912537,
+          -2.694246768951416,
+          -1.076350450515747,
+          2.963005304336548,
+          2.2475786209106445
+        ]
+      }
+    },
+    "clean/episode034": {
+      "slot": {
+        "side:-1.0:-1.0": [
+          0.5500803589820862,
+          0.33156290650367737,
+          -0.4147975742816925,
+          -2.5076799392700195,
+          2.685918092727661,
+          2.3664803504943848,
+          1.1236567497253418
+        ]
+      },
+      "key": {
+        "1.0": [
+          -0.6240599751472473,
+          -0.3968603014945984,
+          0.25828444957733154,
+          -2.9883768558502197,
+          0.19118748605251312,
+          2.595271110534668,
+          -0.023671770468354225
+        ]
+      }
+    },
+    "clean/episode035": {
+      "key": {
+        "1.0": [
+          1.3575183153152466,
+          -0.3872482478618622,
+          -0.052614953368902206,
+          -2.9905171394348145,
+          -0.03875681012868881,
+          2.603422164916992,
+          1.7525100708007812
+        ]
+      },
+      "slot": {
+        "-1.0": [
+          -1.8262683153152466,
+          -1.7586250305175781,
+          1.6785894632339478,
+          -2.704284906387329,
+          1.7542872428894043,
+          1.795088291168213,
+          0.7669092416763306
+        ]
+      }
+    },
+    "clean/episode037": {
+      "slot": {
+        "side:-1.0:-1.0": [
+          -1.1105118989944458,
+          0.37512245774269104,
+          1.0024183988571167,
+          -2.7520177364349365,
+          -2.5162196159362793,
+          2.082653284072876,
+          0.3767815828323364
+        ]
+      },
+      "key": {
+        "1.0": [
+          1.3212497234344482,
+          -0.7251982092857361,
+          -1.2439305782318115,
+          -2.853027582168579,
+          -0.9846134781837463,
+          2.2873904705047607,
+          0.12658698856830597
+        ]
+      }
+    },
+    "clean/episode038": {
+      "slot": {
+        "side:1.0:1.0": [
+          -2.049086332321167,
+          -1.2243621349334717,
+          1.9579102993011475,
+          -2.312987804412842,
+          0.3465743064880371,
+          2.0637714862823486,
+          -0.45528796315193176
+        ]
+      },
+      "key": {
+        "1.0": [
+          2.2768514156341553,
+          -1.5641170740127563,
+          -1.4750574827194214,
+          -2.5115909576416016,
+          -1.4894264936447144,
+          1.5198546648025513,
+          0.41898873448371887
+        ]
+      }
+    },
+    "clean/episode040": {
+      "slot": {
+        "side:1.0:-1.0": [
+          -0.905402421951294,
+          0.9391143321990967,
+          0.6699849963188171,
+          -1.5967075824737549,
+          -0.18437519669532776,
+          1.354716420173645,
+          -1.9014078378677368
+        ]
+      },
+      "key": {
+        "-1.0": [
+          2.0331220626831055,
+          -0.8562018275260925,
+          -1.5069974660873413,
+          -2.599919319152832,
+          -1.1048035621643066,
+          2.137284994125366,
+          0.2982463836669922
+        ]
+      }
+    },
+    "clean/episode041": {
+      "slot": {
+        "side:-1.0:-1.0": [
+          -1.6694440841674805,
+          0.5816227793693542,
+          0.11451257020235062,
+          -2.004162549972534,
+          0.07775121182203293,
+          1.5344982147216797,
+          0.9204061627388
+        ]
+      },
+      "key": {
+        "1.0": [
+          2.1510963439941406,
+          -1.3531267642974854,
+          -1.5469000339508057,
+          -2.298924684524536,
+          -1.3916951417922974,
+          1.6974327564239502,
+          -0.29630231857299805
+        ]
+      }
+    },
+    "clean/episode042": {
+      "slot": {
+        "side:1.0:1.0": [
+          2.009793996810913,
+          -1.033246397972107,
+          -1.9576342105865479,
+          -2.3490023612976074,
+          -2.599794864654541,
+          2.4830145835876465,
+          -0.6246392130851746
+        ]
+      },
+      "key": {
+        "-1.0": [
+          -1.223391056060791,
+          -1.345587134361267,
+          1.3731958866119385,
+          -2.939622640609741,
+          1.3324054479599,
+          1.7521735429763794,
+          1.0086959600448608
+        ]
+      }
+    },
+    "clean/episode043": {
+      "slot": {
+        "1.0": [
+          -2.404925584793091,
+          0.5953382253646851,
+          1.440604329109192,
+          -2.5728089809417725,
+          -0.4011722803115845,
+          2.2454919815063477,
+          -1.328953742980957
+        ]
+      },
+      "key": {
+        "1.0": [
+          2.797407865524292,
+          -1.416319489479065,
+          -1.5870075225830078,
+          -1.8616174459457397,
+          -1.4272412061691284,
+          1.6302947998046875,
+          0.05730503052473068
+        ]
+      }
+    },
+    "clean/episode044": {
+      "slot": {
+        "1.0": [
+          -1.2258318662643433,
+          0.309181809425354,
+          1.0985286235809326,
+          -2.448064088821411,
+          -0.06016559153795242,
+          2.212541341781616,
+          -1.7514874935150146
+        ]
+      },
+      "key": {
+        "-1.0": [
+          1.1590213775634766,
+          -0.30221909284591675,
+          -0.4830273985862732,
+          -2.882302761077881,
+          -0.26997706294059753,
+          2.596700668334961,
+          1.8904750347137451
+        ]
+      }
+    },
+    "clean/episode045": {
+      "slot": {
+        "-1.0": [
+          -1.2516504526138306,
+          -1.421667218208313,
+          1.7776172161102295,
+          -2.936681032180786,
+          0.8788758516311646,
+          1.5995279550552368,
+          2.5778262615203857
+        ]
+      },
+      "key": {
+        "-1.0": [
+          1.5242624282836914,
+          -1.186948299407959,
+          -1.3852057456970215,
+          -2.8252856731414795,
+          -1.2736035585403442,
+          1.8783111572265625,
+          0.4556151032447815
+        ]
+      }
+    },
+    "clean/episode046": {
+      "slot": {
+        "side:1.0:1.0": [
+          -0.6546623706817627,
+          0.8307980298995972,
+          -0.005808796733617783,
+          -1.5256397724151611,
+          0.1623123437166214,
+          1.3147578239440918,
+          0.9032402038574219
+        ]
+      },
+      "key": {
+        "-1.0": [
+          1.6978332996368408,
+          -0.18308025598526,
+          -1.182280421257019,
+          -2.661534309387207,
+          -0.31602731347084045,
+          2.5686206817626953,
+          2.0845096111297607
+        ]
+      }
+    },
+    "clean/episode047": {
+      "slot": {
+        "1.0": [
+          0.22177916765213013,
+          -1.401237964630127,
+          -1.7536077499389648,
+          -2.4984242916107178,
+          -1.0741848945617676,
+          2.1870672702789307,
+          -0.2693324685096741
+        ]
+      },
+      "key": {
+        "1.0": [
+          1.4826513528823853,
+          -0.23569715023040771,
+          -0.9678847789764404,
+          -2.7269437313079834,
+          -0.35877305269241333,
+          2.561854600906372,
+          -0.04401678964495659
+        ]
+      }
+    },
+    "clean/episode048": {
+      "slot": {
+        "1.0": [
+          2.31081485748291,
+          -1.0735934972763062,
+          -1.6714832782745361,
+          -2.3628668785095215,
+          -0.9210677146911621,
+          1.476219892501831,
+          1.3612674474716187
+        ]
+      },
+      "key": {
+        "-1.0": [
+          -1.5771968364715576,
+          -1.2464112043380737,
+          1.4672422409057617,
+          -2.6405398845672607,
+          1.3224841356277466,
+          1.8054269552230835,
+          1.0780082941055298
+        ]
+      }
+    },
+    "clean/episode049": {
+      "slot": {
+        "1.0": [
+          0.6272242069244385,
+          0.30988752841949463,
+          -0.03381836786866188,
+          -2.181696891784668,
+          0.3663344979286194,
+          2.135061502456665,
+          1.2977691888809204
+        ]
+      },
+      "key": {
+        "-1.0": [
+          -2.3539860248565674,
+          -1.0566394329071045,
+          1.3123582601547241,
+          -2.8946802616119385,
+          1.1910443305969238,
+          2.0069949626922607,
+          2.0994837284088135
+        ]
+      }
+    },
+    "clean/episode050": {
+      "slot": {
+        "1.0": [
+          0.45399022102355957,
+          -0.06066345423460007,
+          0.06911209970712662,
+          -2.702233076095581,
+          -0.10711139440536499,
+          2.12359356880188,
+          0.6743609309196472
+        ]
+      },
+      "key": {
+        "-1.0": [
+          -2.7713708877563477,
+          1.532861590385437,
+          1.7530624866485596,
+          -3.018244743347168,
+          -1.3852943181991577,
+          1.5861494541168213,
+          -1.6574844121932983
+        ],
+        "1.0": [
+          -1.0417286157608032,
+          -0.5329877138137817,
+          0.551359236240387,
+          -3.0406885147094727,
+          0.4751528203487396,
+          2.520620822906494,
+          0.1970197856426239
+        ]
+      }
+    },
+    "clean/episode051": {
+      "slot": {
+        "1.0": [
+          1.052619218826294,
+          0.1563839465379715,
+          0.12455162405967712,
+          -2.41170072555542,
+          -0.34108680486679077,
+          2.1819558143615723,
+          0.38798725605010986
+        ]
+      },
+      "key": {
+        "-1.0": [
+          -1.844262719154358,
+          -0.9908974766731262,
+          1.398187518119812,
+          -2.759168863296509,
+          1.1818082332611084,
+          2.042879343032837,
+          1.3212209939956665
+        ]
+      }
+    },
+    "clean/episode052": {
+      "slot": {
+        "1.0": [
+          2.399273157119751,
+          -1.0865473747253418,
+          -1.8034923076629639,
+          -2.0006532669067383,
+          -0.83437579870224,
+          1.57315993309021,
+          1.5005816221237183
+        ]
+      },
+      "key": {
+        "-1.0": [
+          -1.3215415477752686,
+          -1.2500863075256348,
+          1.3405957221984863,
+          -2.9321224689483643,
+          1.2791768312454224,
+          1.8372608423233032,
+          1.8827543258666992
+        ]
+      }
+    },
+    "clean/episode053": {
+      "slot": {
+        "1.0": [
+          1.870699405670166,
+          -1.2133619785308838,
+          -1.6548442840576172,
+          -2.2195723056793213,
+          -1.077958345413208,
+          1.3869751691818237,
+          1.2813032865524292
+        ]
+      },
+      "key": {
+        "-1.0": [
+          1.2322710752487183,
+          1.5403807163238525,
+          -1.7704827785491943,
+          -3.0316572189331055,
+          1.3690128326416016,
+          1.579270839691162,
+          2.06215500831604
+        ]
+      }
+    },
+    "clean/episode054": {
+      "slot": {
+        "-1.0": [
+          -1.3369132280349731,
+          -0.9929020404815674,
+          1.6991395950317383,
+          -2.6550304889678955,
+          0.7511293888092041,
+          2.2895348072052,
+          2.257106065750122
+        ]
+      },
+      "key": {
+        "-1.0": [
+          2.3980214595794678,
+          -1.3405364751815796,
+          -1.5039987564086914,
+          -2.506192922592163,
+          -1.3798719644546509,
+          1.7164292335510254,
+          -0.5099639296531677
+        ]
+      }
+    },
+    "clean/episode055": {
+      "slot": {
+        "1.0": [
+          0.7545897960662842,
+          -0.04394223541021347,
+          -0.11239852011203766,
+          -2.6860647201538086,
+          0.35743963718414307,
+          2.268282890319824,
+          1.2048249244689941
+        ]
+      },
+      "key": {
+        "-1.0": [
+          2.2197492122650146,
+          1.0896046161651611,
+          -1.939522385597229,
+          -3.034836769104004,
+          1.1530755758285522,
+          2.0110371112823486,
+          0.3983486294746399
+        ]
+      }
+    },
+    "clean/episode056": {
+      "slot": {
+        "1.0": [
+          0.9250016212463379,
+          0.3457494378089905,
+          -0.3018268048763275,
+          -2.1313798427581787,
+          0.12535956501960754,
+          2.0208325386047363,
+          0.73370760679245
+        ]
+      },
+      "key": {
+        "1.0": [
+          1.4645822048187256,
+          0.9813416004180908,
+          -2.0121946334838867,
+          -3.0448877811431885,
+          1.0743478536605835,
+          2.1165037155151367,
+          0.540058970451355
+        ]
+      }
+    },
+    "clean/episode057": {
+      "slot": {
+        "side:1.0:1.0": [
+          -2.488497495651245,
+          -1.3661097288131714,
+          1.9713622331619263,
+          -1.3599708080291748,
+          0.739332377910614,
+          0.9961860179901123,
+          0.1900797337293625
+        ]
+      },
+      "key": {
+        "-1.0": [
+          2.6575918197631836,
+          0.5557126402854919,
+          -1.8426539897918701,
+          -2.752910614013672,
+          0.8427000045776367,
+          2.3927457332611084,
+          2.751488208770752
+        ]
+      }
+    },
+    "clean/episode058": {
+      "slot": {
+        "1.0": [
+          0.18110445141792297,
+          -0.7967441082000732,
+          -1.6535475254058838,
+          -2.6939034461975098,
+          -0.6401852965354919,
+          2.384693145751953,
+          -0.7746374011039734
+        ],
+        "-1.0": [
+          -2.2193763256073,
+          -1.334594964981079,
+          1.7490899562835693,
+          -2.7558188438415527,
+          1.2677448987960815,
+          2.26391339302063,
+          1.5720090866088867
+        ]
+      },
+      "key": {
+        "-1.0": [
+          0.7388709783554077,
+          -0.08108701556921005,
+          0.053941886872053146,
+          -2.6694042682647705,
+          0.00831214152276516,
+          2.588418960571289,
+          2.7355542182922363
+        ]
+      }
+    },
+    "clean/episode059": {
+      "key": {
+        "1.0": [
+          1.9650585651397705,
+          -0.9227294921875,
+          -1.447153091430664,
+          -2.676267623901367,
+          -1.145098328590393,
+          2.0890281200408936,
+          0.11674302816390991
+        ]
+      },
+      "slot": {
+        "-1.0": [
+          -1.401758074760437,
+          -1.1240426301956177,
+          1.6490927934646606,
+          -2.8440122604370117,
+          1.6817686557769775,
+          2.3376193046569824,
+          0.30373015999794006
+        ]
+      }
+    },
+    "clean/episode061": {
+      "slot": {
+        "side:1.0:1.0": [
+          0.4548127353191376,
+          1.2322455644607544,
+          0.263865202665329,
+          -0.7928684949874878,
+          -0.1841045618057251,
+          0.9646105766296387,
+          0.880063533782959
+        ]
+      },
+      "key": {
+        "1.0": [
+          0.40003737807273865,
+          -0.23604002594947815,
+          -1.2189075946807861,
+          -2.6755411624908447,
+          2.7343451976776123,
+          3.7290399074554443,
+          -1.7936160564422607
+        ]
+      }
+    },
+    "clean/episode062": {
+      "key": {
+        "-1.0": [
+          1.6378540992736816,
+          -0.5666249990463257,
+          -0.6504061222076416,
+          -3.0401997566223145,
+          -0.5670477151870728,
+          2.491691827774048,
+          2.6644954681396484
+        ]
+      },
+      "slot": {
+        "-1.0": [
+          -2.386194944381714,
+          -1.3772579431533813,
+          1.6764978170394897,
+          -2.381429433822632,
+          1.7801530361175537,
+          2.0240650177001953,
+          -0.0739298164844513
+        ]
+      }
+    },
+    "clean/episode063": {
+      "key": {
+        "1.0": [
+          2.367328643798828,
+          1.5531786680221558,
+          -1.7621103525161743,
+          -3.032200813293457,
+          1.3787099123001099,
+          1.567551612854004,
+          -1.3860939741134644
+        ]
+      },
+      "slot": {
+        "-1.0": [
+          -1.619816780090332,
+          -1.7592742443084717,
+          1.5829845666885376,
+          -2.386535882949829,
+          1.4292324781417847,
+          1.6510705947875977,
+          1.7162065505981445
+        ]
+      }
+    },
+    "clean/episode064": {
+      "slot": {
+        "side:-1.0:-1.0": [
+          -1.375455379486084,
+          0.4275525212287903,
+          0.18954867124557495,
+          -2.322190284729004,
+          0.8234871625900269,
+          1.9040417671203613,
+          1.1918315887451172
+        ]
+      },
+      "key": {
+        "1.0": [
+          1.3762903213500977,
+          -0.05376655235886574,
+          -0.3172931373119354,
+          -2.640103340148926,
+          -0.031937867403030396,
+          2.5887880325317383,
+          1.6094131469726562
+        ]
+      }
+    },
+    "clean/episode065": {
+      "key": {
+        "1.0": [
+          1.5768470764160156,
+          -1.3658621311187744,
+          -1.4757394790649414,
+          -2.604729652404785,
+          -1.3842724561691284,
+          1.6984894275665283,
+          0.3467075526714325
+        ]
+      },
+      "slot": {
+        "-1.0": [
+          -1.3437097072601318,
+          -1.7592744827270508,
+          1.6166718006134033,
+          -2.6250340938568115,
+          1.4034756422042847,
+          1.608224868774414,
+          1.815816879272461
+        ]
+      }
+    },
+    "clean/episode066": {
+      "slot": {
+        "side:-1.0:-1.0": [
+          -0.2659924328327179,
+          0.9032243490219116,
+          0.14152273535728455,
+          -1.3934335708618164,
+          0.050090812146663666,
+          1.2623199224472046,
+          0.9622461199760437
+        ]
+      },
+      "key": {
+        "1.0": [
+          1.656914234161377,
+          -0.7260791063308716,
+          -1.3944683074951172,
+          -2.7198517322540283,
+          -1.0079882144927979,
+          2.2582685947418213,
+          -0.12003394961357117
+        ]
+      }
+    },
+    "clean/episode067": {
+      "slot": {
+        "side:1.0:1.0": [
+          0.5669325590133667,
+          0.39336419105529785,
+          -0.2989203631877899,
+          -2.381587028503418,
+          -2.6282501220703125,
+          2.47685170173645,
+          0.6582340598106384
+        ]
+      },
+      "key": {
+        "1.0": [
+          -0.3024405539035797,
+          -0.36314550042152405,
+          -0.12293318659067154,
+          -2.9680585861206055,
+          -0.08542702347040176,
+          2.6058192253112793,
+          -1.3078439235687256
+        ],
+        "-1.0": [
+          1.5353885889053345,
+          1.4489084482192993,
+          -1.7153806686401367,
+          -2.839294910430908,
+          1.396724820137024,
+          1.6443588733673096,
+          0.871375322341919
+        ]
+      }
+    },
+    "clean/episode068": {
+      "key": {
+        "1.0": [
+          -0.6477442979812622,
+          -0.5055261850357056,
+          0.5048525333404541,
+          -3.027121067047119,
+          0.4224920868873596,
+          2.533571720123291,
+          -0.07435712963342667
+        ]
+      },
+      "slot": {
+        "1.0": [
+          1.3583145141601562,
+          -0.6911805868148804,
+          -1.5356261730194092,
+          -2.903338670730591,
+          -1.6682357788085938,
+          2.6777031421661377,
+          1.6701128482818604
+        ],
+        "-1.0": [
+          1.8239299058914185,
+          -1.5601983070373535,
+          -1.5266060829162598,
+          -2.516777515411377,
+          -1.2854862213134766,
+          1.300127625465393,
+          -1.5749574899673462
+        ]
+      }
+    },
+    "clean/episode069": {
+      "slot": {
+        "side:1.0:1.0": [
+          0.40600600838661194,
+          1.1531636714935303,
+          0.10577189922332764,
+          -0.9261345863342285,
+          0.17029057443141937,
+          1.071100115776062,
+          1.0675451755523682
+        ]
+      },
+      "key": {
+        "-1.0": [
+          -0.5676345229148865,
+          -0.5036453008651733,
+          0.4928814768791199,
+          -3.0392069816589355,
+          0.41919779777526855,
+          2.5459470748901367,
+          -2.555028200149536
+        ]
+      }
+    },
+    "clean/episode070": {
+      "key": {
+        "-1.0": [
+          1.0779497623443604,
+          -0.17187459766864777,
+          -0.6781916618347168,
+          -2.7314512729644775,
+          -0.20541352033615112,
+          2.5876312255859375,
+          -0.3331361413002014
+        ]
+      },
+      "slot": {
+        "-1.0": [
+          -1.187256097793579,
+          -0.8721879720687866,
+          1.5955452919006348,
+          -2.9525718688964844,
+          1.5227854251861572,
+          2.604029893875122,
+          0.5930598378181458
+        ]
+      }
+    },
+    "clean/episode071": {
+      "slot": {
+        "side:1.0:1.0": [
+          -1.8309028148651123,
+          -0.7167151570320129,
+          2.0503861904144287,
+          -2.4263839721679688,
+          -1.849204421043396,
+          2.7878642082214355,
+          0.6748277544975281
+        ],
+        "side:1.0:-1.0": [
+          -1.5142972469329834,
+          -1.3489071130752563,
+          1.9095563888549805,
+          -2.587451696395874,
+          2.610887050628662,
+          2.4542503356933594,
+          -0.459872841835022
+        ]
+      },
+      "key": {
+        "1.0": [
+          1.1459418535232544,
+          0.15523898601531982,
+          -0.18024416267871857,
+          -2.365083932876587,
+          0.047438349574804306,
+          2.5173137187957764,
+          2.1066317558288574
+        ]
+      }
+    },
+    "clean/episode072": {
+      "slot": {
+        "side:1.0:1.0": [
+          0.4958605170249939,
+          0.9149612188339233,
+          -0.0423964262008667,
+          -1.3637349605560303,
+          0.2022293359041214,
+          1.244214415550232,
+          0.9154583811759949
+        ]
+      },
+      "key": {
+        "1.0": [
+          -0.9702566862106323,
+          -0.2637823224067688,
+          0.4636094570159912,
+          -2.8502397537231445,
+          0.22878813743591309,
+          2.6016435623168945,
+          0.3224945068359375
+        ]
+      }
+    },
+    "clean/episode073": {
+      "slot": {
+        "1.0": [
+          0.8622986078262329,
+          0.2976476550102234,
+          -0.18106628954410553,
+          -2.2059645652770996,
+          -0.19337411224842072,
+          2.0178892612457275,
+          0.44522184133529663
+        ]
+      },
+      "key": {
+        "-1.0": [
+          0.12478294968605042,
+          -0.46629345417022705,
+          -0.28971371054649353,
+          -3.0286946296691895,
+          -0.23829585313796997,
+          2.5662691593170166,
+          -2.199671506881714
+        ]
+      }
+    },
+    "clean/episode074": {
+      "slot": {
+        "1.0": [
+          2.240504741668701,
+          -1.226037621498108,
+          -1.6019089221954346,
+          -2.3571083545684814,
+          -1.2552980184555054,
+          1.3173338174819946,
+          0.9554390907287598
+        ]
+      },
+      "key": {
+        "1.0": [
+          -0.013096626847982407,
+          -0.5044212341308594,
+          -0.5036948323249817,
+          -3.0265583992004395,
+          -0.42099738121032715,
+          2.534104108810425,
+          -1.4691174030303955
+        ]
+      }
+    },
+    "hard/episode003": {
+      "slot": {
+        "1.0": [
+          1.0193439722061157,
+          0.15172763168811798,
+          -0.2239622175693512,
+          -2.422363758087158,
+          -0.1601801961660385,
+          2.069758892059326,
+          0.5444219708442688
+        ]
+      },
+      "key": {
+        "-1.0": [
+          -2.161407470703125,
+          -1.4084852933883667,
+          1.4468603134155273,
+          -2.7209370136260986,
+          1.3916375637054443,
+          1.6686463356018066,
+          2.2758841514587402
+        ]
+      }
+    },
+    "hard/episode005": {
+      "slot": {
+        "1.0": [
+          2.1717348098754883,
+          -1.1590572595596313,
+          -1.5967464447021484,
+          -2.4109394550323486,
+          -1.244497537612915,
+          1.4578856229782104,
+          0.9217351675033569
+        ]
+      },
+      "key": {
+        "-1.0": [
+          0.8185837268829346,
+          -0.2638471722602844,
+          -1.1474462747573853,
+          -2.6966683864593506,
+          2.7069809436798096,
+          3.741665840148926,
+          -1.4829964637756348
+        ]
+      }
+    },
+    "hard/episode007": {
+      "key": {
+        "1.0": [
+          1.08133065700531,
+          -0.2932193875312805,
+          -0.1800733208656311,
+          -2.8946967124938965,
+          -0.10121556371450424,
+          2.6037023067474365,
+          2.240891695022583
+        ]
+      },
+      "slot": {
+        "1.0": [
+          -2.09812593460083,
+          -0.7492680549621582,
+          1.5788507461547852,
+          -2.7692131996154785,
+          0.726734459400177,
+          2.454519748687744,
+          2.1591057777404785
+        ]
+      }
+    },
+    "hard/episode008": {
+      "slot": {
+        "1.0": [
+          -1.0330955982208252,
+          -0.03587565943598747,
+          0.26352667808532715,
+          -2.6585681438446045,
+          0.03160158917307854,
+          2.274876832962036,
+          -2.3377845287323
+        ]
+      },
+      "key": {
+        "-1.0": [
+          1.9843626022338867,
+          -0.6201838850975037,
+          -1.351509928703308,
+          -2.720283269882202,
+          -0.902153491973877,
+          2.333540201187134,
+          0.48394346237182617
+        ]
+      }
+    },
+    "hard/episode012": {
+      "slot": {
+        "side:1.0:1.0": [
+          -0.6696317791938782,
+          1.0098388195037842,
+          0.23756790161132812,
+          -1.2171469926834106,
+          -0.3850475549697876,
+          1.1569091081619263,
+          0.6481462121009827
+        ]
+      },
+      "key": {
+        "-1.0": [
+          0.7966897487640381,
+          -0.3397078514099121,
+          -0.029687941074371338,
+          -2.9495584964752197,
+          -0.019510362297296524,
+          2.60990571975708,
+          0.03945491090416908
+        ]
+      }
+    },
+    "hard/episode014": {
+      "slot": {
+        "1.0": [
+          0.7999480962753296,
+          0.3147507905960083,
+          -0.10512740164995193,
+          -2.181285858154297,
+          0.45359909534454346,
+          2.1629254817962646,
+          1.3746652603149414
+        ]
+      },
+      "key": {
+        "1.0": [
+          -0.3428594470024109,
+          -0.26242703199386597,
+          -0.05586593598127365,
+          -2.865084171295166,
+          -0.028238467872142792,
+          2.602872610092163,
+          0.6011049747467041
+        ]
+      }
+    },
+    "hard/episode015": {
+      "slot": {
+        "side:-1.0:-1.0": [
+          -1.7123329639434814,
+          0.36404475569725037,
+          0.3372398316860199,
+          -2.4590389728546143,
+          1.3297761678695679,
+          2.1746034622192383,
+          1.209060549736023
+        ]
+      },
+      "key": {
+        "1.0": [
+          1.6270418167114258,
+          -0.5005508661270142,
+          -1.3009334802627563,
+          -2.734440803527832,
+          -0.7828548550605774,
+          2.4263508319854736,
+          0.2719946801662445
+        ]
+      }
+    },
+    "hard/episode016": {
+      "slot": {
+        "1.0": [
+          0.45193466544151306,
+          -0.08790523558855057,
+          -0.019857367500662804,
+          -2.734858751296997,
+          -0.018355632200837135,
+          2.1234560012817383,
+          0.7714577317237854
+        ]
+      },
+      "key": {
+        "-1.0": [
+          -0.936524510383606,
+          -0.5231820344924927,
+          0.5207918882369995,
+          -3.0400655269622803,
+          0.4467392861843109,
+          2.5284557342529297,
+          0.11702427268028259
+        ]
+      }
+    },
+    "hard/episode020": {
+      "slot": {
+        "-1.0": [
+          -2.269296646118164,
+          -0.750321626663208,
+          1.8012714385986328,
+          -2.6030330657958984,
+          1.7646167278289795,
+          2.6656606197357178,
+          -0.2561277151107788
+        ]
+      },
+      "key": {
+        "-1.0": [
+          1.3156540393829346,
+          -0.1562603861093521,
+          -0.14071886241436005,
+          -2.759096145629883,
+          -0.04263519123196602,
+          2.6039559841156006,
+          1.8869998455047607
+        ]
+      }
+    },
+    "hard/episode021": {
+      "slot": {
+        "1.0": [
+          -2.234508752822876,
+          0.8125773668289185,
+          1.3977969884872437,
+          -2.4891185760498047,
+          -0.4897463023662567,
+          1.9966334104537964,
+          -1.3599692583084106
+        ]
+      },
+      "key": {
+        "1.0": [
+          2.645885467529297,
+          -1.2641099691390991,
+          -1.50860595703125,
+          -2.5057830810546875,
+          -1.3366519212722778,
+          1.7800426483154297,
+          0.5580253005027771
+        ]
+      }
+    },
+    "hard/episode026": {
+      "slot": {
+        "1.0": [
+          0.8367681503295898,
+          -0.046448737382888794,
+          -0.092085100710392,
+          -2.706005573272705,
+          0.37717205286026,
+          2.102280855178833,
+          1.0947831869125366
+        ]
+      },
+      "key": {
+        "1.0": [
+          -0.8861224055290222,
+          -0.2371535748243332,
+          0.2109452784061432,
+          -2.838409662246704,
+          0.09625991433858871,
+          2.6042864322662354,
+          -0.9894399642944336
+        ]
+      }
+    },
+    "hard/episode029": {
+      "slot": {
+        "-1.0": [
+          -2.24118971824646,
+          -0.8690879344940186,
+          1.7932970523834229,
+          -2.544924020767212,
+          1.7742462158203125,
+          2.536903142929077,
+          -0.27717354893684387
+        ]
+      },
+      "key": {
+        "1.0": [
+          1.1832172870635986,
+          -0.41446617245674133,
+          -0.21957287192344666,
+          -3.0056233406066895,
+          -0.16918891668319702,
+          2.59366774559021,
+          0.6079867482185364
+        ]
+      }
+    },
+    "hard/episode033": {
+      "key": {
+        "-1.0": [
+          1.2575490474700928,
+          -0.2407165765762329,
+          -0.4277234971523285,
+          -2.8101725578308105,
+          -0.18752996623516083,
+          2.5824954509735107,
+          1.7442576885223389
+        ]
+      },
+      "slot": {
+        "1.0": [
+          -2.201857566833496,
+          -1.6921401023864746,
+          1.5642286539077759,
+          -2.4724442958831787,
+          1.2905946969985962,
+          1.4796065092086792,
+          2.316798210144043
+        ]
+      }
+    },
+    "hard/episode034": {
+      "slot": {
+        "1.0": [
+          0.4645443558692932,
+          -0.07673875242471695,
+          -0.16513818502426147,
+          -2.7372381687164307,
+          0.21963447332382202,
+          2.0722815990448,
+          0.9835470914840698
+        ]
+      },
+      "key": {
+        "1.0": [
+          -0.12299676239490509,
+          -0.48627519607543945,
+          -0.46480175852775574,
+          -3.0241858959198,
+          -0.384002685546875,
+          2.5482184886932373,
+          -2.1485114097595215
+        ]
+      }
+    },
+    "hard/episode037": {
+      "slot": {
+        "side:1.0:1.0": [
+          0.5215444564819336,
+          0.9642305970191956,
+          -0.28545477986335754,
+          -1.3061809539794922,
+          0.2547471821308136,
+          1.19088876247406,
+          0.7419898509979248
+        ]
+      },
+      "key": {
+        "1.0": [
+          -0.1897389441728592,
+          -0.5536977648735046,
+          -0.6530195474624634,
+          -3.0388917922973633,
+          -0.5661967992782593,
+          2.5035898685455322,
+          0.511539876461029
+        ]
+      }
+    },
+    "hard/episode038": {
+      "key": {
+        "1.0": [
+          1.134203314781189,
+          -0.5012013912200928,
+          -0.4805043935775757,
+          -3.032135486602783,
+          -0.40411537885665894,
+          2.5413777828216553,
+          0.9315322637557983
+        ]
+      },
+      "slot": {
+        "1.0": [
+          -0.3868989944458008,
+          0.06456167995929718,
+          -0.2606689929962158,
+          -2.5306074619293213,
+          0.10701633989810944,
+          2.2470738887786865,
+          -2.2414424419403076
+        ]
+      }
+    },
+    "hard/episode040": {
+      "slot": {
+        "side:1.0:1.0": [
+          -0.3039887547492981,
+          0.17920319736003876,
+          0.701564371585846,
+          -2.825202465057373,
+          2.4140379428863525,
+          2.297001361846924,
+          0.8544756174087524
+        ],
+        "side:-1.0:-1.0": [
+          0.7285029292106628,
+          1.127280354499817,
+          -0.00911552831530571,
+          -0.8632519245147705,
+          0.024929076433181763,
+          1.141239047050476,
+          0.7767055034637451
+        ]
+      },
+      "key": {
+        "-1.0": [
+          -0.37240520119667053,
+          -0.5321304202079773,
+          -0.590749204158783,
+          -3.039355754852295,
+          -0.508390486240387,
+          2.5221850872039795,
+          -2.076557159423828
+        ]
+      }
+    },
+    "hard/episode045": {
+      "slot": {
+        "1.0": [
+          0.729587733745575,
+          -0.9732540845870972,
+          -1.6733229160308838,
+          -2.574148654937744,
+          -0.6594408750534058,
+          1.905527949333191,
+          -1.2667434215545654
+        ]
+      },
+      "key": {
+        "1.0": [
+          1.6364421844482422,
+          -0.07668329775333405,
+          -0.6668544411659241,
+          -2.6294829845428467,
+          -0.08735379576683044,
+          2.567441701889038,
+          0.35951563715934753
+        ]
+      }
+    },
+    "hard/episode046": {
+      "slot": {
+        "1.0": [
+          0.7267041206359863,
+          -1.0049052238464355,
+          -1.672353744506836,
+          -2.5709142684936523,
+          -0.683530867099762,
+          1.887218713760376,
+          -1.2465099096298218
+        ]
+      },
+      "key": {
+        "1.0": [
+          1.6364421844482422,
+          -0.07668329775333405,
+          -0.6668544411659241,
+          -2.6294829845428467,
+          -0.08735379576683044,
+          2.567441701889038,
+          0.35951563715934753
+        ]
+      }
+    },
+    "hard/episode047": {
+      "slot": {
+        "1.0": [
+          -2.179814100265503,
+          0.7074368596076965,
+          1.2203285694122314,
+          -2.2570011615753174,
+          -0.47057318687438965,
+          1.828247308731079,
+          -1.7183589935302734
+        ]
+      },
+      "key": {
+        "1.0": [
+          2.08651065826416,
+          -0.6148152351379395,
+          -1.4174253940582275,
+          -2.653482675552368,
+          -0.8908556699752808,
+          2.3187787532806396,
+          0.31404536962509155
+        ]
+      }
+    },
+    "hard/episode048": {
+      "key": {
+        "-1.0": [
+          2.6376898288726807,
+          1.3848708868026733,
+          -1.7408640384674072,
+          -2.8914060592651367,
+          1.360328197479248,
+          1.7091572284698486,
+          2.342318296432495
+        ],
+        "1.0": [
+          0.6821454763412476,
+          -0.44368597865104675,
+          -0.0666322335600853,
+          -3.0138258934020996,
+          -0.05288936197757721,
+          2.570364236831665,
+          0.1221439391374588
+        ]
+      },
+      "slot": {
+        "-1.0": [
+          -0.8058383464813232,
+          0.016218895092606544,
+          -0.12808822095394135,
+          -2.7189900875091553,
+          1.0490273237228394,
+          2.9424245357513428,
+          -0.7467532157897949
+        ]
+      }
+    },
+    "hard/episode049": {
+      "key": {
+        "-1.0": [
+          1.27345609664917,
+          -0.2700330317020416,
+          -0.18244053423404694,
+          -2.8759965896606445,
+          -0.09536086022853851,
+          2.6082427501678467,
+          1.8411924839019775
+        ]
+      },
+      "slot": {
+        "-1.0": [
+          -1.900381326675415,
+          -1.4964157342910767,
+          1.618661642074585,
+          -2.7660722732543945,
+          1.913987398147583,
+          1.7927453517913818,
+          -0.41675999760627747
+        ]
+      }
+    },
+    "hard/episode050": {
+      "key": {
+        "-1.0": [
+          1.5407646894454956,
+          -0.24532157182693481,
+          -0.5202058553695679,
+          -2.818643808364868,
+          -0.23343901336193085,
+          2.5925588607788086,
+          0.05977789685130119
+        ]
+      },
+      "slot": {
+        "-1.0": [
+          -1.3494549989700317,
+          -0.05476357042789459,
+          0.6593509316444397,
+          -2.786593437194824,
+          1.1574689149856567,
+          2.9223220348358154,
+          -0.8393301963806152
+        ]
+      }
+    },
+    "hard/episode051": {
+      "slot": {
+        "1.0": [
+          2.431267261505127,
+          -1.0052082538604736,
+          -1.7983481884002686,
+          -2.1498453617095947,
+          -0.7513712048530579,
+          1.5843424797058105,
+          1.4774335622787476
+        ]
+      },
+      "key": {
+        "-1.0": [
+          -1.34064519405365,
+          -0.5361901521682739,
+          0.5625744462013245,
+          -3.0367610454559326,
+          0.4828845262527466,
+          2.514477252960205,
+          1.1264506578445435
+        ]
+      }
+    }
+  },
+  "descent_refinement_iterations_by_source": {
+    "clean/episode015": {
+      "slot": 3
+    }
+  },
+  "side_lock_release_max_gap_m": 0.075,
+  "side_source_wait_frames_by_source": {
+    "clean/episode019": 120,
+    "clean/episode034": 120,
+    "clean/episode067": 120,
+    "clean/episode071": 120,
+    "hard/episode040": 120
+  },
+  "side_empty_retreat_lift_by_source_m": {
+    "clean/episode019": 0.05,
+    "clean/episode064": 0.04
+  },
+  "full_turn_presentation_by_source": {
+    "clean/episode020": true,
+    "clean/episode021": true,
+    "clean/episode022": true,
+    "clean/episode025": true,
+    "clean/episode026": true,
+    "clean/episode027": true,
+    "clean/episode028": true,
+    "clean/episode029": true,
+    "clean/episode030": true,
+    "clean/episode031": true,
+    "clean/episode032": true,
+    "clean/episode033": true,
+    "clean/episode035": true,
+    "clean/episode036": true,
+    "clean/episode043": true,
+    "clean/episode044": true,
+    "clean/episode045": true,
+    "clean/episode047": true,
+    "clean/episode048": true,
+    "clean/episode049": true,
+    "clean/episode050": true,
+    "clean/episode051": true,
+    "clean/episode052": true,
+    "clean/episode053": true,
+    "clean/episode054": true,
+    "clean/episode055": true,
+    "clean/episode056": true,
+    "clean/episode058": true,
+    "clean/episode059": true,
+    "clean/episode060": true,
+    "clean/episode062": true,
+    "clean/episode063": true,
+    "clean/episode065": true,
+    "clean/episode068": true,
+    "clean/episode070": true,
+    "clean/episode073": true,
+    "clean/episode074": true,
+    "hard/episode003": true,
+    "hard/episode005": true,
+    "hard/episode007": true,
+    "hard/episode008": true,
+    "hard/episode014": true,
+    "hard/episode016": true,
+    "hard/episode020": true,
+    "hard/episode021": true,
+    "hard/episode026": true,
+    "hard/episode029": true,
+    "hard/episode033": true,
+    "hard/episode034": true,
+    "hard/episode038": true,
+    "hard/episode045": true,
+    "hard/episode046": true,
+    "hard/episode047": true,
+    "hard/episode048": true,
+    "hard/episode049": true,
+    "hard/episode050": true,
+    "hard/episode051": true
+  },
+  "key_return_xy_by_source_m": {
+    "clean/episode032": [
+      0.22,
+      -0.22
+    ],
+    "clean/episode043": [
+      0.22,
+      -0.22
+    ],
+    "clean/episode044": [
+      0.25,
+      0.0
+    ],
+    "clean/episode064": [
+      0.24,
+      -0.1
+    ],
+    "clean/episode067": [
+      -0.24,
+      -0.1
+    ],
+    "hard/episode038": [
+      0.2,
+      -0.06
+    ]
+  },
+  "key_jaw_yaw_by_source_deg": {
+    "clean/episode037": 5.0,
+    "clean/episode050": 5.0,
+    "clean/episode053": 5.0,
+    "clean/episode055": 0.0,
+    "clean/episode056": -15.0,
+    "clean/episode061": 5.0,
+    "clean/episode062": 0.0,
+    "clean/episode063": 0.0,
+    "clean/episode064": 0.0,
+    "clean/episode068": 5.0,
+    "clean/episode069": -5.0,
+    "clean/episode073": 0.0,
+    "clean/episode074": 0.0,
+    "hard/episode005": 10.0,
+    "hard/episode008": 0.0,
+    "hard/episode012": 0.0,
+    "hard/episode014": 0.0,
+    "hard/episode016": 0.0,
+    "hard/episode026": 0.0,
+    "hard/episode034": 0.0,
+    "hard/episode037": 10.0,
+    "hard/episode038": 0.0,
+    "hard/episode040": 0.0,
+    "hard/episode048": 0.0,
+    "hard/episode051": 5.0
+  },
+  "side_grasp_slope_by_source_deg": {
+    "clean/episode042": 40.0,
+    "clean/episode071": 40.0,
+    "hard/episode040": 40.0,
+    "clean/episode067": 30.0
+  },
+  "park_lock_position_by_source_m": {
+    "clean/episode042": [
+      0.28,
+      0.1,
+      1.03
+    ],
+    "clean/episode061": [
+      0.34,
+      -0.14,
+      1.1
+    ],
+    "clean/episode064": [
+      -0.4,
+      -0.2,
+      1.1
+    ],
+    "clean/episode067": [
+      0.34,
+      -0.2,
+      1.1
+    ]
+  },
+  "insertion_depth_by_source_m": {
+    "clean/episode045": 0.029,
+    "clean/episode047": 0.0275,
+    "clean/episode048": 0.0275,
+    "clean/episode049": 0.0275,
+    "clean/episode050": 0.0275,
+    "clean/episode051": 0.0275,
+    "clean/episode052": 0.0275,
+    "clean/episode053": 0.0275,
+    "clean/episode055": 0.0275,
+    "clean/episode056": 0.0275,
+    "clean/episode073": 0.0275,
+    "clean/episode074": 0.0275,
+    "clean/episode054": 0.029,
+    "clean/episode058": 0.0275,
+    "clean/episode059": 0.0305,
+    "clean/episode060": 0.0305,
+    "clean/episode062": 0.0305,
+    "clean/episode063": 0.0305,
+    "clean/episode065": 0.0305,
+    "clean/episode070": 0.0305,
+    "clean/episode068": 0.0275,
+    "hard/episode003": 0.0275,
+    "hard/episode005": 0.0275,
+    "hard/episode007": 0.0275,
+    "hard/episode008": 0.0275,
+    "hard/episode014": 0.0275,
+    "hard/episode016": 0.0275,
+    "hard/episode020": 0.029,
+    "hard/episode021": 0.0275,
+    "hard/episode026": 0.0275,
+    "hard/episode029": 0.0275,
+    "hard/episode033": 0.0265,
+    "hard/episode034": 0.0275,
+    "hard/episode038": 0.0275,
+    "hard/episode045": 0.0275,
+    "hard/episode046": 0.0275,
+    "hard/episode047": 0.0275,
+    "hard/episode049": 0.029,
+    "hard/episode050": 0.0305,
+    "hard/episode051": 0.0275
+  },
+  "slot_vertical_release_by_source": {
+    "clean/episode047": true,
+    "clean/episode054": true,
+    "hard/episode029": true,
+    "hard/episode045": true,
+    "hard/episode046": true,
+    "hard/episode047": true
+  },
+  "pickup_lift_joint_seed_by_source": {
+    "clean/episode050": {
+      "key": [
+        -1.051910638809204,
+        -0.8423136472702026,
+        0.4552628993988037,
+        -2.9274511337280273,
+        0.3908083140850067,
+        2.103788137435913,
+        0.20467786490917206
+      ]
+    },
+    "clean/episode053": {
+      "key": [
+        1.1255098581314087,
+        1.5943467617034912,
+        -2.155060052871704,
+        -2.9102163314819336,
+        1.003485083580017,
+        1.4208614826202393,
+        2.0423583984375
+      ]
+    },
+    "clean/episode055": {
+      "key": [
+        2.2163960933685303,
+        1.2819408178329468,
+        -2.2702057361602783,
+        -2.9270408153533936,
+        0.8354060649871826,
+        1.718268871307373,
+        0.45039984583854675
+      ]
+    },
+    "clean/episode056": {
+      "key": [
+        1.4682928323745728,
+        1.215212106704712,
+        -2.319152355194092,
+        -2.935659170150757,
+        0.7791686654090881,
+        1.7827292680740356,
+        0.5953380465507507
+      ]
+    },
+    "clean/episode061": {
+      "key": [
+        1.393614411354065,
+        1.314479112625122,
+        -2.324410915374756,
+        -2.981966972351074,
+        0.7936822175979614,
+        1.7163951396942139,
+        0.18237115442752838
+      ]
+    },
+    "clean/episode062": {
+      "key": [
+        1.6456975936889648,
+        -0.8836948275566101,
+        -0.5254452228546143,
+        -2.924447774887085,
+        -0.4564351737499237,
+        2.066119432449341,
+        2.650653600692749
+      ]
+    },
+    "clean/episode063": {
+      "key": [
+        2.2569665908813477,
+        1.605096697807312,
+        -2.1494109630584717,
+        -2.911227226257324,
+        1.0110639333724976,
+        1.41194748878479,
+        -1.409011960029602
+      ]
+    },
+    "clean/episode064": {
+      "key": [
+        1.3487972021102905,
+        -0.2834773659706116,
+        -0.2848595678806305,
+        -2.559614896774292,
+        -0.10414779186248779,
+        2.2843031883239746,
+        1.6658583879470825
+      ]
+    },
+    "clean/episode067": {
+      "key": [
+        -0.4390304386615753,
+        -0.645349383354187,
+        0.039671801030635834,
+        -2.863288402557373,
+        0.0299092847853899,
+        2.218101978302002,
+        -1.3892822265625
+      ]
+    },
+    "clean/episode068": {
+      "key": [
+        -0.6562630534172058,
+        -0.8061409592628479,
+        0.42268723249435425,
+        -2.9157989025115967,
+        0.3558719754219055,
+        2.126307725906372,
+        -0.07143497467041016
+      ]
+    },
+    "clean/episode069": {
+      "key": [
+        -0.5764713883399963,
+        -0.8180007338523865,
+        0.4086915850639343,
+        -2.9249634742736816,
+        0.34740063548088074,
+        2.122058391571045,
+        -2.549729108810425
+      ]
+    },
+    "clean/episode071": {
+      "key": [
+        1.164000153541565,
+        -0.031103260815143585,
+        -0.20018082857131958,
+        -2.295055866241455,
+        -0.008042993023991585,
+        2.264557361602783,
+        2.1463584899902344
+      ]
+    },
+    "clean/episode073": {
+      "key": [
+        0.12868905067443848,
+        -0.7612115144729614,
+        -0.2418520301580429,
+        -2.9119787216186523,
+        -0.19953885674476624,
+        2.1562395095825195,
+        -2.2020299434661865
+      ]
+    },
+    "clean/episode074": {
+      "key": [
+        -0.010644078254699707,
+        -0.8085490465164185,
+        -0.4121442139148712,
+        -2.9107165336608887,
+        -0.34621062874794006,
+        2.1183204650878906,
+        -1.477020025253296
+      ]
+    },
+    "hard/episode005": {
+      "key": [
+        2.064676284790039,
+        1.1980626583099365,
+        -2.492172956466675,
+        -3.0204687118530273,
+        0.6251822710037231,
+        1.8461328744888306,
+        0.6073331236839294
+      ]
+    },
+    "hard/episode008": {
+      "key": [
+        1.827426552772522,
+        -0.817362368106842,
+        -1.0336273908615112,
+        -2.6414849758148193,
+        -0.7628300786018372,
+        2.005783796310425,
+        0.44035518169403076
+      ]
+    },
+    "hard/episode012": {
+      "key": [
+        0.7943830490112305,
+        -0.6195469498634338,
+        -0.023845119401812553,
+        -2.846445083618164,
+        -0.017474185675382614,
+        2.226958990097046,
+        0.039607465267181396
+      ]
+    },
+    "hard/episode014": {
+      "key": [
+        -0.3484731912612915,
+        -0.5154003500938416,
+        -0.045758236199617386,
+        -2.771641731262207,
+        -0.029133357107639313,
+        2.2564823627471924,
+        0.6038373708724976
+      ]
+    },
+    "hard/episode016": {
+      "key": [
+        -0.9466592669487,
+        -0.8307256102561951,
+        0.43180665373802185,
+        -2.9267466068267822,
+        0.3690631091594696,
+        2.112804889678955,
+        0.12350057065486908
+      ]
+    },
+    "hard/episode026": {
+      "key": [
+        -0.8660767078399658,
+        -0.4905042052268982,
+        0.17609746754169464,
+        -2.746497392654419,
+        0.10710478574037552,
+        2.259620189666748,
+        -1.0043829679489136
+      ]
+    },
+    "hard/episode034": {
+      "key": [
+        -0.11609584838151932,
+        -0.7881033420562744,
+        -0.3900300860404968,
+        -2.9126741886138916,
+        -0.3255220651626587,
+        2.138840913772583,
+        -2.150090217590332
+      ]
+    },
+    "hard/episode037": {
+      "key": [
+        -0.20163482427597046,
+        -0.8688588738441467,
+        -0.5102123618125916,
+        -2.9271466732025146,
+        -0.4417690634727478,
+        2.0818614959716797,
+        0.48502910137176514
+      ]
+    },
+    "hard/episode038": {
+      "key": [
+        1.1426504850387573,
+        -0.8052682876586914,
+        -0.4014281630516052,
+        -2.9196865558624268,
+        -0.3386228382587433,
+        2.129225015640259,
+        0.9279095530509949
+      ]
+    },
+    "hard/episode040": {
+      "key": [
+        -0.3640654981136322,
+        -0.8521487712860107,
+        -0.48388078808784485,
+        -2.9255781173706055,
+        -0.41633182764053345,
+        2.0946907997131348,
+        -2.085568428039551
+      ]
+    },
+    "hard/episode048": {
+      "key": [
+        0.6822953820228577,
+        -0.7246108651161194,
+        -0.055474478751420975,
+        -2.8955471515655518,
+        -0.044558074325323105,
+        2.1712372303009033,
+        0.12160050868988037
+      ]
+    },
+    "hard/episode051": {
+      "key": [
+        -1.327426791191101,
+        -0.8335638642311096,
+        0.44113001227378845,
+        -2.926166296005249,
+        0.37728023529052734,
+        2.1101675033569336,
+        1.1509875059127808
+      ]
+    }
+  },
+  "forearm_self_clearance_by_source": {
+    "clean/episode050": true,
+    "clean/episode053": true,
+    "clean/episode055": true,
+    "clean/episode056": true,
+    "clean/episode061": true,
+    "clean/episode062": true,
+    "clean/episode063": true,
+    "clean/episode064": true,
+    "clean/episode067": true,
+    "clean/episode068": true
+  },
+  "key_pickup_joint_margin_by_source_rad": {
+    "clean/episode050": 0.015,
+    "hard/episode005": 0.01
+  },
+  "empty_forearm_escape_by_source": {
+    "clean/episode054": true
+  },
+  "side_empty_retreat_outward_by_source_m": {
+    "clean/episode064": 0.04
+  },
+  "empty_proximal_escape_by_source": {
+    "clean/episode064": true
+  },
+  "released_key_lateral_exit_by_source": {
+    "clean/episode064": {
+      "outward_m": 0.06,
+      "lift_m": 0.04
+    }
+  },
+  "paired_measured_descent_by_source": {
+    "clean/episode064": true,
+    "clean/episode067": true
+  },
+  "empty_return_proximal_margin_by_source_m": {
+    "clean/episode067": 0.002
+  },
+  "adaptive_paired_parking_by_source": {
+    "clean/episode067": true,
+    "clean/episode071": true
+  },
+  "continuous_side_lift_by_source": {
+    "clean/episode071": true,
+    "hard/episode040": true,
+    "clean/episode067": true
+  },
+  "key_free_path_minimum_lift_by_source_m": {
+    "hard/episode005": 0.005
+  },
+  "carried_key_auxiliary_gap_by_source_m": {
+    "hard/episode005": 0.0035
+  },
+  "released_key_home_before_lock_by_source": {
+    "hard/episode015": true,
+    "hard/episode021": true,
+    "hard/episode047": true
+  },
+  "key_return_joint_seed_by_source": {
+    "hard/episode038": [
+      1.7795783281326294,
+      -0.6803344488143921,
+      -1.4930260181427002,
+      -2.589751720428467,
+      -0.9502742290496826,
+      2.260453939437866,
+      0.9206651449203491
+    ]
+  },
+  "operation_begin_after_alignment_by_source": {
+    "hard/episode045": true,
+    "hard/episode046": true
+  },
+  "side_descent_preserve_wrist_rotation_by_source": {
+    "hard/episode047": true
+  },
+  "diagnosed_self_pairs_by_source": {
+    "clean/episode068": {
+      "right": [
+        [
+          "panda_link1",
+          "panda_link5"
+        ]
+      ]
+    },
+    "clean/episode067": {
+      "right": [
+        [
+          "panda_link1",
+          "panda_link5"
+        ],
+        [
+          "panda_link1",
+          "panda_hand"
+        ]
+      ]
+    }
+  }
+}

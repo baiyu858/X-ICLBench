@@ -1,0 +1,264 @@
+{
+  "clean/episode003": {
+    "key_and_stand_translation_m": [
+      0,
+      0.08,
+      0
+    ],
+    "reason": "bounded measured reachability qualification: original and +2,+4,+6 cm fail left-arm approach/grasp; +8 cm passes both, preserves source tabletop and task semantics",
+    "authority": "\u6d41\u7a0b_ICL013.txt supplement rule7 permits small object pose adjustment for frequently failing episodes"
+  },
+  "clean/episode004": {
+    "padlock_translation_m": [
+      0,
+      0.06,
+      0
+    ],
+    "reason": "After two failed no-media approach qualifications, finite complete approach/descent/trial-lift/lift scan rejected0/2/4cm forward shifts and accepted6cm with source inverted orientation retained; zero-wrist-tilt alternative also failed0/2/4cm. Shift the complete native padlock root including mechanism; table, other assets and original source inputs unchanged.",
+    "authority": "User-authorized small object pose adjustments for repeatedly failing layouts; \u6d41\u7a0b_ICL013.txt rule7",
+    "evidence": "reports/clean004_lock_reachability.json"
+  },
+  "clean/episode006": {
+    "padlock_translation_m": [
+      0,
+      0.06,
+      0
+    ],
+    "reason": "Repeated physical qualifications show near-base grasp loses intended away-from-hole wrist tilt, followed by actual palm-palm contact. Higher/more lateral grasp candidates cannot lift. Bounded 6cm whole-padlock forward adjustment, retaining source orientation and desktop; physical grasp and full <=80s qualification required.",
+    "authority": "User-authorized object pose adjustment after repeated failures; \u6d41\u7a0b_ICL013.txt rule7"
+  },
+  "clean/episode008": {
+    "key_and_stand_translation_m": [
+      0,
+      0.1,
+      0
+    ],
+    "reason": "Both unadjusted jaw approaches fail. Finite sequential whole-path scan selected the smallest tested forward translation, preserving original orientation/stand/desktop. Full measured qualification required.",
+    "authority": "User-authorized small object pose adjustment after repeated planning failures; \u6d41\u7a0b_ICL013.txt rule7",
+    "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/key_reachability_clean_episode008.json"
+  },
+  "clean/episode011": {
+    "key_and_stand_translation_m": [
+      0,
+      0.12,
+      0
+    ],
+    "reason": "Smallest additional finite forward shift with bounded seeded approach/descent/trial-lift/lift; source orientation and desktop preserved; actual grasp/full task still required.",
+    "authority": "User-authorized small object pose adjustment after repeated planning failures; \u6d41\u7a0b_ICL013.txt rule7",
+    "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/key_reachability_clean_episode011.json",
+    "refinements": [
+      {
+        "previous_translation_m": [
+          0,
+          0.08,
+          0
+        ],
+        "reason": "OriginalSuccess-only scan accepted4rad near-key branch; measured pickup failed. Re-scan requires bounded native seeded grasp paths."
+      }
+    ]
+  },
+  "clean/episode021": {
+    "key_and_stand_translation_m": [
+      -0.06,
+      0.02,
+      0.0
+    ],
+    "reason": "Repeated near-base key approach/descent failures. Smallest passing tested2cm XY grid translation: complete native8-stage approach/descent/trial/full lift and>=20mrad joint margins; orientation/source tabletop unchanged. Actual physical task still required.",
+    "authority": "User explicitly allows small object position/orientation adjustment after repeated failures without changing task semantics;\u6d41\u7a0b_ICL013.txt rule7",
+    "evidence": "reports/key_reachability_xy_clean_episode021.json"
+  },
+  "clean/episode050": {
+    "key_and_stand_translation_m": [
+      0.03,
+      0.03,
+      0.0
+    ],
+    "reason": "Finite native full grasp-chain scan found source key approach/lift joint-limit bottleneck; small translation preserves source table and insert-turn semantics",
+    "evidence": "reports/source050_key_grasp_self_safe_yaw_translation_scan.json"
+  },
+  "clean/episode053": {
+    "key_and_stand_translation_m": [
+      0.0,
+      0.04,
+      0.0
+    ],
+    "reason": "Original full pickup chains failed; finite original-pose jaw/seed scan rejected all112 candidates for margins, large jumps or self collision. Smallest tested viable forward translation plus5deg jaw yaw gave full native self-screened chain.",
+    "authority": "User-authorized semantic-preserving small object position adjustment; source tabletop and original object orientation retained",
+    "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/source053_key_grasp_self_safe_yaw_translation_scan.json",
+    "minimum_native_joint_margin_rad": 0.030397653579711914,
+    "original_source_key_position_m": [
+      -0.1425087726102947,
+      -0.3383065762722156,
+      0.8243
+    ]
+  },
+  "clean/episode055": {
+    "key_and_stand_translation_m": [
+      0.0,
+      0.1,
+      0.0
+    ],
+    "reason": "Source key near arm base produced native link1/link6 self collision in final18mm descent. Original pose jaw/seed/tilt/continuation and smaller tested translations/refinements found no complete native checked chain. Smallest tested successful forward translation10cm selected; task remains different-hand pickup, insert, clockwise unlock, separate object release.",
+    "authority": "User-authorized object position adjustment after repeated failures while preserving task semantics and exact tabletop",
+    "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/source055_key_grasp_base_clearance_scan.json",
+    "refinement_evidence": "reports/source055_key_grasp_base_clearance_refinement.json",
+    "minimum_native_joint_margin_rad": 0.03469252586364746,
+    "original_source_key_position_m": [
+      -0.3343930567849419,
+      -0.2855062472546158,
+      0.8243
+    ]
+  },
+  "clean/episode062": {
+    "key_and_stand_translation_m": [
+      0.0,
+      0.04,
+      0.0
+    ],
+    "reason": "Original pose full native approach/descend/lift scans failed for forearm self clearance and near elbow limits. Smallest tested successful forward shift4cm after2cm failed; all8 stages paired/self/carried-key checked.",
+    "authority": "User authorized semantic-preserving small object position adjustment after repeated failures; exact source tabletop and initial object orientation retained.",
+    "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/source062_key_grasp_forward_seed_scan.json",
+    "minimum_native_joint_margin_rad": 0.021242141723632812,
+    "original_source_key_position_m": [
+      0.0866036371130036,
+      -0.37528194200242493,
+      0.8242999999999999
+    ]
+  },
+  "clean/episode068": {
+    "key_and_stand_translation_m": [
+      0.0,
+      0.1,
+      0.0
+    ],
+    "reason": "Original pose286nativeyaw/seed candidates failed fullchain; bounded2/4/6/8cm forward search none; first fullnative8stage success10cmforward, minimum33.010mrad. Preserve orientations/table/task semantics.",
+    "authority": "User allows semantic-preserving object position adjustment after repeated failures",
+    "evidence": "reports/source068_key_grasp_forward_seed_scan.json",
+    "original_key_position_m": [
+      -0.27164688030235346,
+      -0.26535549351002435,
+      0.8242999999999999
+    ]
+  },
+  "clean/episode069": {
+    "key_and_stand_translation_m": [
+      0.0,
+      0.1,
+      0.0
+    ],
+    "reason": "Original full paired parking/yaw/seed scan336 candidates no complete safe pickup; smallest feasible forward translation10cm after2/4/6/8cm failures",
+    "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/source069_key_grasp_forward_seed_scan.json",
+    "original_scene_preserved": true,
+    "source_table_unchanged": true,
+    "semantic_authority": "User permits bounded item position/pose adjustments after repeated failure without changing task meaning"
+  },
+  "clean/episode073": {
+    "key_and_stand_translation_m": [
+      0.0,
+      0.06,
+      0.0
+    ],
+    "reason": "Original56 yaw/seed fullchains and2/4cm forward candidates failed; first complete native/paired/self/carried-key chain at6cm forward",
+    "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/source073_key_grasp_forward_seed_scan.json",
+    "original_source_input_preserved": true,
+    "source_table_and_orientations_unchanged": true,
+    "semantic_authority": "User permits bounded object pose/position adjustments after repeated failure without changing task meaning"
+  },
+  "clean/episode074": {
+    "key_and_stand_translation_m": [
+      0.0,
+      0.06,
+      0.0
+    ],
+    "reason": "56 original yaw/seed candidates and2/4cm forward candidates failed; smallest complete native8stage+paired/self/carried-key path at6cm forward",
+    "evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/reports/source074_key_grasp_forward_seed_scan.json",
+    "original_source_input_preserved": true,
+    "source_table_and_orientations_unchanged": true,
+    "semantic_authority": "User permits semantic-preserving object adjustments after repeated failure"
+  },
+  "hard/episode016": {
+    "key_and_stand_translation_m": [
+      0.0,
+      0.08,
+      0.0
+    ],
+    "reason": "Original56 yaw/seed full native8stage candidates and smaller2/4/6cm forward candidates failed. First complete paired/self/carried-key checked path8cm forward; source tabletop, clutter, lighting and object orientations retained.",
+    "evidence": "reports/key_grasp_scans/hard_episode016/forward_20261121T084625Z.json",
+    "minimum_native_joint_margin_rad": 0.02074599266052246,
+    "original_source_input_preserved": true,
+    "source_table_and_orientations_unchanged": true,
+    "semantic_authority": "User permits semantic-preserving object position adjustments after repeated failure"
+  },
+  "hard/episode034": {
+    "key_and_stand_translation_m": [
+      0.0,
+      0.1,
+      0.0
+    ],
+    "reason": "Original56 fullnative grasp candidates and smaller2/4/6/8cm forward chains failed; first full8stage native/paired/self/carried-key at10cm.",
+    "evidence": "reports/key_grasp_scans/hard_episode034/forward_20261121T120313Z.json",
+    "original_source_input_preserved": true,
+    "source_table_and_orientations_unchanged": true,
+    "semantic_authority": "User permits semantic-preserving object position adjustments after repeated failure"
+  },
+  "hard/episode037": {
+    "key_and_stand_translation_m": [
+      0.0,
+      0.04,
+      0.0
+    ],
+    "reason": "Original56 fullnative grasp candidates and smaller2cm forward chains failed; full8stage native/paired/self/carried-key found at4cm/yaw10deg.",
+    "evidence": "reports/key_grasp_scans/hard_episode037/forward_20261121T122607Z.json",
+    "original_source_input_preserved": true,
+    "source_table_and_orientations_unchanged": true,
+    "semantic_authority": "User permits semantic-preserving object position adjustments after repeated failure"
+  },
+  "hard/episode038": {
+    "key_and_stand_translation_m": [
+      0.0,
+      0.04,
+      0.0
+    ],
+    "reason": "Original finite grasp scan failed; first bounded complete native8stage/paired/self/carried-key chain selected",
+    "evidence": "reports/key_grasp_scans/hard_episode038/forward_automatic_20261121T131123Z.json",
+    "original_source_input_preserved": true,
+    "source_table_and_orientations_unchanged": true,
+    "semantic_authority": "User permits bounded semantic-preserving item position adjustments after repeated failure"
+  },
+  "hard/episode040": {
+    "key_and_stand_translation_m": [
+      0.0,
+      0.04,
+      0.0
+    ],
+    "reason": "Original finite grasp scan failed; first bounded complete native8stage/paired/self/carried-key chain selected",
+    "evidence": "reports/key_grasp_scans/hard_episode040/forward_automatic_20261121T135742Z.json",
+    "original_source_input_preserved": true,
+    "source_table_and_orientations_unchanged": true,
+    "semantic_authority": "User permits bounded semantic-preserving item position adjustments after repeated failure"
+  },
+  "hard/episode048": {
+    "key_and_stand_translation_m": [
+      0.0,
+      0.02,
+      0.0
+    ],
+    "reason": "Original finite grasp scan failed; first bounded complete native8stage/paired/self/carried-key chain selected",
+    "evidence": "reports/key_grasp_scans/hard_episode048/forward_automatic_20261121T153930Z.json",
+    "original_source_input_preserved": true,
+    "source_table_and_orientations_unchanged": true,
+    "semantic_authority": "User permits bounded semantic-preserving item position adjustments after repeated failure"
+  },
+  "hard/episode051": {
+    "key_and_stand_translation_m": [
+      0.0,
+      0.02,
+      0.0
+    ],
+    "reason": "Original finite grasp scan failed; first bounded complete native8stage/paired/self/carried-key chain selected",
+    "evidence": "reports/key_grasp_scans/hard_episode051/forward_automatic_20261121T163311Z.json",
+    "original_source_input_preserved": true,
+    "source_table_and_orientations_unchanged": true,
+    "semantic_authority": "User permits bounded semantic-preserving item position adjustments after repeated failure"
+  }
+}

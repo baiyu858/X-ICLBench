@@ -1,0 +1,18 @@
+{
+  "source_asset": "/root/autodl-fs/ljx-f/official/ICL053_put_object_cabinet/assets/shared/layers/a0424925f4855ac1af39c1d3.usdc",
+  "source_sha256": "e1269427338846be1b383cc4947d0e793e9bfc4ef190cf591a2984a40c4f0b29",
+  "method": "Union of actual source link_0 collision-mesh vertices in cabinet root coordinates; no extra body enlargement",
+  "mesh_count": 11,
+  "low_m_unscaled": [
+    -0.3853890493413611,
+    -0.42601605234885165,
+    -0.8032590473256495
+  ],
+  "high_m_unscaled": [
+    0.43335004574378333,
+    0.42832105114650654,
+    0.8112360581426208
+  ],
+  "planning_only": true,
+  "physical_scene_changed": false
+}

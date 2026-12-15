@@ -1,0 +1,11 @@
+{
+  "source_task": "T02_hanging_mug",
+  "reference_scene": "/data0/kangning/workspace/franka_validation_kn/native_tasks/icl010_shoebox_aligned_release_v19",
+  "reference_config_sha256": "5bab4b169ed2924719c830a01e5fca12150ccb1ab5d19856e3f89bb4a3e22b22",
+  "copied_config_sha256": "5bab4b169ed2924719c830a01e5fca12150ccb1ab5d19856e3f89bb4a3e22b22",
+  "scope": "single mug, highest hook",
+  "validation": "physical demo006 passed; 2493 synchronized frames per camera",
+  "recording": "five RGB videos and synchronized joint/Cartesian/depth parquet; no HDF5",
+  "active_arm": "right",
+  "layout_adaptation": "mug and rack mirrored across X=0; robot/camera/table/stand transforms unchanged"
+}

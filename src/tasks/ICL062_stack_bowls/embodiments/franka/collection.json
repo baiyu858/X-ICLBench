@@ -1,0 +1,24 @@
+{
+  "source": "sim_franka/ICL062_stack_bowls/clean/session_000/source",
+  "entry": "native/run_icl062.py",
+  "verified_splits": [],
+  "source_selection": "nas_delivery",
+  "source_variants": [
+    {
+      "scope": "clean",
+      "artifact": "sim_franka/ICL062_stack_bowls/clean/session_000/source",
+      "source_file_count": 30,
+      "imported_content_sha256": "d76f5af5b558bb45d3f589c030cac59b912d8ae9b5a79690db7f3676b8b8c52b",
+      "directory": "native",
+      "entry": "native/run_icl062.py"
+    },
+    {
+      "scope": "hard",
+      "artifact": "sim_franka/ICL062_stack_bowls/hard/episode000/source",
+      "source_file_count": 34,
+      "imported_content_sha256": "d3380b3b1822c759359f65fa628e8444e6530f9066333d1a45c11f4b14e06083",
+      "directory": "variants/hard",
+      "entry": "variants/hard/run_icl062.py"
+    }
+  ]
+}

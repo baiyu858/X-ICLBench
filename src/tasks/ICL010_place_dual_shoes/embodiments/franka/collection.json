@@ -1,0 +1,17 @@
+{
+  "source": "AutoDL archive icl010_random_xyyaw_gap8_10_150_20261113_v3/code",
+  "entry": "native/run_icl010.py",
+  "verified_splits": [],
+  "source_selection": "local_fallback",
+  "source_variants": [
+    {
+      "scope": "task",
+      "artifact": "AutoDL archive icl010_random_xyyaw_gap8_10_150_20261113_v3/code",
+      "directory": "native",
+      "entry": "native/run_icl010.py",
+      "selection": "local_fallback",
+      "source_file_count": 49,
+      "imported_content_sha256": "b60cc7ea332b019a407d9ab4ccb90a1f10a3c080e44abcdc0703ae074b46a058"
+    }
+  ]
+}

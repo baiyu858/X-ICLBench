@@ -1,0 +1,27 @@
+{
+  "source": "sim_franka/ICL059_push_T/_collection/reproducibility_v6.tar.gz",
+  "entry": "native/run_icl059.py",
+  "verified_splits": [],
+  "pilot_splits": [
+    "clean"
+  ],
+  "robot_config": "native/configs/franka.yml",
+  "source_selection": "nas_delivery",
+  "source_variants": [
+    {
+      "scope": "active",
+      "artifact": "sim_franka/ICL059_push_T/_collection/reproducibility_v6.tar.gz",
+      "source_file_count": 35,
+      "imported_content_sha256": "770951134630486fc7f85eefee4d497f45aac7ce7afed58c4d37e0f8df3daea4",
+      "artifact_sha256": "f4a60b9bae9675c26507b8d6da8e385e1b84f29e42c496b8a1688796f408f89d",
+      "directory": "native",
+      "entry": "native/run_icl059.py",
+      "version": "strict_nas_franka_v6_path_15mm_height20mm",
+      "hardware_source": "sim_franka/ICL059_push_T/clean/episode000/franka_config_input.yml",
+      "note": "Active NAS worker. Some accepted episodes retain older policy versions. Repository adapter resolves a relative reference layout and records the hardware manifest.",
+      "hardware_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+      "resource_manifest_sha256": "90d7433dacc6993d5fa80457835e03ddd166b69efc4341fd39ecf3d950b7973d",
+      "collection_profile_sha256": "6f2d7c2d935f35a33f56035b7dde5cc09638f009cf561388ad13c49f7c73ff35"
+    }
+  ]
+}

@@ -85,6 +85,57 @@ for slot in (0, 49, 50, 74):
             self.assertEqual(original, write('/another/assets/x5', 3.14))
             self.assertNotEqual(original, write('/another/assets/x5', 2.0))
 
+    def test_franka_asset_resolver_maps_legacy_assets_prefix(self):
+        from core.common.franka.collection_tools.assets import resolve_asset
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            asset = root / 'Assets/Robots/franka/Franka.usd'
+            asset.parent.mkdir(parents=True)
+            asset.write_text('usd')
+            resolved = resolve_asset(
+                '/autodl-fs/data/ouziyi/workspace/RoboDojo/Assets/Robots/franka/Franka.usd',
+                environ={'ROBODOJO_ROOT': str(root)},
+            )
+            self.assertEqual(resolved, asset)
+
+
+    def test_franka_hardware_resolver_uses_configured_asset_roots(self):
+        from core.common.franka.collection_tools.assets import resolve_asset
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            robo_assets = root / 'robo_assets'
+            franka_assets = root / 'franka_assets'
+            robot = robo_assets / 'Robots/franka/Franka.usd'
+            wrist = franka_assets / 'd435_robotwin/robotwin_d435_with_mount.usdc'
+            for path in (robot, wrist):
+                path.parent.mkdir(parents=True)
+                path.write_text('usd')
+            env = {'ROBODOJO_ASSET_ROOT': str(robo_assets), 'XICLBENCH_FRANKA_ASSET_ROOT': str(franka_assets)}
+            cases = {
+                '${ROBODOJO_ASSET_ROOT}/Robots/franka/Franka.usd': robot,
+                '/autodl-fs/data/ouziyi/workspace/RoboDojo/Assets/Robots/franka/Franka.usd': robot,
+                '/autodl-fs/data/kangning/franka_config/robot_assets/franka/Franka.usd': robot,
+                '/autodl-fs/data/kangning/franka_config/assets/d435_robotwin/robotwin_d435_with_mount.usdc': wrist,
+            }
+            for reference, expected in cases.items():
+                with self.subTest(reference=reference):
+                    self.assertEqual(resolve_asset(reference, environ=env), expected)
+
+    def test_franka_task_assets_resolve_within_package(self):
+        from core.common.franka.collection_tools.assets import task_asset_path
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            model = root / 'assets/model.usda'
+            model.parent.mkdir()
+            model.write_text('usd')
+            self.assertEqual(task_asset_path(root, 'assets/model.usda'), model)
+            with self.assertRaises(ValueError):
+                task_asset_path(root, 'assets/../model.usda')
+            with self.assertRaises(FileNotFoundError):
+                task_asset_path(root, 'assets/missing.usda')
+
 
 if __name__ == '__main__':
     unittest.main()

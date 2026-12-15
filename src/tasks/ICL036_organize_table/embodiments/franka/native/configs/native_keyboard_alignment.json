@@ -1,0 +1,6 @@
+{
+  "yaw_tolerance_deg": 45.0,
+  "max_correction_pairs": 4,
+  "integral_gain_m_per_rad": 0.08,
+  "max_integral_offset_m": 0.045
+}

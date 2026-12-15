@@ -1,0 +1,284 @@
+version: 1
+environment:
+  room:
+    usd: Room/Simple_Room_nolight/simple_room_nolight.usd
+    default_pos:
+    - 0.0
+    - 0.0
+    - 0.0
+    default_ori:
+    - 1.0
+    - 0.0
+    - 0.0
+    - 0.0
+    scale:
+    - 0.5
+    - 0.5
+    - 0.5
+  ground:
+    env_spacing: 7.0
+    geometry: cube
+    thickness: 0.1
+    axis: Z
+    default_pos:
+    - 0.0
+    - 0.0
+    - 0.0
+    materials:
+      type: mdl
+      default: material_0564
+      random: false
+    physics_material:
+      static_friction: 1.0
+      dynamic_friction: 1.0
+      restitution: 0.0
+      friction_combine_mode: multiply
+      restitution_combine_mode: multiply
+      compliant_contact_stiffness: 0.0
+      compliant_contact_damping: 0.0
+lights:
+  active: 0
+  presets:
+  - name: t20_photostudio
+    type: dome
+    intensity: 1000.0
+    texture: Background/brown_photostudio_02_4k.hdr
+appearance:
+  defaults:
+    table_style: clean
+    table_seed: 0
+    cabinet_color: original
+  table_styles:
+  - name: clean
+    kind: clean
+    rgb:
+    - 0.352332
+    - 0.250585
+    - 0.149786
+  - name: ivory
+    kind: solid
+    rgb:
+    - 0.84
+    - 0.8
+    - 0.7
+  - name: walnut
+    kind: wood
+    rgb:
+    - 0.36
+    - 0.21
+    - 0.12
+  - name: slate_blue
+    kind: solid
+    rgb:
+    - 0.27
+    - 0.4
+    - 0.53
+  - name: maple
+    kind: wood
+    rgb:
+    - 0.83
+    - 0.67
+    - 0.43
+  - name: charcoal
+    kind: solid
+    rgb:
+    - 0.15
+    - 0.18
+    - 0.22
+  - name: mahogany
+    kind: wood
+    rgb:
+    - 0.52
+    - 0.23
+    - 0.14
+  - name: muted_teal
+    kind: solid
+    rgb:
+    - 0.22
+    - 0.47
+    - 0.46
+  - name: weathered_oak
+    kind: wood
+    rgb:
+    - 0.58
+    - 0.57
+    - 0.5
+  - name: clay
+    kind: solid
+    rgb:
+    - 0.65
+    - 0.43
+    - 0.32
+  - name: ebony
+    kind: wood
+    rgb:
+    - 0.22
+    - 0.15
+    - 0.1
+  - name: sand
+    kind: solid
+    rgb:
+    - 0.69
+    - 0.63
+    - 0.49
+  - name: golden_oak
+    kind: wood
+    rgb:
+    - 0.66
+    - 0.43
+    - 0.19
+  - name: red_white_check
+    kind: pattern
+    rgb:
+    - 0.87
+    - 0.5
+    - 0.5
+  - name: yellow_white_diamond
+    kind: pattern
+    rgb:
+    - 0.95
+    - 0.83
+    - 0.5
+  - name: red_white_diamond
+    kind: pattern
+    rgb:
+    - 0.84
+    - 0.22
+    - 0.25
+  - name: sage_white_woven
+    kind: pattern
+    rgb:
+    - 0.58
+    - 0.64
+    - 0.46
+  - name: yellow_white_woven
+    kind: pattern
+    rgb:
+    - 0.87
+    - 0.69
+    - 0.2
+  - name: beige
+    kind: solid
+    rgb:
+    - 0.9607843137254902
+    - 0.8117647058823529
+    - 0.4392156862745098
+  - name: purple
+    kind: solid
+    rgb:
+    - 0.611764705882353
+    - 0.47843137254901963
+    - 0.7607843137254902
+  - name: blue
+    kind: solid
+    rgb:
+    - 0.37254901960784315
+    - 0.7529411764705882
+    - 0.8941176470588236
+objects:
+  left:
+    name: small_wood_block
+    usd: assets/block_small_wood.usda
+    pos:
+    - -0.07
+    - -0.18
+    - 0.7875
+    yaw_deg: 0
+    target_position:
+    - 0.0
+    - -0.045
+    - 0.79
+    target_yaw_deg: 0
+    tcp_height_m: 0.126
+task:
+  id: ICL017
+  instruction: Use the Franka arm nearest the loose food tongs to pick them up from
+    the table, grasp the small wooden block, and place it in the blue plate.
+  position_tolerance_m: 0.04
+  toe_tolerance_deg: 180
+grasp:
+  pad_static_friction: 8.0
+  pad_dynamic_friction: 6.0
+  tcp_reference_m: 0.1034
+  candidates:
+  - forward_m: 0
+    tcp_height_m: 0.126
+motion:
+  backend: curobo
+  time_scale: 3
+  source: /data0/ouziyi/workspace/franka_validation_kn/custom_env/skills_lib.py
+  planner_collision_scope: self/table; installed tongs not in cuRobo collision mesh,
+    physical collision remains enabled
+  self_collision_buffer_overrides_m:
+    panda_link1: 0.035
+tool:
+  mode: loose_flat_spring_joint_tongs
+  asset_variant: shared_red_food_tongs_articulated_grip
+  pickup_x_bias_m:
+    left: 0.0
+  friction_contact_finger_effort_N: 40.0
+  placements:
+    left:
+    - -0.27
+    - -0.12
+    - 0.748
+  pickup_y_offset_m: 0.05
+  pickup_tcp_above_table_m: 0.008
+  seat_finger_joint_m: 0.008
+  friction_only_grasp: true
+  placement_release_bias_m:
+  - 0.0
+  - -0.04
+  - 0.0
+  grip_yaw_deg: 90.0
+  operation_finger_joint_m: 0.018
+  release_operation_finger_joint_m: 0.024
+  post_release_finger_joint_m: 0.018
+  min_open_tip_gap_m: 0.040
+  max_open_tip_gap_m: 0.12
+  post_attachment_finger_effort_N: 60.0
+  hinge_damping_after_grasp: 0.003
+  hinge_open_ramp_s: 1.2
+  hinge_target_tip_gap_m: 0.052
+  opening_finger_lead_fraction: 0.4
+  friction_open_speed_m_s: 0.004
+  post_lift_roll_deg: -90.0
+  passive_hinge_stiffness: 0.030
+  hinge_close_ramp_s: 0.4
+  hinge_close_stiffness: 0.1
+  hinge_close_max_force: 1.0
+  hinge_open_max_force: 1.0
+  hinge_open_angle_deg: 28.0
+  unrecorded_open_settle_s: 1.5
+  hub_mass_kg: 0.05
+  rail_mass_kg: 0.025
+  robot_solver_position_iterations: 32
+  robot_solver_velocity_iterations: 8
+  tool_solver_position_iterations: 32
+  tool_solver_velocity_iterations: 8
+  release_finger_effort_N: 60.0
+  object_squeeze_finger_effort_N: 60.0
+receivers:
+  left:
+    center_xy_m:
+    - 0.0
+    - 0.01
+    radius_m: 0.105
+    visual_usd: /autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/plate_blue/object.usdc
+    visual_scale: 1.4
+    color_rgb:
+    - 0.16
+    - 0.55
+    - 0.7
+    wall_height_m: 0.012
+reserve_objects: {}
+hard:
+  protected_regions_xy:
+  - - -0.4
+    - -0.52
+    - 0.4
+    - 0.37
+  - - -0.43
+    - -0.4
+    - -0.18
+    - -0.08

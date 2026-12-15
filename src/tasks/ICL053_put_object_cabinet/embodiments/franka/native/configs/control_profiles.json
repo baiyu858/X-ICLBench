@@ -1,0 +1,53 @@
+{
+  "hard/ICL053_episode_018": {
+    "object_arm": "left",
+    "reason": "Right near-base grasp repeatedly diverged in wrist joint5/hand orientation despite nominal preflight. Use opposite arm, with the qualified horizontal escape and measured-held transfer. Original layout restored."
+  },
+  "hard/ICL053_episode_036": {
+    "object_arm": "left",
+    "reason": "Wide yellow button at right near-base region: right execution descend IK diverged6.56mm/0.028rad despite strict nominal preflight; use the previously qualified opposite-arm strategy and preserve original layout."
+  },
+  "hard/ICL053_episode_037": {
+    "object_arm": "left",
+    "reason": "Right-side full-width button grasp was physically unstable after nominal right-arm qualification; reuse opposite-arm strategy qualified on hard018 and036; unchanged source layout."
+  },
+  "hard/ICL053_episode_038": {
+    "object_arm": "left",
+    "reason": "Reuse cross-arm policy physically qualified on hard018,036,037 for right-side80mm buttons; original layout preserved, each new episode still requires independent physical/data/NAS validation."
+  },
+  "hard/ICL053_episode_039": {
+    "object_arm": "left",
+    "reason": "Reuse cross-arm policy physically qualified on hard018,036,037 for right-side80mm buttons; original layout preserved, each new episode still requires independent physical/data/NAS validation."
+  },
+  "hard/ICL053_episode_040": {
+    "object_arm": "left",
+    "reason": "Right-arm source mango was physically ejected at initial grasp/lift; try opposite-arm policy preserving original source geometry and pose. Requires full independent physical acceptance."
+  },
+  "hard/ICL053_episode_064": {
+    "object_arm": "right",
+    "approach_via_ready": true,
+    "reason": "Adjusted geometry passes full physical diagnostic, but direct selected approach path briefly fully occludes wrist depth at submillimetre distance. Preflight and execute measured->ready->approach bridge to avoid that branch, preserving all cameras and source semantics."
+  },
+  "hard/ICL053_episode_065": {
+    "object_arm": "left",
+    "reason": "Right-side source strawberry lifted physically but repeatedly fell during high transfer at1.1 and0.65rad/s. Qualify opposite-arm grasp/held orientation with original source layout."
+  },
+  "hard/ICL053_episode_066": {
+    "object_arm": "left",
+    "reason": "Same source target type and position as hard065; reuse physically qualified opposite-arm midpoint grasp with0.65rad/s held transfer. Preserve original layout, independent acceptance still required."
+  },
+  "hard/ICL053_episode_071": {
+    "object_arm": "left",
+    "grasp_height_above_bottom_m": 0.012,
+    "grasp_alignment_frames": 8,
+    "reason": "Adjusted left-arm layout passed full diagnostic but formal thin-button grasp missed;12mm contact gives margin below20mm target top. Record measured TCP before closure."
+  },
+  "hard/ICL053_episode_073": {
+    "object_arm": "left",
+    "drawer_approach_via_ready": true,
+    "reason": "Full nominal handle preflight selected far left branch, but actual engagement missed by243mm. Preflight measured->ready->handle bridge for nearest arm before opposite arm, preserving source fixture pose and contact gates.",
+    "approach_via_ready": true,
+    "grasp_height_above_bottom_m": 0.012,
+    "grasp_alignment_frames": 8
+  }
+}

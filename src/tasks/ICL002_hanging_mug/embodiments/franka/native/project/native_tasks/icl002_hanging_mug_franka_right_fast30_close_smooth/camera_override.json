@@ -1,0 +1,44 @@
+{
+  "user_request": "closer left/right front camera views",
+  "reference": "ICL010 aligned_release_v19",
+  "changes": {
+    "cam_left_front": {
+      "original_position_m": [
+        -0.9140826900810081,
+        0.7661507563968648,
+        1.2744558081116855
+      ],
+      "position_m": [
+        -0.8126917365638904,
+        0.6589843616107637,
+        1.2473405287762407
+      ],
+      "advance_m": 0.15,
+      "focal_length_mm": 16.0,
+      "look_at": [
+        0.0,
+        -0.2,
+        1.03
+      ]
+    },
+    "cam_right_front": {
+      "original_position_m": [
+        0.9140826900810081,
+        0.7661507563968648,
+        1.2744558081116855
+      ],
+      "position_m": [
+        0.8126917365638904,
+        0.6589843616107637,
+        1.2473405287762407
+      ],
+      "advance_m": 0.15,
+      "focal_length_mm": 16.0,
+      "look_at": [
+        0.0,
+        -0.2,
+        1.03
+      ]
+    }
+  }
+}
