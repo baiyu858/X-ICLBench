@@ -507,12 +507,15 @@ class Episode(BaseEpisode):
                 settle(self, self.native_env.quality_dynamic_tabletop_z)
                 super().settle_initial_objects()
             self.native_env.render()
-            if hasattr(self.native_env, 'quality_dynamic_clutter'):
+            has_dynamic_clutter = hasattr(self.native_env, 'quality_dynamic_clutter')
+            if has_dynamic_clutter:
                 from .dynamic_visual_quality import qualify
                 qualify(self)
             from ..hard_initial_clearance import audit_environment
             self.result['initial_clearance_after_settling'] = audit_environment(self.native_env)
-            gates = ('initial_settling', 'dynamic_clutter_settling', 'dynamic_clutter_visual_acceptance', 'initial_clearance_after_settling', 'clean_task_metric_size_audit')
+            gates = ['initial_settling', 'initial_clearance_after_settling', 'clean_task_metric_size_audit']
+            if has_dynamic_clutter:
+                gates.extend(('dynamic_clutter_settling', 'dynamic_clutter_visual_acceptance'))
             if not all((self.result.get(key, {}).get('passed') for key in gates)):
                 raise RuntimeError('Native scene admission failed before recording')
             admission = dict(passed=True, policy='native_initial_gate_before_recording_v1', gates=list(gates))

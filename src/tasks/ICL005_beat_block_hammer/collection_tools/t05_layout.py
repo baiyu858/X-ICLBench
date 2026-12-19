@@ -5,8 +5,7 @@ from pathlib import Path as _PublicPath
 import copy
 import random
 from pathlib import Path
-from .t05_assets import HAMMER_EXTENTS_M, HAMMER_VARIANT_DIR, HAMMER_SCALE
-ROOT = Path(__file__).resolve().parents[1]
+from .t05_assets import ASSET_ROOT, HAMMER_EXTENTS_M, HAMMER_SCALE
 TABLE_Z = 0.765
 BLOCK_COLOR_RGB = (0.035, 0.26, 0.015)
 
@@ -17,12 +16,12 @@ def head_cradle_layout(seed, *, route_screen):
     import numpy as np
     from scipy.spatial.transform import Rotation
     from scipy.optimize import brentq
-    design = ROOT / 'assets/variants/hammer_head_u_cradle'
+    design = ASSET_ROOT / 'variants/hammer_head_u_cradle'
     report = _public_loads((design / 'validation.json').read_text())
-    hammer_asset = HAMMER_VARIANT_DIR / 'object.usdz'
     from .strike_contract import verify_face_asset
     verify_face_asset()
     layout = copy.deepcopy(report['layouts'][0])
+    layout['asset_root'] = str(ASSET_ROOT)
     layout['hammer']['extents_m'] = list(HAMMER_EXTENTS_M)
     layout['hammer']['scale_from_original'] = HAMMER_SCALE
     layout['seed'] = seed
@@ -78,7 +77,7 @@ def sample_layout(seed: int, *, route_screen=None, max_attempts=32) -> dict:
         lateral = rng.uniform(-0.012, 0.012)
         (bx, by) = (hx + along[0] * spacing + across[0] * lateral, hy + along[1] * spacing + across[1] * lateral)
         block_yaw = rng.uniform(-6.0, 6.0)
-        layout = {'task': 'ICL005_beat_block_hammer', 'seed': seed, 'asset_root': str(ROOT / 'assets'), 'table_z': TABLE_Z, 'hammer': {'name': 'hammer', 'category': 'hammer', 'category_idx': 0, 'initial_xy': [hx, hy], 'yaw_deg': yaw, 'extents_m': list(HAMMER_EXTENTS_M)}, 'block': {'name': 'block', 'category': 'block', 'category_idx': 1, 'initial_xy': [bx, by], 'yaw_deg': block_yaw, 'extents_m': [0.0966, 0.0504, 0.014]}, 'manipulation': {'arm_index': 1, 'grasp_local_m': [0.0, -0.025, 0.0], 'strike_heading_world_deg': 90.0 + yaw, 'lift_height_m': 0.18, 'policy': 'handle toward robot; block beyond head; lift then reorient before transfer'}, 'randomization': {'version': 2, 'proposal_index': attempt, 'pair_spacing_m': spacing, 'lateral_offset_m': lateral, 'native_route_preflight_required': True}}
+        layout = {'task': 'ICL005_beat_block_hammer', 'seed': seed, 'asset_root': str(ASSET_ROOT), 'table_z': TABLE_Z, 'hammer': {'name': 'hammer', 'category': 'hammer', 'category_idx': 0, 'initial_xy': [hx, hy], 'yaw_deg': yaw, 'extents_m': list(HAMMER_EXTENTS_M)}, 'block': {'name': 'block', 'category': 'block', 'category_idx': 1, 'initial_xy': [bx, by], 'yaw_deg': block_yaw, 'extents_m': [0.0966, 0.0504, 0.014]}, 'manipulation': {'arm_index': 1, 'grasp_local_m': [0.0, -0.025, 0.0], 'strike_heading_world_deg': 90.0 + yaw, 'lift_height_m': 0.18, 'policy': 'handle toward robot; block beyond head; lift then reorient before transfer'}, 'randomization': {'version': 2, 'proposal_index': attempt, 'pair_spacing_m': spacing, 'lateral_offset_m': lateral, 'native_route_preflight_required': True}}
         if route_screen is None:
             layout['reachability'] = {'passed': False, 'reason': 'screen not supplied; do not collect this proposal'}
             return layout

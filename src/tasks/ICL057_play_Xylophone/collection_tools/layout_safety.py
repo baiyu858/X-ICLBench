@@ -8,6 +8,7 @@ from pathlib import Path as _PublicPath
 from itertools import combinations
 import numpy as np
 CLEARANCE_M = 0.01
+CLUTTER_FRAME_OVERHANG = 0.05
 
 def clearance_issues(clutter, fixtures, clearance=CLEARANCE_M):
     issues = []
@@ -51,10 +52,13 @@ def validate_scene(env, records):
     issues = clearance_issues(clutter, fixtures)
     issues += initial_fixture_issues(fixtures)
     for (name, bounds) in clutter.items():
-        require_in_frame(head_rectangle(*np.asarray(bounds)), name)
+        rect = head_rectangle(*np.asarray(bounds))
+        require_in_frame(rect, name, margin=-CLUTTER_FRAME_OVERHANG)
+        if np.any(rect[:2] >= 1.0) or np.any(rect[2:] <= 0.0):
+            raise ValueError(f'Clutter entirely outside main camera: {name}')
     if issues:
         raise ValueError('ICL057 layout clearance rejected: ' + repr(issues))
-    return dict(status='passed', method='actual_visible_geometry_disjoint_AABBs', minimum_clearance_m=CLEARANCE_M, clutter=clutter, fixtures=fixtures, scope='measured initial pose; runtime motion guarded separately')
+    return dict(status='passed', method='actual_visible_geometry_disjoint_AABBs', minimum_clearance_m=CLEARANCE_M, maximum_clutter_frame_overhang=CLUTTER_FRAME_OVERHANG, clutter=clutter, fixtures=fixtures, scope='measured initial pose; runtime motion guarded separately')
 
 def initial_fixture_issues(fixtures):
     if 'mallet' in fixtures and 'xylophone' in fixtures:

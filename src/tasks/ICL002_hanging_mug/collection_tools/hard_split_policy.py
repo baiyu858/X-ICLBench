@@ -22,13 +22,13 @@ def partition_for(index):
 
 @lru_cache(maxsize=16)
 def lighting_schedule(batch_seed=0):
-    from core.common.hard_lighting import build_partitioned_hard_lighting_schedule
-    return build_partitioned_hard_lighting_schedule({'train': 50, 'eval': 25}, batch_seed)
+    from core.common.hard_lighting import build_hard_lighting_schedule
+    return build_hard_lighting_schedule(batch_seed)
 
 def apply_lighting(data, batch_seed=0):
-    from core.common.hard_lighting import sample_colored_fill_light
+    from core.common.hard_lighting import hard_lighting_assignment, sample_colored_fill_light
     index = int(data['session'].split('_')[-1])
-    assignment = lighting_schedule(batch_seed)['assignments'][index]
+    assignment = hard_lighting_assignment(index, batch_seed)
     data['lighting_generalization'] = sample_colored_fill_light(assignment, batch_seed * 75 + index)
 
 def _rotation(obj):

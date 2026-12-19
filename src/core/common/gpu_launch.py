@@ -21,7 +21,9 @@ def configure_single_gpu_launch(args, *, graphics_gpu=None):
     args.active_gpu = gpu if graphics_gpu is None else graphics_gpu
     args.physics_gpu = gpu
     kit_args = args.kit_args or ''
-    for setting in ('--/renderer/multiGpu/enabled=false', '--/renderer/multiGpu/autoEnable=false', '--/renderer/multiGpu/maxGpuCount=1'):
+    # Headless collection does not need extension hot reload.
+    for setting in ('--/renderer/multiGpu/enabled=false', '--/renderer/multiGpu/autoEnable=false',
+                    '--/renderer/multiGpu/maxGpuCount=1', '--/app/extensions/fsWatcherEnabled=false'):
         kit_args = (kit_args + ' ' + setting).strip()
     args.kit_args = kit_args
     result = {'device': device, 'active_gpu': args.active_gpu, 'physics_gpu': gpu, 'multi_gpu': False, 'distributed': False, 'renderer_auto_enable': False}

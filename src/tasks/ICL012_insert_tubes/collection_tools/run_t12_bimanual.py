@@ -1612,7 +1612,8 @@ class Episode(ThreeCameraEpisode):
         except Exception as exc:
             errors.append(str(exc))
         try:
-            self._write_parquet_modalities()
+            from core.common.five_camera_dataset import export_trajectories
+            self.result['trajectory_export'] = export_trajectories(self.args.output_dir)
         except Exception as exc:
             errors.append(f'parquet export: {exc}')
         if self.depth_frame_counts:
@@ -1633,35 +1634,6 @@ class Episode(ThreeCameraEpisode):
                 errors.append(str(exc))
         if errors:
             raise RuntimeError('; '.join(errors))
-
-    def _write_parquet_modalities(self):
-        import json as _json
-        import numpy as _np
-        import pyarrow as pa
-        import pyarrow.parquet as pq
-        rows = [_json.loads(line) for line in (self.args.output_dir / 'trajectory.jsonl').read_text().splitlines()]
-
-        def wide(kind):
-            out = {'frame_idx': list(range(len(rows))), 'timestamp': [float(r.get('time_s', 0.0)) for r in rows]}
-            for (idx, label) in enumerate(('left', 'right')):
-                vals = []
-                for row in rows:
-                    robot = (row.get('robots') or [])[idx]
-                    if kind == 'joint':
-                        value = robot.get('positions', [])
-                    elif kind == 'pose':
-                        value = robot.get('ee_pose_world_xyz_wxyz', [])
-                    else:
-                        d = robot.get('ee_delta_world_xyz_rotvec', {})
-                        value = list(d.get('translation_m', [])) + list(d.get('rotation_rad', []))
-                    vals.append(value)
-                width = max((len(v) for v in vals), default=0)
-                for j in range(width):
-                    out[f'{label}_{j}'] = [float(v[j]) if j < len(v) else 0.0 for v in vals]
-            return pa.table(out)
-        pq.write_table(wide('joint'), self.args.output_dir / 'joint.parquet', compression='zstd')
-        pq.write_table(wide('pose'), self.args.output_dir / 'ee_pose.parquet', compression='zstd')
-        pq.write_table(wide('delta'), self.args.output_dir / 'ee_delta.parquet', compression='zstd')
 
 def main():
     os.environ.setdefault('SETUPTOOLS_SCM_PRETEND_VERSION', '0.0.0')
@@ -1711,6 +1683,12 @@ def main():
         kit_log = args.output_dir.resolve() / 'kit.log'
         app = launch_official_app(args.robodojo_root, physical_gpu, isolate_cuda=True, gpu_selection=gpu_selection, isaaclab_root=args.isaaclab_root, extra_kit_args=f'--/log/file={kit_log}')
         (code, result) = run_episode_with_app(root, args, app)
+        if args.hard and result['success'] and result.get('dataset_validation', {}).get('passed'):
+            # The recorders and outputs are closed. Exit this worker before Kit's
+            # renderer teardown can block on the detached Hard stage.
+            _shared_sys.stdout.flush()
+            _shared_sys.stderr.flush()
+            os._exit(code)
     except BaseException as exc:
         result['success'] = False
         result['failure_reasons'].append(f'{type(exc).__name__}: {exc}')

@@ -472,7 +472,7 @@
         "assets/hard/models/mug_pink/object.usdc": "b7678ffc63933b39981bc64912ae03f679d8046515445bdc082a5f431555edc4",
         "assets/hard/models/mug_pink/model.usdc": "d5848edeea9cbd3fc662f64a6b888b6f832cf7aaac0c67564254004de66ab2b9",
         "assets/hard/models/mug_pink/texture_000.png": "e21ffcc63d365c73175e8bc549058dfffca20781c33e3aade884ee468de410f4",
-        "assets/hard/models/mug_pink/provenance.json": "1ecfe5bb8d3dad9b10526c0c03d8aa4b2438944fe83a70c57d08b97b6eceeaa0"
+        "assets/hard/models/mug_pink/provenance.json": "dd615b0839f14a4a5f8b39b4887009128595cf37e8c40dbc8d0f98c6c5023efc"
       },
       "source": "${XICLBENCH_TASK_ROOT}/runtime/shared_runtime/assets/distractors/models/ceramic_cup/object.usdc",
       "source_sha256": "b7678ffc63933b39981bc64912ae03f679d8046515445bdc082a5f431555edc4",

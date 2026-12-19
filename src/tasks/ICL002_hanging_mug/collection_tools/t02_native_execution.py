@@ -28,8 +28,11 @@ class NativeHangingEpisode(T02EpisodeBase):
         self.previous_ee_pose = {}
         try:
             self.initialize(args, app, result)
-        except BaseException:
-            self.close()
+        except BaseException as exc:
+            try:
+                self.close()
+            except Exception as cleanup_error:
+                exc.add_note(f'Cleanup also failed: {cleanup_error}')
             raise
 
     def initialize(self, args, app, result):
@@ -55,8 +58,11 @@ class NativeHangingEpisode(T02EpisodeBase):
             profile = replace(profile, camera=camera_for_layout(_public_loads(Path(args.hard_layout_file).read_text())))
         from contextlib import nullcontext
         from t02_hard_runtime import hard_cup_asset_override
+        scene_queries = bool(args.hard_layout_file or getattr(args, 'generated_hard', False))
         with hard_cup_asset_override(layout) if args.hard_layout_file else nullcontext():
-            (self.native_env, config, visuals) = create_official_scene(self.repo, 'hang_mugs', args.render_gpu, args.seed, app, layout, profile=profile, capture_depth=True, enable_scene_query_support=bool(args.hard_layout_file))
+            (self.native_env, config, visuals) = create_official_scene(
+                self.repo, 'hang_mugs', args.render_gpu, args.seed, app, layout,
+                profile=profile, capture_depth=True, enable_scene_query_support=scene_queries)
         self.physics_dt = float(config.sim.dt)
         self.stage = self.native_env.scene_manager.stage
         if getattr(args, 'hard_layout_file', None):
@@ -365,32 +371,8 @@ class NativeHangingEpisode(T02EpisodeBase):
                 if not (self.args.output_dir / 'trajectory.jsonl').is_file():
                     self.result['state_export_skipped'] = 'Initialization ended before recording'
                     return
-                import pyarrow as pa
-                import pyarrow.parquet as pq
-                rows = [_public_loads(x) for x in (self.args.output_dir / 'trajectory.jsonl').read_text().splitlines()]
-
-                def table(kind):
-                    out = {'frame_idx': list(range(len(rows))), 'timestamp': [float(x.get('time_s', 0.0)) for x in rows]}
-                    for arm in ('left', 'right'):
-                        vals = []
-                        for row in rows:
-                            robots = row.get('robots', [])
-                            robot = next((r for r in robots if r.get('arm') == arm), robots[0 if arm == 'left' else 1] if len(robots) == 2 else {})
-                            if kind == 'joint':
-                                v = robot.get('positions', [])
-                            elif kind == 'pose':
-                                v = robot.get('pose_world_xyz_wxyz', robot.get('ee_pose_world_xyz_wxyz', []))
-                            else:
-                                d = robot.get('ee_delta_world_xyz_rotvec', {})
-                                v = list(d.get('translation_m', [])) + list(d.get('rotation_rad', []))
-                            vals.append(v)
-                        width = max((len(v) for v in vals), default=0)
-                        for j in range(width):
-                            out[f'{arm}_{j}'] = [float(v[j]) if j < len(v) else 0.0 for v in vals]
-                    return pa.table(out)
-                pq.write_table(table('joint'), self.args.output_dir / 'joint.parquet', compression='zstd')
-                pq.write_table(table('pose'), self.args.output_dir / 'ee_pose.parquet', compression='zstd')
-                pq.write_table(table('delta'), self.args.output_dir / 'ee_delta.parquet', compression='zstd')
+                from core.common.five_camera_dataset import export_trajectories
+                self.result['trajectory_export'] = export_trajectories(self.args.output_dir)
                 self.result.setdefault('dataset_files', [])
                 self.result['dataset_files'] += ['joint.parquet', 'ee_pose.parquet', 'ee_delta.parquet', 'depth.parquet']
             except Exception as exc:
@@ -400,4 +382,6 @@ class NativeHangingEpisode(T02EpisodeBase):
                 if getattr(self.args, 'generated_hard', False):
                     from core.common.hard_scene import detach_hard_scene_layer
                     detach_hard_scene_layer(self.native_env)
-                self.native_env.close()
+                    self.result['native_environment_teardown'] = 'delegated_to_kit_shutdown'
+                else:
+                    self.native_env.close()

@@ -4,7 +4,7 @@
   "task_id": "ICL057_play_Xylophone",
   "seed": 42,
   "pool_size": 15,
-  "catalog_sha256": "9c2ae5c374d89e61ce8b1eaa33f441109e3eb03782ca9f52308f642603b2a167",
+  "catalog_sha256": "66c2c889285be2dd4097c9754d7aca1d4b7c1fd6550f41408b7bf0183a760bd8",
   "pools": {
     "train": [
       "building_block_blue",
@@ -52,5 +52,5 @@
       74
     ]
   },
-  "pool_sha256": "ab8714312f7c88f1861c9ffe220a2524d1058ebf9d0a8d3b41e0e986ffc021bb"
+  "pool_sha256": "f7c2dc7786b41e86b1d10eea082a361aa143b22de2b13e9abed1cd2fc27679de"
 }

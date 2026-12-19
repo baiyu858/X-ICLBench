@@ -85,8 +85,10 @@ def run_episode_with_app(args, app, selection):
                     result['failure_reasons'].append(f'Five-camera recording validation: {exc}')
             if has_recording and args.environment == 'official':
                 try:
-                    from tasks.ICL011_plug_in_charger.collection_tools.expert.dataset import export_parquet_modalities
-                    result.setdefault('dataset_files', []).extend(export_parquet_modalities(args.output_dir))
+                    from core.common.five_camera_dataset import export_trajectories
+                    from tasks.ICL011_plug_in_charger.collection_tools.expert.dataset import DATA_FILES
+                    export_trajectories(args.output_dir)
+                    result.setdefault('dataset_files', []).extend(name for name in DATA_FILES if name.endswith('.parquet'))
                     result['storage_profile'] = 't11_lerobot_parquet_v1'
                 except Exception as exc:
                     result['success'] = False
@@ -309,9 +311,14 @@ def main():
     app = None
     try:
         from core.common.official_launch import prepare_cuda_launch, launch_official_app
-        selection = prepare_cuda_launch(result['physical_gpu'], isolate_cuda=args.isolate_gpu)
+        from core.common.gpu_identity import resolve_gpu_selection
+        physical_gpu = result['physical_gpu']
+        selection = (resolve_gpu_selection(physical_gpu, graphics_order='kit_pci') if args.isolate_gpu
+                     else prepare_cuda_launch(physical_gpu))
         args.render_gpu = selection['cuda_gpu']
-        app = launch_official_app(args.robodojo_root, result['physical_gpu'], isolate_cuda=args.isolate_gpu, isaaclab_root=args.isaaclab_root)
+        app = launch_official_app(args.robodojo_root, physical_gpu, isolate_cuda=args.isolate_gpu,
+                                  gpu_selection=selection if args.isolate_gpu else None,
+                                  isaaclab_root=args.isaaclab_root, extra_kit_args='--/validate/p2p/enabled=false')
         (code, result) = run_episode_with_app(args, app, selection)
     except Exception as exc:
         result['success'] = False

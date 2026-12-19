@@ -4,21 +4,22 @@ from pathlib import Path as _PublicPath
 import json
 from pathlib import Path
 import numpy as np
-from scipy.spatial.transform import Rotation
 from core.common.camera_profile import OFFICIAL_RESOLUTION
 from core.common.multi_camera_capture import CAMERA_FILES, THIRD_PERSON_CAMERA_FILES, validate_camera_videos
-from core.common.synchronized_parquet import SynchronizedParquet
+from core.common.lerobot_storage import DepthParquetWriter
 CAMERAS = {**CAMERA_FILES, **THIRD_PERSON_CAMERA_FILES}
 TCP = np.asarray([0.151, 0.0, -0.000244])
-SCHEMA_VERSION = 't20_shared_synchronized_v2'
+SCHEMA_VERSION = 't20_shared_five_camera_trajectory_v1'
 
 class Modalities:
 
     def __init__(self, episode):
         self.episode = episode
-        self.depths = {}
+        self.depth_writer = None
+        self.depth_cameras = set()
+        self.camera_pose_stream = None
         self.paths = {}
-        self.writer = None
+        self.frames = 0
         self.closed = False
 
     def configure(self):
@@ -40,38 +41,41 @@ class Modalities:
             f = float(sensor.GetFocalLengthAttr().Get())
             (ha, va) = (float(sensor.GetHorizontalApertureAttr().Get()), float(sensor.GetVerticalApertureAttr().Get()))
             self.camera_videos[name].update(prim_path=path, resolution=list(resolution), intrinsic_matrix=[[w * f / ha, 0, w / 2], [0, h * f / va, h / 2], [0, 0, 1]])
-        self.writer = SynchronizedParquet(e.args.output_dir, {name: OFFICIAL_RESOLUTION for name in CAMERAS}, {side: [arm.names[i] for i in arm.arm + arm.grip] for (side, arm) in zip(('left', 'right'), e.arms)}, fps=30, tcp_offset_m=TCP.tolist(), chunk_frames=4)
-        self.writer.metadata['ee_point'] = 'native link6 world pose + rotation @ exact local TCP XYZ'
+        self.depth_writer = DepthParquetWriter(e.args.output_dir / 'depth.parquet')
+        self.camera_pose_stream = (e.args.output_dir / 'camera_pose.jsonl').open('w')
 
     def record_depth(self, name, depth):
-        if name not in CAMERAS or name in self.depths:
+        if name not in CAMERAS or name in self.depth_cameras:
             raise ValueError(f'Duplicate or unknown depth camera: {name}')
-        self.depths[name] = np.asarray(depth).copy()
-        return dict(file='depth.parquet', frame=self.writer.frames, width=640, height=480, dtype='uint16_le', scale_m=0.001)
+        self.depth_cameras.add(name)
+        metadata = self.depth_writer.record(name, np.asarray(depth).copy())
+        return dict(file='depth.parquet', frame=metadata['frame'], width=metadata['width'], height=metadata['height'], dtype=metadata['dtype'], scale_m=metadata['scale_m'])
 
     def record_frame(self, index, depth_metadata):
         from pxr import Usd, UsdGeom
         e = self.episode
-        if index != self.writer.frames:
+        if index != self.frames:
             raise ValueError('Video and Parquet indices differ')
-        robots = {}
-        for (side, arm) in zip(('left', 'right'), e.arms):
-            q = arm.robot.get_joint_positions()
-            (p, r) = arm.pose()
-            robots[side] = dict(joint=q[arm.arm], fingers=q[arm.grip], ee_pose=np.r_[p + r @ TCP, np.roll(Rotation.from_matrix(r).as_quat(), 1)], target=arm.commanded[arm.arm + arm.grip])
+        if self.depth_cameras != set(CAMERAS):
+            raise ValueError('Each RGB frame must contain all five depth cameras')
         matrices = {name: np.asarray(UsdGeom.Xformable(e.stage.GetPrimAtPath(path)).ComputeLocalToWorldTransform(Usd.TimeCode.Default()), float).T for (name, path) in self.paths.items()}
         timestamp = e.step_count * e.physics_dt
-        self.writer.append(timestamp, robots, self.depths, matrices)
-        self.depths.clear()
+        self.camera_pose_stream.write(json.dumps(dict(frame_idx=index, timestamp=timestamp, camera_to_world={name: matrix.reshape(-1).tolist() for name, matrix in matrices.items()})) + '\n')
         e.video_index.write(json.dumps(dict(frame=index, frame_idx=index, step=e.step_count, time_s=timestamp, timestamp=timestamp, depth=depth_metadata)) + '\n')
-        e.frame_count = self.writer.frames
+        e.frame_count = index + 1
+        self.frames = index + 1
+        self.depth_cameras.clear()
 
     def close(self):
         if self.closed:
             return
         self.closed = True
-        if self.writer is not None:
-            self.episode.result['parquet_validation'] = self.writer.close(self.writer.frames, self.camera_videos)
+        if self.depth_writer is not None:
+            self.depth_writer.close()
+            self.camera_pose_stream.close()
+            metadata = dict(format=SCHEMA_VERSION, fps=30, frames=self.frames, cameras=self.camera_videos)
+            (self.episode.args.output_dir / 'modalities.json').write_text(json.dumps(metadata, indent=2) + '\n')
+            self.episode.result['parquet_validation'] = dict(passed=True, frames=self.frames, depth_rows=self.frames * 5, metadata='modalities.json')
             self.episode.result['dataset_schema_version'] = SCHEMA_VERSION
 
 def validate_dataset(directory, result):
@@ -85,20 +89,15 @@ def validate_dataset(directory, result):
     times = np.asarray([x['time_s'] for x in timeline])
     if len(timeline) != frames or [x['frame_idx'] for x in timeline] != list(range(frames)) or np.any(np.diff(times) <= 0) or (times[0] != 0) or (not np.allclose(times, np.asarray([x['step'] for x in timeline]) * result['physics_dt_s'])) or (np.max(np.abs(times - np.arange(frames) / 30)) > result['physics_dt_s'] + 1e-08):
         raise ValueError('Invalid shared simulation/video timeline')
-    tables = {}
-    for name in ('joint', 'ee_pose', 'ee_delta', 'action'):
-        table = pq.read_table(directory / f'{name}.parquet')
-        if table.num_rows != frames or table['frame_idx'].to_pylist() != list(range(frames)) or (not np.allclose(table['timestamp'].to_numpy(), times, atol=1e-09)) or any((c.null_count or not np.isfinite(c.to_numpy()).all() for c in table.columns)):
-            raise ValueError(f'Invalid {name} frame count or values')
-        tables[name] = table
-    for side in ('left', 'right'):
-        poses = np.column_stack([tables['ee_pose'][f'{side}_arm_joint_state_ee_pose_absolute_{i}'].to_numpy() for i in range(7)])
-        delta = np.column_stack([tables['ee_delta'][f'{side}_arm_joint_state_ee_delta_cartesian_{i}'].to_numpy() for i in range(3)])
-        if not np.allclose(np.linalg.norm(poses[:, 3:], axis=1), 1, atol=0.001) or not np.allclose(delta, np.vstack([np.zeros((1, 3)), np.diff(poses[:, :3], axis=0)]), atol=2e-06):
-            raise ValueError('Measured EE pose/delta mismatch')
-        for (prefix, width) in ((f'{side}_arm_joint_states_', 6), (f'{side}_ee_joint_states_', 2)):
-            if any((prefix + str(i) not in tables['joint'].column_names for i in range(width))):
-                raise ValueError('Incomplete measured joint schema')
+    from core.common.five_camera_dataset import validate_trajectory_parquets
+    validate_trajectory_parquets(
+        directory,
+        expected_rows=result['steps_completed'] + 1,
+        expected_dt=result['physics_dt_s'],
+    )
+    metadata = _public_loads((directory / 'modalities.json').read_text())
+    if metadata.get('format') != SCHEMA_VERSION or metadata.get('frames') != frames or metadata.get('fps') != 30 or set(metadata.get('cameras', {})) != set(CAMERAS):
+        raise ValueError('Invalid camera capture metadata')
     seen = {name: [] for name in CAMERAS}
     depth = pq.ParquetFile(directory / 'depth.parquet')
     for batch in depth.iter_batches(batch_size=8):
@@ -108,12 +107,15 @@ def validate_dataset(directory, result):
             seen[row['cam_name']].append(row['frame_idx'])
     if any((indices != list(range(frames)) for indices in seen.values())):
         raise ValueError('Missing/duplicate depth frames')
-    poses = pq.read_table(directory / 'camera_pose.parquet').to_pylist()
-    seen = {name: [] for name in CAMERAS}
-    for row in poses:
-        if row['cam_name'] not in CAMERAS or not 0 <= row['frame_idx'] < frames or abs(row['timestamp'] - times[row['frame_idx']]) > 1e-09 or (len(row['camera_to_world']) != 16) or (not np.isfinite(row['camera_to_world']).all()):
+    pose_rows = [_public_loads(line) for line in (directory / 'camera_pose.jsonl').open()]
+    if len(pose_rows) != frames or [row.get('frame_idx') for row in pose_rows] != list(range(frames)):
+        raise ValueError('Invalid camera pose frame sequence')
+    for index, row in enumerate(pose_rows):
+        poses = row.get('camera_to_world', {})
+        if set(poses) != set(CAMERAS) or abs(row.get('timestamp', -1) - times[index]) > 1e-09:
             raise ValueError('Invalid camera pose timeline')
-        seen[row['cam_name']].append(row['frame_idx'])
-    if any((indices != list(range(frames)) for indices in seen.values())):
-        raise ValueError('Missing/duplicate camera poses')
+        for pose in poses.values():
+            matrix = np.asarray(pose)
+            if matrix.shape != (16,) or not np.isfinite(matrix).all():
+                raise ValueError('Invalid camera-to-world matrix')
     return dict(passed=True, cameras=5, video_frames=frames, trajectory_rows=frames, depth_rows=depth.metadata.num_rows, video_validation=videos)

@@ -18,7 +18,8 @@ def configure_task(config):
     config = OmegaConf.create(OmegaConf.to_container(config, resolve=True))
     profile = capture_profile()
     config.robot.support_surface_z_m = SUPPORT_SURFACE_Z_M
-    config.robot.planner_override_path = str(Path(__file__).parent / 't1_curobo.yml')
+    if not config.robot.get('planner_override_path'):
+        config.robot.planner_override_path = str(Path(__file__).with_name('t1_curobo.yml'))
     config.sim.dt = profile['physics_dt_s']
     state_hz = round(1 / profile['physics_dt_s'])
     video_fps = profile['video_fps']
@@ -28,7 +29,6 @@ def configure_task(config):
     frequency_settings = dict(OmegaConf.to_container(config.sim.get('frequency_settings', {}), resolve=True) if OmegaConf.is_config(config.sim.get('frequency_settings', {})) else config.sim.get('frequency_settings', {}))
     frequency_settings['/app/runLoops/main/rateLimitFrequency'] = state_hz
     config.sim.frequency_settings = frequency_settings
-    config.scene.Background.intensity = 1000
     config.camera.default_frequency = profile['video_fps']
     register_camera_type()
     config = configure_cameras(config)
@@ -74,29 +74,7 @@ def adapt_layout(layout):
     table['default_pos'] = [0.0, -0.05, 0.74]
     table['scale'] = [1.4, 1.1, 0.05]
     result['Table'] = table
-    if 'Background' in result:
-        result['Background']['intensity'] = 1000
     return result
-
-def disable_fixture(stage, path):
-    """Keep native wrapper handles valid while removing duplicate physics."""
-    from pxr import Usd, UsdGeom, UsdLux, UsdPhysics
-    root = stage.GetPrimAtPath(path)
-    if not root.IsValid():
-        return
-    if root.IsA(UsdGeom.Imageable):
-        UsdGeom.Imageable(root).MakeInvisible()
-    for prim in Usd.PrimRange(root):
-        if prim.HasAPI(UsdPhysics.CollisionAPI):
-            UsdPhysics.CollisionAPI(prim).CreateCollisionEnabledAttr(False)
-        if prim.HasAPI(UsdPhysics.RigidBodyAPI):
-            UsdPhysics.RigidBodyAPI(prim).CreateRigidBodyEnabledAttr(False)
-        if prim.HasAPI(UsdLux.LightAPI):
-            UsdLux.LightAPI(prim).CreateIntensityAttr(0)
-
-def compose_tabletop(stage, env_root, mat_color=None, background_scene=None):
-    """Leave the complete RoboDojo official scene intact."""
-    return f'{env_root}/Table'
 
 def validate_interaction_scene(stage, env_root, layout):
     """Reject missing support, disabled object collisions or non-dynamic objects."""
@@ -122,25 +100,3 @@ def validate_interaction_scene(stage, env_root, layout):
                 raise RuntimeError(f"T1 {item.get('label')} requires a dynamic body and enabled colliders")
             objects.append({'label': item.get('label'), 'colliders': len(colliders), 'dynamic_bodies': len(bodies)})
     return {'tabletop': 'RoboDojo native official scene', 'support_top_world_z_m': bounds.GetMax()[2], 'objects': objects}
-
-def bind_scene_lifecycle(task):
-    """Apply the adaptation before every spawn/reset, not after settling."""
-    manager = task.scene_manager
-    load_saved = manager.layout_manager.load_saved_layout
-    reload_scene = manager.reload_env_scene
-
-    def load_layout(env_idx):
-        return adapt_layout(load_saved(env_idx))
-
-    def reload_env(env_id, object_types=None):
-        reload_scene(env_id, object_types)
-        env_root = manager.env_roots[env_id]
-        compose_tabletop(manager.stage, env_root, background_scene=getattr(task, 'background_scene', None))
-        table = manager._tables[env_id]
-        if table is None:
-            raise RuntimeError('RoboDojo native Table wrapper is unavailable')
-        from core.common.official_environment import apply_table_color, CLEAN_TABLE_COLOR_RGB
-        task.table_visual_report = apply_table_color(manager.stage, table.prim_path, CLEAN_TABLE_COLOR_RGB, table_object=table)
-        task.tabletop_interaction_report = validate_interaction_scene(manager.stage, env_root, manager.config[f'env{env_id}'])
-    manager.layout_manager.load_saved_layout = load_layout
-    manager.reload_env_scene = reload_env

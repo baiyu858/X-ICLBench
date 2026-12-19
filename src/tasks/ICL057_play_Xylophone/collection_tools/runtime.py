@@ -25,14 +25,14 @@ class Episode(NativeRecording):
         from core.common.official_scene import create_official_scene, DEFAULT_SCENE_PROFILE
         from .hard_reference_runtime import native_layout
         from core.common.render_sync import configure_render_sync, render_sync_diagnostics
+        cfg = load_official_config(self.repo, 'play_Xylophone', args.cuda_gpu, args.seed, capture_depth=True)
+        configure_render_sync(cfg)
         from task.RoboDojo.tasks.play_Xylophone import play_Xylophone
 
         class Task(play_Xylophone):
 
             def run_reward(self):
                 return None
-        cfg = load_official_config(self.repo, 'play_Xylophone', args.cuda_gpu, args.seed, capture_depth=True)
-        configure_render_sync(cfg)
         try:
             with single_episode_planner(), local_assets(metadata['assets']) as loaded:
                 (self.native_env, cfg, visuals) = create_official_scene(self.repo, 'play_Xylophone', args.cuda_gpu, args.seed, app, native_layout(layout), native_config=cfg, task_factory=Task, capture_depth=True)

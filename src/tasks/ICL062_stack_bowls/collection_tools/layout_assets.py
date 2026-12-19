@@ -1,20 +1,19 @@
 """Read a measured real-episode layout without sampling or recentering."""
-from collection_pipeline.resource_paths import expand_path as _public_path, load as _public_load, loads as _public_loads
-from pathlib import Path as _PublicPath
+from collection_pipeline.resource_paths import loads as _public_loads
 import copy
-import json
 import math
 import hashlib
 from pathlib import Path
-ROOT = Path(__file__).resolve().parents[1]
+TASK_ASSET_ROOT = Path(__file__).resolve().parents[1]
+ASSET_ROOT = TASK_ASSET_ROOT / 'assets'
 
 def load_layout(episode_id=0, *, layout_file=None, require_calibrated=False, allow_review=False):
     if isinstance(episode_id, bool) or not isinstance(episode_id, int) or (not 0 <= episode_id < 75):
         raise ValueError('episode_id must be an integer in 0..74')
-    path = Path(layout_file).resolve() if layout_file is not None else ROOT / f'layout/clean/ep_{episode_id:03d}.json'
+    path = Path(layout_file).resolve() if layout_file is not None else TASK_ASSET_ROOT / f'layout/clean/ep_{episode_id:03d}.json'
     raw = _public_loads(path.read_text())
     metadata = copy.deepcopy(raw['_icl062'])
-    registration = ROOT / metadata['registration']
+    registration = TASK_ASSET_ROOT / metadata['registration']
     registration_bytes = registration.read_bytes()
     if hashlib.sha256(registration_bytes).hexdigest() != metadata['registration_sha256']:
         raise ValueError('Registration changed; rebuild all real layouts instead of mixing coordinate frames')
@@ -41,8 +40,8 @@ def load_layout(episode_id=0, *, layout_file=None, require_calibrated=False, all
     for bowl in bowls:
         if len(bowl['default_pos']) != 3 or not all((math.isfinite(v) for v in bowl['default_pos'])):
             raise ValueError('Invalid real bowl position')
-        asset = (ROOT / bowl['asset_override']).resolve(strict=True)
-        if not asset.is_relative_to((ROOT / 'assets').resolve()):
+        asset = (TASK_ASSET_ROOT / bowl['asset_override']).resolve(strict=True)
+        if not asset.is_relative_to(ASSET_ROOT.resolve()):
             raise ValueError('Expected an asset inside the task package')
         if bowl.get('rotate_rand') or bowl['xlim'] != [bowl['default_pos'][0]] * 2 or bowl['ylim'] != [bowl['default_pos'][1]] * 2:
             raise ValueError('Real layouts must not resample object positions')

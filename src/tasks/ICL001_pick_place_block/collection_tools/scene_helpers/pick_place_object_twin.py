@@ -12,14 +12,13 @@ from collection_pipeline.resource_paths import expand_path as _public_path, load
 from pathlib import Path as _PublicPath
 from env.environment.task_env import TaskEnv
 from env.reward_manager.reward_manager import RewardManager
-from .pick_place_t12_scene import bind_scene_lifecycle, configure_task
+from .pick_place_t12_scene import configure_task
 
 class PickPlaceObjectTwinCommon:
     """Task behavior shared by RoboDojo runtime wrappers."""
 
     def __init__(self, config, app, **kwargs):
         super().__init__(configure_task(config), app, **kwargs)
-        bind_scene_lifecycle(self)
         self.reward_manager = RewardManager(self.num_envs)
         self.step_lim = 1200
 

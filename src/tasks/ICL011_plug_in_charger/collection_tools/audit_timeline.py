@@ -52,9 +52,10 @@ def audit_episode(directory, *, legacy_drop_first=False, result=None):
         table = pq.read_table(directory / (name + '.parquet')).to_pydict()
         require(np.array_equal(table['frame_idx'], steps), f'{name}: row index mismatch')
         require(np.array_equal(table['timestamp'], times), f'{name}: timestamp mismatch')
-        if five_camera:
-            require(np.array_equal(table['step'], steps), f'{name}: physics-step mismatch')
-            require(np.array_equal(table['native_physics_step'], native), f'{name}: native physics-step mismatch')
+        # The shared export uses the consecutive trajectory step as frame_idx.
+        if five_camera and ('step' in table or 'native_physics_step' in table):
+            require(np.array_equal(table.get('step'), steps), f'{name}: physics-step mismatch')
+            require(np.array_equal(table.get('native_physics_step'), native), f'{name}: native physics-step mismatch')
         maximum = 0.0
         for (i, side) in enumerate(('left', 'right')):
             values = []
@@ -68,7 +69,10 @@ def audit_episode(directory, *, legacy_drop_first=False, result=None):
                     delta = robot['ee_delta_world_xyz_rotvec']
                     value = delta['translation_m'] + delta['rotation_rad']
                 values.append(value)
-            recorded = np.column_stack([table[f'{side}_{kind}_{j}'] for j in range(width)])
+            columns = [f'{side}_{j}' for j in range(width)]
+            if not all(column in table for column in columns):
+                columns = [f'{side}_{kind}_{j}' for j in range(width)]
+            recorded = np.column_stack([table[column] for column in columns])
             maximum = max(maximum, float(np.max(np.abs(recorded - np.asarray(values)))))
         require(maximum < 1e-06, f'{name}: exported state values differ from the trajectory')
         parquet[name] = {'rows': len(steps), 'maximum_export_rounding_error': maximum}

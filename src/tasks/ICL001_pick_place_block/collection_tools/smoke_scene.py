@@ -11,6 +11,7 @@ import sys as _shared_sys
 from pathlib import Path as _SharedPath
 _shared_sys.path.insert(0, str(_SharedPath(__file__).resolve().parents[3]))
 import argparse
+from copy import deepcopy
 import json
 import math
 import os
@@ -267,10 +268,11 @@ def create_saved_layout_task_env(root: Path, simulation_app, *, layout_id: int, 
         return (TASK_NAME, existing_env, existing_env.scene_manager.config['env0'], layout_path)
     report('importing RoboDojo modules')
     from omegaconf import OmegaConf
-    from task.RoboDojo import task_registry
     from utils.load_file import load_yaml
     from utils.pipeline_utils import process_config, process_randomization
-    from core.common.official_environment import configure_cameras
+    from core.common.official_environment import configure_cameras, reset_official_environment
+    from scene_helpers.pick_place_object_twin import pick_place_object_twin
+    from scene_helpers.pick_place_t12_scene import adapt_layout, validate_interaction_scene
     report('assembling config')
     env_cfg_root = root / 'env_cfg'
     eval_cfg = load_yaml(str(env_cfg_root / f'{CONFIG_NAME}.yml'))
@@ -287,6 +289,7 @@ def create_saved_layout_task_env(root: Path, simulation_app, *, layout_id: int, 
     OmegaConf.update(env_cfg, 'sim.seed', [layout_id], force_add=True)
     env_cfg = process_randomization(env_cfg)
     (env_cfg, _) = process_config(env_cfg, task_name=TASK_NAME)
+    env_cfg.robot.planner_override_path = str(root / 'task/RoboDojo/tasks/t1_curobo.yml')
     OmegaConf.update(env_cfg, 'camera.default_frequency', eval_cfg['observation'].get('collect_freq', 0), force_add=True)
     env_cfg = configure_cameras(env_cfg)
     if capture_depth:
@@ -304,10 +307,7 @@ def create_saved_layout_task_env(root: Path, simulation_app, *, layout_id: int, 
     layout = layout_override if layout_override is not None else _load_json(layout_path)
     _validate_layout(layout, layout_path)
     report(f'creating TaskEnv from {layout_path}')
-    (resolved_name, task_class) = task_registry.load_task_class(TASK_NAME)
-    task_env = existing_env if existing_env is not None else task_class(env_cfg, simulation_app)
-    if existing_env is not None:
-        report('reusing TaskEnv for new saved layout')
+    task_env = pick_place_object_twin(env_cfg, simulation_app)
     reset_completed = False
     try:
         task_env.background_scene = background_scene
@@ -316,19 +316,21 @@ def create_saved_layout_task_env(root: Path, simulation_app, *, layout_id: int, 
         if camera_config is not None and sim_config is not None:
             print('[T1 CAMERA CONFIG] ' + json.dumps({'main_loop_hz': sim_config.get('frequency_settings', {}).get('/app/runLoops/main/rateLimitFrequency'), 'camera_hz': camera_config.default_frequency, 'physics_dt_s': sim_config.dt, 'render_interval': sim_config.render_interval, 'camera_type': camera_config.cam_head.camera.type}), flush=True)
         report('resetting saved layout')
-        task_env.scene_manager.layout_manager.set_saved_layout(0, layout)
-        task_env.reset(seed=[layout_id])
+        task_env.table_visual_report = reset_official_environment(task_env, adapt_layout(layout), layout_id)
         reset_completed = True
-        from copy import deepcopy
-        from scene_helpers.pick_place_t12_scene import adapt_layout
-        task_env._t1_source_layout = deepcopy(adapt_layout(layout))
+        manager = task_env.scene_manager
+        task_env._t1_source_layout = deepcopy(manager.layout_manager.saved_layouts[0])
+        task_env.tabletop_interaction_report = validate_interaction_scene(
+            manager.stage, manager.env_roots[0], manager.config['env0'])
         report('finalizing saved layout')
-        _finalize_saved_layout(task_env, on_stage=on_stage, diagnostics_path=layout_path.parent / 'scene_stability.json')
+        _finalize_saved_layout(task_env, on_stage=on_stage,
+                               diagnostics_path=layout_path.parent / 'scene_stability.json',
+                               apply_saved_poses=False)
         print('[T1 TABLETOP INTERACTION] ' + json.dumps(task_env.tabletop_interaction_report), flush=True)
         runtime_layout = task_env.scene_manager.config.get('env0')
         if runtime_layout is None:
             raise RuntimeError('Scene reset completed without an env0 layout')
-        return (resolved_name, task_env, runtime_layout, layout_path)
+        return (TASK_NAME, task_env, runtime_layout, layout_path)
     except BaseException:
         if reset_completed:
             simulation_app._t1_task_env = task_env

@@ -139,10 +139,12 @@ class Episode(NativeRecording):
         result['motion_limits'] = self.motion_limits
         try:
             from omegaconf import OmegaConf
+            from core.common.asset_paths import configure_native_asset_paths
             from core.common.official_scene import create_official_scene
             from core.common.official_environment import CLEAN_TABLE_COLOR_RGB
             from isaacsim.core.api import SimulationContext
             sys.path.insert(0, str(self.repo))
+            configure_native_asset_paths(self.repo)
             with local_asset_loading(metadata['assets']) as loaded:
                 (self.native_env, cfg, visuals) = create_official_scene(self.repo, 'push_T', args.render_gpu, args.seed, app, layout, capture_depth=True)
             if {x['label'] for x in loaded} != set(metadata['assets']):

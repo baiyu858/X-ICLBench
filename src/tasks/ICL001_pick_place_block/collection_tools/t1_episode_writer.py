@@ -133,54 +133,17 @@ class EpisodeWriter:
         if appearance.is_file():
             value['randomization'] = _public_loads(appearance.read_text())
         value.update(self.metadata)
+        if getattr(self, 'trajectory_export', None):
+            value['trajectory_export'] = self.trajectory_export
+            value['dataset_files'] = list(dict.fromkeys(
+                value['dataset_files'] + list(self.trajectory_export) + ['depth.parquet']
+            ))
         if self.metadata.get('dataset_split') == 'hard':
             value['dataset_files'] = list(dict.fromkeys(value['dataset_files'] + ['joint.parquet', 'ee_pose.parquet', 'ee_delta.parquet', 'depth.parquet', 'hard_scene.json', 'hard_scene_overrides.usda', 'distractor_catalog.json', 'hard_layout_quality.json', 'hard_head_rgb.png', 'hard_head_masks.npz']))
         temporary = self.output / 'result.json.tmp'
         temporary.write_text(json.dumps(value, indent=2) + '\n')
         temporary.replace(self.output / 'result.json')
         return value
-
-    def _write_parquet_modalities(self):
-        """Materialize the buildtower-compatible narrow Parquet tables."""
-        try:
-            import pyarrow as pa
-            import pyarrow.parquet as pq
-        except ImportError:
-            if getattr(self.task, '_t1_hard_guard', None) is not None:
-                raise RuntimeError('Hard collection requires pyarrow; missing trajectories cannot be accepted')
-            return
-        if self.stream.closed:
-            return
-        self.stream.flush()
-        self.frames.flush()
-        rows = [_public_loads(line) for line in self.stream_path.read_text().splitlines()] if hasattr(self, 'stream_path') else []
-        if not rows:
-            try:
-                rows = [_public_loads(line) for line in (self.output / 'trajectory.jsonl').read_text().splitlines()]
-            except Exception:
-                return
-
-        def table(kind):
-            out = {'frame_idx': list(range(len(rows))), 'timestamp': [float(r.get('time_s', 0.0)) for r in rows]}
-            for arm in ('left', 'right'):
-                vals = []
-                for r in rows:
-                    robot = next((x for x in r.get('robots', []) if x.get('arm') == arm), {})
-                    if kind == 'joint':
-                        v = robot.get('positions', [])
-                    elif kind == 'pose':
-                        v = robot.get('ee_pose_world_xyz_wxyz', [])
-                    else:
-                        d = robot.get('ee_delta_world_xyz_rotvec', {})
-                        v = list(d.get('translation_m', [])) + list(d.get('rotation_rad', []))
-                    vals.append(v)
-                width = max((len(v) for v in vals), default=0)
-                for j in range(width):
-                    out[f'{arm}_{j}'] = [float(v[j]) if j < len(v) else 0.0 for v in vals]
-            return pa.table(out)
-        pq.write_table(table('joint'), self.output / 'joint.parquet', compression='zstd')
-        pq.write_table(table('pose'), self.output / 'ee_pose.parquet', compression='zstd')
-        pq.write_table(table('delta'), self.output / 'ee_delta.parquet', compression='zstd')
 
     def close(self):
         if getattr(self, '_closed', False):
@@ -191,6 +154,9 @@ class EpisodeWriter:
         self.stream.flush()
         self.frames.flush()
         self.depth_writer.close()
-        self._write_parquet_modalities()
+        trajectory_path = self.output / 'trajectory.jsonl'
+        if trajectory_path.is_file() and trajectory_path.stat().st_size:
+            from core.common.five_camera_dataset import export_trajectories
+            self.trajectory_export = export_trajectories(self.output)
         self.stream.close()
         self.frames.close()

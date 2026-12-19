@@ -76,7 +76,7 @@ def main():
             hard.ensure_batch_plan(args.output_dir, args.hard_batch_seed, layout_adjustments=args.hard_layout_adjustments)
             (layout, metadata) = hard.prepare_episode(args.robodojo_root, args.seed, args.output_dir, index=args.hard_episode_index, batch_seed=args.hard_batch_seed, layout_adjustments=args.hard_layout_adjustments)
         else:
-            (layout, metadata) = prepare_episode(args.robodojo_root, args.seed, args.output_dir, stack_check=args.stack_check, layout_episode=args.layout_episode or 0, layout_file=args.layout_file, synthetic_layout=args.synthetic_layout, allow_layout_review=args.allow_layout_review)
+            (layout, metadata) = prepare_episode(args.robodojo_root, args.seed, args.output_dir, stack_check=args.stack_check, layout_episode=args.layout_episode, layout_file=args.layout_file, synthetic_layout=args.synthetic_layout, allow_layout_review=args.allow_layout_review)
         result['scene_metadata'] = metadata
         if args.prepare_only:
             result.update(preparation_passed=True, expert_collection_skipped=True)

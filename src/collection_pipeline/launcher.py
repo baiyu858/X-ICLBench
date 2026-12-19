@@ -9,6 +9,7 @@ import sys
 
 from .dependency_check import check_runtime
 from .resource_paths import configure, repository_root
+from .task import native_arguments, task_for
 
 
 def task_configs():
@@ -33,75 +34,23 @@ def resolve_task(name, configs):
     return matches[0]
 
 
-def native_arguments(task, split, gpu, seed, episode, batch_seed, output, extra=()):
-    configure(task)
-    common = ['--render-gpu', str(gpu), '--seed', str(seed), '--output-dir', str(output)]
-    runtime = os.environ['ROBODOJO_ROOT']
-    if task == 'ICL001_pick_place_block':
-        # The native collector uses template 0; the seeded task sampler and
-        # the fixed Hard slot supply the actual episode geometry.
-        layout = 0
-        values = [runtime, '--device', f'cuda:{gpu}', '--headless', '--phase', 'place',
-                  '--execution-mode', 'motion-plan', '--seed', str(seed), '--layout-id', str(layout),
-                  '--record', str(output / 'video.mp4'), '--record-all-cameras']
-        if split == 'hard':
-            values += ['--hard', '--hard-episode-index', str(episode), '--hard-batch-seed', str(batch_seed)]
-        return values + list(extra)
-    if task == 'ICL020_press_button_sequence':
-        common = ['--gpu', str(gpu), '--seed', str(seed), '--output-dir', str(output)]
-        if split == 'hard':
-            common += ['--hard', '--hard-episode-index', str(episode), '--hard-batch-seed', str(batch_seed)]
-        return common + list(extra)
-    if task not in {'ICL005_beat_block_hammer', 'ICL038_retrieve_use_return_tool'}:
-        common += ['--robodojo-root', runtime]
-    if task == 'ICL038_retrieve_use_return_tool' and split == 'clean':
-        common += ['--layout-jitter']
-    if task == 'ICL057_play_Xylophone':
-        common += ['--mode', 'expert']
-    if task == 'ICL002_hanging_mug' and split == 'hard':
-        common += ['--generated-hard', '--hard-episode-index', str(episode),
-                   '--hard-batch-seed', str(batch_seed), '--task-time-limit-s', '30',
-                   '--measured-carry-preflight']
-        return common + list(extra)
-    if task == 'ICL059_push_T':
-        common += ['--split', split, '--layout-episode', str(episode)]
-        if split == 'hard':
-            common += ['--hard-batch-seed', str(batch_seed)]
-        return common + list(extra)
-    if task == 'ICL062_stack_bowls':
-        common += ['--motion-profile', 'fast', '--joint-speed', '1.5', '--ee-speed', '0.3']
-    if task == 'ICL012_insert_tubes':
-        common += ['--record-video', '--execution-profile', 'fast30']
-    if task == 'ICL011_plug_in_charger':
-        common += ['--execution-profile', 'fast30']
-    if task == 'ICL013_insert_key_turn':
-        common += ['--layout-source', 'generated', '--record-video',
-                   '--execution-profile', 'fast30']
-    if task == 'ICL035_fill_pen_holder':
-        common += ['--motion-time-scale', '0.75']
-    if task == 'ICL032_sort_blocks_size':
-        common += ['--run-isaac', '--unisolated', '--count', '1', '--max-attempts', '1']
-    if split == 'hard':
-        common += ['--hard']
-        if task == 'ICL005_beat_block_hammer':
-            common += ['--episode-index', str(episode), '--batch-seed', str(batch_seed)]
-        elif task == 'ICL060_put_bottles_into_dustbin':
-            common += ['--layout-index', str(episode), '--hard-batch-seed', str(batch_seed)]
-        else:
-            common += ['--hard-episode-index', str(episode), '--hard-batch-seed', str(batch_seed)]
-    return common + list(extra)
+def successful_result(directory, returncode):
+    if returncode != 0:
+        return None
+    path = Path(directory) / 'result.json'
+    try:
+        result = json.loads(path.read_bytes())
+    except (OSError, ValueError):
+        return None
+    if (isinstance(result, dict) and result.get('success') is True
+            and not result.get('failure_reasons') and result.get('expert_data_eligible') is not False
+            and not any(result.get(key) for key in ('audit_only', 'planning_only', 'scene_check', 'control_check'))):
+        return result
+    return None
 
 
 def accepted_episode(directory, returncode):
-    if returncode != 0:
-        return False
-    path = Path(directory) / 'result.json'
-    if not path.is_file():
-        return False
-    result = json.loads(path.read_text())
-    return (result.get('success') is True and not result.get('failure_reasons')
-            and result.get('expert_data_eligible') is not False
-            and not any(result.get(key) for key in ['audit_only', 'planning_only', 'scene_check', 'control_check']))
+    return successful_result(directory, returncode) is not None
 
 
 def stop_worker(process):
@@ -161,68 +110,102 @@ def main(argv=None, task=None):
     extra = args.native_arguments[1:] if args.native_arguments[:1] == ['--'] else args.native_arguments
     if any(value.split('=', 1)[0] in {'--output-dir', '--record'} for value in extra):
         parser.error('Configure output with --output; native output overrides are not supported')
-    entry = config['hard_entry'] if split == 'hard' else config['entry']
+    task = task_for(name, config)
     env = os.environ.copy()
     env['PYTHONPATH'] = str(repository_root() / 'src')
     env['PYTHONUNBUFFERED'] = '1'
     env['T1_PHYSICAL_GPU'] = str(args.gpu)
-    commands = []
-    for slot in range(args.start_episode, args.start_episode + args.episodes):
-        destination = output / f'episode_{slot:03d}'
-        arguments = native_arguments(name, split, args.gpu, args.seed + slot, slot, args.batch_seed, destination, extra)
-        commands.append([sys.executable, '-m', 'collection_pipeline.task_worker', '--task', name, '--entry', entry, '--', *arguments])
+    slots = range(args.start_episode, args.start_episode + args.episodes)
     if args.dry_run:
+        commands = [
+            task.command(split, args.gpu, args.seed + slot, slot, args.batch_seed,
+                         output / f'episode_{slot:03d}', extra)
+            for slot in slots
+        ]
         print(json.dumps({'task': name, 'split': split, 'commands': commands}, indent=2))
         return 0
     report = check_runtime(name, split=split)
     if not report['ready']:
         parser.error('Runtime is incomplete:\n' + '\n'.join(report['issues']))
-    output.mkdir(parents=True, exist_ok=True)
-    import fcntl
-    lock = (output / '.collection.lock').open('a')
+    collection = EpisodeCollection(task, split, output, env, args, extra)
     try:
-        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-    except BlockingIOError:
-        parser.error('Another collector holds this output directory')
-    for offset, command in enumerate(commands):
-        slot = args.start_episode + offset
-        destination = output / f'episode_{slot:03d}'
-        if destination.exists():
-            parser.error('Refusing to overwrite existing episode: ' + str(destination))
-        completed = False
+        return collection.run(slots)
+    except (FileExistsError, BlockingIOError) as exc:
+        parser.error(str(exc))
+
+
+class EpisodeCollection:
+    """Run native attempts and finish each successful episode under the output lock."""
+
+    def __init__(self, task, split, output, env, options, extra):
+        self.task = task
+        self.split = split
+        self.output = output
+        self.env = env
+        self.options = options
+        self.extra = extra
+
+    def run(self, slots):
+        import fcntl
+
+        self.output.mkdir(parents=True, exist_ok=True)
+        with (self.output / '.collection.lock').open('a') as lock:
+            try:
+                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            except BlockingIOError as exc:
+                raise BlockingIOError('Another collector holds this output directory') from exc
+            for slot in slots:
+                if not self.collect_slot(slot):
+                    return 1
+        return 0
+
+    def collect_slot(self, slot):
+        options = self.options
+        destination = self.output / f'episode_{slot:03d}'
+        if destination.exists() or destination.is_symlink():
+            raise FileExistsError('Refusing to overwrite existing episode: ' + str(destination))
         first_attempt = 0
-        attempts_root = output / '.attempts'
-        while (attempts_root / f'episode_{slot:03d}_attempt_{first_attempt:02d}').exists() or \
-              (attempts_root / f'episode_{slot:03d}_attempt_{first_attempt:02d}.log').exists():
+        attempts_root = self.output / '.attempts'
+        while (attempts_root / f'episode_{slot:03d}_attempt_{first_attempt:02d}').exists() or (
+            attempts_root / f'episode_{slot:03d}_attempt_{first_attempt:02d}.log'
+        ).exists():
             first_attempt += 1
-        for attempt in range(args.attempts):
-            attempt += first_attempt
-            stage = output / '.attempts' / f'episode_{slot:03d}_attempt_{attempt:02d}'
-            if stage.exists():
-                parser.error('Refusing to overwrite existing attempt: ' + str(stage))
+        for attempt in range(first_attempt, first_attempt + options.attempts):
+            stage = attempts_root / f'episode_{slot:03d}_attempt_{attempt:02d}'
+            if stage.exists() or stage.is_symlink():
+                raise FileExistsError('Refusing to overwrite existing attempt: ' + str(stage))
             stage.parent.mkdir(parents=True, exist_ok=True)
-            arguments = native_arguments(name, split, args.gpu, args.seed + slot + attempt * 100003,
-                                         slot, args.batch_seed, destination, extra)
-            command = [sys.executable, '-m', 'collection_pipeline.task_worker', '--task', name, '--entry', entry, '--', *arguments]
+            command = self.task.command(self.split, options.gpu,
+                                        options.seed + slot + attempt * 100003, slot,
+                                        options.batch_seed, destination, self.extra)
             print(shlex.join(command), flush=True)
             log = stage.with_suffix('.log')
             with log.open('wb') as stream:
-                process = subprocess.Popen(command, env=env, stdout=stream, stderr=subprocess.STDOUT, start_new_session=True)
+                process = subprocess.Popen(command, env=self.env, stdout=stream, stderr=subprocess.STDOUT,
+                                           start_new_session=True)
                 try:
-                    code = process.wait(timeout=args.timeout)
+                    code = process.wait(timeout=options.timeout)
                 except subprocess.TimeoutExpired:
+                    stream.write(f'Collection attempt exceeded {options.timeout:g} seconds.\n'.encode())
+                    stream.flush()
                     stop_worker(process)
                     code = 124
                 except BaseException:
                     stop_worker(process)
                     raise
-            if accepted_episode(destination, code):
-                completed = True
-                print('Collected:', destination, flush=True)
-                break
-            if destination.exists():
+                if code:
+                    stream.write(f'Native collector exit code: {code}\n'.encode())
+            result = successful_result(destination, code)
+            if result is not None:
+                try:
+                    self.task.finish_episode(destination, self.split, result)
+                except (OSError, ValueError, ImportError) as exc:
+                    with log.open('a') as stream:
+                        print(f'Episode output validation failed: {exc}', file=stream)
+                else:
+                    print('Collected:', destination, flush=True)
+                    return True
+            if destination.exists() or destination.is_symlink():
                 destination.rename(stage)
             print(f'Attempt failed; inspect {log}', file=sys.stderr, flush=True)
-        if not completed:
-            return 1
-    return 0
+        return False

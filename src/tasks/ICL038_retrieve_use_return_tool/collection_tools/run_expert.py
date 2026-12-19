@@ -28,10 +28,13 @@ from tasks.ICL038_retrieve_use_return_tool.collection_tools.validate_scene impor
 from tasks.ICL038_retrieve_use_return_tool.collection_tools.curobo_motion import CuroboMotion
 from tasks.ICL038_retrieve_use_return_tool.collection_tools.expert_support import ExpertBackend, robot_contact_reports
 from tasks.ICL038_retrieve_use_return_tool.collection_tools.motion_profile import PROFILE
+from tasks.ICL038_retrieve_use_return_tool.scene_assets import ICL038SceneAssets
 
 class Episode(Diagnostic):
+    backend_type = ExpertBackend
 
     def __init__(self, args, app, result):
+        self.scene_assets = ICL038SceneAssets(args.output_dir)
         self.collecting = False
         self.held = None
         self.drawer_joint = None
@@ -59,7 +62,7 @@ class Episode(Diagnostic):
             view = RigidPrim(prim_paths_expr=path, name='icl038_measured_' + link, reset_xform_properties=False)
             view.initialize()
             self.body_views[path] = view
-        self.motion = CuroboMotion(self, backend_type=ExpertBackend)
+        self.motion = CuroboMotion(self, backend_type=self.backend_type)
         for (i, arm) in enumerate(self.arms):
             for link in ('link7', 'link8'):
                 view = RigidPrim(prim_paths_expr=arm.root_path + '/' + link, name=f'icl038_contact_{i}_{link}', track_contact_forces=True, contact_filter_prim_paths_expr=[self.layout['cabinet_path'] + '/link_2', self.layout['eraser_path']], max_contact_count=256, reset_xform_properties=False, disable_stablization=False)
@@ -347,7 +350,10 @@ class Episode(Diagnostic):
         if self.args.hard:
             self.set_style('hard')
         self.event('initial_ready', eraser_in_middle_drawer=True)
-        self.stage.GetRootLayer().Export(str(self.args.output_dir / 'initial_scene.usda'))
+        path = self.args.output_dir / 'initial_scene.usda'
+        if not self.stage.GetRootLayer().Export(str(path)):
+            raise OSError(f'Cannot export initial scene: {path}')
+        self.scene_assets.make_portable(path.name)
         self.snapshot('initial_expert')
         from pxr import Usd, UsdGeom
         cam = UsdGeom.Camera(self.stage.GetPrimAtPath(self.result['camera_contract']['cam_head']['path']))
@@ -735,6 +741,8 @@ class Episode(Diagnostic):
         if self.streams:
             from core.common.five_camera_dataset import export_trajectories, validate_dataset
             self.result['trajectory_rows'] = export_trajectories(self.args.output_dir)
+            files = self.result.setdefault('dataset_files', [])
+            files.extend(name for name in ('trajectory.jsonl', *self.result['trajectory_rows'], 'depth.parquet') if name not in files)
             self.result['dataset_validation'] = validate_dataset(self.args.output_dir, self.result, self.recorder.frame_count, self.steps)
             from tasks.ICL038_retrieve_use_return_tool.collection_tools.collection_checks import audit_motion
             if self.args.until == 'initial':

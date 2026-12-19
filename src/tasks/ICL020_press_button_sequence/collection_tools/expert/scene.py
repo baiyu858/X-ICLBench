@@ -120,7 +120,6 @@ class T20Episode:
         from omegaconf import OmegaConf
         from core.common.official_environment import load_official_config
         from core.common.official_scene import create_official_scene, DEFAULT_SCENE_PROFILE
-        from task.RoboDojo.tasks.press_by_number import press_by_number
         (self.args, self.repo, self.result) = (args, REPO, result)
         self.step_count = 0
         self.physics_dt = 1 / 240
@@ -131,8 +130,6 @@ class T20Episode:
         self.layout = None
         self.native_env = None
 
-        class CustomSequenceTask(SequenceTask, press_by_number):
-            pass
         from core.common.asset_paths import asset_root
         template_path = asset_root(self.repo) / 'Eval_Layout/RoboDojo/arx_x5/0/press_by_number_52.json'
         template = _public_loads(template_path.read_text())
@@ -145,6 +142,12 @@ class T20Episode:
                 self.replay = Replay(args.source_episode, args.time_scale, args.target_duration)
             first_layout = self.replay.layout if self.replay else generate_layout(args.seed, template, random.Random(base_rng.getrandbits(64)))
             cfg = load_official_config(self.repo, 'press_by_number', args.gpu, args.seed, camera_profile=DEFAULT_SCENE_PROFILE.camera, capture_depth=True)
+            # The native task imports layout loaders that cache the configured asset paths.
+            from task.RoboDojo.tasks.press_by_number import press_by_number
+
+            class CustomSequenceTask(SequenceTask, press_by_number):
+                pass
+
             (self.native_env, cfg, visuals) = create_official_scene(self.repo, 'press_by_number', args.gpu, args.seed, app, first_layout, profile=DEFAULT_SCENE_PROFILE, native_config=cfg, task_factory=CustomSequenceTask)
             self.manager = self.native_env.robot_manager
             self.manager.set_origin_endpose()
@@ -174,6 +177,7 @@ class T20Episode:
             self.recorder = None
             self.video_index = None
             self.next_capture = None
+            self.previous_ee_pose = {}
             self.stream = (args.output_dir / 'trajectory.jsonl').open('w')
             if self.replay is None:
                 self._select_reachable_layout(template, base_rng)
@@ -347,7 +351,36 @@ class T20Episode:
         return {'label': item['label'], 'color': ('red', 'blue', 'yellow', 'green')[int(item['label'][-1])], 'model_index': int(item['category_idx']), 'position_m': item['default_pos']}
 
     def sample(self):
-        row = {'step': self.step_count, 'time_s': self.step_count * self.physics_dt, 'active_arm': self.active_arm_index if self.arms else None, 'active_phase': self.arms[self.active_arm_index].phase if self.arms else None, 'robots': [{'joint_names': arm.names, 'positions': arm.robot.get_joint_positions().tolist(), 'velocities': arm.robot.get_joint_velocities().tolist(), 'joint_position_command': arm.commanded.tolist(), 'phase': arm.phase} for arm in self.arms], 'buttons': [self._button_state(item) for item in self.layout['Articulation']['SpringButton']]}
+        from scipy.spatial.transform import Rotation
+        from .dataset import TCP
+        robots = []
+        for index, arm in enumerate(self.arms):
+            position, rotation = arm.pose()
+            position = np.asarray(position) + np.asarray(rotation) @ TCP
+            quaternion = np.roll(Rotation.from_matrix(rotation).as_quat(), 1)
+            pose = np.r_[position, quaternion]
+            previous = self.previous_ee_pose.get(index)
+            translation = np.zeros(3) if previous is None else pose[:3] - previous[:3]
+            rotation_delta = np.zeros(3) if previous is None else (
+                Rotation.from_quat(np.roll(pose[3:], -1))
+                * Rotation.from_quat(np.roll(previous[3:], -1)).inv()
+            ).as_rotvec()
+            self.previous_ee_pose[index] = pose.copy()
+            robots.append({
+                'arm': 'left' if index == 0 else 'right',
+                'joint_names': arm.names,
+                'positions': arm.robot.get_joint_positions().tolist(),
+                'velocities': arm.robot.get_joint_velocities().tolist(),
+                'joint_position_command': arm.commanded.tolist(),
+                'ee_pose_world_xyz_wxyz': pose.tolist(),
+                'ee_delta_world_xyz_rotvec': {
+                    'translation_m': translation.tolist(),
+                    'rotation_rad': rotation_delta.tolist(),
+                    'reference': 'previous trajectory sample; first sample is zero',
+                },
+                'phase': arm.phase,
+            })
+        row = {'step': self.step_count, 'time_s': self.step_count * self.physics_dt, 'active_arm': self.active_arm_index if self.arms else None, 'active_phase': self.arms[self.active_arm_index].phase if self.arms else None, 'robots': robots, 'buttons': [self._button_state(item) for item in self.layout['Articulation']['SpringButton']]}
         self.stream.write(json.dumps(row) + '\n')
 
     def step(self):
@@ -458,6 +491,7 @@ class T20Episode:
         self.replay = Replay(args.source_episode, args.time_scale, args.target_duration)
         self.step_count = self.frame_count = 0
         self.pending_controls = {}
+        self.previous_ee_pose = {}
         from .persistent import reset_layout
         self.result['scene_reset'] = reset_layout(self, self.replay.layout)
         self.manager.set_origin_endpose()
@@ -485,6 +519,12 @@ class T20Episode:
                 except Exception as exc:
                     errors.append(str(exc))
                 setattr(self, name, None)
+        if (self.args.output_dir / 'trajectory.jsonl').is_file():
+            try:
+                from core.common.five_camera_dataset import export_trajectories
+                self.result['trajectory_export'] = export_trajectories(self.args.output_dir)
+            except Exception as exc:
+                errors.append(f'trajectory export: {exc}')
         if self.frame_count:
             try:
                 from .dataset import validate_dataset

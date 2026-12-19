@@ -313,7 +313,7 @@
         "models/mug_pink/object.usdc": "b7678ffc63933b39981bc64912ae03f679d8046515445bdc082a5f431555edc4",
         "models/mug_pink/model.usdc": "d5848edeea9cbd3fc662f64a6b888b6f832cf7aaac0c67564254004de66ab2b9",
         "models/mug_pink/texture_000.png": "e21ffcc63d365c73175e8bc549058dfffca20781c33e3aade884ee468de410f4",
-        "models/mug_pink/provenance.json": "1ecfe5bb8d3dad9b10526c0c03d8aa4b2438944fe83a70c57d08b97b6eceeaa0",
+        "models/mug_pink/provenance.json": "dd615b0839f14a4a5f8b39b4887009128595cf37e8c40dbc8d0f98c6c5023efc",
         "collection_models/mug_pink.usda": "9db00bbc8883690fbf7dedc012df670bd5ff3aba1f1bc21fe39d73491ec118bb"
       },
       "tags": [
@@ -635,5 +635,5 @@
       ]
     }
   ],
-  "source_catalog_sha256": "9c00ea904bdedc739a7527b28ba719ca4d882396a979dcbe5a3fdd7c20f97197"
+  "source_catalog_sha256": "dce8a2ecfad09cd34a53058da7535c30626237595ff171e0cb49129957cea46f"
 }

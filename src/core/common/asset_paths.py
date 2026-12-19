@@ -19,6 +19,15 @@ def asset_root(repo):
         return cached.resolve()
     return (repo / 'Assets').resolve()
 
+def configure_native_asset_paths(repo):
+    """Set RoboDojo paths before native loaders import them."""
+    import env.global_configs as paths
+
+    root = asset_root(repo)
+    paths.ASSETS_PATH = str(root)
+    paths.OBJECTS_PATH = str(root / 'Object' / paths.BENCHMARK)
+    paths.ROBOTS_PATH = str(root / 'Robots')
+
 def curobo_config_path(repo):
     """Keep native planning parameters; relocate embedded asset filenames only."""
     import yaml

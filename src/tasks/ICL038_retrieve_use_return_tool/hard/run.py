@@ -2,6 +2,7 @@
 from collection_pipeline.resource_paths import expand_path as _public_path, load as _public_load, loads as _public_loads
 from pathlib import Path as _PublicPath
 import argparse
+import copy
 import hashlib
 import json
 import os
@@ -43,14 +44,22 @@ def main(argv=None):
     if args.dry_run:
         print(json.dumps(dict(launches_gpu=False, split='hard', slot=args.hard_episode_index, layout=args.layout_variant, batch=batch_plan(args.hard_batch_seed)), indent=2))
         return 0
-    from dataclasses import replace
-    from core.common.official_scene import DEFAULT_SCENE_PROFILE
-    args.scene_profile = replace(DEFAULT_SCENE_PROFILE, camera=replace(DEFAULT_SCENE_PROFILE.camera, focal_length_mm=10.5))
     from tasks.ICL038_retrieve_use_return_tool.collection_tools import run_expert as clean
-    from tasks.ICL038_retrieve_use_return_tool.collection_tools.layout_variation import configure
-    from tasks.ICL038_retrieve_use_return_tool.hard.runtime import HardBackend, HardEpisode
+    from tasks.ICL038_retrieve_use_return_tool.collection_tools import layout_variation
+    from tasks.ICL038_retrieve_use_return_tool.hard.runtime import HardEpisode
     from core.common.collection_guard import atomic_json
-    configure(args.seed, args.layout_variant, True)
+    original_plan = dict(layout_variation.configure(args.seed, args.layout_variant, args.layout_jitter))
+    anchors = json.loads((ROOT / 'hard/recovery_anchors.json').read_text())
+    anchor = anchors[str(args.hard_episode_index % 2)]
+    layout_variation.PLAN = copy.deepcopy(anchor['layout_variation'])
+    layout_variation.PLAN.update(
+        seed=args.seed,
+        recovery_source_slot=args.hard_episode_index,
+        recovery_anchor_slot=anchor['anchor_slot'],
+        recovery_anchor_episode=anchor['anchor_episode'],
+        original_seeded_plan=original_plan,
+        policy='failed slot task pose adjusted to same-side physically successful anchor; independent new clutter',
+    )
     args.output_dir.mkdir(parents=True, exist_ok=False)
     sources = {}
     for source in sorted((ROOT / 'collection_tools').glob('*.py')):
@@ -78,7 +87,6 @@ def main(argv=None):
         result['gpu_selection'] = selection
         app = launch_official_app(clean.REPO, args.render_gpu, gpu_selection=selection, isolate_cuda=True, extra_kit_args='--/validate/p2p/enabled=false')
         args.cuda_gpu = selection['cuda_gpu']
-        clean.ExpertBackend = HardBackend
         with clean.robot_contact_reports():
             episode = HardEpisode(args, app, result)
         episode.run()

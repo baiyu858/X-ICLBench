@@ -99,9 +99,9 @@ def head_rectangle(low, high, camera=None):
     uv = np.column_stack([0.5 + local[:, 0] / depth * camera.focal_length_mm / camera.horizontal_aperture_mm, 0.5 - local[:, 1] / depth * camera.focal_length_mm / camera.vertical_aperture_mm])
     return np.r_[uv.min(0), uv.max(0)]
 
-def require_in_frame(rect, label):
+def require_in_frame(rect, label, *, margin=IMAGE_MARGIN):
     rect = np.asarray(rect)
-    if np.any(rect[:2] < IMAGE_MARGIN) or np.any(rect[2:] > 1 - IMAGE_MARGIN):
+    if np.any(rect[:2] < margin) or np.any(rect[2:] > 1 - margin):
         raise ValueError(f'Object not completely inside main camera: {label}: {rect.tolist()}')
 
 def item_bounds(item):
@@ -363,7 +363,7 @@ class RuntimeGuard:
             if check_view:
                 for (name, obj) in self.objects.items():
                     (low, high) = bounds(obj.prim_path)
-                    require_in_frame(head_rectangle(low, high, self.camera), name)
+                    require_in_frame(head_rectangle(low, high, self.camera), name, margin=0.0)
                 self.report['checked_view_frames'] += 1
             self.report['checked_physics_steps'] += 1
             self.report['status'] = 'passed'

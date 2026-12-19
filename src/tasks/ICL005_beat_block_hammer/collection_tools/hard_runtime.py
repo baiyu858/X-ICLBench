@@ -3,37 +3,10 @@ from __future__ import annotations
 from collection_pipeline.resource_paths import expand_path as _public_path, load as _public_load, loads as _public_loads
 from pathlib import Path as _PublicPath
 import hashlib
-import copy
 import json
 from pathlib import Path
 import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
-
-def frame_aligned_states(samples):
-    """Derive Cartesian deltas between actual consecutive RGB-frame states."""
-    from scipy.spatial.transform import Rotation
-    if not samples or [r['frame'] for r in samples] != list(range(len(samples))):
-        raise ValueError('Hard state snapshots must cover every RGB frame exactly once')
-    rows = copy.deepcopy(samples)
-    previous = {}
-    last_time = -1.0
-    for row in rows:
-        if not np.isfinite(row['time_s']) or row['time_s'] < last_time:
-            raise ValueError('Hard capture timestamps must be finite and monotonic')
-        last_time = row['time_s']
-        if {r['arm'] for r in row['robots']} != {'left', 'right'} or len(row['robots']) != 2:
-            raise ValueError('Hard capture must include both arms')
-        for robot in row['robots']:
-            pose = np.asarray(robot['ee_pose_world_xyz_wxyz'], dtype=float)
-            joints = np.asarray(robot['positions'], dtype=float)
-            if pose.shape != (7,) or joints.shape != (8,) or (not np.isfinite(pose).all()) or (not np.isfinite(joints).all()) or (not np.isclose(np.linalg.norm(pose[3:]), 1.0, atol=1e-05)):
-                raise ValueError('Invalid Hard captured joint/Cartesian state')
-            prior = previous.get(robot['arm'])
-            xyz = np.zeros(3) if prior is None else pose[:3] - prior[:3]
-            rotation = np.zeros(3) if prior is None else (Rotation.from_quat(np.roll(pose[3:], -1)) * Rotation.from_quat(np.roll(prior[3:], -1)).inv()).as_rotvec()
-            robot['ee_delta_world_xyz_rotvec'] = dict(translation_m=xyz.tolist(), rotation_rad=rotation.tolist(), reference='previous captured RGB frame; first is zero')
-            previous[robot['arm']] = pose
-    return rows
 
 def validate_expert_layout(layout):
     if layout.get('schema_version', '').startswith('t05_hard_first_frame'):

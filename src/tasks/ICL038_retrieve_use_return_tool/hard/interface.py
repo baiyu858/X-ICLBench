@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 from collection_pipeline.resource_paths import repository_root
 from collection_pipeline.module_registry import source_files
+from core.common.camera_profile import DEFAULT_CAMERA_PROFILE
 from core.common.clutter_selection import episode_split
 from core.common.distractor_assets import asset_allowed_in_split, file_sha256, load_distractor_catalog
 from core.common.hard_lighting import build_hard_lighting_schedule, hard_lighting_assignment
@@ -17,7 +18,7 @@ from core.common.collection_guard import atomic_json
 TASK_ROOT = Path(__file__).resolve().parents[1]
 RUNTIME = _PublicPath(_public_path('${XICLBENCH_TASK_ROOT}/runtime/shared_runtime'))
 TASK = TASK_ROOT.name
-VERSION = 'icl038_41325_large_fixture_recovery_anchored_fov105_mesh7_swept_correct_frames_v15'
+VERSION = 'icl038_shared_camera_mesh7_v16'
 CATALOG = RUNTIME / 'assets/distractors/unified/catalog.json'
 EXCLUDE_WORDS = ('eraser', 'whiteboard', 'blackboard', 'chalkboard', 'glasses', 'scissors', 'comb')
 LIMITS = QualityLimits(min_count=7, max_count=7, min_table_coverage=0.1, min_occupied_grid_cells=6)
@@ -28,6 +29,7 @@ def digest(value):
 def source_hashes():
     paths = list((TASK_ROOT / 'collection_tools').glob('*.py')) + list((TASK_ROOT / 'hard').glob('*.py'))
     paths += list(source_files().values()) + list((TASK_ROOT / 'hard').glob('*.npz')) + list((TASK_ROOT / 'hard').glob('*.json'))
+    paths.extend((TASK_ROOT / 'scene_assets.py', repository_root() / 'src/core/common/episode_usd.py'))
     return {str(p.relative_to(repository_root())): file_sha256(p) for p in sorted(paths)}
 
 def config_for_slot(slot, catalog=None):
@@ -40,7 +42,7 @@ def config_for_slot(slot, catalog=None):
 
 def batch_plan(batch_seed):
     catalog = load_distractor_catalog(CATALOG)
-    plan = dict(interface_version=VERSION, task=TASK, split='hard', scene_policy=POLICY_VERSION, catalog_sha256=catalog['sha256'], release_id=catalog['release_id'], source_sha256=source_hashes(), lighting_schedule=build_hard_lighting_schedule(batch_seed), asset_partitions={s: asdict(config_for_slot(i, catalog)) for (s, i) in [('train', 0), ('eval', 50)]}, quality_limits=asdict(LIMITS), family_limit_per_scene=2, minimum_families=5, task_head_focal_mm=10.5, task_view_margin=0.005, clutter_distribution_rationale='large fixture head FOV10.5mm; clutter >=6 cells and complete task+clutter >=9 cells', layout_policy='seeded_task_poses', maximum_episode_s=40.0, clutter_physics='static_visual; planner_obstacles_and_measured_clearance_required', approval='candidate_until_render_and_full_physical_episode_pass')
+    plan = dict(interface_version=VERSION, task=TASK, split='hard', scene_policy=POLICY_VERSION, catalog_sha256=catalog['sha256'], release_id=catalog['release_id'], source_sha256=source_hashes(), lighting_schedule=build_hard_lighting_schedule(batch_seed), asset_partitions={s: asdict(config_for_slot(i, catalog)) for (s, i) in [('train', 0), ('eval', 50)]}, quality_limits=asdict(LIMITS), family_limit_per_scene=2, minimum_families=5, task_head_focal_mm=DEFAULT_CAMERA_PROFILE.focal_length_mm, task_view_margin=0.005, clutter_distribution_rationale='shared head camera; clutter >=6 cells and complete task+clutter >=9 cells', layout_policy='seeded_task_poses', maximum_episode_s=40.0, clutter_physics='static_visual; planner_obstacles_and_measured_clearance_required', approval='candidate_until_render_and_full_physical_episode_pass')
     plan['plan_sha256'] = digest(plan)
     return plan
 
@@ -67,6 +69,9 @@ def validate_episode(directory, result, slot, batch_seed, *, verify_data=True):
     require_current_pilot(result)
     if result.get('dataset_split') != 'hard' or result.get('hard_episode_index') != slot or result.get('hard_batch_seed') != batch_seed:
         raise ValueError('Missing or wrong fixed Hard slot/batch/split')
+    head = result.get('camera_contract', {}).get(DEFAULT_CAMERA_PROFILE.camera_name, {})
+    if head.get('focal_length_mm') != DEFAULT_CAMERA_PROFILE.focal_length_mm:
+        raise ValueError('ICL038 Hard requires the shared head camera focal length')
     if result.get('hard_source_sha256') != source_hashes():
         raise ValueError('Hard adapter/shared runtime source changed')
     for (name, expected) in result.get('hard_evidence_sha256', {}).items():

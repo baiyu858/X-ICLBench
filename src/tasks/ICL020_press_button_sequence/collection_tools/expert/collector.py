@@ -14,7 +14,7 @@ sys.path.insert(0, str(ROOT.parents[1]))
 
 def persist_result(result, output_dir):
     output_dir = Path(output_dir)
-    files = ('source_layout.json', 'trajectory.jsonl', 'video.mp4', 'video_left_wrist.mp4', 'video_right_wrist.mp4', 'video_frames.jsonl', 'video_left_front.mp4', 'video_right_front.mp4', 'joint.parquet', 'ee_pose.parquet', 'ee_delta.parquet', 'depth.parquet', 'action.parquet', 'camera_pose.parquet', 'modalities.json', 'curobo_planner_calls.jsonl', 'curobo_scene_snapshots.jsonl', 'curobo_nominal_paths.jsonl')
+    files = ('source_layout.json', 'trajectory.jsonl', 'video.mp4', 'video_left_wrist.mp4', 'video_right_wrist.mp4', 'video_frames.jsonl', 'video_left_front.mp4', 'video_right_front.mp4', 'joint.parquet', 'ee_pose.parquet', 'ee_delta.parquet', 'depth.parquet', 'camera_pose.jsonl', 'modalities.json', 'curobo_planner_calls.jsonl', 'curobo_scene_snapshots.jsonl', 'curobo_nominal_paths.jsonl')
     result.setdefault('dataset_schema_version', 't20_shared_synchronized_v2')
     result['dataset_files'] = [name for name in files if (output_dir / name).is_file()] + ['result.json']
     temporary = output_dir / 'result.json.tmp'

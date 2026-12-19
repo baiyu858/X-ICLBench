@@ -31,6 +31,7 @@ class OfficialSceneProfile:
     def __post_init__(self):
         if not isinstance(self.camera, CameraProfile):
             raise ValueError('Expected a CameraProfile')
+        self.camera.require_official()
         if self.table_color_mode not in ('seeded', 'fixed', 'native'):
             raise ValueError('Table color mode must be seeded, fixed or native')
         object.__setattr__(self, 'fixed_table_color', validate_table_color(self.fixed_table_color))

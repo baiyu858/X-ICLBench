@@ -7,7 +7,7 @@ from dataclasses import replace
 from pathlib import Path
 import numpy as np
 from scipy.spatial.transform import Rotation
-from core.common.hard_lighting import build_partitioned_hard_lighting_schedule
+from core.common.hard_lighting import build_hard_lighting_schedule, hard_lighting_assignment
 from core.common.table_appearance import HARD_TABLE_STYLES, sample_table_appearance
 from .hard_reference_runtime import ROOT, digest, prepare_hard_episode
 POLICY = 'icl060_reference50_generated25_balanced_appearance_v1'
@@ -22,7 +22,7 @@ def rng_for(seed, stream):
     return np.random.default_rng(int.from_bytes(h[:16], 'little'))
 
 def batch_plan(batch_seed):
-    lighting = build_partitioned_hard_lighting_schedule({'train': 50, 'eval': 25}, batch_seed)
+    lighting = build_hard_lighting_schedule(batch_seed)
     assignments = []
     groups = {}
     for (split, offset, count) in [('train', 0, 50), ('eval', 50, 25)]:
@@ -30,9 +30,13 @@ def batch_plan(batch_seed):
         palette = list(rng.permutation(HARD_TABLE_STYLES))
         styles = [palette[i % 6] for i in range(count)]
         rng.shuffle(styles)
-        groups[split] = dict(count=count, table_counts={s: styles.count(s) for s in HARD_TABLE_STYLES}, lighting=lighting['partitions'][split])
+        split_colors = [a['color_name'] for a in lighting['assignments'][offset:offset + count]]
+        native = split_colors.count('native')
+        groups[split] = dict(count=count, table_counts={s: styles.count(s) for s in HARD_TABLE_STYLES},
+                             lighting=dict(total=count, native=native, colored=count - native,
+                                           color_counts={c: split_colors.count(c) for c in lighting['color_counts']}))
         for (index, style) in enumerate(styles, offset):
-            assignments.append(dict(episode_index=index, partition=split, scene_mode='shared_generated', table_style=str(style), lighting=lighting['assignments'][index]))
+            assignments.append(dict(episode_index=index, partition=split, scene_mode='shared_generated', table_style=str(style), lighting=hard_lighting_assignment(index, batch_seed)))
     result = dict(policy=POLICY, batch_seed=batch_seed, partitions=groups, assignments=assignments)
     result['plan_sha256'] = hashlib.sha256(json.dumps(result, sort_keys=True).encode()).hexdigest()
     return result
@@ -90,8 +94,7 @@ def sample_eval_scene(seed, *, item, task_bounds, camera, **kwargs):
             last = exc
     else:
         raise ValueError(f'Eval clutter cannot satisfy shared placement/richness: {last}')
-    plan.update(collection_policy=POLICY, dataset_partition=item['partition'], scene_seed=seed, clutter_sampling_attempt=attempt, table=sample_table_appearance(seed, {'styles': [item['table_style']]}), lighting_generalization=item['lighting'])
-    plan['lighting'][0].update(color_name=item['lighting']['color_name'], color_rgb=item['lighting']['color_rgb'] if item['lighting']['enabled'] else [1.0, 1.0, 1.0])
+    plan.update(collection_policy=POLICY, dataset_partition=item['partition'], scene_seed=seed, clutter_sampling_attempt=attempt, table=sample_table_appearance(seed, {'styles': [item['table_style']]}))
     plan.pop('plan_sha256', None)
     plan['plan_sha256'] = hashlib.sha256(json.dumps(plan, sort_keys=True).encode()).hexdigest()
     return plan

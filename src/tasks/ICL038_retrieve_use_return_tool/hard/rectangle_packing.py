@@ -12,9 +12,13 @@ def sample_rectangular_scene(seed, *, task_bounds, camera, config, robot_bounds=
     bounds = np.asarray(kwargs['table_bounds_xy'])
     regions = [np.asarray(r) for r in kwargs['protected_regions']]
     rc = Rotation.from_quat(np.roll(np.asarray(camera.quaternion_wxyz), -1)).as_matrix()
-    targets = [head_rectangle(*b, camera) for b in task_bounds]
-    for (i, rect) in enumerate(targets):
-        require_in_frame(rect, f'task_{i}', margin=0.005)
+    cabinet, board = (head_rectangle(*box, camera) for box in task_bounds)
+    # Keep the fixed cabinet's visible extent for the image overlap test.
+    cabinet = np.clip(cabinet, 0.0, 1.0)
+    if np.any(cabinet[2:] <= cabinet[:2]):
+        raise ValueError('Cabinet is outside the main camera')
+    require_in_frame(board, 'board', margin=0.005)
+    targets = (cabinet, board)
     options = {k: v for (k, v) in kwargs.items() if k not in ('task_image_margin', 'require_both_image_halves', 'minimum_projection_cells')}
     draft = sample_hard_scene(seed, verified_catalog=verified_catalog, **{**options, 'config': config, 'table_bounds_xy': [-3.0, -3.0, 3.0, 3.0], 'protected_regions': [[-0.01, -0.01, 0.01, 0.01]]})
     rng = np.random.default_rng(int(hashlib.sha256(f'{seed}:icl038_rectangle_v1'.encode()).hexdigest()[:16], 16))

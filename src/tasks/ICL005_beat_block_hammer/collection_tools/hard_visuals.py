@@ -8,8 +8,8 @@ from scipy.spatial.transform import Rotation
 from core.common.hard_camera_layout import HeadCamera, visible_sampler
 from core.common.hard_workspace import link_points, clearance_to_distractors
 from core.common.clutter_selection import clutter_config_for_episode
-ROOT = Path(__file__).resolve().parents[1]
-POOL = ROOT / 'assets/hard/clutter_pool.json'
+from .t05_assets import ASSET_ROOT
+POOL = ASSET_ROOT / 'hard/clutter_pool.json'
 MIN_COVERAGE = 0.18
 
 def placement(layout, table):
@@ -19,14 +19,15 @@ def placement(layout, table):
     return original
 
 def task_boxes(camera, layout):
-    from .manipulation_geometry import hammer_collision_vertices
+    from .manipulation_geometry import TABLE_Z, hammer_collision_vertices
     from itertools import product
     boxes = []
     for name in ('hammer', 'block'):
         obj = layout[name]
         vertices = hammer_collision_vertices() if name == 'hammer' else np.array(list(product(*[(-x / 2, x / 2) for x in obj['extents_m']])))
         rot = Rotation.from_quat(np.roll(obj['orientation_wxyz'], -1)).as_matrix() if 'orientation_wxyz' in obj else Rotation.from_euler('z', obj['yaw_deg'], degrees=True).as_matrix()
-        pixels = camera.project(vertices @ rot.T + [*obj['initial_xy'], obj['initial_z']])
+        z = obj.get('initial_z', TABLE_Z + obj['extents_m'][2] / 2)
+        pixels = camera.project(vertices @ rot.T + [*obj['initial_xy'], z])
         boxes.append([pixels[:, 0].min() - 8, pixels[:, 1].min() - 8, pixels[:, 0].max() + 8, pixels[:, 1].max() + 8])
     return np.asarray(boxes)
 

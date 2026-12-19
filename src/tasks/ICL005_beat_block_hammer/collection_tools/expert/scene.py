@@ -591,43 +591,18 @@ class T05Episode:
                 pass
         if self.depth_frame_counts:
             self.result['camera_depth'] = {name: {'file': 'depth.parquet', 'frames': count, 'dtype': 'uint16_le', 'unit': 'millimetre', 'scale_m': 0.001, 'meaning': 'distance_to_image_plane'} for (name, count) in self.depth_frame_counts.items()}
-        self._export_parquets()
+        try:
+            from core.common.five_camera_dataset import export_trajectories
+            if getattr(self.args, 'hard', False):
+                self.result['trajectory_export'] = export_trajectories(
+                    self.args.output_dir, rows=self.hard_frame_states
+                )
+            else:
+                self.result['trajectory_export'] = export_trajectories(self.args.output_dir)
+        except Exception as exc:
+            self.result.setdefault('failure_reasons', []).append(f'Parquet export failed: {exc}')
         if close_environment and getattr(self, 'native_env', None) is not None:
             try:
                 self.native_env.close()
             except Exception:
                 pass
-
-    def _export_parquets(self):
-        """Materialize the three shared-runtime state tables."""
-        try:
-            import pyarrow as pa
-            import pyarrow.parquet as pq
-            rows = [_public_loads(x) for x in (self.args.output_dir / 'trajectory.jsonl').read_text().splitlines()]
-            if getattr(self.args, 'hard', False):
-                from ..hard_runtime import frame_aligned_states
-                rows = frame_aligned_states(self.hard_frame_states)
-
-            def table(kind):
-                out = {'frame_idx': list(range(len(rows))), 'timestamp': [float(x.get('time_s', 0.0)) for x in rows]}
-                for arm_name in ('left', 'right'):
-                    vals = []
-                    for row in rows:
-                        robot = next((r for r in row.get('robots', []) if r.get('arm') == arm_name), {})
-                        if kind == 'joint':
-                            value = robot.get('positions', [])
-                        elif kind == 'pose':
-                            value = robot.get('ee_pose_world_xyz_wxyz', [])
-                        else:
-                            d = robot.get('ee_delta_world_xyz_rotvec', {})
-                            value = list(d.get('translation_m', [])) + list(d.get('rotation_rad', []))
-                        vals.append(value)
-                    width = max((len(v) for v in vals), default=0)
-                    for i in range(width):
-                        out[f'{arm_name}_{i}'] = [float(v[i]) if i < len(v) else 0.0 for v in vals]
-                return pa.table(out)
-            pq.write_table(table('joint'), self.args.output_dir / 'joint.parquet', compression='zstd')
-            pq.write_table(table('pose'), self.args.output_dir / 'ee_pose.parquet', compression='zstd')
-            pq.write_table(table('delta'), self.args.output_dir / 'ee_delta.parquet', compression='zstd')
-        except Exception as exc:
-            self.result.setdefault('failure_reasons', []).append(f'Parquet export failed: {exc}')

@@ -1,32 +1,29 @@
 """Select a T05-only hammer variant without changing the official library."""
 from collection_pipeline.resource_paths import expand_path as _public_path, load as _public_load, loads as _public_loads
 from pathlib import Path as _PublicPath
+from hashlib import sha256
 import os
 from pathlib import Path
 HAMMER_SCALE = 2.0
 HAMMER_EXTENTS_M = tuple((value * HAMMER_SCALE for value in (0.0587, 0.1588, 0.0145)))
-ROOT = Path(__file__).resolve().parents[1]
-HAMMER_VARIANT_DIR = ROOT / f'assets/variants/hammer_red_head_{round(HAMMER_SCALE * 100):03d}/00000'
+ASSET_ROOT = _PublicPath(__file__).resolve().parents[1] / 'assets'
+HAMMER_VARIANT_DIR = ASSET_ROOT / f'variants/hammer_red_head_{round(HAMMER_SCALE * 100):03d}/00000'
 HAMMER_FACE_FILE = HAMMER_VARIANT_DIR / 'strike_face.json'
 
 def prepare_t05_assets(repo, *, upright=False):
     from core.common.asset_paths import asset_root
-    overlay = _PublicPath(_public_path('${XICLBENCH_TASK_ASSET_ROOT}'))
+    cache = _PublicPath(_public_path('${XICLBENCH_TASK_ASSET_ROOT}')).parent / 'hammer_overlays'
     source = asset_root(repo)
-    if source == overlay.resolve():
+    if source.parent == cache.resolve():
         if upright:
-            prepare_rack_assets(overlay)
-        return overlay
+            prepare_rack_assets(source)
+        return source
     variant = HAMMER_VARIANT_DIR
+    location_digest = sha256(os.fsencode(source) + b'\0' + os.fsencode(variant.resolve())).hexdigest()
+    overlay = cache / location_digest
     for name in ('object.usdz', 'metadata.json'):
         if not (variant / name).is_file():
             raise FileNotFoundError(variant / name)
-    selected = overlay / 'Object/RoboDojo/Rigid/hammer/00000'
-    previous_variants = [ROOT / f'assets/variants/hammer_red_head_{s}/00000' for s in ('130', '150')]
-    if selected.is_symlink() and selected.resolve() in [p.resolve() for p in previous_variants] and (selected.resolve() != variant.resolve()):
-        replacement = selected.with_name('.00000.selected')
-        replacement.symlink_to(variant, target_is_directory=True)
-        replacement.replace(selected)
 
     def link(path, target):
 
@@ -49,11 +46,11 @@ def prepare_t05_assets(repo, *, upright=False):
                 if not existing.is_symlink() or not same_target(existing, entry):
                     raise RuntimeError(f'Conflicting native Geometry entry: {existing}')
             return
-        if path.is_symlink() or path.exists():
+        try:
+            path.symlink_to(target, target_is_directory=target.is_dir())
+        except FileExistsError:
             if not same_target(path, target):
                 raise RuntimeError(f'Conflicting T05 asset overlay: {path}')
-        else:
-            path.symlink_to(target, target_is_directory=target.is_dir())
     (current_source, current_overlay) = (source, overlay)
     for selected in ('Object', 'RoboDojo', 'Rigid', 'hammer', '00000'):
         current_overlay.mkdir(parents=True, exist_ok=True)
@@ -66,6 +63,7 @@ def prepare_t05_assets(repo, *, upright=False):
             current_source = current_source / selected
             current_overlay = current_overlay / selected
     os.environ['ROBODOJO_ASSET_ROOT'] = str(overlay)
+    os.environ['ASSETS_PATH'] = str(overlay)
     if upright:
         prepare_rack_assets(overlay)
     return overlay
@@ -87,7 +85,7 @@ def prepare_rack_assets(overlay):
         raise RuntimeError('Missing private Geometry asset overlay')
     target = parent / 't05_hammer_rack/00000'
     target.mkdir(parents=True, exist_ok=True)
-    design = ROOT / 'assets/variants/hammer_head_u_cradle'
+    design = ASSET_ROOT / 'variants/hammer_head_u_cradle'
     shutil.copyfile(design / 'rack.usda', target / 'object.usd')
     parts = _public_loads((design / 'geometry.json').read_text())['rack_parts']
     low = np.min([np.array(p['center']) - np.array(p['size']) / 2 for p in parts], axis=0)

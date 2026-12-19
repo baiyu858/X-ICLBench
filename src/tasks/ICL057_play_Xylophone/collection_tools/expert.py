@@ -626,10 +626,6 @@ class ExpertEpisode(Episode):
             candidates.append(candidate)
         if not candidates:
             raise RuntimeError('No table-clear mallet pinch geometry')
-        distances = (0.055, 0.035, 0.045, 0.05, 0.04, 0.06, 0.03, 0.065)
-        tilts = (0.0, 25.0, -25.0, 40.0, -40.0, 60.0, -60.0, 75.0, -75.0)
-        if getattr(getattr(self, 'args', None), 'hard_episode_index', -1) >= 50:
-            distances = (0.055, 0.05, 0.06, 0.045, 0.04, 0.035, 0.03, 0.065)
         profile = strategy_for(getattr(getattr(self, 'args', None), 'hard_episode_index', -1))
         distances = profile['distances']
         tilts = profile['tilts']
@@ -1026,7 +1022,8 @@ class ExpertEpisode(Episode):
             after = np.array(state['position_m'])
             (_, actual_rotation) = self.pose()
             bounds = after + np.asarray(_public_loads((Path(__file__).resolve().parents[1] / 'assets/objects/mallet/00000/metadata.json').read_text())['geometry']['aligned_bbox']['vertices']) * self.scale @ actual_rotation.T
-            bottom = float(bounds[:, 2].min())
+            # Rotated bounding-box corners can extend below the actual mallet.
+            bottom = float(after[2] + np.min(self._mallet_collision_vertices @ actual_rotation[2]))
             table_z = float(self.layout_item['default_pos'][2])
             drift = float(np.linalg.norm(after - before))
             speed = float(np.linalg.norm(state['linear_velocity_m_s']))

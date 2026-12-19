@@ -23,7 +23,7 @@
     "native_curobo": "src/core/common/native_curobo.py",
     "native_recording": "src/core/common/native_recording.py",
     "native_x5": "src/core/common/native_x5.py",
-    "official_environment": "src/core/common/compatibility/official_environment/3124bc01101d/official_environment.py",
+    "official_environment": "src/core/common/official_environment.py",
     "official_launch": "src/core/common/official_launch.py",
     "official_scene": "src/core/common/official_scene.py",
     "table_appearance": "src/core/common/table_appearance.py",

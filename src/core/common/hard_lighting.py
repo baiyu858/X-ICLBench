@@ -71,7 +71,7 @@ def sample_colored_fill_light(assignment, seed):
         name = assignment['color_name']
         if name not in HARD_LIGHT_COLORS or list(assignment['color_rgb']) != list(HARD_LIGHT_COLORS[name]):
             raise ValueError('Lighting color name and RGB disagree')
-    return dict(assignment, seed=seed, prim_path=ICL053_DOME_PATH, application='icl053_hdr_dome', native_lights_modified=True, lighting_profile=ICL053_LIGHTING_POLICY, intensity=1000.0, exposure_ev=0.0, texture='Background/brown_photostudio_02_4k.hdr', enable_color_temperature=False)
+    return dict(assignment, seed=seed, prim_path=ICL053_DOME_PATH, application='icl053_hdr_dome', native_lights_modified=True, lighting_profile=ICL053_LIGHTING_POLICY, intensity=ICL053_INTENSITY, exposure_ev=ICL053_EXPOSURE_EV, texture=ICL053_TEXTURE, enable_color_temperature=ICL053_ENABLE_COLOR_TEMPERATURE)
 
 def apply_colored_fill_light(stage, plan):
     """Compatibility entry for tasks that previously added a directional fill."""
@@ -80,6 +80,24 @@ def apply_colored_fill_light(stage, plan):
     return apply_icl053_lighting(stage, plan, native)
 ICL053_LIGHTING_POLICY = 'icl053_dome1000_preserve_room_v3'
 ICL053_DOME_PATH = '/World/SharedHardICL053Light'
+ICL053_INTENSITY = 1000.0
+ICL053_EXPOSURE_EV = 0.0
+ICL053_TEXTURE = 'Background/brown_photostudio_02_4k.hdr'
+ICL053_ENABLE_COLOR_TEMPERATURE = False
+
+def planned_lighting(assignment):
+    color = assignment['color_rgb'] if assignment['enabled'] else [1.0, 1.0, 1.0]
+    return dict(prim_path=ICL053_DOME_PATH, type='dome', policy_version=ICL053_LIGHTING_POLICY,
+                intensity=ICL053_INTENSITY, exposure_ev=ICL053_EXPOSURE_EV,
+                texture=ICL053_TEXTURE, color_name=assignment['color_name'], color_rgb=list(color))
+
+def validate_planned_lighting(plan, episode_index, batch_seed):
+    assignment = hard_lighting_assignment(episode_index, batch_seed)
+    if (plan['lighting_generalization'] != assignment or
+            plan['lighting'] != [planned_lighting(assignment)]):
+        raise ValueError('Hard scene samplers must use the shared lighting plan')
+    return assignment
+
 
 def resolve_icl053_texture():
     import os
@@ -88,14 +106,18 @@ def resolve_icl053_texture():
     if not root:
         from env import global_configs
         root = global_configs.ASSETS_PATH
-    texture = (Path(root).expanduser() / 'Background/brown_photostudio_02_4k.hdr').resolve()
+    texture = (Path(root).expanduser() / ICL053_TEXTURE).resolve()
     if not texture.is_file():
         raise FileNotFoundError(f'ICL053 lighting HDR not found: {texture}')
     return texture
 
 def apply_icl053_lighting(stage, assignment, native_light_paths):
     """Match ICL053's HDR dome; author only inside the caller's owned layer."""
-    from pxr import UsdLux, Gf, Sdf
+    from pxr import UsdGeom, UsdLux, Gf, Sdf
+    expected_color = HARD_LIGHT_COLORS.get(assignment['color_name']) if assignment['enabled'] else None
+    if (assignment['enabled'] and (expected_color is None or list(assignment['color_rgb']) != list(expected_color))
+            or not assignment['enabled'] and assignment['color_name'] != 'native'):
+        raise ValueError('Lighting color must match a shared palette entry')
     texture = resolve_icl053_texture()
     if stage.GetPrimAtPath(COLOR_LIGHT_PATH):
         stage.RemovePrim(COLOR_LIGHT_PATH)
@@ -118,13 +140,19 @@ def apply_icl053_lighting(stage, assignment, native_light_paths):
             prim.SetActive(False)
     dome = UsdLux.DomeLight.Define(stage, ICL053_DOME_PATH)
     dome.GetPrim().SetActive(True)
+    UsdGeom.Xformable(dome.GetPrim()).MakeMatrixXform().Set(Gf.Matrix4d(1.0))
     color = assignment['color_rgb'] if assignment['enabled'] else [1.0, 1.0, 1.0]
-    dome.CreateIntensityAttr(1000.0)
-    dome.CreateExposureAttr(0.0)
+    dome.CreateIntensityAttr(ICL053_INTENSITY)
+    dome.CreateExposureAttr(ICL053_EXPOSURE_EV)
     dome.CreateColorAttr(Gf.Vec3f(*color))
-    dome.CreateEnableColorTemperatureAttr(False)
+    dome.CreateEnableColorTemperatureAttr(ICL053_ENABLE_COLOR_TEMPERATURE)
     dome.CreateTextureFileAttr(Sdf.AssetPath(str(texture)))
-    record = dict(prim_path=ICL053_DOME_PATH, type='dome', policy_version=ICL053_LIGHTING_POLICY, color_name=assignment.get('color_name', 'native'), color_rgb=list(color), actual_intensity=float(dome.GetIntensityAttr().Get()), actual_exposure_ev=float(dome.GetExposureAttr().Get()), actual_color_rgb=list(dome.GetColorAttr().Get()), actual_enable_color_temperature=False, texture=str(texture), texture_sha256=hashlib.sha256(texture.read_bytes()).hexdigest(), disabled_native_lights=disabled, preserved_native_lights=preserved)
-    if record['actual_intensity'] != 1000.0 or record['actual_color_rgb'] != list(color):
+    record = dict(prim_path=ICL053_DOME_PATH, type='dome', policy_version=ICL053_LIGHTING_POLICY, color_name=assignment.get('color_name', 'native'), color_rgb=list(color), actual_intensity=float(dome.GetIntensityAttr().Get()), actual_exposure_ev=float(dome.GetExposureAttr().Get()), actual_color_rgb=list(dome.GetColorAttr().Get()), actual_enable_color_temperature=bool(dome.GetEnableColorTemperatureAttr().Get()), texture=str(texture), texture_sha256=hashlib.sha256(texture.read_bytes()).hexdigest(), disabled_native_lights=disabled, preserved_native_lights=preserved)
+    if (record['actual_intensity'] != ICL053_INTENSITY
+            or record['actual_exposure_ev'] != ICL053_EXPOSURE_EV
+            or record['actual_color_rgb'] != list(color)
+            or record['actual_enable_color_temperature'] != ICL053_ENABLE_COLOR_TEMPERATURE
+            or dome.GetTextureFileAttr().Get().path != str(texture)
+            or not dome.GetPrim().IsActive()):
         raise RuntimeError('ICL053 lighting readback failed')
     return record

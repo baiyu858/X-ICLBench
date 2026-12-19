@@ -7,81 +7,16 @@ from collection_pipeline.resource_paths import expand_path as _public_path, load
 from pathlib import Path as _PublicPath
 import math
 import copy
-import hashlib
-import json
 import re
 import sys
-from dataclasses import asdict, dataclass
+from dataclasses import asdict
 from contextlib import contextmanager
 from pathlib import Path
-from core.common.camera_profile import OFFICIAL_CAMERA_POSITION, OFFICIAL_CAMERA_QUATERNION, OFFICIAL_FOCAL_LENGTH, OFFICIAL_HORIZONTAL_APERTURE, OFFICIAL_VERTICAL_APERTURE, OFFICIAL_RESOLUTION, OFFICIAL_SENSOR_FPS
-CAMERA_TYPE = 'ego2sim_official_visual_only'
+from core.common.camera_profile import (
+    CameraProfile, DEFAULT_CAMERA_PROFILE, configure_cameras, register_camera_type,
+)
 CLEAN_TABLE_COLOR_RGB = (0.352332, 0.250585, 0.149786)
 CLEAN_TABLE_COLOR_SOURCE = 'ICL011_plug_in_charger/reports/expert/episode002/result.json:visual_overrides.color_rgb'
-
-@dataclass(frozen=True)
-class CameraProfile:
-    position: tuple = OFFICIAL_CAMERA_POSITION
-    quaternion_wxyz: tuple = OFFICIAL_CAMERA_QUATERNION
-    resolution: tuple = OFFICIAL_RESOLUTION
-    focal_length_mm: float = OFFICIAL_FOCAL_LENGTH
-    horizontal_aperture_mm: float = OFFICIAL_HORIZONTAL_APERTURE
-    vertical_aperture_mm: float = OFFICIAL_VERTICAL_APERTURE
-    clipping_range_m: tuple = (0.03, 10.0)
-    fps: int | None = OFFICIAL_SENSOR_FPS
-    camera_name: str = 'cam_head'
-    native_camera: bool = False
-
-    def __post_init__(self):
-        for name in ('position', 'quaternion_wxyz', 'resolution', 'clipping_range_m'):
-            object.__setattr__(self, name, tuple(getattr(self, name)))
-        for (value, size) in ((self.position, 3), (self.quaternion_wxyz, 4), (self.clipping_range_m, 2)):
-            if len(value) != size or not all((math.isfinite(x) for x in value)):
-                raise ValueError('Invalid camera pose or clipping range')
-        if sum((x * x for x in self.quaternion_wxyz)) < 1e-12:
-            raise ValueError('Camera quaternion must be nonzero')
-        if len(self.resolution) != 2 or any((not isinstance(x, int) or x <= 0 for x in self.resolution)):
-            raise ValueError('Camera resolution must contain two positive integers')
-        if self.fps is not None and (not isinstance(self.fps, int) or self.fps <= 0):
-            raise ValueError('Camera FPS must be a positive integer')
-        if not 0 < self.clipping_range_m[0] < self.clipping_range_m[1]:
-            raise ValueError('Invalid camera clipping range')
-        if any((not math.isfinite(x) or x <= 0 for x in (self.focal_length_mm, self.horizontal_aperture_mm, self.vertical_aperture_mm))):
-            raise ValueError('Camera optics must be positive finite lengths')
-        if not re.fullmatch('[A-Za-z_][A-Za-z0-9_]*', self.camera_name):
-            raise ValueError('Invalid camera name')
-
-    @property
-    def camera_type(self):
-        if self == DEFAULT_CAMERA_PROFILE:
-            return CAMERA_TYPE
-        digest = hashlib.sha256(json.dumps(asdict(self), sort_keys=True).encode()).hexdigest()[:16]
-        return CAMERA_TYPE + '_' + digest
-DEFAULT_CAMERA_PROFILE = CameraProfile()
-
-def configure_cameras(config, profile=DEFAULT_CAMERA_PROFILE):
-    """Change only camera settings; keep robot, scene, task and physics configs."""
-    if profile.camera_name not in config.camera:
-        raise ValueError(f'Official config has no camera {profile.camera_name}')
-    head = config.camera[profile.camera_name].camera
-    if not profile.native_camera:
-        head.type = profile.camera_type
-    head.pos = list(profile.position)
-    norm = math.sqrt(sum((x * x for x in profile.quaternion_wxyz)))
-    head.ori = [x / norm for x in profile.quaternion_wxyz]
-    if profile.native_camera:
-        if 'default_frequency' not in config.camera:
-            config.camera.default_frequency = None
-    else:
-        config.camera.default_frequency = profile.fps
-    return config
-
-def register_camera_type(profile=DEFAULT_CAMERA_PROFILE):
-    if profile.native_camera:
-        return None
-    from env.camera_manager.camera_manager import REAL_MAP
-    REAL_MAP[profile.camera_type] = {'resolution': tuple(profile.resolution), 'focal_length': profile.focal_length_mm / 10, 'horizontal_aperture': profile.horizontal_aperture_mm / 10, 'vertical_aperture': profile.vertical_aperture_mm / 10, 'clipping_range': tuple(profile.clipping_range_m)}
-    return profile.camera_type
 
 def load_official_config(repo, task_name, gpu, seed, *, embodiment='arx_x5', camera_profile=DEFAULT_CAMERA_PROFILE, enable_scene_query_support=False, capture_depth=False):
     """Load the task's native configs, changing only runtime selection and cameras."""

@@ -72,7 +72,9 @@ def run_episode(args, output, layout, routes, gpu_selection=None, session=None):
             sdk = Path(os.environ.get('ROBODOJO_ISAACLAB_ROOT', _public_path('${ROBODOJO_ROOT}/third_party/IsaacLab')))
             sdk_options = {'isaaclab_root': sdk} if (sdk / 'apps/isaaclab.python.headless.rendering.kit').is_file() else {}
             result['isaaclab_sdk_root'] = str(sdk) if sdk_options else str(repo / 'third_party/IsaacLab')
-            app = launch_official_app(repo, gpu_selection['physical_gpu'] if gpu_selection else args.render_gpu, isolate_cuda=bool(gpu_selection), gpu_selection=gpu_selection, **sdk_options)
+            app = launch_official_app(repo, gpu_selection['physical_gpu'] if gpu_selection else args.render_gpu,
+                                      isolate_cuda=bool(gpu_selection), gpu_selection=gpu_selection,
+                                      extra_kit_args='--/validate/p2p/enabled=false', **sdk_options)
             session.app = app
             mark('kit_launch_returned')
             for _ in range(8):
@@ -237,6 +239,7 @@ def run_episode(args, output, layout, routes, gpu_selection=None, session=None):
         stream = (output / 'trajectory.jsonl').open('w')
         ep.video_index = frame_index
         ep.trajectory = stream
+        ep.previous_ee_pose = {}
         ep.step_count = 0
         ep.frame_count = 0
         ep.stability_samples = deque(maxlen=122)
@@ -435,7 +438,7 @@ def run_episode(args, output, layout, routes, gpu_selection=None, session=None):
             result.update(success=False, collection_status='camera_smoke_completed', failure_reasons=['diagnostic_only_not_a_complete_sorting_episode'])
         writer.close()
         result['storage_profile'] = SCHEMA_VERSION
-        result['dataset_files'] = ['trajectory.jsonl', 'joint.parquet', 'ee_pose.parquet', 'ee_delta.parquet', 'depth.parquet']
+        result['dataset_files'] = ['trajectory.jsonl', 'joint.parquet', 'ee_pose.parquet', 'ee_delta.parquet', 'depth.parquet', 'camera_pose.jsonl', 'modalities.json']
         persist('runtime_result.json', json.dumps(result, indent=2) + '\n')
         return result
     except BaseException as exc:

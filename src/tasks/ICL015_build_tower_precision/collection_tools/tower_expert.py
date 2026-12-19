@@ -32,6 +32,15 @@ class PlanningFailure(RuntimeError):
 def device_failure(error):
     return any((k in str(error).lower() for k in ('cuda error', 'out of memory', 'illegal memory', 'device-side')))
 
+def grasp_rank(preferences, arm_index, descriptor):
+    candidate = dict(descriptor, arm=arm_index)
+    for rank, old in enumerate(preferences):
+        if bool(old.get('direct_turnover')) != bool(descriptor.get('direct_turnover')):
+            continue
+        if all(abs(float(candidate.get(key, 0.0)) - float(value)) < 1e-6 for key, value in old.items()):
+            return rank
+    return len(preferences)
+
 def task_grasp_rank(label, preferences, arm_index, descriptor):
     rank = grasp_rank(preferences, arm_index, descriptor)
     if label == 'support_b':

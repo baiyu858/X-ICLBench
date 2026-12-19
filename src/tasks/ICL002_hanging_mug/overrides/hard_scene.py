@@ -12,7 +12,7 @@ import math
 from pathlib import Path
 import numpy as np
 from core.common.distractor_assets import DEFAULT_CATALOG, asset_allowed_in_split, load_distractor_catalog
-from core.common.hard_lighting import hard_lighting_assignment
+from core.common.hard_lighting import ICL053_LIGHTING_POLICY, hard_lighting_assignment, planned_lighting, validate_planned_lighting
 from core.common.table_appearance import HARD_TABLE_STYLES, sample_table_appearance
 POLICY_VERSION = 'shared_hard_scene_v5_icl053_room_lighting'
 HARD_ROOT = '/World/SharedHardDistractors'
@@ -48,6 +48,8 @@ class HardSceneConfig:
         if not isinstance(self.table_styles, (tuple, list)) or not self.table_styles or any((s not in HARD_TABLE_STYLES for s in self.table_styles)) or (len(set(self.table_styles)) != len(self.table_styles)):
             raise ValueError('Hard table styles must be a unique nonempty subset of the shared six')
         object.__setattr__(self, 'table_styles', tuple(self.table_styles))
+        if tuple(self.light_intensity_scale) != (1.0, 1.0) or tuple(self.light_exposure_ev) != (0.0, 0.0) or self.light_rotation_jitter_deg != 0.0:
+            raise ValueError('Hard lighting parameters are fixed by shared_runtime.hard_lighting')
         for (name, minimum, integer) in (('light_intensity_scale', 0.01, False), ('light_exposure_ev', None, False), ('distractor_count', 0, True), ('distractor_scale', 0.01, False)):
             object.__setattr__(self, name, _range(getattr(self, name), name, minimum=minimum, integer=integer))
         for name in ('clearance_m', 'light_rotation_jitter_deg'):
@@ -103,8 +105,7 @@ def sample_hard_scene(seed, *, episode_index, batch_seed=0, table_bounds_xy, tab
     table_rng = _rng(seed, 'table')
     style = str(table_rng.choice(config.table_styles))
     appearance = sample_table_appearance(seed, {'styles': [style]})
-    from core.common.hard_lighting import ICL053_DOME_PATH, ICL053_LIGHTING_POLICY
-    lights = [dict(prim_path=ICL053_DOME_PATH, type='dome', policy_version=ICL053_LIGHTING_POLICY, intensity=1000.0, exposure_ev=0.0, texture='Background/brown_photostudio_02_4k.hdr', color_name=lighting_assignment['color_name'], color_rgb=lighting_assignment['color_rgb'] if lighting_assignment['enabled'] else [1.0, 1.0, 1.0])]
+    lights = [planned_lighting(lighting_assignment)]
     rng = _rng(seed, 'distractors')
     catalog = load_distractor_catalog(config.catalog_path) if config.distractor_count[1] else None
     if config.distractor_asset_ids and catalog is not None:
@@ -134,7 +135,7 @@ def sample_hard_scene(seed, *, episode_index, batch_seed=0, table_bounds_xy, tab
         else:
             raise ValueError(f"No nonoverlapping location for {asset['id']}; episode rejected")
         placed.append(dict(asset=asset, scale=scale, size_m=size.tolist(), position_xyz_m=[*center.tolist(), float(tabletop_z)], yaw_deg=float(rng.uniform(-180, 180)), footprint_radius_m=radius))
-    plan = dict(policy_version=POLICY_VERSION, seed=seed, split='hard', status='planned', config=asdict(config), table=appearance, lighting=lights, lighting_profile='icl053_dome1000_preserve_room_v3', lighting_generalization=lighting_assignment, distractors=placed, catalog=None if catalog is None else {k: catalog[k] for k in ('path', 'sha256', 'schema_version')}, placement=dict(table_bounds_xy=bounds, tabletop_z=tabletop_z, protected_regions=regions), perturbations=['table_appearance', 'visual_distractors'] + (['rgb_lighting'] if lighting_assignment['enabled'] else []), distractor_physics='visual_only_no_collisions', capture_contract='shared five RGB + joint/ee_pose/ee_delta + uint16-mm depth Parquet')
+    plan = dict(policy_version=POLICY_VERSION, seed=seed, split='hard', status='planned', config=asdict(config), table=appearance, lighting=lights, lighting_profile=ICL053_LIGHTING_POLICY, lighting_generalization=lighting_assignment, distractors=placed, catalog=None if catalog is None else {k: catalog[k] for k in ('path', 'sha256', 'schema_version')}, placement=dict(table_bounds_xy=bounds, tabletop_z=tabletop_z, protected_regions=regions), perturbations=['table_appearance', 'visual_distractors'] + (['rgb_lighting'] if lighting_assignment['enabled'] else []), distractor_physics='visual_only_no_collisions', capture_contract='shared five RGB + joint/ee_pose/ee_delta + uint16-mm depth Parquet')
     plan['plan_sha256'] = hashlib.sha256(json.dumps(plan, sort_keys=True).encode()).hexdigest()
     return plan
 
@@ -173,6 +174,7 @@ def apply_hard_scene(env, output_dir, seed, *, episode_index, batch_seed=0, tabl
     light_paths = [str(p.GetPath()) for p in stage.Traverse() if p.HasAPI(UsdLux.LightAPI) and float(UsdLux.LightAPI(p).GetIntensityAttr().Get() or 0.0) > 0 and (not str(p.GetPath()).startswith(HARD_ROOT + '/'))]
     sampler = sample_hard_scene if scene_sampler is None else scene_sampler
     plan = sampler(seed, episode_index=episode_index, batch_seed=batch_seed, table_bounds_xy=table_bounds_xy, tabletop_z=tabletop_z, protected_regions=protected_regions, light_paths=light_paths, config=config)
+    lighting_assignment = validate_planned_lighting(plan, episode_index, batch_seed)
     output.mkdir(parents=True, exist_ok=True)
     if stage.GetPrimAtPath(HARD_ROOT):
         raise ValueError(f'Reserved Hard prim namespace already exists: {HARD_ROOT}')
@@ -197,7 +199,7 @@ def apply_hard_scene(env, output_dir, seed, *, episode_index, batch_seed=0, tabl
             if plan['table']['texture_file']:
                 plan['applied_table']['texture_sha256'] = file_sha256(output / plan['table']['texture_file'])
             from core.common.hard_lighting import apply_icl053_lighting
-            plan['lighting'] = [apply_icl053_lighting(stage, plan['lighting_generalization'], light_paths)]
+            plan['lighting'] = [apply_icl053_lighting(stage, lighting_assignment, light_paths)]
             UsdGeom.Xform.Define(stage, HARD_ROOT)
             for (index, item) in enumerate(plan['distractors']):
                 item['prim_path'] = f'{HARD_ROOT}/item_{index:03d}'

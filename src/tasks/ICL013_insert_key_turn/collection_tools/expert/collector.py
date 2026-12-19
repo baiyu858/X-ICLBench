@@ -65,7 +65,7 @@ def run_episode_with_app(args, app, selection):
         if result.get('human_correspondence'):
             result['dataset_files'] += ['human_correspondence.json', 'human_reference.png']
         if result.get('camera_videos'):
-            result['dataset_files'] += list(CAMERAS.values()) + ['video_frames.jsonl', 'modalities.json'] + [name + '.parquet' for name in TABLES]
+            result['dataset_files'] += list(CAMERAS.values()) + ['video_frames.jsonl', 'camera_pose.jsonl', 'modalities.json'] + [name + '.parquet' for name in TABLES]
         if getattr(args, 'hard', False):
             result['dataset_files'] += ['hard_scene.json', 'hard_scene_overrides.usda', 'distractor_catalog.json', 'hard_placement_preflight.json']
             if result.get('hard_scene', {}).get('table', {}).get('texture_file'):

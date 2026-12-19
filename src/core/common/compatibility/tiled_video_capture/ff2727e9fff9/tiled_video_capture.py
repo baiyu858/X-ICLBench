@@ -50,6 +50,9 @@ class RGBVideoRecorder:
         missing = [name for name in native_names if name not in names]
         if missing:
             raise RuntimeError(f'Required recording cameras unavailable: {missing}; found {names}')
+        if all_cameras and include_third_person:
+            from core.common.camera_profile import DEFAULT_CAMERA_PROFILE
+            DEFAULT_CAMERA_PROFILE.validate_five_camera_recording(task_env, camera_name, fps)
         self._native_camera_names = native_names
         self._camera_ids = [names.index(name) for name in native_names]
         self._imageio = imageio

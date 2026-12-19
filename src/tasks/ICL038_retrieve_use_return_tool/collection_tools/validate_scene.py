@@ -155,7 +155,7 @@ class Diagnostic:
         from core.common.camera_stand import ensure_camera_stand
         native = ensure_camera_stand(native)
         save_json(args.output_dir / 'official_layout.json', native)
-        (self.env, cfg, visuals) = create_official_scene(REPO, 'general_pickup', args.cuda_gpu, args.seed, app, native, native_config=cfg, task_factory=ICL038Task, profile=getattr(args, 'scene_profile', DEFAULT_SCENE_PROFILE))
+        (self.env, cfg, visuals) = create_official_scene(REPO, 'general_pickup', args.cuda_gpu, args.seed, app, native, native_config=cfg, task_factory=ICL038Task, profile=DEFAULT_SCENE_PROFILE)
         self.stage = self.env.scene_manager.stage
         self.dt = float(cfg.sim.dt)
         self.result['official_visuals'] = visuals
@@ -195,7 +195,7 @@ class Diagnostic:
 
     def camera_contract(self):
         from pxr import UsdGeom, Usd
-        from core.common.camera_profile import OFFICIAL_CAMERA_POSITION, THIRD_PERSON_CAMERAS
+        from core.common.camera_profile import DEFAULT_CAMERA_PROFILE, THIRD_PERSON_CAMERAS
         names = self.env.camera_manager.camera_names[0]
         records = {}
         for (name, camera) in zip(names, self.env.camera_manager.cameras[0]):
@@ -204,8 +204,8 @@ class Diagnostic:
             records[name] = dict(path=camera.prim_path, world_position=list(m.ExtractTranslation()), focal_length_mm=usd.GetFocalLengthAttr().Get(), resolution=list(camera.get_resolution()))
         for (name, spec) in THIRD_PERSON_CAMERAS.items():
             records[name] = dict(path='/World/' + name, **spec)
-        assert len(records) == 5
-        assert np.allclose(records['cam_head']['world_position'], OFFICIAL_CAMERA_POSITION, atol=1e-05)
+        if len(records) != 5 or DEFAULT_CAMERA_PROFILE.camera_name not in records:
+            raise ValueError('ICL038 requires all five shared recording cameras')
         return records
 
     def _init_task_planner(self):

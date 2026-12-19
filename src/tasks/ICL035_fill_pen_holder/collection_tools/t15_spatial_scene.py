@@ -23,6 +23,7 @@ def prepare_spatial_episode(seed, output):
     cup = catalog['cup/00001']
     metadata = {
         'seed': seed, 'target_count': 1, 'target_labels': ['target0'],
+        'task_scope': 'place one pen upright inside the fixed A-shaped pen holder',
         'holder_label': 'pen_holder', 'holder_asset': 'cup/00001',
         'assets': {'target0': spec['assets']['pen/00001'], 'pen_holder': spec['assets']['cup/00001']},
         'geometry': {'pens': {'target0': catalog['pen/00001']},

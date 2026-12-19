@@ -235,7 +235,7 @@ def main():
         a.gpu_selection = None
         if a.run_isaac and (not a.unisolated):
             from core.common.gpu_identity import resolve_gpu_selection
-            a.gpu_selection = resolve_gpu_selection(a.render_gpu)
+            a.gpu_selection = resolve_gpu_selection(a.render_gpu, graphics_order='kit_pci')
             a.render_gpu = a.gpu_selection['cuda_gpu']
         return collect(a, out)
     finally:

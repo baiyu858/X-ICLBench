@@ -629,7 +629,7 @@
       "pivot": "bottom_center",
       "up_axis": "Z",
       "meters_per_unit": 1,
-      "sha256": "337a768365dacadadbfd877218491e2308c063b957b2492da9ade3bf28ebc2e5",
+      "sha256": "1da5d57254d60ad4ee75545441ff2a0fa2e132adbe274b9997450a8cec59a5a8",
       "dependencies": {
         "models/peach_official/textures/image_0.png": "9103fb04164f49256a75c0048a5896071d03896555388b6e2cd8a7009653bb7b",
         "models/peach_official/textures/image_1.png": "329959a8a54589be867efa6ad912f7338ccbf729f43dba8eff4f3c5cc0888c31",

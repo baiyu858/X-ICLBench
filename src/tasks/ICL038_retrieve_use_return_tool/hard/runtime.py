@@ -142,6 +142,7 @@ def inspect_scene(episode):
         prim.GetReferences().AddReference(asset['resolved_path'])
         wrapper.GetRootLayer().Save()
         fidelity = assert_material_fidelity(asset['resolved_path'], wrapper_path, source_modules=asset.get('runtime_shader_modules'), candidate_modules=asset.get('runtime_shader_modules'))
+        episode.scene_assets.make_portable(wrapper_path.name)
         (low, high) = exact_visible_bounds(episode.stage, item['prim_path'])
         contacts.append(dict(asset_id=asset['id'], minimum_mesh_above_table_m=float(low[2] - episode.hard_plan['placement']['tabletop_z'])))
         bounds = episode.hard_plan['placement']['table_bounds_xy']
@@ -219,6 +220,7 @@ def product_grid():
     return product(range(4), range(3))
 
 class HardEpisode(clean.Episode):
+    backend_type = HardBackend
 
     def _init_task_planner(self):
         super()._init_task_planner()

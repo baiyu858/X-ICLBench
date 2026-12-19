@@ -101,9 +101,9 @@ def validate_live_initial_scene(episode, tolerance=0.001):
             fixed.append((path, aabb(*world_bounds(episode.stage, path))))
     table_depth = max((float(episode.tabletop_z - bounds(b)[0][2]) for b in boxes.values()))
     block_gap = min((float(box_gap(a, b)) for (a, b) in itertools.combinations(boxes.values(), 2)))
-    clutter_gap = min((float(box_gap(a, b)) for ((_, a), (_, b)) in itertools.combinations(clutter, 2)))
-    task_clutter = min((float(box_gap(a, b)) for a in boxes.values() for (_, b) in clutter))
-    fixed_gap = min((float(box_gap(a, b)) for a in list(boxes.values()) + [b for (_, b) in clutter] for (_, b) in fixed))
+    clutter_gap = min((float(box_gap(a, b)) for ((_, a), (_, b)) in itertools.combinations(clutter, 2)), default=None)
+    task_clutter = min((float(box_gap(a, b)) for a in boxes.values() for (_, b) in clutter), default=None)
+    fixed_gap = min((float(box_gap(a, b)) for a in list(boxes.values()) + [b for (_, b) in clutter] for (_, b) in fixed), default=None)
     contact_checks = []
     if getattr(episode.args, 'reference_session', None) is not None:
         from reference_support import visible_world_z
@@ -113,14 +113,14 @@ def validate_live_initial_scene(episode, tolerance=0.001):
             check = visible_world_z(episode.stage, obj.prim_path)
             check.update(label=str(obj.instance_config['label']), support_gap_m=check['minimum_z_m'] - episode.tabletop_z)
             contact_checks.append(check)
-        clutter_depth = max((float(episode.tabletop_z - x['minimum_z_m']) for x in contact_checks))
-        clutter_support_gap = max((float(x['support_gap_m']) for x in contact_checks))
+        clutter_depth = max((float(episode.tabletop_z - x['minimum_z_m']) for x in contact_checks), default=0.0)
+        clutter_support_gap = max((float(x['support_gap_m']) for x in contact_checks), default=0.0)
     else:
-        clutter_depth = max((float(episode.tabletop_z - bounds(b)[0][2]) for (_, b) in clutter))
+        clutter_depth = max((float(episode.tabletop_z - bounds(b)[0][2]) for (_, b) in clutter), default=0.0)
         clutter_support_gap = 0.0
     mesh_checks = []
-    clutter_separated = clutter_gap >= 0
-    if getattr(episode.args, 'reference_session', None) is not None and clutter_gap < 0:
+    clutter_separated = clutter_gap is None or clutter_gap >= 0
+    if getattr(episode.args, 'reference_session', None) is not None and not clutter_separated:
         from reference_mesh_contact import meshes, check_pair
         objects = {str(obj.instance_config['label']): obj for obj in episode.native_env.scene_manager.get_objects(env_ids=[0], object_type='geometry').values() if obj.instance_config.get('category') == 'reference_clutter'}
         mesh_cache = {}
@@ -132,7 +132,7 @@ def validate_live_initial_scene(episode, tolerance=0.001):
                     mesh_cache[name] = meshes(episode.stage, objects[name].prim_path)
             mesh_checks.append(dict(objects=[left, right], **check_pair(mesh_cache[left], mesh_cache[right])))
         clutter_separated = bool(mesh_checks) and all((x['passed'] for x in mesh_checks))
-    passed = max(table_depth, clutter_depth, clutter_support_gap) <= tolerance and block_gap >= -tolerance and clutter_separated and (min(task_clutter, fixed_gap) >= 0)
+    passed = max(table_depth, clutter_depth, clutter_support_gap) <= tolerance and block_gap >= -tolerance and clutter_separated and all(gap is None or gap >= 0 for gap in (task_clutter, fixed_gap))
     report = dict(passed=bool(passed), policy='reference_oriented_separation_actual_visible_surface_support_v3' if getattr(episode.args, 'reference_session', None) is not None else 'actual_initialized_scene_enclosing_geometry_v1', contact_tolerance_m=tolerance, maximum_block_table_overlap_m=max(0.0, table_depth), maximum_clutter_table_overlap_m=max(0.0, clutter_depth), maximum_clutter_support_gap_m=max(0.0, clutter_support_gap), clutter_contact_checks=contact_checks, minimum_block_pair_gap_m=block_gap, minimum_clutter_gap_m=clutter_gap, minimum_task_clutter_gap_m=task_clutter, minimum_fixed_geometry_gap_m=fixed_gap, clutter_mesh_narrow_phase=mesh_checks)
     (episode.args.output_dir / 'layout_intersection_check.json').write_text(json.dumps(report, indent=2) + '\n')
     if not passed:

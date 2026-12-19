@@ -11,10 +11,10 @@ from core.common.hard_lighting import build_hard_lighting_schedule, ICL053_LIGHT
 from core.common.table_appearance import HARD_TABLE_STYLES, sample_table_appearance
 from core.common.clutter_selection import TASK_POOLS, CURATED_CATALOG, clutter_config_for_episode, episode_split
 from core.common.distractor_assets import load_distractor_catalog, file_sha256
-ROOT = Path(__file__).resolve().parents[2]
+from ..layout_assets import ASSET_ROOT
 POLICY = 'icl062_shared_materials_clutter_train50_eval25_v2'
-CATALOG = ROOT / 'assets/hard/collection_catalog.json'
-EVAL_POOL = ROOT / 'assets/hard/collection_eval_pool.json'
+CATALOG = ASSET_ROOT / 'hard/collection_catalog.json'
+EVAL_POOL = ASSET_ROOT / 'hard/collection_eval_pool.json'
 STYLE_MAP = {'red_white_check': 'red_white_diamond', 'gray_white_check': 'sage_white_woven', 'yellow_white_check': 'yellow_white_woven', 'orange_yellow': 'beige', 'purple': 'purple', 'blue': 'blue'}
 
 def add_arguments(parser, *, batch=False):
@@ -28,10 +28,10 @@ def add_arguments(parser, *, batch=False):
 
 def ensure_collection_assets():
     """Adapt the prepared aniso-scaled props to the shared uniform-scale USD contract."""
-    source = _public_loads((ROOT / 'assets/hard/catalog.json').read_text())
-    sizes = _public_loads((ROOT / 'assets/hard/measured_asset_sizes.json').read_text())['dimensions_m']
+    source = _public_loads((ASSET_ROOT / 'hard/catalog.json').read_text())
+    sizes = _public_loads((ASSET_ROOT / 'hard/measured_asset_sizes.json').read_text())['dimensions_m']
     entries = []
-    directory = ROOT / 'assets/hard/collection_models'
+    directory = ASSET_ROOT / 'hard/collection_models'
     directory.mkdir(exist_ok=True)
     for entry in source['assets']:
         name = entry['id']
@@ -43,9 +43,9 @@ def ensure_collection_assets():
         if not path.exists() or path.read_text() != text:
             path.write_text(text)
         deps = {str(Path(k).relative_to('assets/hard')): v for (k, v) in entry['dependencies'].items()}
-        deps[str(path.relative_to(ROOT / 'assets/hard'))] = file_sha256(path)
-        entries.append(dict(id=name, label_zh=entry['label_zh'], kind='usd', path=str(path.relative_to(ROOT / 'assets/hard')), size_m=sizes[name], pivot='bottom_center', up_axis='Z', meters_per_unit=1, sha256=file_sha256(path), dependencies=deps, tags=['icl062', 'hard', 'train']))
-    data = dict(schema_version=1, policy=POLICY, assets=entries, source_catalog_sha256=file_sha256(ROOT / 'assets/hard/catalog.json'))
+        deps[str(path.relative_to(ASSET_ROOT / 'hard'))] = file_sha256(path)
+        entries.append(dict(id=name, label_zh=entry['label_zh'], kind='usd', path=str(path.relative_to(ASSET_ROOT / 'hard')), size_m=sizes[name], pivot='bottom_center', up_axis='Z', meters_per_unit=1, sha256=file_sha256(path), dependencies=deps, tags=['icl062', 'hard', 'train']))
+    data = dict(schema_version=1, policy=POLICY, assets=entries, source_catalog_sha256=file_sha256(ASSET_ROOT / 'hard/catalog.json'))
     text = json.dumps(data, ensure_ascii=False, indent=2) + '\n'
     if not CATALOG.exists() or CATALOG.read_text() != text:
         CATALOG.write_text(text)

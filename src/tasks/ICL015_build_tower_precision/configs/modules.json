@@ -9,7 +9,7 @@
     "curobo_planning": "src/core/common/curobo_planning.py",
     "curobo_scene": "src/core/common/curobo_scene.py",
     "distractor_assets": "src/core/common/distractor_assets.py",
-    "five_camera_dataset": "src/tasks/ICL015_build_tower_precision/overrides/five_camera_dataset.py",
+    "five_camera_dataset": "src/core/common/five_camera_dataset.py",
     "gpu_identity": "src/core/common/gpu_identity.py",
     "gpu_launch": "src/core/common/gpu_launch.py",
     "hard_lighting": "src/core/common/hard_lighting.py",

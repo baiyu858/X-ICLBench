@@ -122,7 +122,7 @@ class T02CuroboBackend(NativeCuroboBackend):
         episode.result['hard_self_collision_model'] = dict(policy='nonnegative native self-collision buffers; native exclusions preserved', sphere_topology_preserved=True, kinematics=copy.deepcopy(planner.robot_cfg['robot_cfg']['kinematics']))
         super().__init__(episode)
         if has_hard_scene(episode.metadata):
-            episode.result['planner_runtime_safety'] = dict(cuda_graph_capture=bool(getattr(planner, 'use_cuda_graph', True)), graph_route_search=True, isolated_joint_planner=True, scope='this T02 planner instance only', reason='keep pose and cspace metric buffers in separate planners')
+            episode.result['planner_runtime_safety'] = dict(cuda_graph_capture=bool(getattr(planner, 'use_cuda_graph', True)), joint_cuda_graph_capture=False, graph_route_search=True, isolated_joint_planner=True, scope='this T02 planner instance only', reason='use separate pose and joint planners and avoid CUDA Graph capture during joint trajectory metrics')
         episode.result['hard_global_route_search'] = bool(has_hard_scene(episode.metadata) and self.planner.use_graph_planner)
         episode.result['collision_scope'] = 'native cuRobo self/table and measured task/fixture/other-arm proxies; carried mug checked against table and proxy obstacles, with cup-holder box hits confirmed against its USD collision triangles; cup-holder proxy omitted during final peg threading and post-placement withdrawal, then checked by task success guards; released mug and hook fixture proxies omitted during withdrawal to permit brief contact'
 
@@ -255,11 +255,15 @@ class T02CuroboBackend(NativeCuroboBackend):
             if has_hard_scene(self.env.metadata):
                 self.refresh(index, None, phase)
                 original_model = self.planner.scene_model
+                original_cuda_graph = self.planner.use_cuda_graph
                 try:
                     self.planner.scene_model = self.active_scene
+                    # Joint trajectory metrics reported CUDA error 700 during graph capture.
+                    self.planner.use_cuda_graph = False
                     config = self.planner._build_motion_planner_cfg(1)
                 finally:
                     self.planner.scene_model = original_model
+                    self.planner.use_cuda_graph = original_cuda_graph
                 pose_planner = self.planner.motion_planner
                 joint_planner = type(pose_planner)(config)
                 self.planner.motion_planner = joint_planner

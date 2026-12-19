@@ -2,10 +2,12 @@
 from collection_pipeline.resource_paths import expand_path as _public_path, load as _public_load, loads as _public_loads
 from pathlib import Path as _PublicPath
 import argparse
+from contextlib import contextmanager
 from datetime import datetime
 import json
 import os
 from pathlib import Path
+import signal
 import sys
 import traceback
 ROOT = Path(__file__).resolve().parents[1]
@@ -13,6 +15,23 @@ os.environ['OPENBLAS_NUM_THREADS'] = '1'
 os.environ['MKL_NUM_THREADS'] = '1'
 os.environ.setdefault('OMP_NUM_THREADS', '4')
 os.environ.setdefault('SETUPTOOLS_SCM_PRETEND_VERSION', '0.0.0')
+
+@contextmanager
+def defer_startup_stop():
+    """Keep IsaacLab's SIGTERM handler from closing Kit during cuRobo warmup."""
+    stopped = False
+
+    def request_stop(_signum, _frame):
+        nonlocal stopped
+        stopped = True
+
+    previous = signal.signal(signal.SIGTERM, request_stop)
+    try:
+        yield
+    finally:
+        signal.signal(signal.SIGTERM, previous)
+    if stopped:
+        raise InterruptedError('Stop requested during ICL003 scene initialization')
 
 def main():
     scratch = _PublicPath(_public_path('${XICLBENCH_CACHE_ROOT}/ICL003_stack_blocks_three/.tmp'))
@@ -92,7 +111,8 @@ def main():
         app = launch_official_app(args.robodojo_root, args.render_gpu, gpu_selection=selection, isolate_cuda=True, extra_kit_args='--/log/file=' + str(args.output_dir / 'kit.log'))
         from episode import Episode
         episode = Episode.__new__(Episode)
-        episode.__init__(args, app, result, layout, provenance)
+        with defer_startup_stop():
+            episode.__init__(args, app, result, layout, provenance)
         episode.run()
     except BaseException as exc:
         result.update(success=False, error=f'{type(exc).__name__}: {exc}')

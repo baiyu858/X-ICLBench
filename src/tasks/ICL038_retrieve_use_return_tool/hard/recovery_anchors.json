@@ -1,0 +1,78 @@
+{
+  "0": {
+    "anchor_slot": 0,
+    "anchor_episode": "episode000",
+    "layout_variation": {
+      "version": 2,
+      "seed": 38000,
+      "variant": "cabinet_left",
+      "mirrored": false,
+      "cabinet_delta_xy_m": [
+        0.0,
+        0.0
+      ],
+      "board_delta_xy_m": [
+        0.0,
+        0.0
+      ],
+      "eraser_delta_xy_m": [
+        0.0,
+        0.0
+      ],
+      "variation_ranges_m": {
+        "cabinet_xy": [
+          0.02,
+          0.025
+        ],
+        "board_xy": [
+          0.02,
+          0.025
+        ],
+        "eraser_xy": [
+          0.01,
+          0.01
+        ]
+      },
+      "jitter_enabled": false,
+      "policy": "v163 sequence; swap physical arm roles for mirrored layouts"
+    }
+  },
+  "1": {
+    "anchor_slot": 7,
+    "anchor_episode": "episode001",
+    "layout_variation": {
+      "version": 2,
+      "seed": 138010,
+      "variant": "cabinet_right",
+      "mirrored": true,
+      "cabinet_delta_xy_m": [
+        0.000204497937853175,
+        0.0032036708344325877
+      ],
+      "board_delta_xy_m": [
+        0.01840315399131164,
+        -0.016889022518267433
+      ],
+      "eraser_delta_xy_m": [
+        -0.003261717758111944,
+        0.005590337486585151
+      ],
+      "variation_ranges_m": {
+        "cabinet_xy": [
+          0.02,
+          0.025
+        ],
+        "board_xy": [
+          0.02,
+          0.025
+        ],
+        "eraser_xy": [
+          0.01,
+          0.01
+        ]
+      },
+      "jitter_enabled": true,
+      "policy": "v163 sequence; swap physical arm roles for mirrored layouts"
+    }
+  }
+}

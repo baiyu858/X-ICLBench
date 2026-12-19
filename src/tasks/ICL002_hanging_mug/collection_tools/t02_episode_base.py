@@ -186,10 +186,13 @@ class T02EpisodeBase:
         translation = rotation(state['quaternion_wxyz']) @ offset
         arm.mark('approach_body')
         q = arm.robot.get_joint_positions()[arm.arm].copy()
-        fk = arm.kine.fk(q)
-        goal = arm.kine.solve(fk[:3, 3] + translation, fk[:3, :3], q, max_joint_step=0.08)
-        for _ in arm.move_joints(goal, seconds=0.3, grip=0.044):
-            self.step()
+        path = self.curobo_backend.plan_pose(arm.index, q, p + translation, r, arm.phase)
+        if np.max(np.abs(path[-1] - q)) > 0.08:
+            raise RuntimeError('No pinch-centering route within the 0.08 rad joint offset')
+        self.drive(arm._execute_path(path, seconds=0.3, grip=0.044))
+        tracking_error = np.max(np.abs(arm.robot.get_joint_positions()[arm.arm] - path[-1]))
+        if tracking_error > 0.05:
+            raise RuntimeError(f'Pinch centering joint tracking error {tracking_error:.6f} rad')
         (actual, _) = arm.pose()
         self.result['pinch_centering']['measured_tool_translation_m'] = (actual - p).tolist()
         self.result['pinch_centering']['tool_translation_error_m'] = float(np.linalg.norm(actual - p - translation))

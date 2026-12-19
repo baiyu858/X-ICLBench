@@ -6,28 +6,110 @@ from pathlib import Path
 import numpy as np
 CAMERAS = {'cam_head', 'cam_left_wrist', 'cam_right_wrist', 'cam_left_front', 'cam_right_front'}
 
-def export_trajectories(directory):
+def export_trajectories(directory, *, rows=None):
     import pyarrow as pa
     import pyarrow.parquet as pq
     directory = Path(directory)
-    rows = [_public_loads(line) for line in (directory / 'trajectory.jsonl').read_text().splitlines()]
+    if rows is None:
+        rows = [_public_loads(line) for line in (directory / 'trajectory.jsonl').read_text().splitlines() if line.strip()]
     if not rows:
         raise ValueError('Empty state trajectory')
+    def robot_for(row, side, index):
+        robots = row.get('robots')
+        if not isinstance(robots, list) or len(robots) != 2:
+            raise ValueError(f'Trajectory row {index} must contain exactly two robots')
+        labeled = [robot for robot in robots if robot.get('arm') == side]
+        if len(labeled) == 1:
+            return labeled[0]
+        if any(robot.get('arm') in ('left', 'right') for robot in robots):
+            raise ValueError(f'Trajectory row {index} has an incomplete arm mapping')
+        return robots[0 if side == 'left' else 1]
+
+    def vector(robot, key, side, filename, index, width):
+        value = robot.get(key)
+        if key == 'ee_pose_world_xyz_wxyz' and value is None:
+            value = robot.get('pose_world_xyz_wxyz')
+        if key == 'ee_delta_world_xyz_rotvec' and value is None:
+            from scipy.spatial.transform import Rotation
+            current_pose = np.asarray(robot.get('ee_pose_world_xyz_wxyz', robot.get('pose_world_xyz_wxyz')), dtype=float)
+            if index == 0:
+                value = np.zeros(6)
+            else:
+                previous_robot = robot_for(rows[index - 1], side, index - 1)
+                previous_pose = np.asarray(previous_robot.get('ee_pose_world_xyz_wxyz', previous_robot.get('pose_world_xyz_wxyz')), dtype=float)
+                current_rotation = Rotation.from_quat(np.roll(current_pose[3:], -1))
+                previous_rotation = Rotation.from_quat(np.roll(previous_pose[3:], -1))
+                value = np.r_[current_pose[:3] - previous_pose[:3], (current_rotation * previous_rotation.inv()).as_rotvec()]
+        if key == 'ee_delta_world_xyz_rotvec' and isinstance(value, dict):
+            value = [*value.get('translation_m', ()), *value.get('rotation_rad', ())]
+        array = np.asarray(value, dtype=float)
+        if array.shape != (width,) or not np.isfinite(array).all():
+            raise ValueError(f'Incomplete {side} {filename} at trajectory row {index}')
+        return array
+
+    timestamps = np.asarray([row.get('time_s', row.get('timestamp')) for row in rows], dtype=float)
+    if timestamps.shape != (len(rows),) or not np.isfinite(timestamps).all():
+        raise ValueError('Trajectory timestamps must be finite numbers')
     counts = {}
     for (filename, key, width) in [('joint.parquet', 'positions', None), ('ee_pose.parquet', 'ee_pose_world_xyz_wxyz', 7), ('ee_delta.parquet', 'ee_delta_world_xyz_rotvec', 6)]:
-        data = {'frame_idx': list(range(len(rows))), 'timestamp': [r['time_s'] for r in rows]}
+        data = {'frame_idx': list(range(len(rows))), 'timestamp': timestamps}
         for side in ('left', 'right'):
-            values = [next((robot for robot in row['robots'] if robot['arm'] == side))[key] for row in rows]
+            values = [vector(robot_for(row, side, row_index), key, side, filename, row_index, 8 if width is None else width) for row_index, row in enumerate(rows)]
             array = np.asarray(values, dtype=float)
-            if array.ndim != 2 or (width is not None and array.shape[1] != width) or (not np.isfinite(array).all()):
-                raise ValueError(f'Incomplete {side} {filename}')
-            if width is None and array.shape[1] != 8:
-                raise ValueError('Require all six arm joints and two finger joints per arm')
             for i in range(array.shape[1]):
                 data[f'{side}_{i}'] = array[:, i]
-        pq.write_table(pa.table(data), directory / filename, compression='zstd')
+        from core.common.nas_integrity import write_verified_table
+        write_verified_table(pa.table(data), directory / filename, compression='zstd')
         counts[filename] = len(rows)
     return counts
+
+
+def validate_trajectory_parquets(directory, *, expected_rows=None, expected_dt=None):
+    import pyarrow.parquet as pq
+    from scipy.spatial.transform import Rotation
+
+    directory = Path(directory)
+    tables = {}
+    timestamps = None
+    for (name, width) in (('joint', 8), ('ee_pose', 7), ('ee_delta', 6)):
+        table = pq.read_table(directory / f'{name}.parquet')
+        expected_columns = ['frame_idx', 'timestamp'] + [
+            f'{side}_{index}' for side in ('left', 'right') for index in range(width)
+        ]
+        if table.column_names != expected_columns:
+            raise ValueError(f'{name}.parquet has an unexpected schema')
+        if expected_rows is not None and table.num_rows != expected_rows:
+            raise ValueError(f'{name}.parquet has {table.num_rows} rows, expected {expected_rows}')
+        frame_indices = table['frame_idx'].to_pylist()
+        if frame_indices != list(range(table.num_rows)):
+            raise ValueError(f'{name}.parquet frame indices are incomplete')
+        table_times = table['timestamp'].to_numpy()
+        if not np.isfinite(table_times).all():
+            raise ValueError(f'{name}.parquet timestamps are invalid')
+        if expected_dt is not None and not np.allclose(
+            table_times, np.arange(table.num_rows) * expected_dt, rtol=0, atol=1e-8
+        ):
+            raise ValueError(f'{name}.parquet timestamps differ from the physics clock')
+        if timestamps is not None and not np.array_equal(table_times, timestamps):
+            raise ValueError('Trajectory Parquet timelines differ')
+        timestamps = table_times
+        if any(column.null_count or not np.isfinite(column.to_numpy()).all() for column in table.columns):
+            raise ValueError(f'{name}.parquet contains invalid values')
+        tables[name] = table
+
+    for side in ('left', 'right'):
+        poses = np.column_stack([tables['ee_pose'][f'{side}_{index}'].to_numpy() for index in range(7)])
+        deltas = np.column_stack([tables['ee_delta'][f'{side}_{index}'].to_numpy() for index in range(6)])
+        if not np.allclose(np.linalg.norm(poses[:, 3:], axis=1), 1.0, atol=1e-3):
+            raise ValueError(f'{side} end-effector quaternion is not normalized')
+        rotations = Rotation.from_quat(poses[:, [4, 5, 6, 3]])
+        expected = np.zeros((len(poses), 6))
+        expected[1:, :3] = np.diff(poses[:, :3], axis=0)
+        expected[1:, 3:] = (rotations[1:] * rotations[:-1].inv()).as_rotvec()
+        if not np.allclose(deltas, expected, atol=2e-5):
+            raise ValueError(f'{side} end-effector deltas differ from successive measured poses')
+    return tables
+
 
 def validate_dataset(directory, result, frames, steps):
     import pyarrow.parquet as pq

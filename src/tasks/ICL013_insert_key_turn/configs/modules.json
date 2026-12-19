@@ -24,7 +24,6 @@
     "official_environment": "src/core/common/official_environment.py",
     "official_launch": "src/core/common/official_launch.py",
     "official_scene": "src/core/common/official_scene.py",
-    "synchronized_parquet": "src/core/common/synchronized_parquet.py",
     "table_appearance": "src/core/common/table_appearance.py",
     "task_hard": "src/core/common/compatibility/task_hard/86114904402a/task_hard.py",
     "tiled_video_capture": "src/core/common/tiled_video_capture.py",

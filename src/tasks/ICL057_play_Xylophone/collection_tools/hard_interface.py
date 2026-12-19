@@ -7,7 +7,7 @@ import json
 from pathlib import Path
 import numpy as np
 from core.common.collection_guard import atomic_json
-from core.common.hard_lighting import build_partitioned_hard_lighting_schedule
+from core.common.hard_lighting import build_hard_lighting_schedule, hard_lighting_assignment
 from core.common.hard_scene import HardSceneConfig, POLICY_VERSION
 from core.common.official_scene import DEFAULT_SCENE_PROFILE
 from core.common.table_appearance import HARD_TABLE_STYLES
@@ -18,12 +18,7 @@ EVAL_POOL = ROOT / 'assets/collection_clutter/pool.json'
 COLLECTION_CATALOG = ROOT / 'assets/collection_clutter/catalog.json'
 
 def lighting_schedule(batch_seed=0):
-    return build_partitioned_hard_lighting_schedule({'train': 50, 'eval': 25}, batch_seed, palette=('red', 'green', 'blue'))
-
-def hard_lighting_assignment(slot, batch_seed=0):
-    if type(slot) is not int or not 0 <= slot < 75:
-        raise ValueError('Hard slot must be in 0..74')
-    return lighting_schedule(batch_seed)['assignments'][slot]
+    return build_hard_lighting_schedule(batch_seed)
 
 def table_schedule(batch_seed=0):
     result = []
@@ -67,9 +62,9 @@ def validate_arguments(parser, args):
 def batch_plan(batch_seed=0):
     from core.common.hard_lighting import ICL053_LIGHTING_POLICY
     from core.common.camera_profile import THIRD_PERSON_CAMERAS
-    schedule = lighting_schedule(batch_seed)
+    schedule = build_hard_lighting_schedule(batch_seed)
     from collection_pipeline.module_registry import module_path
-    plan = dict(task=TASK, policy_version=POLICY_VERSION, placement_policy=PLACEMENT_POLICY, lighting_profile=ICL053_LIGHTING_POLICY, lighting_schedule=schedule, camera_profile=asdict(DEFAULT_SCENE_PROFILE.camera), third_person_cameras=THIRD_PERSON_CAMERAS, table_styles=HARD_TABLE_STYLES, config={split: asdict(config(slot, batch_seed)) for (split, slot) in [('train', 0), ('eval', 50)]}, table_schedule=table_schedule(batch_seed), eval_pool=_public_loads(EVAL_POOL.read_text()), eval_catalog_sha256=sha(config(50, batch_seed).catalog_path), clutter_policy='seeded task scene and sampled train/eval clutter', shared_sources={name: sha(module_path(name)) for name in ('hard_scene.py', 'hard_lighting.py', 'table_appearance.py', 'camera_profile.py', 'native_recording.py', 'five_camera_dataset.py', 'tiled_video_capture.py', 'clutter_selection.py', 'distractor_assets.py', 'hard_scene_usd.py', 'task_hard.py')}, task_sources={p.name: sha(p) for p in sorted((ROOT / 'collection_tools').glob('*.py'))})
+    plan = dict(task=TASK, policy_version=POLICY_VERSION, placement_policy=PLACEMENT_POLICY, lighting_profile=ICL053_LIGHTING_POLICY, lighting_schedule=schedule, camera_profile=asdict(DEFAULT_SCENE_PROFILE.camera), third_person_cameras={name: dict(spec) for name, spec in THIRD_PERSON_CAMERAS.items()}, table_styles=HARD_TABLE_STYLES, config={split: asdict(config(slot, batch_seed)) for (split, slot) in [('train', 0), ('eval', 50)]}, table_schedule=table_schedule(batch_seed), eval_pool=_public_loads(EVAL_POOL.read_text()), eval_catalog_sha256=sha(config(50, batch_seed).catalog_path), clutter_policy='seeded task scene and sampled train/eval clutter', shared_sources={name: sha(module_path(name)) for name in ('hard_scene.py', 'hard_lighting.py', 'table_appearance.py', 'camera_profile.py', 'native_recording.py', 'five_camera_dataset.py', 'tiled_video_capture.py', 'clutter_selection.py', 'distractor_assets.py', 'hard_scene_usd.py', 'task_hard.py')}, task_sources={p.name: sha(p) for p in sorted((ROOT / 'collection_tools').glob('*.py'))})
     plan = _public_loads(json.dumps(plan))
     plan['plan_sha256'] = hashlib.sha256(json.dumps(plan, sort_keys=True).encode()).hexdigest()
     return plan
@@ -107,19 +102,8 @@ def validate_camera_stand(episode, layout):
     return dict(status='passed', prim_path=stand.prim_path, visible_geometry_bounds_world_m=[a.tolist(), b.tolist()])
 
 def sample_scene(seed, *, task_bounds=(), **kwargs):
-    from core.common.hard_scene import sample_hard_scene
-    if kwargs['episode_index'] < 50:
-        plan = sample_hard_scene(seed, **kwargs)
-    else:
-        from core.common.task_hard import sample_scene as perimeter_sample
-        plan = perimeter_sample(seed, task_bounds=task_bounds, camera=DEFAULT_SCENE_PROFILE.camera, **kwargs)
-    assignment = hard_lighting_assignment(kwargs['episode_index'], kwargs['batch_seed'])
-    plan['lighting_generalization'] = assignment
-    for light in plan['lighting']:
-        light.update(color_name=assignment['color_name'], color_rgb=assignment['color_rgb'] or [1.0, 1.0, 1.0])
-    plan.pop('plan_sha256', None)
-    plan['plan_sha256'] = hashlib.sha256(json.dumps(plan, sort_keys=True).encode()).hexdigest()
-    return plan
+    from core.common.task_hard import sample_scene as perimeter_sample
+    return perimeter_sample(seed, task_bounds=task_bounds, camera=DEFAULT_SCENE_PROFILE.camera, **kwargs)
 
 def apply_scene(episode, layout, visuals):
     from core.common.hard_scene import apply_hard_scene, clear_hard_scene, _hard_visual_metadata
@@ -165,7 +149,7 @@ def apply_scene(episode, layout, visuals):
         clearance = validate_scene(episode.native_env, episode.result['reference_clutter']['objects'] if extension is not None else plan['distractors'])
         plan['initial_clearance_validation'] = clearance
         episode.result['initial_clearance_validation'] = clearance
-        plan.update(collection_partition='train' if args.hard_episode_index < 50 else 'eval', appearance_assignment=dict(table_style=table_schedule(args.hard_batch_seed)[args.hard_episode_index], lighting=hard_lighting_assignment(args.hard_episode_index, args.hard_batch_seed)))
+        plan.update(collection_partition='train' if args.hard_episode_index < 50 else 'eval', appearance_assignment=dict(table_style=table_schedule(args.hard_batch_seed)[args.hard_episode_index], lighting=plan['lighting_generalization']))
         episode.hard_guard = RuntimeGuard(episode, objects, guard_plan, DEFAULT_SCENE_PROFILE.camera)
         episode.result['hard_runtime_validation'] = episode.hard_guard.report
         episode.hard_guard.check(check_view=True)

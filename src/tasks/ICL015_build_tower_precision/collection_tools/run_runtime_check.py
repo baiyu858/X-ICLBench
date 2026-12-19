@@ -43,11 +43,13 @@ class Episode(NativeRecording):
         self.motion_limits = {'joint_speed': 1.0, 'ee_speed': 0.2}
         self.closed = False
         try:
+            from core.common.asset_paths import configure_native_asset_paths
             from core.common.official_scene import create_official_scene
             from core.common.official_environment import CLEAN_TABLE_COLOR_RGB
             from isaacsim.core.api import SimulationContext
             from omegaconf import OmegaConf
             sys.path.insert(0, str(self.repo))
+            configure_native_asset_paths(self.repo)
             with local_asset_loading(metadata['assets']) as loaded:
                 (self.native_env, cfg, visuals) = create_official_scene(self.repo, 'build_tower', args.render_gpu, args.seed, app, layout, capture_depth=True)
             assert set((x['label'] for x in loaded)) == set(metadata['assets'])

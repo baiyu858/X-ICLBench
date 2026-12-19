@@ -858,36 +858,18 @@ class Episode(ThreeCameraEpisode):
             self.result['camera_depth'] = {name: {'file': 'depth.parquet', 'frames': count, **self.depth_metadata.get(name, {}), 'dtype': 'uint16_le', 'unit': 'millimetre', 'scale_m': 0.001, 'meaning': 'distance_to_image_plane'} for (name, count) in self.depth_frame_counts.items()}
         if not getattr(self.args, 'audit_only', False):
             try:
-                import pyarrow as pa
-                import pyarrow.parquet as pq
-                rows = [_public_loads(x) for x in (self.args.output_dir / 'trajectory.jsonl').read_text().splitlines()]
-
-                def table(kind):
-                    out = {'frame_idx': list(range(len(rows))), 'timestamp': [float(x.get('time_s', 0.0)) for x in rows]}
-                    for arm_name in ('left', 'right'):
-                        values = []
-                        for row in rows:
-                            robot = next((r for r in row.get('robots', []) if r.get('arm') == arm_name), {})
-                            if kind == 'joint':
-                                value = robot.get('positions', [])
-                            elif kind == 'pose':
-                                value = robot.get('ee_pose_world_xyz_wxyz', [])
-                            else:
-                                d = robot.get('ee_delta_world_xyz_rotvec', {})
-                                value = list(d.get('translation_m', [])) + list(d.get('rotation_rad', []))
-                            values.append(value)
-                        width = {'joint': 8, 'pose': 7, 'delta': 6}[kind]
-                        if any((len(v) != width for v in values)):
-                            raise ValueError(f'Incomplete {arm_name} {kind} state')
-                        for j in range(width):
-                            out[f'{arm_name}_{j}'] = [float(v[j]) for v in values]
-                    return pa.table(out)
-                pq.write_table(table('joint'), self.args.output_dir / 'joint.parquet', compression='zstd')
-                pq.write_table(table('pose'), self.args.output_dir / 'ee_pose.parquet', compression='zstd')
-                pq.write_table(table('delta'), self.args.output_dir / 'ee_delta.parquet', compression='zstd')
+                from core.common.five_camera_dataset import export_trajectories
+                self.result['trajectory_export'] = export_trajectories(self.args.output_dir)
                 if self.depth_frame_counts and (not (self.args.output_dir / 'depth.parquet').is_file()):
                     raise ValueError('depth.parquet was not written by the capture writer')
-                self.result['dataset_files'] = ['joint.parquet', 'ee_pose.parquet', 'ee_delta.parquet', 'depth.parquet']
+                files = ['trajectory.jsonl', *self.result['trajectory_export'], 'depth.parquet']
+                for camera in self.result.get('camera_videos', {}).values():
+                    filename = camera.get('file')
+                    if filename:
+                        files.append(filename)
+                if self.result.get('camera_videos'):
+                    files.append('video_frames.jsonl')
+                self.result['dataset_files'] = list(dict.fromkeys(files))
                 if hasattr(self, 'curobo_backend'):
                     self.result['trajectory_quality'] = audit_trajectory(self.args.output_dir, self.physics_dt, self.curobo_backend.route_bounds)
             except Exception as exc:

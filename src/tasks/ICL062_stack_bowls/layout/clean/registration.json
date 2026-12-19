@@ -1,0 +1,85 @@
+{
+  "method": "shared_head_view_pixel_registration_v2",
+  "metric_scale_from_depth": true,
+  "metric_calibrated": false,
+  "absolute_registration_calibrated": false,
+  "user_selected_estimated_alignment": true,
+  "depth_table_camera_to_sim_world_diagnostic": [
+    [
+      0.9999946826901124,
+      -0.0009465386673893578,
+      -0.0031206819851349555,
+      0.0026651028447452936
+    ],
+    [
+      0.0,
+      -0.9569496936344067,
+      0.29025382659495635,
+      -0.34788052824388405
+    ],
+    [
+      -0.00326107213983516,
+      -0.29025228322541435,
+      -0.9569446052363391,
+      1.5822430903973503
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "real_resolution_px": [
+    1280,
+    720
+  ],
+  "sim_head_resolution_px": [
+    640,
+    480
+  ],
+  "target_uv_rule": "real_uv multiplied componentwise by sim_resolution / real_resolution",
+  "sim_head_camera_position_m": [
+    0.0,
+    -0.34,
+    1.5150000000000001
+  ],
+  "sim_head_camera_quaternion_wxyz": [
+    0.9762960071,
+    0.2164396139,
+    0.0,
+    0.0
+  ],
+  "sim_head_focal_length_mm": 16.0,
+  "sim_head_horizontal_aperture_mm": 20.955,
+  "sim_head_vertical_aperture_mm": 15.71625,
+  "visible_bowl_center_z_m": 0.82,
+  "bowl_origin_z_m": 0.7951,
+  "table_plane_camera_normal": [
+    -0.00326107213983516,
+    -0.29025228322541435,
+    -0.9569446052363391
+  ],
+  "table_plane_camera_offset_m": 0.8172430903973503,
+  "origin_camera_m": [
+    0.0,
+    0.0,
+    0.8540129553220207
+  ],
+  "origin_sim_world_m": [
+    0.0,
+    -0.1,
+    0.765
+  ],
+  "x_axis": "camera right projected onto tabletop",
+  "y_axis": "table normal cross x; image approximately up",
+  "z_axis": "table normal toward camera; sim tabletop z=0.765m",
+  "shared_transform_for_all_episodes": true,
+  "per_episode_recentering": false,
+  "limitations": [
+    "Image-center correspondence is the target; real table-edge/world pose is not calibrated.",
+    "The real and Sim head images have different aspect ratios; normalized x/y positions are matched.",
+    "RGB-D band sizes/heights are diagnostic estimates; approved sim geometry stays 15x15x6cm.",
+    "Circular upright bowls have unobservable yaw; exported yaw is zero."
+  ]
+}

@@ -68,6 +68,16 @@ class NativeRecording:
             try:
                 from core.common.five_camera_dataset import export_trajectories, validate_dataset
                 self.result['trajectory_export'] = export_trajectories(self.args.output_dir)
+                files = self.result.setdefault('dataset_files', [])
+                files.extend(name for name in self.result['trajectory_export'] if name not in files)
+                if (self.args.output_dir / 'depth.parquet').is_file() and 'depth.parquet' not in files:
+                    files.append('depth.parquet')
+                for camera in self.result.get('camera_videos', {}).values():
+                    filename = camera.get('file')
+                    if filename and filename not in files:
+                        files.append(filename)
+                if self.result.get('camera_videos') and 'video_frames.jsonl' not in files:
+                    files.append('video_frames.jsonl')
                 if bounds is not None:
                     from core.common.motion_quality import audit_trajectory
                     self.result['trajectory_quality'] = audit_trajectory(self.args.output_dir, self.physics_dt, bounds, **getattr(self, 'motion_limits', {}))

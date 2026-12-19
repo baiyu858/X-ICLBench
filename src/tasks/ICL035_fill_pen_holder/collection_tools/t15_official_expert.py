@@ -143,6 +143,12 @@ class Episode:
             native_repo = str(Path(self.repo).resolve())
             if native_repo not in sys.path:
                 sys.path.insert(0, native_repo)
+            from core.common.asset_paths import asset_root
+            import env.global_configs as native_paths
+            assets = asset_root(self.repo)
+            native_paths.ASSETS_PATH = str(assets)
+            native_paths.OBJECTS_PATH = str(assets / 'Object' / 'RoboDojo')
+            native_paths.ROBOTS_PATH = str(assets / 'Robots')
             with hollow_holder_loading(metadata.get('holder_collision_geometry', self.holder_spec)) as repairs:
                 (self.native_env, cfg, visuals) = create_official_scene(self.repo, 'fill_pen_holder', args.render_gpu, args.seed, app, layout, enable_scene_query_support=True, capture_depth=True)
             self.scene_query_enabled = bool(cfg.sim.enable_scene_query_support)
@@ -514,8 +520,11 @@ class Episode:
                     errors.append(f'{name}: {exc}')
         if self.stream is not None:
             try:
-                from t15_dataset import export_trajectories, validate_dataset
+                from core.common.five_camera_dataset import export_trajectories
+                from t15_dataset import validate_dataset
                 self.result['trajectory_export'] = export_trajectories(self.args.output_dir)
+                files = self.result.setdefault('dataset_files', [])
+                files.extend(name for name in ('trajectory.jsonl', *self.result['trajectory_export'], 'depth.parquet') if name not in files)
                 if hasattr(self, 'curobo_backend'):
                     self.result['trajectory_quality'] = audit_trajectory(self.args.output_dir, self.physics_dt, self.curobo_backend.route_bounds)
                 if self.frame_count:
