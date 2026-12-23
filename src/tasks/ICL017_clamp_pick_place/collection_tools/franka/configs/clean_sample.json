@@ -1,0 +1,21 @@
+{
+  "task": "ICL017_clamp_pick_place",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "rows": [
+    {
+      "case_id": 0,
+      "assets": {
+        "tongs": "assets/red_food_tongs_articulated_friction.usda",
+        "block": "assets/block_small_wood.usda",
+        "plate": "assets/plate_blue/object.usdc"
+      },
+      "asset_sha256": {
+        "tongs": "9e659aa13fc99dd1aa72119cf8b8e229e4a6a2f59bb81a2def0c42cea7e58377",
+        "block": "1e75059046ef84b42550f9da01ff3db90db1d160dc7470ab8106caf2a407ebb1",
+        "plate": "7d0e7978dbd052d8ec60fc150d6e89797da275f3bb638e2f10bc0ae0e62d92b9"
+      },
+      "config": "clean_v39_scene.yml",
+      "config_sha256": "9843b899ba7f39b3a8159b74d89303e917d5d8fe1e6e6aa274b5ae7f9753c50d"
+    }
+  ]
+}

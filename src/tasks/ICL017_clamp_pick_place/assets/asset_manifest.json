@@ -1,0 +1,30 @@
+{
+  "source": "/data0/kangning/ICL017_v39_small_wood_accepted_20261110/code/project/native_tasks/icl017",
+  "files": {
+    "assets/block_small_wood.usda": {
+      "sha256": "1e75059046ef84b42550f9da01ff3db90db1d160dc7470ab8106caf2a407ebb1",
+      "bytes": 499
+    },
+    "assets/red_food_tongs_articulated_friction.usda": {
+      "sha256": "9e659aa13fc99dd1aa72119cf8b8e229e4a6a2f59bb81a2def0c42cea7e58377",
+      "bytes": 183185
+    }
+  },
+  "v95": {
+    "source": "AutoDL evacuation archive icl017_clean_public_wood_tong_yaw_v95_20261117/code_revision/native_tasks/icl017/assets",
+    "files": {
+      "assets/block_reference_green.usda": {
+        "sha256": "c1041e49d3b43f1cdc443f016af6c3e43ce593187772b80fe9d4ea70ab405eea",
+        "bytes": 498
+      },
+      "assets/block_reference_red.usda": {
+        "sha256": "1798987c1eed8105cb0255c4cb5107642fb86a67f724b9d469f14563945a12f0",
+        "bytes": 500
+      },
+      "assets/red_food_tongs_articulated_flat_grip.usda": {
+        "sha256": "68af8a0e9aeb4d3cb1a2120caac15c600d233b5ade9b95b1bf666a580853e8fe",
+        "bytes": 184180
+      }
+    }
+  }
+}

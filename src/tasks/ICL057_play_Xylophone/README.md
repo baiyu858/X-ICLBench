@@ -17,8 +17,21 @@ Fresh attempts run locally. Only episodes passing the native task's success chec
 
 ## Franka
 
-See [the source inventory](../../../docs/franka-sources.md) for the selection policy.
+Clean and Hard case 000 are registered in `configs/franka_collection.json`.
+The controller and frozen inputs are under `collection_tools/franka`.
 
-- task `AutoDL archive icl057_franka_x5_20261117/code_bounded_repair_v1` → `native` [local fallback]. Some NAS code hashes match the recovered local source; an exact complete NAS-source match has not been confirmed.
+```bash
+python scripts/collect.py --robot franka --task ICL057 --split clean --gpu 0
+python scripts/collect.py --robot franka --task ICL057 --split hard --gpu 0
+```
 
-These are source candidates. Check local dependencies, assets, and launch paths before running collection or policy evaluation.
+Hard case 000 physically executes the delivered joint-command schedule.
+At each key it uses the measured mallet-head pose to refine contact through
+continuous local IK. The eight ordered contacts, physical lift, tabletop release
+and home return are checked against the new simulation. The collector records
+fresh Parquet data and five camera videos through the ordinary capture path.
+
+The 676-frame Hard rollout passed all seven Parquet streams and full decoding
+of all five videos. The frozen scene uses the shared Franka hardware. Each
+split has one tested sample. Source action and result hashes are recorded in
+the compressed schedule and in each rollout report.

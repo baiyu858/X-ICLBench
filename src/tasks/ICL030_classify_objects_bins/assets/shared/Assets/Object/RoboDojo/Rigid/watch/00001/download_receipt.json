@@ -1,0 +1,15 @@
+{
+  "path": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/watch/00001/object.usdz",
+  "output": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL030_classify_objects_bins/assets/shared/Assets/Object/RoboDojo/Rigid/watch/00001/object.usdz",
+  "bytes_read": 4967176,
+  "expected_size": 4967176,
+  "sha256": "f3cc7b021c6770469985bdcd66d83d5485adf71fd6cca340e6a87548172309c8",
+  "resumed_bytes": 0,
+  "transferred_bytes": 4967176,
+  "payload_elapsed_s": 0.46271634101867676,
+  "payload_bytes_per_s": 10734818.63438125,
+  "payload_KiB_per_s": 10483.221322637939,
+  "read_requests": 16,
+  "read_chunk_size": 131072,
+  "peak_read_slots": 16
+}

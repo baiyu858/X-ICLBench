@@ -1,0 +1,26 @@
+{
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "motion_config_sha256": "2084fb0ad8881e36d62fc4e016b69478ef40a484863e12020aebc5057bac216c",
+  "threshold_policy_sha256": "a109fe17bb4c68c0db6965209ac51c069aff8cc11ef27f756cfe0ce1d668fa3e",
+  "physics_validator_sha256": "f675d9f4b58311a9272e2c3dfc97042ab5b7282782d61be483a8186592d8ab99",
+  "task": "ICL062_stack_bowls",
+  "rows": [
+    {
+      "split": "hard",
+      "episode_id": 3,
+      "source_episode": "episode003",
+      "layout": "hard_episode003/layout_input.json",
+      "layout_sha256": "8d775accc12d8ed67f6d1ab6ddbf2ff6d6118b3588ae26b312c9f24a04c223a2",
+      "order_bottom_to_top": [
+        "bowl1",
+        "bowl0",
+        "bowl2"
+      ],
+      "source": "/nas/ouziyi/datasets/sim/ICL062_stack_bowls/hard/episode003",
+      "case_id": 3,
+      "assets": {},
+      "asset_sha256": {},
+      "reference_root": "/nas/ouziyi/datasets/sim_franka/ICL062_stack_bowls/_compute196_20261118/reference"
+    }
+  ]
+}

@@ -1,0 +1,635 @@
+{
+  "task": "ICL035_fill_pen_holder",
+  "native_task": "fill_pen_holder",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "rows": [
+    {
+      "split": "clean",
+      "source_episode": "/nas/ouziyi/datasets/sim/ICL035_fill_pen_holder/clean/episode_000",
+      "source_name": "episode_000",
+      "episode_id": 0,
+      "layout": {
+        "Room": {
+          "default": "Simple_Room_nolight",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "default_rot": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Table": {
+          "default": "material_0122",
+          "scale": [
+            1.4,
+            1.1,
+            0.05
+          ],
+          "default_pos": [
+            0.0,
+            -0.05,
+            0.74
+          ],
+          "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Ground": {
+          "geometry": "cube",
+          "thickness": 0.1,
+          "axis": "Z",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "materials": {
+            "type": "mdl",
+            "default": "material_0564",
+            "random": false
+          },
+          "physics_material": {
+            "static_friction": 1.0,
+            "dynamic_friction": 1.0,
+            "restitution": 0.0,
+            "friction_combine_mode": "multiply",
+            "restitution_combine_mode": "multiply",
+            "compliant_contact_stiffness": 0.0,
+            "compliant_contact_damping": 0.0
+          }
+        },
+        "Background": {
+          "intensity": 1000,
+          "category_name": "brown_photostudio_02_4k.hdr",
+          "default": "brown_photostudio_02_4k.hdr"
+        },
+        "Rigid": {
+          "pen": [
+            {
+              "category": "pen",
+              "category_idx": 1,
+              "group": null,
+              "xlim": [
+                0.09173715642129016,
+                0.09173715642129016
+              ],
+              "ylim": [
+                -0.06717748575275535,
+                -0.06717748575275535
+              ],
+              "zlim": null,
+              "qpos": [
+                0.6879962734712997,
+                0.6879962734712997,
+                0.16328235572040464,
+                0.16328235572040464
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.005,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "target0",
+              "default_pos": [
+                0.09173715642129016,
+                -0.06717748575275535,
+                0.7722654903978109
+              ],
+              "default_ori": [
+                0.6879962734712997,
+                0.6879962734712997,
+                0.16328235572040464,
+                0.16328235572040464
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "rigid",
+                "mass": 0.008,
+                "friction": 0.3
+              },
+              "visual": {
+                "color": [
+                  0.08,
+                  0.08,
+                  0.1
+                ]
+              }
+            }
+          ],
+          "cup": [
+            {
+              "category": "cup",
+              "category_idx": 1,
+              "group": null,
+              "xlim": [
+                -0.08251582282394532,
+                -0.08251582282394532
+              ],
+              "ylim": [
+                -0.06231319993997986,
+                -0.06231319993997986
+              ],
+              "zlim": null,
+              "qpos": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.005,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "pen_holder",
+              "default_pos": [
+                -0.08251582282394532,
+                -0.06231319993997986,
+                0.8203660956944028
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.527777777777778
+              ],
+              "physics": {
+                "type": "rigid",
+                "mass": 0.2,
+                "friction": 0.3
+              },
+              "visual": {
+                "color": [
+                  0.72,
+                  0.4,
+                  0.49
+                ]
+              }
+            }
+          ]
+        },
+        "ProhibitedArea": []
+      },
+      "scene_metadata": {
+        "source_task": "put_pen_in_cup",
+        "source_layout": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T15_fill_pen_holder/layout/ep_000.json",
+        "seed": 151500,
+        "target_count": 1,
+        "target_labels": [
+          "target0"
+        ],
+        "holder_label": "pen_holder",
+        "geometry": {
+          "pens": {
+            "target0": {
+              "usd_sha256": "41e4041e99bf385d7279935e02761e0d4ecc61f526377b38d990da3fe6eaced5",
+              "metadata_sha256": "ba06cdc6765b77f685b781c498afbd6f169683da933bdbde4ac37d67a380d1da",
+              "low_m": [
+                -0.006904459558427334,
+                -0.006765490397810936,
+                -0.07239515334367752
+              ],
+              "high_m": [
+                0.006895540282130241,
+                0.006034508813172579,
+                0.07260485738515854
+              ],
+              "tip_local_m": [
+                -4.459638148546219e-06,
+                -0.0003654907923191786,
+                -0.07239515334367752
+              ],
+              "axis_local": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "length_m": 0.14500001072883606,
+              "radius_m": 0.006899999920278788,
+              "closed_grip_m": 0.004899999605491758,
+              "check_local_m": [
+                0.0,
+                0.002,
+                -0.069
+              ]
+            }
+          },
+          "holder": {
+            "usd_sha256": "ccee68b7e35e05728db3c4d9b95920b6b7ebe7f22159c9dcbfce63098accf52b",
+            "metadata_sha256": "d7dd85a2bc84ee0d9705776bd83c10c6aca53cd58b5b4e5474397d4bec940a37",
+            "low_m": [
+              -0.03599967062473297,
+              -0.03599109500646591,
+              -0.05486609569440286
+            ],
+            "high_m": [
+              0.0360003225505352,
+              0.03600889816880226,
+              0.05513389957033926
+            ]
+          }
+        },
+        "assets": {
+          "target0": {
+            "usd": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/pen/00001/object.usdz",
+            "metadata": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/pen/00001/metadata.json",
+            "description": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/pen/00001/description.json"
+          },
+          "pen_holder": {
+            "usd": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/cup/00001/object.usdz",
+            "metadata": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/cup/00001/metadata.json",
+            "description": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/cup/00001/description.json"
+          }
+        },
+        "holder_collision_geometry": {
+          "category": "cup",
+          "model_index": 1,
+          "usd_sha256": "ccee68b7e35e05728db3c4d9b95920b6b7ebe7f22159c9dcbfce63098accf52b",
+          "metadata_sha256": "d7dd85a2bc84ee0d9705776bd83c10c6aca53cd58b5b4e5474397d4bec940a37",
+          "low_m": [
+            -0.03599967062473297,
+            -0.03599109500646591,
+            -0.03591235354542732
+          ],
+          "high_m": [
+            0.0360003225505352,
+            0.03600889816880226,
+            0.03608764335513115
+          ],
+          "center_xy_m": [
+            3.259629011154175e-07,
+            8.901581168174744e-06
+          ],
+          "rim_z_m": 0.03608764335513115,
+          "floor_z_m": -0.02256377972662449,
+          "physics_validated": false,
+          "cavity_collision_validated": false,
+          "geometry_note": "Original A cup visual mesh. Interior floor/collision shell needs separate physical validation; do not use hexagonal holder_parts.",
+          "inner_ring_xy_m": [
+            [
+              0.0337116767160468,
+              8.901581168174744e-06
+            ],
+            [
+              0.03306392256409676,
+              0.006585659855198014
+            ],
+            [
+              0.031145552937041365,
+              0.01290967699704542
+            ],
+            [
+              0.028030289703814274,
+              0.018737924574498865
+            ],
+            [
+              0.023837850683408657,
+              0.023846426301675713
+            ],
+            [
+              0.01872934895623181,
+              0.028038865322081333
+            ],
+            [
+              0.012901101378778363,
+              0.031154128555308424
+            ],
+            [
+              0.006577084236930958,
+              0.03307249818236382
+            ],
+            [
+              3.259629011174817e-07,
+              0.03372025233431386
+            ],
+            [
+              -0.006576432311128722,
+              0.03307249818236382
+            ],
+            [
+              -0.012900449452976128,
+              0.031154128555308424
+            ],
+            [
+              -0.018728697030429568,
+              0.02803886532208134
+            ],
+            [
+              -0.023837198757606422,
+              0.023846426301675716
+            ],
+            [
+              -0.028029637778012047,
+              0.018737924574498865
+            ],
+            [
+              -0.031144901011239134,
+              0.012909676997045424
+            ],
+            [
+              -0.03306327063829453,
+              0.006585659855198026
+            ],
+            [
+              -0.03371102479024457,
+              8.901581168178872e-06
+            ],
+            [
+              -0.03306327063829453,
+              -0.006567856692861669
+            ],
+            [
+              -0.031144901011239137,
+              -0.012891873834709067
+            ],
+            [
+              -0.02802963777801205,
+              -0.01872012141216251
+            ],
+            [
+              -0.02383719875760643,
+              -0.023828623139339363
+            ],
+            [
+              -0.018728697030429575,
+              -0.028021062159744984
+            ],
+            [
+              -0.01290044945297615,
+              -0.031136325392972067
+            ],
+            [
+              -0.006576432311128738,
+              -0.03305469502002747
+            ],
+            [
+              3.259629011092248e-07,
+              -0.03370244917197751
+            ],
+            [
+              0.006577084236930957,
+              -0.03305469502002747
+            ],
+            [
+              0.012901101378778368,
+              -0.03113632539297207
+            ],
+            [
+              0.018729348956231795,
+              -0.02802106215974499
+            ],
+            [
+              0.02383785068340865,
+              -0.02382862313933937
+            ],
+            [
+              0.028030289703814274,
+              -0.018720121412162515
+            ],
+            [
+              0.031145552937041358,
+              -0.012891873834709092
+            ],
+            [
+              0.03306392256409676,
+              -0.006567856692861681
+            ]
+          ],
+          "outer_ring_xy_m": [
+            [
+              0.036079819224769674,
+              8.901581168174744e-06
+            ],
+            [
+              0.035386561878549334,
+              0.007047661539804841
+            ],
+            [
+              0.03333343133092036,
+              0.013815925900613164
+            ],
+            [
+              0.02999932823741926,
+              0.020053594059893657
+            ],
+            [
+              0.025512380310142725,
+              0.025520955928409778
+            ],
+            [
+              0.0200450184416266,
+              0.03000790385568632
+            ],
+            [
+              0.013807350282346106,
+              0.03334200694918742
+            ],
+            [
+              0.007039085921537785,
+              0.035395137496816394
+            ],
+            [
+              3.259629011176267e-07,
+              0.036088394843036734
+            ],
+            [
+              -0.007038433995735549,
+              0.035395137496816394
+            ],
+            [
+              -0.013806698356543872,
+              0.03334200694918742
+            ],
+            [
+              -0.02004436651582436,
+              0.030007903855686326
+            ],
+            [
+              -0.025511728384340487,
+              0.025520955928409784
+            ],
+            [
+              -0.029998676311617033,
+              0.020053594059893657
+            ],
+            [
+              -0.033332779405118126,
+              0.013815925900613167
+            ],
+            [
+              -0.035385909952747104,
+              0.007047661539804854
+            ],
+            [
+              -0.03607916729896744,
+              8.901581168179162e-06
+            ],
+            [
+              -0.035385909952747104,
+              -0.007029858377468496
+            ],
+            [
+              -0.03333277940511813,
+              -0.01379812273827681
+            ],
+            [
+              -0.029998676311617036,
+              -0.0200357908975573
+            ],
+            [
+              -0.025511728384340498,
+              -0.025503152766073428
+            ],
+            [
+              -0.020044366515824367,
+              -0.02999010069334997
+            ],
+            [
+              -0.013806698356543894,
+              -0.03332420378685106
+            ],
+            [
+              -0.007038433995735566,
+              -0.03537733433448004
+            ],
+            [
+              3.2596290110878977e-07,
+              -0.036070591680700384
+            ],
+            [
+              0.007039085921537784,
+              -0.035377334334480044
+            ],
+            [
+              0.013807350282346113,
+              -0.03332420378685107
+            ],
+            [
+              0.020045018441626584,
+              -0.029990100693349977
+            ],
+            [
+              0.025512380310142715,
+              -0.02550315276607344
+            ],
+            [
+              0.02999932823741926,
+              -0.020035790897557307
+            ],
+            [
+              0.03333343133092035,
+              -0.013798122738276837
+            ],
+            [
+              0.03538656187854933,
+              -0.007029858377468509
+            ]
+          ],
+          "cavity_geometry_source": "inner/outer rim and inner floor derived from original cup visual mesh; requires live physics verification",
+          "collision_proxy": "32 continuous walls and floor, conservative cylindrical approximation; no visual mesh change"
+        },
+        "holder_asset": "cup/00001",
+        "source_layout_sha256": "9e155b81c0f602103d9e38c925aec7883e4e16562219de00dd595e2827a3c8c0"
+      },
+      "source_success": true,
+      "source_files_sha256": {
+        "result.json": "d445105fa44cbd7dfc747bb7e145b8c518d99add49eecbb994c24ab4ee238abc",
+        "source_layout.json": "9e155b81c0f602103d9e38c925aec7883e4e16562219de00dd595e2827a3c8c0",
+        "scene_metadata.json": "249f2c49d133ddd883a8464a560c8309302e59377cc290bccdecbab2573e8e49",
+        "official_scene.json": "ddf24a1ee3bd686cf5420c66f46d4255ebe916275664d15afdf2fa22cefd24b9"
+      },
+      "source_result": {
+        "holder_collision_override": {
+          "policy": "dynamic compound polygon walls and floor shell from source rim; side lattice windows conservatively closed",
+          "original_colliders_disabled": [
+            "/World/envs/env_0/rigid/cup/cup_1_5/collision/model"
+          ],
+          "convex_parts": 33,
+          "floor_z_m": -0.02256377972662449,
+          "rim_z_m": 0.03608764335513115,
+          "contact_offset_m": 0.0002,
+          "rigid_body_preserved": true,
+          "visual_asset_modified": false
+        },
+        "success_contract": {
+          "success": true,
+          "target_count": 1,
+          "failure_reasons": [],
+          "metrics": {
+            "target0": {
+              "minimum_depth_m": 0.09029058744445842,
+              "position_span_m": 0.0,
+              "maximum_wall_penetration_m": 0.000545201520914057
+            }
+          },
+          "stable_window_s": 0.5,
+          "version": "t15_spatial_single_pen_cup_A_v1",
+          "physical_per_pen_checks": {
+            "target0": {
+              "tip_down": true
+            }
+          },
+          "grippers_open": true,
+          "robots_at_origin": true
+        },
+        "success_contract_version": "t15_spatial_single_pen_cup_A_v1"
+      },
+      "hard_scene": {},
+      "case_id": 0,
+      "assets": {
+        "target0": "assets/t15_usd_bundle/assets/pen/source/object.usdz",
+        "pen_holder": "assets/t15_usd_bundle/assets/cup/source/object.usdz"
+      },
+      "asset_sha256": {
+        "target0": "41e4041e99bf385d7279935e02761e0d4ecc61f526377b38d990da3fe6eaced5",
+        "pen_holder": "ccee68b7e35e05728db3c4d9b95920b6b7ebe7f22159c9dcbfce63098accf52b"
+      },
+      "_strategy_overrides": {
+        "required_arm": "right",
+        "pen_upright_yaw_degrees": [
+          0,
+          90,
+          -90,
+          180,
+          45,
+          -45,
+          135,
+          -135
+        ]
+      }
+    }
+  ],
+  "duration_limit_s": 54.0
+}

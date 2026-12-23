@@ -1,0 +1,224 @@
+{
+  "source_archive": "ICL013/_eval_recovery_38084/shared_assets.tar.gz",
+  "files": [
+    {
+      "source": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/013_source_snapshot/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/source/x5/hard/episode000/key_stand.usda",
+      "original_sha256": "44dfb78879518f92f3ef88b81f6b72579102fb7556cd0a860f9914eb91c7b993",
+      "path": "assets/hard_000/bbbc7287a9c14ab0/key_stand.usda",
+      "sha256": "44dfb78879518f92f3ef88b81f6b72579102fb7556cd0a860f9914eb91c7b993",
+      "references": {}
+    },
+    {
+      "source": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/013_source_snapshot/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/source/x5/hard/episode000/padlock_scene.usda",
+      "original_sha256": "303bf1d1f5ce1427006b6945d983f6de2b715e1238ba4c2d25567af1b7d28eeb",
+      "path": "assets/hard_000/fed160e70e30cffc/padlock_scene.usda",
+      "sha256": "303bf1d1f5ce1427006b6945d983f6de2b715e1238ba4c2d25567af1b7d28eeb",
+      "references": {}
+    },
+    {
+      "source": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/013_asset_snapshot/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/xylophone/variants/pose_00/object.usdc",
+      "original_sha256": "c443ff40998c59f2ebccde5fa92b5140501bffd61dec3b33c8f01c8fb71fdb19",
+      "path": "assets/hard_000/20ed5ee8d16307d5/object.usdc",
+      "sha256": "e8df6369b6c30d9a746ed643aff6124fcf975df1eae6e8f89ec0a9c7845e161d",
+      "references": {
+        "../../../../resources/967fd83b4fa2eaf7b33a2d8d3f9470b7e004a26bb8eb417a9240c4c5b84bb60b_ashwood_metal-ashwood_smooth.png": "../../../../../assets/shared/distractors/unified/resources/967fd83b4fa2eaf7b33a2d8d3f9470b7e004a26bb8eb417a9240c4c5b84bb60b_ashwood_metal-ashwood_smooth.png",
+        "../../../../resources/1ff93df8c7b2607ec2a114fe66a709dbe6f904d888a8dd3c62911edffc310e88_generic_metal-generic_smooth.png": "../../../../../assets/shared/distractors/unified/resources/1ff93df8c7b2607ec2a114fe66a709dbe6f904d888a8dd3c62911edffc310e88_generic_metal-generic_smooth.png",
+        "../../../../resources/dfc5794aa3c6db3d2d2b8054f8e1a90f977b2087d8e20ae0890e6f165d7a72a5_ashwood_diffuse.jpg": "../../../../../assets/shared/distractors/unified/resources/dfc5794aa3c6db3d2d2b8054f8e1a90f977b2087d8e20ae0890e6f165d7a72a5_ashwood_diffuse.jpg",
+        "../../../../resources/ef7c83801699b635787b8ed76e6e347311ca7e2494c9b80eff8a0e2fa2e4a813_generic_normal.jpg": "../../../../../assets/shared/distractors/unified/resources/ef7c83801699b635787b8ed76e6e347311ca7e2494c9b80eff8a0e2fa2e4a813_generic_normal.jpg",
+        "../../../../resources/339433949527e6323ef1eb986ce2dc877ad4fbd6ce4a2d4cdac3f9ffe526acee_ashwood_normal.jpg": "../../../../../assets/shared/distractors/unified/resources/339433949527e6323ef1eb986ce2dc877ad4fbd6ce4a2d4cdac3f9ffe526acee_ashwood_normal.jpg",
+        "../../../../shaders/core/mdl/gltf/pbr.mdl": "../../../../../assets/shared/distractors/unified/shaders/core/mdl/gltf/pbr.mdl"
+      }
+    },
+    {
+      "source": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/013_asset_snapshot/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/xylophone/object.usda",
+      "original_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+      "path": "assets/hard_000/3303119f24217844/object.usda",
+      "sha256": "84eb9a5616ee65d6bfcb1a186a1abfd6f7ff1023a14482539767ffd420f00165",
+      "references": {
+        "./variants/pose_00/object.usdc": "../20ed5ee8d16307d5/object.usdc"
+      }
+    },
+    {
+      "source": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/013_asset_snapshot/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/toaster/variants/pose_00/object.usdc",
+      "original_sha256": "0358c48b6c230dd32ba9a18aee31d518da6ac84c7c88c7862b195ed0bca1ffc4",
+      "path": "assets/hard_000/04f64f3bafe202d3/object.usdc",
+      "sha256": "9a109a648b3c207e9f8ad9250f32c5a664cd6eed652d90ff17606d940b9430ac",
+      "references": {
+        "../../../../resources/4c49f06a18f6426b4f9f278c5414493588aea89ee10e2fa3fd6e1e37a7a5377a_toast_base_color_000.png": "../../../../../assets/shared/distractors/unified/resources/4c49f06a18f6426b4f9f278c5414493588aea89ee10e2fa3fd6e1e37a7a5377a_toast_base_color_000.png"
+      }
+    },
+    {
+      "source": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/013_asset_snapshot/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/toaster/object.usda",
+      "original_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+      "path": "assets/hard_000/105e452251a96291/object.usda",
+      "sha256": "a8445bf18c3d2f66d3fcad5ebbd46ca9546a8439365c352a27dfd53d088752c3",
+      "references": {
+        "./variants/pose_00/object.usdc": "../04f64f3bafe202d3/object.usdc"
+      }
+    },
+    {
+      "source": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/013_asset_snapshot/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/notebook/variants/pose_00/object.usdc",
+      "original_sha256": "646e41544d41df93794afadb1bcf24541585cf069df1158eeaa3b87540caddf4",
+      "path": "assets/hard_000/4ddf935b756bf5c4/object.usdc",
+      "sha256": "25ba839d338a2d373224ef8e763509674e22e2dcb358b255ec0e3b4121f60daf",
+      "references": {
+        "../../../../resources/c1db6fdb8a72e3f82f6a4c39277ef245a9e4d0fc4cbecd5b50814d611f5e0136_metallicRoughnessTexture_000.png": "../../../../../assets/shared/distractors/unified/resources/c1db6fdb8a72e3f82f6a4c39277ef245a9e4d0fc4cbecd5b50814d611f5e0136_metallicRoughnessTexture_000.png",
+        "../../../../resources/0e3acea43fb0342b271883141088fc3a3df55b64d8bc419990775be9589ce957_normalTexture_000.png": "../../../../../assets/shared/distractors/unified/resources/0e3acea43fb0342b271883141088fc3a3df55b64d8bc419990775be9589ce957_normalTexture_000.png",
+        "../../../../resources/c22b21971d11dbd4c261d8e36794863c042d2fdc6ab7bb4ba0934a7ef961c369_texture_000.png": "../../../../../assets/shared/distractors/unified/resources/c22b21971d11dbd4c261d8e36794863c042d2fdc6ab7bb4ba0934a7ef961c369_texture_000.png"
+      }
+    },
+    {
+      "source": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/013_asset_snapshot/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/notebook/object.usda",
+      "original_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+      "path": "assets/hard_000/eeb643167bcb1d7a/object.usda",
+      "sha256": "d1decec7fa4230ac6f90081c2743a916f3f886d7c04a4297f1a6eaf3e440f36b",
+      "references": {
+        "./variants/pose_00/object.usdc": "../4ddf935b756bf5c4/object.usdc"
+      }
+    },
+    {
+      "source": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/013_asset_snapshot/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/tissue_box/variants/pose_00/object.usdc",
+      "original_sha256": "ca72f21edba1b27332d2cf5693f5e18b0b15fa2612a79d95b89eb74f6ff1b05f",
+      "path": "assets/hard_000/5d556b4e01c9d6fa/object.usdc",
+      "sha256": "93d7368847c62a0f0d713414a336b04192d430999119dbac3f0c4aeee7a5a764",
+      "references": {
+        "../../../../resources/02f1bc30b5cf94feb88d084b0e2cd6328dda4395b703ffcdd6cd4f487ac77d4d_metallicRoughnessTexture_000.png": "../../../../../assets/shared/distractors/unified/resources/02f1bc30b5cf94feb88d084b0e2cd6328dda4395b703ffcdd6cd4f487ac77d4d_metallicRoughnessTexture_000.png",
+        "../../../../resources/b908f611fcb0db22b2d61c87024ee3bb293da30289c44f049c442498424e3140_normalTexture_000.png": "../../../../../assets/shared/distractors/unified/resources/b908f611fcb0db22b2d61c87024ee3bb293da30289c44f049c442498424e3140_normalTexture_000.png",
+        "../../../../resources/cd2a9a71b99effc28cf03b3592307be0cbf62767829988a20820eaea5d39b09b_texture_000.png": "../../../../../assets/shared/distractors/unified/resources/cd2a9a71b99effc28cf03b3592307be0cbf62767829988a20820eaea5d39b09b_texture_000.png"
+      }
+    },
+    {
+      "source": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/013_asset_snapshot/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/tissue_box/object.usda",
+      "original_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+      "path": "assets/hard_000/5977b4faaca1a102/object.usda",
+      "sha256": "e800b88f8a7f84f436de40c07e8c2ff3b7737333a766baa45c007a817750724a",
+      "references": {
+        "./variants/pose_00/object.usdc": "../5d556b4e01c9d6fa/object.usdc"
+      }
+    },
+    {
+      "source": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/013_asset_snapshot/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/plate_pale_green/variants/pose_00/object.usdc",
+      "original_sha256": "731a9a12365ee97d2480c67e3933a753cb224b633f628623c82b2d797f3afd20",
+      "path": "assets/hard_000/47662f405a78cb4e/object.usdc",
+      "sha256": "e41f53f0d0ac72e919aa63cbae5a1848637870b761742475143a86f5c06d6123",
+      "references": {}
+    },
+    {
+      "source": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/013_asset_snapshot/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/plate_pale_green/object.usda",
+      "original_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+      "path": "assets/hard_000/99fa8385d9d6b518/object.usda",
+      "sha256": "c10ee404a122edec5e6b41f1afe2c10fd9704a1da730c9bd3cc2ce27fd956260",
+      "references": {
+        "./variants/pose_00/object.usdc": "../47662f405a78cb4e/object.usdc"
+      }
+    },
+    {
+      "source": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/013_asset_snapshot/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/phone/variants/pose_00/object.usdc",
+      "original_sha256": "fd205fbc0416fc3a25c5446c1df87228df8df52273e4ec7fd19aebce7002f1bc",
+      "path": "assets/hard_000/d058c72fcea29140/object.usdc",
+      "sha256": "57dfdb84086e92a37fc33b87efe17c4a7f3b336a1d00a948a89371b790a95b43",
+      "references": {
+        "../../../../resources/4d0b0a12acef121567b75de14bedb784eecdfe4e42783ff944f542a556c31a1e_metallicRoughnessTexture_000.png": "../../../../../assets/shared/distractors/unified/resources/4d0b0a12acef121567b75de14bedb784eecdfe4e42783ff944f542a556c31a1e_metallicRoughnessTexture_000.png",
+        "../../../../resources/907e5d79a004fb464dbde60e4d757443e5da8a4066c78bf04631089717226764_normalTexture_000.png": "../../../../../assets/shared/distractors/unified/resources/907e5d79a004fb464dbde60e4d757443e5da8a4066c78bf04631089717226764_normalTexture_000.png",
+        "../../../../resources/4b86801e1784d3f98f75c6b503443de37567229e3cb203638e1cfb4d4d673101_texture_000.png": "../../../../../assets/shared/distractors/unified/resources/4b86801e1784d3f98f75c6b503443de37567229e3cb203638e1cfb4d4d673101_texture_000.png"
+      }
+    },
+    {
+      "source": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/013_asset_snapshot/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/phone/object.usda",
+      "original_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+      "path": "assets/hard_000/9eca14b5b1593921/object.usda",
+      "sha256": "1bcfd4c51d60c92c286582fd86610c8ecbfb31eba227fb9780c2950e546fa1ae",
+      "references": {
+        "./variants/pose_00/object.usdc": "../d058c72fcea29140/object.usdc"
+      }
+    },
+    {
+      "source": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/013_asset_snapshot/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/pink_cup/variants/pose_00/object.usdc",
+      "original_sha256": "db24dac506ee8c3f8bac5f69546d8114fbcdcfac2753f5ff1562e4342d727fbc",
+      "path": "assets/hard_000/6fe5f38d9894c65a/object.usdc",
+      "sha256": "88af8c78d50231224d68474fd39b1842b15a65c492fafae8303e76c9e8cf2fdb",
+      "references": {}
+    },
+    {
+      "source": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/013_asset_snapshot/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/pink_cup/object.usda",
+      "original_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+      "path": "assets/hard_000/a3f63ca750a0bd01/object.usda",
+      "sha256": "6bdaca90bf129f8497f63029b6eec625c38eb05a634c2f4d059f9fc4e7c060b7",
+      "references": {
+        "./variants/pose_00/object.usdc": "../6fe5f38d9894c65a/object.usdc"
+      }
+    },
+    {
+      "source": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/013_asset_snapshot/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/coaster/variants/pose_00/object.usdc",
+      "original_sha256": "252026812c1baebd274c9f239305284e4dc58b49276d41b54ee0fc73fb68c0c4",
+      "path": "assets/hard_000/fdfb9506d1b14ebf/object.usdc",
+      "sha256": "f786fd8793e4feccf0d7e1f75f917dc0e1f86c708d04ffc390ae93e07506edbc",
+      "references": {
+        "../../../../resources/f898c1d2eb01a18d94069c51ed4009eb52c7a3f0d74cfee083ddcf02beead7a7_metallicRoughnessTexture_000.png": "../../../../../assets/shared/distractors/unified/resources/f898c1d2eb01a18d94069c51ed4009eb52c7a3f0d74cfee083ddcf02beead7a7_metallicRoughnessTexture_000.png",
+        "../../../../resources/3c1a8b27682c8143cd00356647ac79ba0a3b54cf567f23177c06f768447d78e2_normalTexture_000.png": "../../../../../assets/shared/distractors/unified/resources/3c1a8b27682c8143cd00356647ac79ba0a3b54cf567f23177c06f768447d78e2_normalTexture_000.png",
+        "../../../../resources/9b1b13803e79d4fc9ab3349b304aaa3a149bd716c3ec21b3d2bad6f70f6b78c3_texture_000.png": "../../../../../assets/shared/distractors/unified/resources/9b1b13803e79d4fc9ab3349b304aaa3a149bd716c3ec21b3d2bad6f70f6b78c3_texture_000.png"
+      }
+    },
+    {
+      "source": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/013_asset_snapshot/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/coaster/object.usda",
+      "original_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+      "path": "assets/hard_000/6d7870ecdea1b2c6/object.usda",
+      "sha256": "9a70a6a7cba209d4cf0fd0b4f40d24760e78a2cf9bdbb5f2c990df914a9fb57b",
+      "references": {
+        "./variants/pose_00/object.usdc": "../fdfb9506d1b14ebf/object.usdc"
+      }
+    },
+    {
+      "source": "/data0/kangning/workspace/X-ICLBench/src/assets/shared/distractors/unified/models/socket/variants/pose_00/object.usdc",
+      "original_sha256": "7911acd78d4cf61d5f407aa1d222435129e161430e5fbdd0c2c933c0181d577a",
+      "path": "assets/hard_000/cec29f2ef72df357/object.usdc",
+      "sha256": "3fb3f61b5a9d537358e5e8cd0c5ff43702d3e9042bc2eec45462e9624a818a6d",
+      "references": {
+        "../../../../resources/6a9267ae3e5134a815e7de21b274e86b997184dff6016fc80ebb51ed81413271_38dbd03f52f9aca45c9d755f971a19b7.png": "../../../../../assets/shared/distractors/unified/resources/6a9267ae3e5134a815e7de21b274e86b997184dff6016fc80ebb51ed81413271_38dbd03f52f9aca45c9d755f971a19b7.png"
+      }
+    },
+    {
+      "source": "/data0/kangning/workspace/X-ICLBench/src/assets/shared/distractors/unified/models/socket/object.usda",
+      "original_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+      "path": "assets/hard_000/60b412ccb9225fc1/object.usda",
+      "sha256": "41a72d9f5b0b51f71c5ab4189bfce185773c2f51c4528f1c7c0cdfbcdee12527",
+      "references": {
+        "./variants/pose_00/object.usdc": "../cec29f2ef72df357/object.usdc"
+      }
+    },
+    {
+      "source": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/013_asset_snapshot/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/plug/variants/pose_00/object.usdc",
+      "original_sha256": "4b970380460a4bdc01b6a804baf2f28fb3a55b54288f422957873c7eab247dad",
+      "path": "assets/hard_000/23e91b0edf4f4a28/object.usdc",
+      "sha256": "73d754c6cc5e2008f4761b22ccda1644adcfefb2a9683ebfc781bdceb474b9d2",
+      "references": {
+        "../../../../resources/abb282baf16e9ca435c5f19cbaa703e4e8615fdcd9795af420b51df6fb5f2b88_5815cfcb1e5263e80f151f0200479e85.png": "../../../../../assets/shared/distractors/unified/resources/abb282baf16e9ca435c5f19cbaa703e4e8615fdcd9795af420b51df6fb5f2b88_5815cfcb1e5263e80f151f0200479e85.png"
+      }
+    },
+    {
+      "source": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/013_asset_snapshot/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/plug/object.usda",
+      "original_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+      "path": "assets/hard_000/864a0ea05bda87d6/object.usda",
+      "sha256": "01e7407daa18d3236133b04dcfb8ab65e4dcb19d04979779ddf651fbf07f6d18",
+      "references": {
+        "./variants/pose_00/object.usdc": "../23e91b0edf4f4a28/object.usdc"
+      }
+    },
+    {
+      "source": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/013_asset_snapshot/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/button_blue/variants/pose_00/object.usdc",
+      "original_sha256": "fcad9a1c49cbc6c0b2ab5d1ffb4d8eed7253d4aa3d75c681ef002a78b10a993a",
+      "path": "assets/hard_000/4f6525dd46e38344/object.usdc",
+      "sha256": "ed4e922621463794b9df90f2612f91f6ff9f599a4546a1ce1735739965bb5b09",
+      "references": {}
+    },
+    {
+      "source": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/013_asset_snapshot/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/button_blue/object.usda",
+      "original_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+      "path": "assets/hard_000/2894b10831d00378/object.usda",
+      "sha256": "fdee815a4bce4d8dc38a6f905e5eaa77f49361a5609b894421b6af73c717db47",
+      "references": {
+        "./variants/pose_00/object.usdc": "../4f6525dd46e38344/object.usdc"
+      }
+    }
+  ]
+}

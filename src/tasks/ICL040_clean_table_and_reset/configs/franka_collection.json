@@ -1,0 +1,47 @@
+{
+  "source": "review/source/workspace/franka_validation_kn/ICL040_clean_table_and_reset",
+  "entry": "native/run_icl040_episode.py",
+  "verified_splits": [],
+  "source_selection": "local_fallback",
+  "source_variants": [
+    {
+      "scope": "hard",
+      "entry": "native/run_franka.py",
+      "directory": "native",
+      "artifact": "Accepted Franka task scene with frozen public Hard augmentation",
+      "selection": "integrated_frozen_sample"
+    },
+    {
+      "scope": "clean",
+      "artifact": "AutoDL ICL040 task archive and published Clean sample",
+      "entry": "native/run_franka.py",
+      "directory": "native",
+      "selection": "integrated_frozen_sample"
+    },
+    {
+      "scope": "task",
+      "artifact": "review/source/workspace/franka_validation_kn/ICL040_clean_table_and_reset",
+      "directory": "native",
+      "entry": "native/run_icl040_episode.py",
+      "selection": "local_fallback",
+      "note": "Complete local source candidate. The more recent control overlay has no standalone entry in the recovered archive."
+    },
+    {
+      "scope": "local overlay",
+      "artifact": "AutoDL archive icl040_firstframe47_random28_safe_v2_20261116/control",
+      "directory": "variants/local_controls",
+      "selection": "local_fallback",
+      "note": "Later local task-control modules, kept apart from the older complete source."
+    }
+  ],
+  "sample_cases": {
+    "clean": {
+      "id": 0,
+      "plan": "configs/clean_sample.json"
+    },
+    "hard": {
+      "id": 0,
+      "plan": "configs/hard_sample.json"
+    }
+  }
+}

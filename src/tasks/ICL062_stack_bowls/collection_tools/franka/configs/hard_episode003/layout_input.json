@@ -1,0 +1,271 @@
+{
+  "Table": {
+    "default": "material_0122",
+    "scale": [
+      1.4,
+      1.1,
+      0.05
+    ],
+    "default_pos": [
+      0.0,
+      -0.05,
+      0.74
+    ],
+    "default_ori": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "Room": {
+    "default": "Simple_Room_nolight",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "default_rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "Ground": {
+    "geometry": "cube",
+    "thickness": 0.1,
+    "axis": "Z",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": {
+      "type": "mdl",
+      "default": "material_0564",
+      "random": false
+    },
+    "physics_material": {
+      "static_friction": 1.0,
+      "dynamic_friction": 1.0,
+      "restitution": 0.0,
+      "friction_combine_mode": "multiply",
+      "restitution_combine_mode": "multiply",
+      "compliant_contact_stiffness": 0.0,
+      "compliant_contact_damping": 0.0
+    }
+  },
+  "Background": {
+    "intensity": 1000,
+    "category_name": "brown_photostudio_02_4k.hdr"
+  },
+  "Rigid": {
+    "bowl": [
+      {
+        "category": "bowl",
+        "category_idx": 7,
+        "label": "bowl0",
+        "group": null,
+        "xlim": [
+          -0.12390584027765851,
+          -0.12390584027765851
+        ],
+        "ylim": [
+          -0.1701379848276429,
+          -0.1701379848276429
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.01,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "default_pos": [
+          -0.12390584027765851,
+          -0.1701379848276429,
+          0.7951
+        ],
+        "default_ori": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "visual": {
+          "color": [
+            0.5520114015120001,
+            0.4793201831008268,
+            0.4620769996544071
+          ]
+        },
+        "asset_override": "/root/kangning/icl062_hard75_runtime_20261116/reference/package/assets/hard/usd/bowl_pink.usda",
+        "physics": {
+          "type": "rigid",
+          "mass": 0.35,
+          "friction": 0.25,
+          "static_friction": 0.25,
+          "dynamic_friction": 0.25,
+          "restitution": 0
+        }
+      },
+      {
+        "category": "bowl",
+        "category_idx": 7,
+        "label": "bowl1",
+        "group": null,
+        "xlim": [
+          -0.06457506616551525,
+          -0.06457506616551525
+        ],
+        "ylim": [
+          0.05899061600332406,
+          0.05899061600332406
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.01,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "default_pos": [
+          -0.06457506616551525,
+          0.05899061600332406,
+          0.7951
+        ],
+        "default_ori": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "visual": {
+          "color": [
+            0.1651321945016676,
+            0.35153259950043936,
+            0.5647115057049292
+          ]
+        },
+        "asset_override": "/root/kangning/icl062_hard75_runtime_20261116/reference/package/assets/hard/usd/bowl_blue.usda",
+        "physics": {
+          "type": "rigid",
+          "mass": 0.35,
+          "friction": 0.25,
+          "static_friction": 0.25,
+          "dynamic_friction": 0.25,
+          "restitution": 0
+        }
+      },
+      {
+        "category": "bowl",
+        "category_idx": 7,
+        "label": "bowl2",
+        "group": null,
+        "xlim": [
+          0.16450186213872636,
+          0.16450186213872636
+        ],
+        "ylim": [
+          -0.036745048542977665,
+          -0.036745048542977665
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.01,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "default_pos": [
+          0.16450186213872636,
+          -0.036745048542977665,
+          0.7951
+        ],
+        "default_ori": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "visual": {
+          "color": [
+            0.3915724777497232,
+            0.5394794890121071,
+            0.5149176653765214
+          ]
+        },
+        "asset_override": "/root/kangning/icl062_hard75_runtime_20261116/reference/package/assets/hard/usd/bowl_green.usda",
+        "physics": {
+          "type": "rigid",
+          "mass": 0.35,
+          "friction": 0.25,
+          "static_friction": 0.25,
+          "dynamic_friction": 0.25,
+          "restitution": 0
+        }
+      }
+    ]
+  },
+  "Geometry": {},
+  "icl062_layout": {
+    "coordinate_frame": "world",
+    "source_correspondence": "nas_hard_exact_v1",
+    "seed": 847997052,
+    "hard_variant": 0,
+    "appearance": {
+      "table_style": "beige",
+      "light_color": "native"
+    },
+    "hard_reference": {
+      "episode_id": 3,
+      "source": "/nas/ouziyi/datasets/sim/ICL062_stack_bowls/hard/episode003",
+      "directory": "/root/kangning/icl062_hard75_runtime_20261116/reference/episodes/episode003",
+      "layout_sha256": "acc57e79c384af02ffb8d5de6e2d9fe44f5327fbc067cdb75a7dc0577e6d553a",
+      "scene_sha256": "2bf0e237c072b09aadd43cc7e3ab7f3a89aa1ad2833bbbc47b04fc94db949a9d",
+      "frozen_exact_layout": "/root/kangning/icl062_hard75_runtime_20261116/inputs/episode003.json"
+    }
+  }
+}

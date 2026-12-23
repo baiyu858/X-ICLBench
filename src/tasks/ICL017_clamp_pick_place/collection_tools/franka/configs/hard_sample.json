@@ -1,0 +1,410 @@
+{
+  "task": "ICL017_clamp_pick_place",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "rows": [
+    {
+      "case_id": 0,
+      "assets": {
+        "tongs": "assets/red_food_tongs_articulated_friction.usda",
+        "block": "assets/block_small_wood.usda",
+        "plate": "assets/plate_blue/object.usdc",
+        "context_green_pepper_object.usdc": "assets/hard_context/models/green_pepper/object.usdc",
+        "context_green_pepper_texture_000.png": "assets/hard_context/models/green_pepper/texture_000.png",
+        "context_green_pepper_provenance.json": "assets/hard_context/models/green_pepper/provenance.json",
+        "context_pear_object.usdc": "assets/hard_context/models/pear/object.usdc",
+        "context_pear_texture_000.png": "assets/hard_context/models/pear/texture_000.png",
+        "context_pear_provenance.json": "assets/hard_context/models/pear/provenance.json",
+        "context_onion_object.usdc": "assets/hard_context/models/onion/object.usdc",
+        "context_onion_provenance.json": "assets/hard_context/models/onion/provenance.json",
+        "context_mandarin_object.usdc": "assets/hard_context/models/mandarin/object.usdc",
+        "context_mandarin_provenance.json": "assets/hard_context/models/mandarin/provenance.json",
+        "context_starfruit_object.usdc": "assets/hard_context/models/starfruit/object.usdc",
+        "context_starfruit_provenance.json": "assets/hard_context/models/starfruit/provenance.json"
+      },
+      "asset_sha256": {
+        "tongs": "9e659aa13fc99dd1aa72119cf8b8e229e4a6a2f59bb81a2def0c42cea7e58377",
+        "block": "1e75059046ef84b42550f9da01ff3db90db1d160dc7470ab8106caf2a407ebb1",
+        "plate": "7d0e7978dbd052d8ec60fc150d6e89797da275f3bb638e2f10bc0ae0e62d92b9",
+        "context_green_pepper_object.usdc": "419060bbe0ae9e733dd74d0543aa81b33f3d14ae79379a716ef32a3d5707cf34",
+        "context_green_pepper_texture_000.png": "a2c5867d6284d6fe8719b22b11350c69351359b5bfa70f9db7df3e236b4b6bd9",
+        "context_green_pepper_provenance.json": "8e1635954d2042e987d1a224baf46448b6ef20e2577541989fad52a806b910a6",
+        "context_pear_object.usdc": "38e396360ddc90d96b07a047826006667e7742b704510fa63f4ccf9f11d59f09",
+        "context_pear_texture_000.png": "a7ae7328cd4e67bd5eb0c8eff9f3bd80b7bbfeb98bee140add2eb9424643f5ae",
+        "context_pear_provenance.json": "57d0faed3f987acd3d13baca7eb4ea256f24f87d2e33d40dbd7e06500ff06a05",
+        "context_onion_object.usdc": "c3b63c1ca02d805847a2909232fb3fa819cd2eace52c370bf0a284fbc92984dd",
+        "context_onion_provenance.json": "7b11006e856508dd25d4970578273b488f3a06f870b686fed28f221afcd0e3d5",
+        "context_mandarin_object.usdc": "213934665a0efacdc8bbe13649620ee8d593e4df3bf9659100cb3d6e469e922d",
+        "context_mandarin_provenance.json": "cb5c56fce53e7797db5ae132204ea88a48e9dc62e16699d5ab8cddcc873b5111",
+        "context_starfruit_object.usdc": "8663374445c9e30da4f4f65bac8b5c9d6bd0a105ac14fa057a575fc1576949e8",
+        "context_starfruit_provenance.json": "210743bc3dd890f439352919711d3fe529190864ab367f98422336ec1f85fea3"
+      },
+      "config": "clean_v39_scene.yml",
+      "config_sha256": "9843b899ba7f39b3a8159b74d89303e917d5d8fe1e6e6aa274b5ae7f9753c50d",
+      "split": "hard",
+      "seed": 1700,
+      "hard_source": "Public Hard sampler applied to the accepted v39 Franka scene",
+      "hard_scene": {
+        "policy_version": "shared_hard_scene_v5_icl053_room_lighting",
+        "seed": 1700,
+        "split": "hard",
+        "status": "planned",
+        "config": {
+          "table_styles": [
+            "beige"
+          ],
+          "light_intensity_scale": [
+            1.0,
+            1.0
+          ],
+          "light_exposure_ev": [
+            0.0,
+            0.0
+          ],
+          "light_rotation_jitter_deg": 0.0,
+          "distractor_count": [
+            5,
+            5
+          ],
+          "distractor_scale": [
+            0.8,
+            1.2
+          ],
+          "distractor_tags": [],
+          "distractor_asset_ids": [
+            "mango",
+            "potato",
+            "mandarin",
+            "pear",
+            "peach",
+            "green_pepper",
+            "coaster",
+            "onion",
+            "tape_roll",
+            "starfruit"
+          ],
+          "clutter_split": "",
+          "clutter_pool_sha256": "",
+          "clearance_m": 0.04,
+          "max_placement_attempts": 300,
+          "catalog_path": "/data0/kangning/shared_runtime/distractors_material_v2/curated_catalog.json"
+        },
+        "table": {
+          "policy": "distinct_table_styles_v1",
+          "seed": 1700,
+          "style": "beige",
+          "kind": "solid",
+          "base_color_rgb": [
+            0.9607843137254902,
+            0.8117647058823529,
+            0.4392156862745098
+          ],
+          "texture_seed": 174936543,
+          "grain_direction": 1,
+          "roughness": 0.78,
+          "texture_file": null,
+          "physics_modified": false,
+          "rendered_as": "native_table_solid_color_no_cloth_usd"
+        },
+        "lighting": [
+          {
+            "prim_path": "/World/SharedHardICL053Light",
+            "type": "dome",
+            "policy_version": "icl053_dome1000_preserve_room_v3",
+            "intensity": 1000.0,
+            "exposure_ev": 0.0,
+            "texture": "Background/brown_photostudio_02_4k.hdr",
+            "color_name": "native",
+            "color_rgb": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "lighting_profile": "icl053_dome1000_preserve_room_v3",
+        "lighting_generalization": {
+          "episode_index": 0,
+          "enabled": false,
+          "color_name": "native",
+          "color_rgb": null,
+          "batch_seed": 1700,
+          "policy_version": "hard75_rgb_half_v1",
+          "schedule_sha256": "fdd5530a6cf0ccec6d5e77775621a39cac364accc8e3b13f52f998bdd7e1a5fa"
+        },
+        "distractors": [
+          {
+            "asset": {
+              "id": "green_pepper",
+              "label_zh": "\u9752\u6912",
+              "kind": "usd",
+              "path": "models/green_pepper/object.usdc",
+              "size_m": [
+                0.075,
+                0.075,
+                0.075
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "419060bbe0ae9e733dd74d0543aa81b33f3d14ae79379a716ef32a3d5707cf34",
+              "dependencies": {
+                "models/green_pepper/texture_000.png": "a2c5867d6284d6fe8719b22b11350c69351359b5bfa70f9db7df3e236b4b6bd9"
+              },
+              "tags": [
+                "train",
+                "curated",
+                "green_pepper"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/green_bell_pepper/object.usda",
+                "source_sha256": "1973b00c271b49895a03b6df38c8e0ea77a3c5219874664890f9ad8a8f60bf4f",
+                "import_method": "visual_mesh_default_pose",
+                "color_override": null,
+                "source_note": "Existing repository procedural semantic mesh",
+                "recipe_sha256": "8c304ae769a06be434f39ade0168f9143ae360c30df8d2f1ad8758cc58643ca4"
+              },
+              "resolved_path": "${XICLBENCH_TASK_ROOT}/assets/hard_context/models/green_pepper/object.usdc",
+              "catalog_directory": "${XICLBENCH_TASK_ROOT}/assets/hard_context"
+            },
+            "scale": 0.8969332204970025,
+            "size_m": [
+              0.06726999153727518,
+              0.06726999153727518,
+              0.06726999153727518
+            ],
+            "position_xyz_m": [
+              0.49424169629126524,
+              -0.39308479867471585,
+              0.765
+            ],
+            "yaw_deg": -65.97023058997428,
+            "footprint_radius_m": 0.047567067186368946
+          },
+          {
+            "asset": {
+              "id": "pear",
+              "label_zh": "\u68a8",
+              "kind": "usd",
+              "path": "models/pear/object.usdc",
+              "size_m": [
+                0.05878912569896689,
+                0.05817403483131475,
+                0.09000000000000001
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "38e396360ddc90d96b07a047826006667e7742b704510fa63f4ccf9f11d59f09",
+              "dependencies": {
+                "models/pear/texture_000.png": "a7ae7328cd4e67bd5eb0c8eff9f3bd80b7bbfeb98bee140add2eb9424643f5ae"
+              },
+              "tags": [
+                "train",
+                "curated",
+                "pear"
+              ],
+              "provenance": {
+                "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/ego2sim_fruit_pear/00000/object.usd",
+                "source_sha256": "2fedd73e195c6e0e2aaf2018403138b3b3481f4f9d7de3514b252f3b057fa156",
+                "import_method": "visual_mesh_default_pose",
+                "color_override": null,
+                "source_note": "existing repository asset",
+                "recipe_sha256": "70209a30d075e15c2dbc495bdea18e83ce5e4d31b0503d01638aef12344ac20b"
+              },
+              "resolved_path": "${XICLBENCH_TASK_ROOT}/assets/hard_context/models/pear/object.usdc",
+              "catalog_directory": "${XICLBENCH_TASK_ROOT}/assets/hard_context"
+            },
+            "scale": 0.9722669620003256,
+            "size_m": [
+              0.0571587246419898,
+              0.05656069211274352,
+              0.08750402658002931
+            ],
+            "position_xyz_m": [
+              0.7181624602435236,
+              -0.5409078445900952,
+              0.765
+            ],
+            "yaw_deg": 37.8467543030157,
+            "footprint_radius_m": 0.04020644132154504
+          },
+          {
+            "asset": {
+              "id": "onion",
+              "label_zh": "\u6d0b\u8471",
+              "kind": "usd",
+              "path": "models/onion/object.usdc",
+              "size_m": [
+                0.06818181956725673,
+                0.06818181956725673,
+                0.075
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "c3b63c1ca02d805847a2909232fb3fa819cd2eace52c370bf0a284fbc92984dd",
+              "dependencies": {},
+              "tags": [
+                "train",
+                "curated",
+                "onion"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/purple_onion_like/object.usda",
+                "source_sha256": "071916f0738a1122fc180bf9055ffbf61d40bd2931846acf6eb61d05c14528d0",
+                "import_method": "visual_mesh_default_pose",
+                "color_override": null,
+                "source_note": "Existing repository procedural semantic mesh",
+                "recipe_sha256": "e60a523a42bab45d0a1f03094db4e7f51140170d29159a1cff2f72db508a6bfe"
+              },
+              "resolved_path": "${XICLBENCH_TASK_ROOT}/assets/hard_context/models/onion/object.usdc",
+              "catalog_directory": "${XICLBENCH_TASK_ROOT}/assets/hard_context"
+            },
+            "scale": 1.0037475228876407,
+            "size_m": [
+              0.06843733249660601,
+              0.06843733249660601,
+              0.07528106421657305
+            ],
+            "position_xyz_m": [
+              -0.4507014312475203,
+              0.49282892196098627,
+              0.765
+            ],
+            "yaw_deg": -65.38760434377733,
+            "footprint_radius_m": 0.04839250189466859
+          },
+          {
+            "asset": {
+              "id": "mandarin",
+              "label_zh": "\u6a58\u5b50",
+              "kind": "usd",
+              "path": "models/mandarin/object.usdc",
+              "size_m": [
+                0.065,
+                0.065,
+                0.05500000171936482
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "213934665a0efacdc8bbe13649620ee8d593e4df3bf9659100cb3d6e469e922d",
+              "dependencies": {},
+              "tags": [
+                "train",
+                "curated",
+                "mandarin"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/mandarin/object.usda",
+                "source_sha256": "57fb98cfb67f1735d73e55d23d37077e40cd1d0cfa5c6e6c62471323a509e1c4",
+                "import_method": "visual_mesh_default_pose",
+                "color_override": null,
+                "source_note": "Existing repository procedural semantic mesh",
+                "recipe_sha256": "6a02c641a216e5bece674d8fb8060032a4fe4fe98fa663dba400d60203f52f54"
+              },
+              "resolved_path": "${XICLBENCH_TASK_ROOT}/assets/hard_context/models/mandarin/object.usdc",
+              "catalog_directory": "${XICLBENCH_TASK_ROOT}/assets/hard_context"
+            },
+            "scale": 1.140361965996485,
+            "size_m": [
+              0.07412352778977152,
+              0.07412352778977152,
+              0.06271991009050491
+            ],
+            "position_xyz_m": [
+              0.5087246072982101,
+              0.2813335873127727,
+              0.765
+            ],
+            "yaw_deg": -124.00823254654554,
+            "footprint_radius_m": 0.052413249145616944
+          },
+          {
+            "asset": {
+              "id": "starfruit",
+              "label_zh": "\u6768\u6843",
+              "kind": "usd",
+              "path": "models/starfruit/object.usdc",
+              "size_m": [
+                0.09,
+                0.054999997516473234,
+                0.049999998758236616
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "8663374445c9e30da4f4f65bac8b5c9d6bd0a105ac14fa057a575fc1576949e8",
+              "dependencies": {},
+              "tags": [
+                "train",
+                "curated",
+                "starfruit"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/yellow_ridged_fruit/object.usda",
+                "source_sha256": "ece5baf8898f299416158eb39aa6c93bf66da0e744d6cdd03bc992114688614b",
+                "import_method": "visual_mesh_default_pose",
+                "color_override": null,
+                "source_note": "Existing repository procedural semantic mesh",
+                "recipe_sha256": "b2bd52df78a8cd823c73f66fa4fca73e4cdaef56bbd76bdedb922a88c3b0142c"
+              },
+              "resolved_path": "${XICLBENCH_TASK_ROOT}/assets/hard_context/models/starfruit/object.usdc",
+              "catalog_directory": "${XICLBENCH_TASK_ROOT}/assets/hard_context"
+            },
+            "scale": 0.8055046822029903,
+            "size_m": [
+              0.07249542139826913,
+              0.04430275552067203,
+              0.040275233109903295
+            ],
+            "position_xyz_m": [
+              0.6764600507890014,
+              0.4341967370703096,
+              0.765
+            ],
+            "yaw_deg": -86.42770036015006,
+            "footprint_radius_m": 0.04248034919358907
+          }
+        ],
+        "catalog": {
+          "path": "/data0/kangning/shared_runtime/distractors_material_v2/curated_catalog.json",
+          "sha256": "fc3e1f49e7a621fadd5f22c274c441a989155583fea89e08d860b3dbb9d8e795",
+          "schema_version": 1
+        },
+        "placement": {
+          "table_bounds_xy": [
+            -0.85,
+            -0.7999999999999999,
+            0.85,
+            0.6
+          ],
+          "tabletop_z": 0.765,
+          "protected_regions": [
+            [
+              -0.4,
+              -0.52,
+              0.4,
+              0.37
+            ],
+            [
+              -0.43,
+              -0.4,
+              -0.18,
+              -0.08
+            ]
+          ]
+        },
+        "perturbations": [
+          "table_appearance",
+          "visual_distractors"
+        ],
+        "distractor_physics": "visual_only_no_collisions",
+        "capture_contract": "shared five RGB + joint/ee_pose/ee_delta + uint16-mm depth Parquet",
+        "plan_sha256": "1168779b288d53515c17f1df89ea0127c5ab1c3687e86bd90dad0bb64fe1eb12",
+        "requested_seed": 1700,
+        "placement_attempt": 0
+      }
+    }
+  ]
+}

@@ -14,15 +14,35 @@ from unittest.mock import Mock, patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'src'))
 from core.common.franka.collection_tools.collector import FrankaCollector
-from tasks.ICL003_stack_blocks_three.embodiments.franka.collector import (
+from tasks.ICL003_stack_blocks_three.collection_tools.franka.collector import (
     StackBlocksCollector,
 )
-from tasks.ICL020_press_button_sequence.embodiments.franka.collector import (
+from tasks.ICL020_press_button_sequence.collection_tools.franka.collector import (
     ButtonSequenceCollector,
 )
-from tasks.ICL028_pack_objects_into_box.embodiments.franka.collector import (
+from tasks.ICL028_pack_objects_into_box.collection_tools.franka.collector import (
     PackingCollector,
 )
+
+
+class ICL057LaunchConfig(unittest.TestCase):
+    def test_kit_cache_paths_are_isolated_under_portable_root(self):
+        import importlib.util
+        module_path = (ROOT / 'src/tasks/ICL057_play_Xylophone/collection_tools/franka/native'
+                       / 'icl061_launch.py')
+        spec = importlib.util.spec_from_file_location('icl057_franka_launch', module_path)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        with tempfile.TemporaryDirectory() as directory, patch.dict(
+            'os.environ', {'ROBODOJO_KIT_PORTABLE_ROOT': directory}, clear=False
+        ):
+            config = module.app_config(ROOT, 0, Path(directory) / 'kit.log')
+        for setting, suffix in (
+            ('/app/cachePath=', 'cache'),
+            ('/app/dataPath=', 'data'),
+            ('/renderer/shaderCachePath=', 'shadercache'),
+        ):
+            self.assertIn(setting + str(Path(directory) / suffix), config['kit_args'])
 
 
 class LifecycleCollector(FrankaCollector):
@@ -78,7 +98,7 @@ class FrankaCollectors(unittest.TestCase):
     def collector(self, cls, output, **kwargs):
         args = SimpleNamespace(out=output, preflight=False, gpu=0)
         native_root = (
-            ROOT / 'src/tasks/ICL003_stack_blocks_three/embodiments/franka/native'
+            ROOT / 'src/tasks/ICL003_stack_blocks_three/collection_tools/franka/native'
         )
         return cls(args, native_root, **kwargs)
 
@@ -93,7 +113,7 @@ class FrankaCollectors(unittest.TestCase):
                     ROOT
                     / 'src/tasks'
                     / task
-                    / 'embodiments/franka/native/run_franka.py'
+                    / 'collection_tools/franka/native/run_franka.py'
                 )
                 with self.subTest(task=task):
                     result = subprocess.run(
@@ -111,7 +131,7 @@ class FrankaCollectors(unittest.TestCase):
         import hashlib
         import inspect
 
-        task = ROOT / 'src/tasks/ICL028_pack_objects_into_box/embodiments/franka'
+        task = ROOT / 'src/tasks/ICL028_pack_objects_into_box/collection_tools/franka'
         native_root = task / 'native'
         with tempfile.TemporaryDirectory() as directory:
             collector = PackingCollector(SimpleNamespace(), native_root)
@@ -169,7 +189,9 @@ class FrankaCollectors(unittest.TestCase):
             for writer in collector.recorders.values():
                 writer.close.assert_called_once_with()
             collector.modalities.close.assert_called_once_with(expected_frames=2)
-            collector.app.close.assert_called_once_with()
+            collector.app.close.assert_called_once_with(
+                wait_for_replicator=False, skip_cleanup=True
+            )
             result = json.loads((collector.out / 'result.json').read_text())
             self.assertTrue(result['independent_task_success'])
             self.assertTrue(result['writers_closed'])
@@ -307,6 +329,12 @@ class FrankaCollectors(unittest.TestCase):
 
     def test_robot_manager_overrides_are_restored_after_scene_failure(self):
         collector = self.collector(ButtonSequenceCollector, Path('/unused'))
+        collector.r = {
+            'arm_joint_names': ['joint1'],
+            'finger_joint_names': ['finger1', 'finger2'],
+            'gripper_open_m': 0.04,
+            'arms': {'left': {'initial_joint_pos': [0.1]}, 'right': {'initial_joint_pos': [0.2]}},
+        }
         original_setup, original_attach = Mock(), Mock()
         manager_type = type(
             'RobotManager',
@@ -318,7 +346,17 @@ class FrankaCollectors(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, 'scene failed'):
                 with collector.robot_manager_configuration():
                     self.assertIsNot(manager_type._setup_planner, original_setup)
-                    self.assertIsNot(manager_type._attach_scene_cfg, original_attach)
+                    manager = manager_type()
+                    robot = SimpleNamespace(
+                        SceneCfg=SimpleNamespace(init_state=SimpleNamespace(joint_pos={}))
+                    )
+                    cfg = {'robot_name': 'franka'}
+                    manager._attach_scene_cfg(robot_name='franka', robots=(robot,), idx=1, cfg=cfg)
+                    original_attach.assert_called_once_with(manager, 'franka', (robot,), 1, cfg)
+                    self.assertEqual(
+                        robot.SceneCfg.init_state.joint_pos,
+                        {'joint1': 0.2, 'finger1': 0.04, 'finger2': 0.04},
+                    )
                     raise RuntimeError('scene failed')
         self.assertIs(manager_type._setup_planner, original_setup)
         self.assertIs(manager_type._attach_scene_cfg, original_attach)

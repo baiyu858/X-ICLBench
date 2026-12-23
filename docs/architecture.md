@@ -46,7 +46,8 @@ scripts/collect.py or <task>/collect.py
 | Location | Responsibility |
 | --- | --- |
 | `collect.py` | Public entry for this task using the common launcher. |
-| `configs/collection.json` | Native entries and supported Clean and Hard splits. Both splits can use the same expert with different scene options. |
+| `configs/collection.json` | X5 native entries and supported Clean and Hard splits. Both splits can use the same expert with different scene options. |
+| `configs/franka_collection.json` | Franka worker, source provenance, and checked samples. Franka implementation paths resolve under `collection_tools/franka/`. |
 | `configs/modules.json` | Implementations used by the task when it imports shared modules under `core.common`. |
 | `collection_tools/` | Scene generation, grasp and motion goals, expert action order, and task or recording validation. |
 | `assets/` | Task-specific models, calibration, and scene inputs. |

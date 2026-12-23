@@ -1,0 +1,106 @@
+{
+  "source_bundle": "/nas/ouziyi/datasets/sim_franka/ICL014_fasten_screws/shared_assets.tar.gz",
+  "source_catalog": "assets/shared/base_manifest.json",
+  "files": {
+    "assets/shared/Assets/Object/RoboDojo/Rigid/factory_nut/00000/description.json": {
+      "sha256": "013f4572f2bf1b4c8cd3982b4b874b48f10c36ebb54a97d377be0af75ab94cc9",
+      "bytes": 6048
+    },
+    "assets/shared/Assets/Object/RoboDojo/Rigid/factory_nut/00001/description.json": {
+      "sha256": "013f4572f2bf1b4c8cd3982b4b874b48f10c36ebb54a97d377be0af75ab94cc9",
+      "bytes": 6048
+    },
+    "assets/shared/Assets/Object/RoboDojo/Rigid/factory_nut/00002/description.json": {
+      "sha256": "013f4572f2bf1b4c8cd3982b4b874b48f10c36ebb54a97d377be0af75ab94cc9",
+      "bytes": 6048
+    },
+    "assets/shared/Assets/Object/RoboDojo/Rigid/factory_nut/00003/description.json": {
+      "sha256": "013f4572f2bf1b4c8cd3982b4b874b48f10c36ebb54a97d377be0af75ab94cc9",
+      "bytes": 6048
+    },
+    "assets/shared/Assets/Object/RoboDojo/Rigid/factory_nut/00004/description.json": {
+      "sha256": "013f4572f2bf1b4c8cd3982b4b874b48f10c36ebb54a97d377be0af75ab94cc9",
+      "bytes": 6048
+    },
+    "assets/shared/Assets/Object/RoboDojo/Rigid/factory_nut/00000/object.usdz": {
+      "sha256": "081a57cdc19d11717cbdb7dcbd88697c0d9df7d7d0e95383289ef7f0a0e4d450",
+      "bytes": 724618
+    },
+    "assets/shared/Assets/Object/RoboDojo/Geometry/factory_bolt/00004/object.usdz": {
+      "sha256": "13c8ad16e6e7df2da11834cf867f3be5c6a86e4ef71ebf8e9554bcdeacf01193",
+      "bytes": 1886330
+    },
+    "assets/shared/Assets/Object/RoboDojo/Geometry/factory_bolt/00003/object.usdz": {
+      "sha256": "1bec75138750b763f79ba364a72fa70ca05d29ebd4572649a05aba4451cada8f",
+      "bytes": 1886330
+    },
+    "assets/shared/Assets/Object/RoboDojo/Rigid/factory_nut/00002/object.usdz": {
+      "sha256": "1fc9bfdc6c0489fbd916f05da685a6ed06bfd7d37227ce25ca2e51b35ead3614",
+      "bytes": 724611
+    },
+    "assets/shared/Assets/Object/RoboDojo/Rigid/factory_nut/00000/metadata.json": {
+      "sha256": "3b22b837e37300b2a33f0d733c2cb6875e26ea11f92405dc67a72f31995a9b2f",
+      "bytes": 4544
+    },
+    "assets/shared/Assets/Object/RoboDojo/Rigid/factory_nut/00001/metadata.json": {
+      "sha256": "3b22b837e37300b2a33f0d733c2cb6875e26ea11f92405dc67a72f31995a9b2f",
+      "bytes": 4544
+    },
+    "assets/shared/Assets/Object/RoboDojo/Rigid/factory_nut/00002/metadata.json": {
+      "sha256": "3b22b837e37300b2a33f0d733c2cb6875e26ea11f92405dc67a72f31995a9b2f",
+      "bytes": 4544
+    },
+    "assets/shared/Assets/Object/RoboDojo/Rigid/factory_nut/00003/metadata.json": {
+      "sha256": "3b22b837e37300b2a33f0d733c2cb6875e26ea11f92405dc67a72f31995a9b2f",
+      "bytes": 4544
+    },
+    "assets/shared/Assets/Object/RoboDojo/Rigid/factory_nut/00004/metadata.json": {
+      "sha256": "3b22b837e37300b2a33f0d733c2cb6875e26ea11f92405dc67a72f31995a9b2f",
+      "bytes": 4544
+    },
+    "assets/shared/Assets/Object/RoboDojo/Geometry/factory_bolt/00002/object.usdz": {
+      "sha256": "68dddb6d92c6a145f998ab40cb228d20a800be7e3034d967865cc17d8aa370c4",
+      "bytes": 1886315
+    },
+    "assets/shared/Assets/Object/RoboDojo/Rigid/factory_nut/00003/object.usdz": {
+      "sha256": "6dc07b519c9a48a0dc689a52f75ed875c7b9c928a883b1e66d9c7d512a01c472",
+      "bytes": 724618
+    },
+    "assets/shared/Assets/Object/RoboDojo/Geometry/factory_bolt/00001/object.usdz": {
+      "sha256": "915440c72e94d0a25a4182d07ddd2685d9c793dedc43165f125252165d156d88",
+      "bytes": 1886316
+    },
+    "assets/shared/Assets/Object/RoboDojo/Geometry/factory_bolt/00000/metadata.json": {
+      "sha256": "a934ca73377795f001137dead91d61839360123cb0b4442366f0db628c035ffa",
+      "bytes": 3928
+    },
+    "assets/shared/Assets/Object/RoboDojo/Geometry/factory_bolt/00001/metadata.json": {
+      "sha256": "a934ca73377795f001137dead91d61839360123cb0b4442366f0db628c035ffa",
+      "bytes": 3928
+    },
+    "assets/shared/Assets/Object/RoboDojo/Geometry/factory_bolt/00002/metadata.json": {
+      "sha256": "a934ca73377795f001137dead91d61839360123cb0b4442366f0db628c035ffa",
+      "bytes": 3928
+    },
+    "assets/shared/Assets/Object/RoboDojo/Geometry/factory_bolt/00003/metadata.json": {
+      "sha256": "a934ca73377795f001137dead91d61839360123cb0b4442366f0db628c035ffa",
+      "bytes": 3928
+    },
+    "assets/shared/Assets/Object/RoboDojo/Geometry/factory_bolt/00004/metadata.json": {
+      "sha256": "a934ca73377795f001137dead91d61839360123cb0b4442366f0db628c035ffa",
+      "bytes": 3928
+    },
+    "assets/shared/Assets/Object/RoboDojo/Geometry/factory_bolt/00000/object.usdz": {
+      "sha256": "c58fafd54d9c583431fb0094f185d5d4f93f6aa3f05975d15d00a2e2fced757d",
+      "bytes": 1886347
+    },
+    "assets/shared/Assets/Object/RoboDojo/Rigid/factory_nut/00004/object.usdz": {
+      "sha256": "c8f85c8e44cbe081997f4602811e6e154a000eb808a5ae9df2f40cf4b311a70e",
+      "bytes": 724618
+    },
+    "assets/shared/Assets/Object/RoboDojo/Rigid/factory_nut/00001/object.usdz": {
+      "sha256": "efc7edf84930baac3457042b4b29f949453c38adab25d7babb5430cf5f24fff6",
+      "bytes": 724603
+    }
+  }
+}

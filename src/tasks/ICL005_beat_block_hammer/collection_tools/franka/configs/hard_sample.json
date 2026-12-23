@@ -1,0 +1,37 @@
+{
+  "task": "ICL005_beat_block_hammer",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "rows": [
+    {
+      "case_id": 4,
+      "episode_id": 4,
+      "split": "hard",
+      "layout": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/configs/hard_episode004/layout.json",
+      "layout_sha256": "98ef72f9875704f446c7b4e9d7cadbc6a09077da5f5acfd7e7451aeee5f859b8",
+      "assets": {
+        "bowl_blue": "${XICLBENCH_SHARED_ASSETS}/distractors/models/bowl_blue/object.usdc",
+        "pumpkin": "${XICLBENCH_SHARED_ASSETS}/distractors/models/pumpkin/object.usdc",
+        "pink_cup": "${XICLBENCH_SHARED_ASSETS}/distractors/models/pink_cup/object.usdc",
+        "plate_purple": "${XICLBENCH_SHARED_ASSETS}/distractors/models/plate_purple/object.usdc",
+        "onion": "${XICLBENCH_SHARED_ASSETS}/distractors/models/onion/object.usdc",
+        "notebook": "${XICLBENCH_SHARED_ASSETS}/distractors/models/notebook/object.usdc",
+        "ceramic_cup": "${XICLBENCH_SHARED_ASSETS}/distractors/models/ceramic_cup/object.usdc",
+        "remote_control": "${XICLBENCH_SHARED_ASSETS}/distractors/models/remote_control/object.usdc",
+        "coaster": "${XICLBENCH_SHARED_ASSETS}/distractors/models/coaster/object.usdc"
+      },
+      "asset_sha256": {
+        "bowl_blue": "9de7615e580dbf1019b4b5c76255cba79f9c81fc592c92b0c4672869f1bfa089",
+        "pumpkin": "a4d7c41092ce87321b18c1cb6a2a0eb355718ef49d5453887ab814dde2fa75c2",
+        "pink_cup": "5d9dac4ab2bea5c83f2d759a29ddb5831dc34b5a44e24b70b8aa887eac9cf31a",
+        "plate_purple": "6958b7d820682853562c82efcadfd3aa4535dfe932798d64ba0fc7a9a286001b",
+        "onion": "c3b63c1ca02d805847a2909232fb3fa819cd2eace52c370bf0a284fbc92984dd",
+        "notebook": "6890c034198dcdc08a7fb5d8f66db253fb551ba434b3e08a42394df9811d7713",
+        "ceramic_cup": "b7678ffc63933b39981bc64912ae03f679d8046515445bdc082a5f431555edc4",
+        "remote_control": "62409298bc2e179d53791e063ab16f994642e53c34940cb519151d60200ce8a8",
+        "coaster": "b87d6596955e59ad2441c39514120575166d9974daf7fa0e40c63df97a7b48ed"
+      },
+      "source_episode": "/nas/ouziyi/datasets/sim_franka/ICL005_beat_block_hammer/hard/episode_004",
+      "source_layout_sha256": "b3d1e29d017b799d78741a288d46517b8340a2138e204422b49369948ebd3442"
+    }
+  ]
+}

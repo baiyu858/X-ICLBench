@@ -1,0 +1,247 @@
+{
+  "task": "ICL018_open_close_laptop",
+  "native_task": "store_laptop_and_headphones",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "rows": [
+    {
+      "case_id": 0,
+      "split": "clean",
+      "source_name": "session_000",
+      "source_episode": "/nas/ouziyi/datasets/sim/ICL018_open_close_laptop/clean/session_000",
+      "layout": {
+        "Room": {
+          "default": "Simple_Room_nolight",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "Table": {
+          "default": "material_0122",
+          "scale": [
+            1.4,
+            1.1,
+            0.05
+          ],
+          "default_pos": [
+            0.0,
+            -0.05,
+            0.74
+          ],
+          "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Ground": {
+          "geometry": "cube",
+          "thickness": 0.1,
+          "axis": "Z",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "materials": {
+            "type": "mdl",
+            "default": "material_0564"
+          },
+          "physics_material": {
+            "static_friction": 1.0,
+            "dynamic_friction": 1.0,
+            "restitution": 0.0,
+            "friction_combine_mode": "multiply",
+            "restitution_combine_mode": "multiply",
+            "compliant_contact_stiffness": 0.0,
+            "compliant_contact_damping": 0.0
+          }
+        },
+        "Background": {
+          "intensity": 1000,
+          "category_name": "brown_photostudio_02_4k.hdr"
+        },
+        "Geometry": {
+          "camera_stand": [
+            {
+              "category": "camera_stand",
+              "category_idx": 0,
+              "label": "camera_stand",
+              "default_pos": [
+                0.0,
+                -0.47,
+                0.715
+              ],
+              "default_ori": [
+                0.707,
+                -0.707,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "relative_plane": "Ground",
+              "physics": {
+                "type": "geometry",
+                "collision": false
+              },
+              "visual": {
+                "visible": true
+              }
+            }
+          ]
+        },
+        "Articulation": {
+          "laptop": [
+            {
+              "category": "laptop",
+              "category_idx": 0,
+              "label": "laptop",
+              "default_pos": [
+                -0.218023171086538,
+                -0.13607020377024373,
+                0.765
+              ],
+              "default_ori": [
+                0.9997786973831263,
+                0.0,
+                0.0,
+                0.021037021150800826
+              ],
+              "qpos": [
+                0.9997786973831263,
+                0.0,
+                0.0,
+                0.021037021150800826
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "xlim": [
+                -0.218023171086538,
+                -0.218023171086538
+              ],
+              "ylim": [
+                -0.13607020377024373,
+                -0.13607020377024373
+              ],
+              "zlim": [
+                0.765,
+                0.765
+              ],
+              "relative_plane": "Ground",
+              "rotate_rand": false,
+              "need_check_stable": false,
+              "physics": {
+                "type": "articulation",
+                "friction": 0.65,
+                "collision": true,
+                "fixed_base": false
+              },
+              "visual": {
+                "visible": true
+              }
+            }
+          ]
+        },
+        "_icl018": {
+          "session": "session_000",
+          "preview_id": "38e093f69347b335a961",
+          "seed": 18000,
+          "center_px": [
+            316.63275146484375,
+            475.18170166015625
+          ],
+          "long_side_px": 438.4210205078125,
+          "lid_axis_deg": -6.4108428955078125,
+          "corners_px": [
+            [
+              82.96392059326172,
+              358.77935791015625
+            ],
+            [
+              518.6434326171875,
+              309.82659912109375
+            ],
+            [
+              550.3015747070312,
+              591.5840454101562
+            ],
+            [
+              114.6220703125,
+              640.5368041992188
+            ]
+          ],
+          "status": "candidate",
+          "source": "rectangle_fit",
+          "layout_status": "pending_native_validation",
+          "projection": "overhead_width_approximation",
+          "initial_hinge_deg": 0.0,
+          "workflow": "open_then_close",
+          "translation_from_human_candidate_m": [
+            0.018,
+            -0.052
+          ],
+          "yaw_from_human_candidate_deg": -4.0
+        }
+      },
+      "assets": {
+        "laptop": "assets/variants/closed_lid_antislip/objects/Articulation/laptop/00000/object.usd"
+      },
+      "asset_sha256": {
+        "laptop": "71b2046e0db3112fd8d7a550e2096d978439b2387febd2d67437f10082026850"
+      },
+      "source_files_sha256": {
+        "asset_provenance.json": "bab5d2ccf885ad2203fc7e2ad189213b1bed6d3e0603272757d0d66fc0bd97e6",
+        "diagnostic.json": "5dc5f9ab9289efb67be14976a6aa55a824e29a06c49d9793edd808784ee6b257",
+        "episode.json": "0a7aef5f36f1f4b396c2f1cbf7e965e7b50f0106f88ead78dc4cd34511726902",
+        "layout.json": "d83787ea8aec08b9394e9f09702af9e694636a4e25d3a66b93051bdbda607116",
+        "replay.json": "f487173035e490356e5228411640ced3c029228ef08d1f2bc1ae452bf752e765",
+        "seed.json": "b59282620ddca243b4f8570622ed535573d0e988d4a6ded16470d18e3097e0bd",
+        "visual_review.json": "42f227352257d8cabb90d076745b29edc9ccb23b4cb7dedde8521cd47e5378f9"
+      },
+      "duration_limit_s": 20.034,
+      "hard_scene": null,
+      "seed": 18000,
+      "source_duration_s": 16.034,
+      "controller_recovery": {
+        "source": "/data1/byj/ljx/Franka_all_tasks_code_backup_20261215T184512+0800/sources/ljx-f/fs_mirror/official/ICL018_open_close_laptop/code",
+        "source_sha256": {
+          "laptop_expert.py": "c44086ba9ad1f70c0363c59e108b8dc322abba50a18f6fcdad74c2890b6ef268",
+          "laptop_task.py": "c4a31e86a4d9087a2f3130a365b7a8313c684541b21634c6852e3a50da6c3d6d",
+          "scene_probe_options.py": "205b43ded006d602e6e15c40f2913512748ddb330f56bccfbcd01e2012c7f7b5"
+        },
+        "strategy_options_source": "/nas/ouziyi/datasets/sim_franka/ICL018_open_close_laptop/hard/session_005/strategy_override.json",
+        "strategy_options_sha256": "bd1cb3416c4d6809f13518b3b3141728645fb6a491f0d6485c882a1c966d3b3c",
+        "integrated_sha256": {
+          "laptop_expert.py": "c44086ba9ad1f70c0363c59e108b8dc322abba50a18f6fcdad74c2890b6ef268",
+          "laptop_task.py": "5e9dc768f66b59a6b09a12d573f27e46c6d7841fb57a11174243885d57f13c14",
+          "scene_probe_options.py": "7ded71dfad1a9125e2617bfaf8cd573f16323da60a3de8ab25575e5949e54cb7"
+        },
+        "adaptations": [
+          "Runtime repository comes from the collector context",
+          "Clean pre-pinch opening remains 18mm per finger",
+          "Hard005 uses its archived grasp options"
+        ]
+      }
+    }
+  ]
+}

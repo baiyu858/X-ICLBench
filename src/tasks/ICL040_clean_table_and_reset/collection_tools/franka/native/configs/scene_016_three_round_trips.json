@@ -1,0 +1,301 @@
+{
+  "task": "ICL040_clean_table_and_reset",
+  "seed": 40,
+  "instruction": "Sort the red and blue bowls together at upper right, yellow and purple cups together at upper left, orange and pear together at lower left; wipe the cleared center with the flexible blue cloth, return it to its marked lower-right home closer to the center, and return both Franka arms home. Wipe back and forth for three complete cycles before returning the cloth.",
+  "objects": [
+    {
+      "name": "bowl_red",
+      "category": "bowl",
+      "initial": [
+        0.3159262811916008,
+        0.28580301304692285,
+        0.8
+      ],
+      "goal_xy": [
+        0.25,
+        0.27
+      ],
+      "arm": "right",
+      "usd": "assets/robodojo/Object/RoboDojo/Rigid/bowl/00001/object.usdz",
+      "scale": [
+        1.27,
+        1.27,
+        1.27
+      ],
+      "mass_kg": 0.08,
+      "color_rgb": [
+        0.78,
+        0.045,
+        0.035
+      ],
+      "grasp_z_offset_m": -0.006
+    },
+    {
+      "name": "bowl_blue",
+      "category": "bowl",
+      "initial": [
+        0.17082780333905406,
+        0.11907932092306192,
+        0.8
+      ],
+      "goal_xy": [
+        0.45,
+        0.27
+      ],
+      "arm": "right",
+      "usd": "assets/robodojo/Object/RoboDojo/Rigid/bowl/00001/object.usdz",
+      "scale": [
+        1.27,
+        1.27,
+        1.27
+      ],
+      "mass_kg": 0.08,
+      "color_rgb": [
+        0.035,
+        0.17,
+        0.8
+      ],
+      "grasp_z_offset_m": -0.006
+    },
+    {
+      "name": "cup_yellow",
+      "category": "cup",
+      "initial": [
+        -0.144137267129673,
+        0.17894343050457723,
+        0.8
+      ],
+      "goal_xy": [
+        -0.4,
+        0.27
+      ],
+      "arm": "left",
+      "usd": "assets/robodojo/Object/RoboDojo/Rigid/cup/00001/object.usdz",
+      "scale": [
+        0.95,
+        0.95,
+        0.95
+      ],
+      "mass_kg": 0.06,
+      "color_rgb": [
+        0.96,
+        0.66,
+        0.035
+      ]
+    },
+    {
+      "name": "cup_purple",
+      "category": "cup",
+      "initial": [
+        -0.32,
+        -0.05,
+        0.8
+      ],
+      "goal_xy": [
+        -0.22,
+        0.27
+      ],
+      "arm": "left",
+      "usd": "assets/robodojo/Object/RoboDojo/Rigid/cup/00001/object.usdz",
+      "scale": [
+        0.95,
+        0.95,
+        0.95
+      ],
+      "mass_kg": 0.06,
+      "color_rgb": [
+        0.48,
+        0.055,
+        0.74
+      ]
+    },
+    {
+      "name": "orange",
+      "category": "fruit",
+      "initial": [
+        -0.42,
+        0.14,
+        0.8
+      ],
+      "goal_xy": [
+        -0.42,
+        -0.08
+      ],
+      "arm": "left",
+      "usd": "assets/robodojo/Object/RoboDojo/Rigid/ego2sim_fruit_mandarin/00000/object.usd",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mass_kg": 0.06,
+      "grasp_height_fraction": 0.5
+    },
+    {
+      "name": "pear",
+      "category": "fruit",
+      "initial": [
+        -0.2707554529485514,
+        0.08729973675649211,
+        0.8
+      ],
+      "goal_xy": [
+        -0.24,
+        -0.08
+      ],
+      "arm": "left",
+      "usd": "assets/robodojo/Object/RoboDojo/Rigid/ego2sim_fruit_pear/00000/object.usd",
+      "scale": [
+        1.05,
+        1.05,
+        1.05
+      ],
+      "mass_kg": 0.06,
+      "grasp_height_fraction": 0.65,
+      "grasp_position_tolerance_m": 0.012
+    },
+    {
+      "name": "sponge",
+      "category": "cloth",
+      "initial": [
+        0.18,
+        -0.12,
+        0.75
+      ],
+      "goal_xy": [
+        0.18,
+        -0.12
+      ],
+      "arm": "right",
+      "usd": "assets/sponge_blue.usda",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "mass_kg": 0.05
+    }
+  ],
+  "target_regions": {},
+  "table": {
+    "width_m": 1.8,
+    "depth_m": 1.4,
+    "surface_z_m": 0.74
+  },
+  "wipe": {
+    "bounds_xy": [
+      -0.08,
+      -0.09,
+      0.1,
+      0.18
+    ],
+    "tool_width_m": 0.18,
+    "lane_spacing_m": 0.09,
+    "minimum_coverage": 0.95,
+    "contact_tolerance_m": 0.003,
+    "tool_extent_xy_m": [
+      0.18,
+      0.1
+    ],
+    "passes": 6,
+    "pressed_contact": {
+      "tcp_height_above_table_m": 0.03,
+      "minimum_tcp_height_m": 0.022,
+      "contact_band_m": 0.004,
+      "minimum_contact_fraction": 0.2,
+      "settle_at_turn_s": 0.2,
+      "slack_adjustment_m": 0.0,
+      "contact_measurement": "projected_lower_surface",
+      "contact_grid_cell_m": 0.005
+    },
+    "round_trips": 3
+  },
+  "hard_randomization": {
+    "table_style": "clean"
+  },
+  "reference": "ICL040_clean_session_028_head.mp4",
+  "size_revision": "bowls_14cm_cups_7cm_fruits_native",
+  "size_policy": {
+    "bowl_diameter_m": 0.14,
+    "cup_diameter_m": 0.0684,
+    "fruit_types": [
+      "orange",
+      "pear"
+    ]
+  },
+  "motion": {
+    "travel_gain": 2.2,
+    "travel_joint_step_rad": 0.08,
+    "travel_position_step_m": 0.04,
+    "precision_distance_m": 0.06,
+    "precision_gain": 1.15,
+    "precision_joint_step_rad": 0.045,
+    "precision_position_step_m": 0.018,
+    "home_interpolation_s": 2.5,
+    "skip_home_between_same_arm_objects": true,
+    "backend": "curobo",
+    "curobo_time_scale": 1.0,
+    "single_target_near_offset_m": 0.04,
+    "self_collision_buffer_overrides_m": {
+      "panda_link1": 0.035
+    },
+    "approach_height_m": 0.14,
+    "transfer_clearance_m": 0.16,
+    "retreat_height_m": 0.1,
+    "placement_settle_s": 0.2,
+    "contact_slow_distance_m": 0.035,
+    "gripper_ramp_s": 0.5,
+    "pregrasp_settle_s": 0.15,
+    "lift_height_m": 0.1,
+    "speed_revision": "moderate_faster_dls_v1_keep_contact_checks",
+    "wipe_gain_scale": 0.7,
+    "carried_bowl_time_scale": 2.5,
+    "bowl_contact_gain_scale": 0.65,
+    "bowl_contact_joint_step_rad": 0.025
+  },
+  "layout_revision": "random_seed40_clear_initial_view_rag_left_v1",
+  "source_scene": "scene_002_scattered.json",
+  "wipe_tool_name": "sponge",
+  "preview_only": false,
+  "visual_revision": "settled_first_frame_and_low_pressed_cloth_wipe_v1",
+  "ordered_goal_clearance_m": 0.039,
+  "preflight_all_approaches": true,
+  "deformable_wipe_tool": {
+    "name": "sponge",
+    "layers": 4,
+    "grid_x": 41,
+    "grid_y": 81,
+    "grasp_mode": "contact_gated_attachment",
+    "release_mode": "remove_attachment",
+    "return_xy_bias_m": [
+      0.0,
+      0.0
+    ],
+    "release_lower_extra_m": 0.0,
+    "explicit_particle_anchors": true,
+    "kinematic_grasp_frame": true,
+    "local_particle_patch": true,
+    "return_center_feedback": true
+  },
+  "diagnostic_note": "Single preview demo only; user approval is required before formal collection.",
+  "classification_groups": {
+    "bowls": [
+      "bowl_red",
+      "bowl_blue"
+    ],
+    "cups": [
+      "cup_yellow",
+      "cup_purple"
+    ],
+    "fruits": [
+      "orange",
+      "pear"
+    ]
+  },
+  "initial_visibility_audit": true,
+  "initial_settle": {
+    "minimum_seconds": 1.0,
+    "maximum_seconds": 6.0,
+    "stable_window_seconds": 0.4
+  }
+}

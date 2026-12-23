@@ -1,0 +1,240 @@
+{
+  "task": "ICL059_push_T",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "rows": [
+    {
+      "case_id": 0,
+      "assets": {
+        "t": "assets/t/00000/object.usda",
+        "target_t": "assets/t_cushion/00000/object.usda"
+      },
+      "asset_sha256": {
+        "t": "7c9b3cd777a734cf095027367152cd2d175d647cb2dd8e48cd94fd1f058d3cac",
+        "target_t": "25c396ceaf9e3dd43a6a71180f2e876318f41445057e2b113a520be6275ca666"
+      },
+      "layout": {
+        "Rigid": {
+          "t": [
+            {
+              "category": "t",
+              "category_idx": 0,
+              "group": null,
+              "xlim": [
+                0.1368332060880759,
+                0.1368332060880759
+              ],
+              "ylim": [
+                -0.15954713912902588,
+                -0.15954713912902588
+              ],
+              "zlim": null,
+              "qpos": [
+                0.5686950986330649,
+                0.0,
+                0.0,
+                -0.8225484087825643
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "t",
+              "default_pos": [
+                0.1368332060880759,
+                -0.15954713912902588,
+                0.7725
+              ],
+              "default_ori": [
+                0.5686950986330649,
+                0.0,
+                0.0,
+                -0.8225484087825643
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "mass": 0.35,
+                "friction": 0.45,
+                "type": "rigid"
+              },
+              "visual": {
+                "color": [
+                  0.16,
+                  0.52,
+                  0.12
+                ]
+              },
+              "asset_override": "assets/t/00000/object.usda"
+            }
+          ]
+        },
+        "Geometry": {
+          "t_cushion": [
+            {
+              "category": "t_cushion",
+              "category_idx": 0,
+              "group": null,
+              "xlim": [
+                0.035355354365416036,
+                0.035355354365416036
+              ],
+              "ylim": [
+                -0.0014616921589546972,
+                -0.0014616921589546972
+              ],
+              "zlim": null,
+              "qpos": [
+                0.6768706068189944,
+                0.0,
+                0.0,
+                -0.7361020184896155
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "target_t",
+              "default_pos": [
+                0.035355354365416036,
+                -0.0014616921589546972,
+                0.7651
+              ],
+              "default_ori": [
+                0.6768706068189944,
+                0.0,
+                0.0,
+                -0.7361020184896155
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "mass": 0.45,
+                "friction": 0.25,
+                "type": "geometry"
+              },
+              "visual": {
+                "color": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "asset_override": "assets/t_cushion/00000/object.usda"
+            }
+          ]
+        },
+        "Room": {
+          "default": "Simple_Room_nolight",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "default_rot": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "Table": {
+          "default": "material_0122",
+          "scale": [
+            1.7,
+            1.4,
+            0.05
+          ],
+          "default_pos": [
+            0.0,
+            -0.1,
+            0.74
+          ],
+          "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": [
+            0.352332,
+            0.250585,
+            0.149786
+          ]
+        },
+        "Ground": {
+          "geometry": "cube",
+          "thickness": 0.1,
+          "axis": "Z",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "materials": {
+            "type": "mdl",
+            "default": "material_0564",
+            "random": false
+          },
+          "physics_material": {
+            "static_friction": 1.0,
+            "dynamic_friction": 1.0,
+            "restitution": 0.0,
+            "friction_combine_mode": "multiply",
+            "restitution_combine_mode": "multiply",
+            "compliant_contact_stiffness": 0.0,
+            "compliant_contact_damping": 0.0
+          }
+        },
+        "Background": {
+          "intensity": 1000,
+          "category_name": "brown_photostudio_02_4k.hdr"
+        },
+        "_icl059": {
+          "split": "hard",
+          "episode_id": 0,
+          "source_video": "/nas/ouziyi/datasets/ICL059_push_T/hard/hard/session_000/head/chunk_000.mp4",
+          "mapping": "shared_head_view_pixel_registration_v2",
+          "metric_calibrated": false,
+          "asset_overrides_require_task_loader": true,
+          "head_view_alignment": true
+        },
+        "icl059_layout": {
+          "strict_reference": true,
+          "coordinate_frame": "world",
+          "exact_reference_file": "/nas/ouziyi/datasets/sim/ICL059_push_T/hard/episode000/source_layout.json",
+          "reference_source": {
+            "path": "/nas/ouziyi/datasets/sim/ICL059_push_T/hard/episode000/source_layout.json",
+            "sha256": "a1ff55a6d78e1fd7f854f07f9e6c7063be0c024a65633f5f79ed74d67609c1b2"
+          },
+          "appearance": {
+            "table_style": "clean",
+            "light_color": "native"
+          },
+          "seed": 665000,
+          "head_stand_required": true,
+          "appearance_sha256": {
+            "hard_scene.json": "daafa0a856aa7139fa804deb34ad650d03618560bd0aed82092ef00bff265e5b",
+            "table_texture.png": "0cd055f21ab3a33dd9c3d8a87413d4b8c01ffc0a37b3752ad7c9fdc586db8e4c"
+          }
+        }
+      }
+    }
+  ]
+}

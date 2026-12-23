@@ -15,8 +15,20 @@ Fresh attempts run locally. Only episodes passing the native task's success chec
 
 ## Franka
 
-See [the source inventory](../../../docs/franka-sources.md) for the selection policy.
+Clean case 000 uses the recovered placement controller, the X5 source layout and the shared Franka hardware. Use the RoboDojo environment to run the registered sample from the repository root.
 
-- task `AutoDL archive package035.zip` → `native` [local fallback]. NAS source-table revisions and shared assets are present, with no recoverable complete collection source found in the inspected artifacts.
+```bash
+python scripts/collect.py --robot franka --task ICL035 --split clean --start-episode 0 --gpu 0 --output outputs/ICL035_franka
+```
 
-These are source candidates. Check local dependencies, assets, and launch paths before running collection or policy evaluation.
+The archive also contains source-table revisions for other scenes. See [the source inventory](../../../docs/franka-sources.md) for the selection policy.
+
+Hard case 000 uses the same collector with the original Hard object layout,
+table appearance, HDR lighting and six source distractors. Its frozen plan
+prioritizes a 90-degree upright wrist yaw. The fresh rollout passed the original
+insertion checks with 472 frames, seven Parquet streams and five fully decoded
+videos.
+
+```bash
+python scripts/collect.py --robot franka --task ICL035 --split hard --gpu 0 --output outputs/ICL035_franka_hard
+```

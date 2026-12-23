@@ -1,0 +1,23 @@
+{
+  "asset_root_environment": "ROBODOJO_ASSET_ROOT",
+  "scope": "shared object IDs in delivered Clean episode 000",
+  "source_evidence": "sim_franka/ICL061_solve_equation/clean/episode_000/layout.json",
+  "matches_delivered_asset_hashes": false,
+  "model_sha256": {
+    "Object/RoboDojo/Geometry/cube_cushion/00001/object.usdz": "9c992024c6baa8c0c2b6d8615e21eb6879dffaaa7f1dd60b6ddeb4752c56ccc3",
+    "Object/RoboDojo/Rigid/division/00000/object.usdz": "807c57eadc0197794725ee7863cfc4322519cf3af23d2de3a43ea8534127e607",
+    "Object/RoboDojo/Rigid/equal/00000/object.usdz": "46204a963579dc4e75dc0e58aaa5a474307cbf44f37f558a9dd2b17e0fe11c87",
+    "Object/RoboDojo/Rigid/minus/00000/object.usdz": "9a62e4596f42b09edd24bf57dbcafd0fb6ac81277caf64b1be7b8ee2107fa9c7",
+    "Object/RoboDojo/Rigid/multiplication/00000/object.usdz": "a8b319b2d5385c989f6247566c308ea227e3ea9b3c491dd316468adbfdd6e0c9",
+    "Object/RoboDojo/Rigid/number/00001/object.usdz": "dfd6de6b011e5ab1b8d321858f9b6e2a6850a153feed53595eacdbad3a1c490e",
+    "Object/RoboDojo/Rigid/number/00002/object.usdz": "119edb5f5b59076b5bb8423c84924debc69c6120139c65e80b1e27f4350f8a32",
+    "Object/RoboDojo/Rigid/number/00003/object.usdz": "7712ec64d42a7389298eb75d69241ef7b179bdec7d9b8b13c7e33bf1c9ab0ce9",
+    "Object/RoboDojo/Rigid/number/00004/object.usdz": "e4ecd263c9392dee8d40efec7fb1869e242e164a8c45034543075fe4cad0ab48",
+    "Object/RoboDojo/Rigid/number/00005/object.usdz": "72d173ae12d82b194ed18c3ef286e083dfc486edcad8e673885a9691de5f7345",
+    "Object/RoboDojo/Rigid/number/00006/object.usdz": "093d11ede112cc7c340c4977665d0795a011b61d6da6987f1b52890b2eb935a2",
+    "Object/RoboDojo/Rigid/number/00007/object.usdz": "02fb5ebe8367e411c62c1d053d2811491ce5e7c5549c5075ac6a44f6419602ba",
+    "Object/RoboDojo/Rigid/number/00008/object.usdz": "9854ef47aa0a76453e27e05a86401aca9b5d663aa29b8d2bf7cc360f816faaba",
+    "Object/RoboDojo/Rigid/number/00009/object.usdz": "5c608d37b9fefdd83b94c7f1b307881a451c12d5ee7973c132d444266952cf0d",
+    "Object/RoboDojo/Rigid/plus/00000/object.usdz": "5f94fef24ea8a179972c9a32445d7ec027dace0c60764f51d8a0e361aa641b62"
+  }
+}

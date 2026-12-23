@@ -1,0 +1,190 @@
+{
+  "uuid": "cb6c720c-9282-5071-a4a9-fc25e500d4d5",
+  "physics": {
+    "mass": 0.035,
+    "friction": 0.6
+  },
+  "geometry": {
+    "aligned_bbox": {
+      "vertices": [
+        [
+          -0.02827590983361006,
+          -0.028148228302598,
+          -0.017183792777359486
+        ],
+        [
+          -0.02827590983361006,
+          -0.028148228302598,
+          0.017183792777359486
+        ],
+        [
+          -0.02827590983361006,
+          0.028148228302598,
+          -0.017183792777359486
+        ],
+        [
+          -0.02827590983361006,
+          0.028148228302598,
+          0.017183792777359486
+        ],
+        [
+          0.028275909833610058,
+          -0.028148228302598,
+          -0.017183792777359486
+        ],
+        [
+          0.028275909833610058,
+          -0.028148228302598,
+          0.017183792777359486
+        ],
+        [
+          0.028275909833610058,
+          0.028148228302598,
+          -0.017183792777359486
+        ],
+        [
+          0.028275909833610058,
+          0.028148228302598,
+          0.017183792777359486
+        ]
+      ],
+      "extents": [
+        0.056551819667220116,
+        0.056296456605196,
+        0.03436758555471897
+      ]
+    },
+    "radius": 0.03989799285043829,
+    "oriented_bbox": {
+      "vertices": [
+        [
+          -0.02827590983361006,
+          -0.028148228302598,
+          -0.017183792777359486
+        ],
+        [
+          -0.02827590983361006,
+          -0.028148228302598,
+          0.017183792777359486
+        ],
+        [
+          -0.02827590983361006,
+          0.028148228302598,
+          -0.017183792777359486
+        ],
+        [
+          -0.02827590983361006,
+          0.028148228302598,
+          0.017183792777359486
+        ],
+        [
+          0.028275909833610058,
+          -0.028148228302598,
+          -0.017183792777359486
+        ],
+        [
+          0.028275909833610058,
+          -0.028148228302598,
+          0.017183792777359486
+        ],
+        [
+          0.028275909833610058,
+          0.028148228302598,
+          -0.017183792777359486
+        ],
+        [
+          0.028275909833610058,
+          0.028148228302598,
+          0.017183792777359486
+        ]
+      ],
+      "extents": [
+        0.056551819667220116,
+        0.056296456605196,
+        0.03436758555471897
+      ]
+    }
+  },
+  "icl030_asset": {
+    "kind": "Rigid",
+    "category": "watch",
+    "index": 1,
+    "usd": "assets/Object/RoboDojo/Rigid/watch/00001/object.usd",
+    "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/watch/00001/object.usdz",
+    "source_sha256": "f3cc7b021c6770469985bdcd66d83d5485adf71fd6cca340e6a87548172309c8",
+    "rotation_xyz_deg": [
+      0,
+      90,
+      0
+    ],
+    "uniform_scale": 1.0,
+    "extents_m": [
+      0.056551819667220116,
+      0.056296456605196,
+      0.03436758555471897
+    ],
+    "low_m": [
+      -0.02827590983361006,
+      -0.028148228302598,
+      -0.017183792777359486
+    ],
+    "high_m": [
+      0.028275909833610058,
+      0.028148228302598,
+      0.017183792777359486
+    ],
+    "colliders": [
+      {
+        "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/second_hand/Circle_001",
+        "approximation": "convexDecomposition"
+      },
+      {
+        "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/hour_hand/Circle_004",
+        "approximation": "convexDecomposition"
+      },
+      {
+        "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/bracelet_002/Cube_014",
+        "approximation": "convexDecomposition"
+      },
+      {
+        "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/minute_hand/Circle_003",
+        "approximation": "convexDecomposition"
+      },
+      {
+        "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/bracelet_clasp_003/BezierCircle_004",
+        "approximation": "convexDecomposition"
+      },
+      {
+        "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/adjustment_knob/Cylinder_004",
+        "approximation": "convexDecomposition"
+      },
+      {
+        "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/casing/Circle_006",
+        "approximation": "convexDecomposition"
+      },
+      {
+        "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/clock_face/Circle",
+        "approximation": "convexDecomposition"
+      },
+      {
+        "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/bracelet_clasp_001/BezierCircle_003",
+        "approximation": "convexDecomposition"
+      },
+      {
+        "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/bracelet_clasp_004/Cylinder_003",
+        "approximation": "convexDecomposition"
+      },
+      {
+        "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/bracelet_clasp_002/BezierCircle_005",
+        "approximation": "convexDecomposition"
+      },
+      {
+        "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/bracelet_001/Cube_012",
+        "approximation": "convexDecomposition"
+      }
+    ],
+    "license": "inherited_official_asset; not republished",
+    "status": "authored_pending_PhysX",
+    "usd_sha256": "7e42f668dfd0eec8de221393554a0080e36eaff3dc2496556d906169f4aac18e"
+  }
+}

@@ -184,8 +184,28 @@ def table_scene_config(cfg):
     return {'size':deepcopy(cfg['table']['size_m']),'center':deepcopy(cfg['table']['center_m'])}
 
 
+def apply_native_table(layout, cfg):
+    """Use the common table in a RoboDojo layout and preserve support-relative heights."""
+    result = deepcopy(layout)
+    result.get('Geometry', {}).pop('camera_stand', None)
+    if 'table' not in cfg:
+        return result
+    table = result['Table']
+    offset = table_top_z(cfg) - (table['default_pos'][2] + table['scale'][2] / 2)
+    table['scale'] = deepcopy(cfg['table']['size_m'])
+    table['default_pos'] = deepcopy(cfg['table']['center_m'])
+    table['default_ori'] = [1.0, 0.0, 0.0, 0.0]
+    if offset:
+        for section in ('Rigid', 'Geometry', 'Articulation'):
+            for objects in result.get(section, {}).values():
+                for obj in objects:
+                    if obj.get('relative_plane') != 'Ground' and 'default_pos' in obj:
+                        obj['default_pos'][2] += offset
+    return result
+
+
 def sorting_table_config(cfg, fallback=None):
-    """ICL036 table schema with explicit center and thickness for spawning."""
+    """Table dimensions, center and thickness for scene spawning."""
     if 'table' not in cfg:
         if fallback is None:raise ValueError('No table in common config or task fallback')
         return deepcopy(fallback)

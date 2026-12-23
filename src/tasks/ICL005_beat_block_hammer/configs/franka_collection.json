@@ -1,0 +1,34 @@
+{
+  "source": "sim_franka/ICL005_beat_block_hammer/clean/episode_000/source_code.tar.gz",
+  "entry": "native/run_icl005.py",
+  "verified_splits": [],
+  "source_selection": "nas_delivery",
+  "source_variants": [
+    {
+      "scope": "clean",
+      "artifact": "sim_franka/ICL005_beat_block_hammer/clean/episode_000/source_code.tar.gz",
+      "source_file_count": 32,
+      "imported_content_sha256": "41f33072b9e284a7f1920efa8969f007464ade0046de0ac551b9e6ada6aef899",
+      "artifact_sha256": "f9078ac140cfb7939031709df1789ed76755d8ae3e8d8457b14612b71b5e876c",
+      "episode_revision": "distance_dual_collision_vertical_v3_20261114",
+      "directory": "native",
+      "entry": "native/run_icl005.py"
+    },
+    {
+      "scope": "hard",
+      "artifact": "sim_franka/ICL005_beat_block_hammer/hard/episode_000/source_code.tar.gz",
+      "source_file_count": 55,
+      "imported_content_sha256": "ef87a826af40ff7b184c073fb1c752ab4df1c934b2e660995bfe1c65198173c0",
+      "artifact_sha256": "d3ceca484cd3eb4e8416a2730d77ed11e023002332e9b312a34fbfb7eeb765c7",
+      "episode_revision": "distance_dual_collision_vertical_v3_20261114",
+      "directory": "variants/hard",
+      "entry": "native/run_icl005.py"
+    }
+  ],
+  "sample_cases": {
+    "hard": {
+      "id": 4,
+      "plan": "configs/hard_sample.json"
+    }
+  }
+}

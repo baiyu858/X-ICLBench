@@ -1,0 +1,564 @@
+{
+  "Background": {
+    "category_name": "brown_photostudio_02_4k.hdr",
+    "intensity": 1000
+  },
+  "Geometry": {
+    "camera_stand": [
+      {
+        "category": "camera_stand",
+        "category_idx": 0,
+        "check_mode": "bbox",
+        "default_ori": [
+          0.707,
+          -0.707,
+          0.0,
+          0.0
+        ],
+        "default_pos": [
+          0.0,
+          -0.47,
+          0.765
+        ],
+        "group": null,
+        "label": "camera_stand",
+        "margin": 0.01,
+        "need_check_stable": false,
+        "physics": {
+          "type": "geometry"
+        },
+        "place_tag": null,
+        "qpos": [
+          0.707,
+          -0.707,
+          0.0,
+          0.0
+        ],
+        "relative_plane": "Ground",
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "visual": {},
+        "xlim": [
+          0.0,
+          0.0
+        ],
+        "ylim": [
+          -0.47,
+          -0.47
+        ],
+        "zlim": [
+          0.765,
+          0.765
+        ],
+        "prim_path": "/World/envs/env_0/geometry/camera_stand/camera_stand_0_1",
+        "usd_path": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Geometry/camera_stand/00000/object.usd",
+        "inst_name": "camera_stand_0_1"
+      }
+    ]
+  },
+  "Ground": {
+    "axis": "Z",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "geometry": "cube",
+    "materials": {
+      "default": "material_0564",
+      "random": false,
+      "type": "mdl"
+    },
+    "physics_material": {
+      "compliant_contact_damping": 0.0,
+      "compliant_contact_stiffness": 0.0,
+      "dynamic_friction": 1.0,
+      "friction_combine_mode": "multiply",
+      "restitution": 0.0,
+      "restitution_combine_mode": "multiply",
+      "static_friction": 1.0
+    },
+    "thickness": 0.1,
+    "prim_path": "/World/envs/env_0/Ground/Ground/Ground_0_2",
+    "inst_name": "Ground_0_2"
+  },
+  "Rigid": {
+    "bowl": [
+      {
+        "category": "bowl",
+        "category_idx": 15,
+        "check_mode": "bbox",
+        "default_ori": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "default_pos": [
+          -0.012056278037985275,
+          -0.16732921358326444,
+          0.7951
+        ],
+        "group": null,
+        "label": "green_plate",
+        "margin": 0.01,
+        "need_check_stable": true,
+        "physics": {
+          "type": "rigid"
+        },
+        "place_tag": null,
+        "qpos": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "relative_plane": "Table",
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "visual": {
+          "color": [
+            0.04,
+            0.78,
+            0.16
+          ]
+        },
+        "xlim": [
+          -0.012056278037985275,
+          -0.012056278037985275
+        ],
+        "ylim": [
+          -0.16732921358326444,
+          -0.16732921358326444
+        ],
+        "zlim": [
+          0.7951,
+          0.7951
+        ],
+        "prim_path": "/World/envs/env_0/rigid/bowl/bowl_15_3",
+        "usd_path": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/bowl/00015/object.usdz",
+        "inst_name": "bowl_15_3"
+      }
+    ],
+    "small_cube": [
+      {
+        "category": "small_cube",
+        "category_idx": 0,
+        "check_mode": "bbox",
+        "default_ori": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "default_pos": [
+          0.18283295328660357,
+          -0.023648228657766807,
+          0.79
+        ],
+        "group": null,
+        "label": "target",
+        "margin": 0.01,
+        "need_check_stable": true,
+        "physics": {
+          "friction": 0.3,
+          "mass": 0.03,
+          "type": "rigid"
+        },
+        "place_tag": null,
+        "qpos": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "relative_plane": "Table",
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "scale": [
+          2.604166666666667,
+          2.604166666666667,
+          2.604166666666667
+        ],
+        "visual": {
+          "color": [
+            0.95,
+            0.035,
+            0.025
+          ]
+        },
+        "xlim": [
+          0.18283295328660357,
+          0.18283295328660357
+        ],
+        "ylim": [
+          -0.023648228657766807,
+          -0.023648228657766807
+        ],
+        "zlim": [
+          0.79,
+          0.79
+        ],
+        "prim_path": "/World/envs/env_0/rigid/small_cube/small_cube_0_4",
+        "usd_path": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/small_cube/00000/object.usdz",
+        "inst_name": "small_cube_0_4"
+      }
+    ],
+    "ego2sim_fruit_grapes": [
+      {
+        "category": "ego2sim_fruit_grapes",
+        "category_idx": 0,
+        "check_mode": "bbox",
+        "default_ori": [
+          0.7498310244668565,
+          -0.6006894736798081,
+          -0.07176191394544858,
+          0.26791009436776675
+        ],
+        "default_pos": [
+          -0.3155379971919,
+          -0.19867857352664287,
+          0.791580862187605
+        ],
+        "group": null,
+        "label": "distractor_0",
+        "margin": 0.01,
+        "need_check_stable": true,
+        "physics": {
+          "type": "rigid",
+          "mass": 0.035,
+          "static_friction": 0.6,
+          "dynamic_friction": 0.5,
+          "restitution": 0.05
+        },
+        "place_tag": null,
+        "qpos": [
+          0.7498310244668565,
+          -0.6006894736798081,
+          -0.07176191394544858,
+          0.26791009436776675
+        ],
+        "relative_plane": "Table",
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "visual": {},
+        "xlim": [
+          -0.3155379971919,
+          -0.3155379971919
+        ],
+        "ylim": [
+          -0.19867857352664287,
+          -0.19867857352664287
+        ],
+        "zlim": [
+          0.791580862187605,
+          0.791580862187605
+        ],
+        "prim_path": "/World/envs/env_0/rigid/ego2sim_fruit_grapes/ego2sim_fruit_grapes_0_5",
+        "usd_path": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/ego2sim_fruit_grapes/00000/object.usd",
+        "inst_name": "ego2sim_fruit_grapes_0_5"
+      }
+    ],
+    "ego2sim_fruit_pear": [
+      {
+        "category": "ego2sim_fruit_pear",
+        "category_idx": 0,
+        "check_mode": "bbox",
+        "default_ori": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "default_pos": [
+          -0.22154657388922006,
+          0.10178713273501365,
+          0.8170000000000001
+        ],
+        "group": null,
+        "label": "distractor_1",
+        "margin": 0.01,
+        "need_check_stable": true,
+        "physics": {
+          "type": "rigid",
+          "mass": 0.16128605186360842,
+          "static_friction": 0.6,
+          "dynamic_friction": 0.5,
+          "restitution": 0.05
+        },
+        "place_tag": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "relative_plane": "Table",
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "visual": {},
+        "xlim": [
+          -0.22154657388922006,
+          -0.22154657388922006
+        ],
+        "ylim": [
+          0.10178713273501365,
+          0.10178713273501365
+        ],
+        "zlim": [
+          0.8170000000000001,
+          0.8170000000000001
+        ],
+        "prim_path": "/World/envs/env_0/rigid/ego2sim_fruit_pear/ego2sim_fruit_pear_0_6",
+        "usd_path": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/ego2sim_fruit_pear/00000/object.usd",
+        "inst_name": "ego2sim_fruit_pear_0_6"
+      }
+    ],
+    "ego2sim_fruit_mandarin": [
+      {
+        "category": "ego2sim_fruit_mandarin",
+        "category_idx": 0,
+        "check_mode": "bbox",
+        "default_ori": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "default_pos": [
+          -0.08186644861924218,
+          0.14076287998919695,
+          0.8045
+        ],
+        "group": null,
+        "label": "distractor_2",
+        "margin": 0.01,
+        "need_check_stable": true,
+        "physics": {
+          "type": "rigid",
+          "mass": 0.1934239016869761,
+          "static_friction": 0.6,
+          "dynamic_friction": 0.5,
+          "restitution": 0.05
+        },
+        "place_tag": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "relative_plane": "Table",
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "visual": {},
+        "xlim": [
+          -0.08186644861924218,
+          -0.08186644861924218
+        ],
+        "ylim": [
+          0.14076287998919695,
+          0.14076287998919695
+        ],
+        "zlim": [
+          0.8045,
+          0.8045
+        ],
+        "prim_path": "/World/envs/env_0/rigid/ego2sim_fruit_mandarin/ego2sim_fruit_mandarin_0_7",
+        "usd_path": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/ego2sim_fruit_mandarin/00000/object.usd",
+        "inst_name": "ego2sim_fruit_mandarin_0_7"
+      }
+    ],
+    "ego2sim_fruit_peach": [
+      {
+        "category": "ego2sim_fruit_peach",
+        "category_idx": 0,
+        "check_mode": "bbox",
+        "default_ori": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "default_pos": [
+          0.26745920270768664,
+          0.13630076656944076,
+          0.8006231732934344
+        ],
+        "group": null,
+        "label": "distractor_3",
+        "margin": 0.01,
+        "need_check_stable": true,
+        "physics": {
+          "type": "rigid",
+          "mass": 0.13294714415913647,
+          "static_friction": 0.6,
+          "dynamic_friction": 0.5,
+          "restitution": 0.05
+        },
+        "place_tag": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "relative_plane": "Table",
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "visual": {},
+        "xlim": [
+          0.26745920270768664,
+          0.26745920270768664
+        ],
+        "ylim": [
+          0.13630076656944076,
+          0.13630076656944076
+        ],
+        "zlim": [
+          0.8006231732934344,
+          0.8006231732934344
+        ],
+        "prim_path": "/World/envs/env_0/rigid/ego2sim_fruit_peach/ego2sim_fruit_peach_0_8",
+        "usd_path": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/ego2sim_fruit_peach/00000/object.usd",
+        "inst_name": "ego2sim_fruit_peach_0_8"
+      }
+    ],
+    "ego2sim_fruit_mango": [
+      {
+        "category": "ego2sim_fruit_mango",
+        "category_idx": 0,
+        "check_mode": "bbox",
+        "default_ori": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "default_pos": [
+          0.10784456209654884,
+          0.21217001336255017,
+          0.7982717796967915
+        ],
+        "group": null,
+        "label": "distractor_4",
+        "margin": 0.01,
+        "need_check_stable": true,
+        "physics": {
+          "type": "rigid",
+          "mass": 0.2078760817484232,
+          "static_friction": 0.6,
+          "dynamic_friction": 0.5,
+          "restitution": 0.05
+        },
+        "place_tag": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "relative_plane": "Table",
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "visual": {},
+        "xlim": [
+          0.10784456209654884,
+          0.10784456209654884
+        ],
+        "ylim": [
+          0.21217001336255017,
+          0.21217001336255017
+        ],
+        "zlim": [
+          0.7982717796967915,
+          0.7982717796967915
+        ],
+        "prim_path": "/World/envs/env_0/rigid/ego2sim_fruit_mango/ego2sim_fruit_mango_0_9",
+        "usd_path": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/ego2sim_fruit_mango/00000/object.usd",
+        "inst_name": "ego2sim_fruit_mango_0_9"
+      }
+    ]
+  },
+  "Room": {
+    "default": "Simple_Room_nolight",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "default_rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "usd_path": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Room/Simple_Room_nolight/simple_room_nolight.usd",
+    "prim_path": "/World/envs/env_0/Rooms/Simple_Room_nolight/Simple_Room_nolight_0_10",
+    "inst_name": "Simple_Room_nolight_0_10"
+  },
+  "Table": {
+    "default": "material_0122",
+    "default_ori": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "default_pos": [
+      0.0,
+      -0.05,
+      0.74
+    ],
+    "scale": [
+      1.4,
+      1.1,
+      0.05
+    ],
+    "ego2sim_support_surface_z_m": 0.765,
+    "mdl_path": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Material/material_0122/Mahogany_Planks.mdl",
+    "mdl_name": "Mahogany_Planks",
+    "prim_path": "/World/envs/env_0/Table/material_0122/material_0122_0_11",
+    "inst_name": "material_0122_0_11"
+  }
+}

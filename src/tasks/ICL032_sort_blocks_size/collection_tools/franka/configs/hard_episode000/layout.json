@@ -1,0 +1,421 @@
+{
+  "Background": {
+    "category_name": "brown_photostudio_02_4k.hdr",
+    "intensity": 1000
+  },
+  "Geometry": {},
+  "Ground": {
+    "axis": "Z",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "geometry": "cube",
+    "materials": {
+      "default": "material_0564",
+      "random": false,
+      "type": "mdl"
+    },
+    "physics_material": {
+      "compliant_contact_damping": 0.0,
+      "compliant_contact_stiffness": 0.0,
+      "dynamic_friction": 1.0,
+      "friction_combine_mode": "multiply",
+      "restitution": 0.0,
+      "restitution_combine_mode": "multiply",
+      "static_friction": 1.0
+    },
+    "thickness": 0.1
+  },
+  "Rigid": {
+    "block": [
+      {
+        "category": "block",
+        "category_idx": 5,
+        "check_mode": "bbox",
+        "default_ori": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "default_pos": [
+          0.24,
+          -0.0521,
+          0.77975
+        ],
+        "group": "size2",
+        "label": "block_0",
+        "margin": 0.01,
+        "need_check_stable": true,
+        "physics": {
+          "mass": 0.2,
+          "friction": 0.3,
+          "type": "rigid"
+        },
+        "place_tag": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "relative_plane": "Table",
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "scale": [
+          0.85,
+          0.85,
+          0.85
+        ],
+        "visual": {
+          "color": [
+            0.92,
+            0.18,
+            0.22
+          ]
+        },
+        "xlim": [
+          0.24,
+          0.24
+        ],
+        "ylim": [
+          -0.0521,
+          -0.0521
+        ],
+        "zlim": [
+          0.77975,
+          0.77975
+        ]
+      },
+      {
+        "category": "block",
+        "category_idx": 8,
+        "check_mode": "bbox",
+        "default_ori": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "default_pos": [
+          0.12,
+          -0.11,
+          0.78425
+        ],
+        "group": "size2",
+        "label": "block_1",
+        "margin": 0.01,
+        "need_check_stable": true,
+        "physics": {
+          "mass": 0.2,
+          "friction": 0.3,
+          "type": "rigid"
+        },
+        "place_tag": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "relative_plane": "Table",
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "scale": [
+          1.15,
+          1.15,
+          1.15
+        ],
+        "visual": {
+          "color": [
+            0.18,
+            0.55,
+            0.95
+          ]
+        },
+        "xlim": [
+          0.12,
+          0.12
+        ],
+        "ylim": [
+          -0.11,
+          -0.11
+        ],
+        "zlim": [
+          0.78425,
+          0.78425
+        ]
+      },
+      {
+        "category": "block",
+        "category_idx": 6,
+        "check_mode": "bbox",
+        "default_ori": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "default_pos": [
+          -0.12,
+          -0.0587,
+          0.78975
+        ],
+        "group": "size2",
+        "label": "block_2",
+        "margin": 0.01,
+        "need_check_stable": true,
+        "physics": {
+          "mass": 0.2,
+          "friction": 0.3,
+          "type": "rigid"
+        },
+        "place_tag": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "relative_plane": "Table",
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "scale": [
+          1.3,
+          1.3,
+          1.3
+        ],
+        "visual": {
+          "color": [
+            0.98,
+            0.78,
+            0.12
+          ]
+        },
+        "xlim": [
+          -0.12,
+          -0.12
+        ],
+        "ylim": [
+          -0.0587,
+          -0.0587
+        ],
+        "zlim": [
+          0.78975,
+          0.78975
+        ]
+      },
+      {
+        "category": "block",
+        "category_idx": 9,
+        "check_mode": "bbox",
+        "default_ori": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "default_pos": [
+          -0.24,
+          -0.0791,
+          0.79325
+        ],
+        "group": "size2",
+        "label": "block_3",
+        "margin": 0.01,
+        "need_check_stable": true,
+        "physics": {
+          "mass": 0.2,
+          "friction": 0.3,
+          "type": "rigid"
+        },
+        "place_tag": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "relative_plane": "Table",
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "scale": [
+          1.5,
+          1.5,
+          1.5
+        ],
+        "visual": {
+          "color": [
+            0.22,
+            0.78,
+            0.36
+          ]
+        },
+        "xlim": [
+          -0.24,
+          -0.24
+        ],
+        "ylim": [
+          -0.0791,
+          -0.0791
+        ],
+        "zlim": [
+          0.79325,
+          0.79325
+        ]
+      },
+      {
+        "category": "block",
+        "category_idx": 7,
+        "check_mode": "bbox",
+        "default_ori": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "default_pos": [
+          0.0,
+          -0.1758,
+          0.804
+        ],
+        "group": "size2",
+        "label": "block_4",
+        "margin": 0.01,
+        "need_check_stable": true,
+        "physics": {
+          "mass": 0.2,
+          "friction": 0.3,
+          "type": "rigid"
+        },
+        "place_tag": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "relative_plane": "Table",
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "scale": [
+          1.85,
+          1.85,
+          1.85
+        ],
+        "visual": {
+          "color": [
+            0.7,
+            0.28,
+            0.86
+          ]
+        },
+        "xlim": [
+          0.0,
+          0.0
+        ],
+        "ylim": [
+          -0.1758,
+          -0.1758
+        ],
+        "zlim": [
+          0.804,
+          0.804
+        ]
+      }
+    ]
+  },
+  "Room": {
+    "default": "Simple_Room_nolight",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "default_rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "Table": {
+    "default": "material_0122",
+    "default_ori": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "default_pos": [
+      0.0,
+      -0.1,
+      0.74
+    ],
+    "scale": [
+      1.7,
+      1.4,
+      0.05
+    ]
+  },
+  "icl032_layout": {
+    "coordinate_frame": "world",
+    "policy": "x5_exact_clean_v1",
+    "dataset_split": "hard",
+    "seed": 32000,
+    "appearance": {
+      "table_style": "sage_white_woven",
+      "light_color": "green",
+      "table_color_rgb": [
+        0.5294117647058824,
+        0.5882352941176471,
+        0.4196078431372549
+      ],
+      "hard_source": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/configs/hard_episode000/hard_scene.json"
+    },
+    "x5_source": {
+      "source_path": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/configs/hard_episode000/source_layout.json",
+      "layout_sha256": "c86320376cdd6ad0af1864af776cd132ebb6e40739fb0b45c3395e00273149b0",
+      "episode": "episode000"
+    }
+  },
+  "sort_goal": {
+    "order_left_to_right": [
+      "block_0",
+      "block_1",
+      "block_2",
+      "block_3",
+      "block_4"
+    ],
+    "target_xy": {
+      "block_0": [
+        -0.24,
+        0.12
+      ],
+      "block_1": [
+        -0.12,
+        0.12
+      ],
+      "block_2": [
+        0,
+        0.12
+      ],
+      "block_3": [
+        0.12,
+        0.12
+      ],
+      "block_4": [
+        0.24,
+        0.12
+      ]
+    },
+    "order": "ascending_size"
+  }
+}

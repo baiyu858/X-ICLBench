@@ -1,0 +1,18 @@
+{
+  "task": "ICL013_insert_key_turn",
+  "target_counts": {
+    "clean": 75,
+    "hard": 75
+  },
+  "video_max_duration_s": 80,
+  "physics_dt_s": 0.004,
+  "fps": 30,
+  "per_task_resident_processes": 1,
+  "active_scenes": 1,
+  "first_sample": "hard/episode000",
+  "await_sample_approval": true,
+  "posthoc_speedup_allowed": false,
+  "source_semantics": "bimanual held padlock and key, measured insertion, clockwise unlock, shackle open, put down, release and home",
+  "storage": "system shared temporary pool 15GiB aggregate; system free>=5GiB; same shared lock and reservation ledger",
+  "table_policy": "exact_corresponding_source_experiment"
+}

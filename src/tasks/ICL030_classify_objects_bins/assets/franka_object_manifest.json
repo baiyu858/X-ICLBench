@@ -1,0 +1,139 @@
+{
+  "source_bundle": "/nas/ouziyi/datasets/sim_franka/ICL030_classify_objects_bins/shared_assets.tar.gz",
+  "source_reproduction": "/nas/ouziyi/datasets/sim_franka/ICL030_classify_objects_bins/task_reproduction.tar.gz",
+  "scene_records": 299,
+  "roots": [
+    "assets/shared/wrappers/Object/RoboDojo/Geometry/basket/00002/object.usd",
+    "assets/shared/wrappers/Object/RoboDojo/Geometry/basket/00003/object.usd",
+    "assets/shared/wrappers/Object/RoboDojo/Geometry/basket/00004/object.usd",
+    "assets/shared/wrappers/Object/RoboDojo/Rigid/figurine/00000/object.usd",
+    "assets/shared/wrappers/Object/RoboDojo/Rigid/pen/00000/object.usd",
+    "assets/shared/wrappers/Object/RoboDojo/Rigid/watch/00001/object.usd"
+  ],
+  "source_wrappers_sha256": {
+    "assets/shared/wrappers/Object/RoboDojo/Geometry/basket/00002/object.usd": "2bbc8b370e6cab807b8a653a0296d17ca46c230e2fd39b13fe6b22a00bd34751",
+    "assets/shared/wrappers/Object/RoboDojo/Geometry/basket/00003/object.usd": "3b64cad4b38f703ad15476a5f3d1ba00c4f3a6a28c6f8fa157277390f4e6ad09",
+    "assets/shared/wrappers/Object/RoboDojo/Geometry/basket/00004/object.usd": "77946d9360b96852a59a72c8e11352fcfe9b6a01724d49fb9508cc90b76bc081",
+    "assets/shared/wrappers/Object/RoboDojo/Rigid/figurine/00000/object.usd": "2978df111b7db14dd59c00733a390cb57073bc6f171c483345cc635602851471",
+    "assets/shared/wrappers/Object/RoboDojo/Rigid/pen/00000/object.usd": "f7cf5c6a245660caa5eb0ff862684d23120de9675d9788985385001a748f9845",
+    "assets/shared/wrappers/Object/RoboDojo/Rigid/watch/00001/object.usd": "21e9372936d52f4d92ce4cb91658149aa23e6faa66715bb1f7a6748cbe8c58e4"
+  },
+  "runtime_shader_dependencies": [
+    "OmniGlass.mdl",
+    "OmniPBR.mdl"
+  ],
+  "files": {
+    "assets/shared/wrappers/Object/RoboDojo/Geometry/basket/00002/object.usd": {
+      "sha256": "d1fecfd2985461c2538d631624837a286efb3d49872ab15870706a69507e4b69",
+      "bytes": 1927
+    },
+    "assets/shared/wrappers/Object/RoboDojo/Geometry/basket/00003/object.usd": {
+      "sha256": "2b340a801f5e70476a225a18ae6067e9c0bec5d5c46ad199587e369334704aa3",
+      "bytes": 1927
+    },
+    "assets/shared/wrappers/Object/RoboDojo/Geometry/basket/00004/object.usd": {
+      "sha256": "ea4b21db632a06279508551eeabca65a663b0226ac9a735bef411a91f9a0b7a6",
+      "bytes": 1927
+    },
+    "assets/shared/wrappers/Object/RoboDojo/Rigid/figurine/00000/object.usd": {
+      "sha256": "117080be9b0b7c69193083689f08c89479c18b328bfcdbb5d08a6dafd339ed66",
+      "bytes": 1420
+    },
+    "assets/shared/wrappers/Object/RoboDojo/Rigid/pen/00000/object.usd": {
+      "sha256": "2556bf63ee06c7d144cb89c50aad3e8aad1ccfdb01836834cb7f49da62a2b76e",
+      "bytes": 1383
+    },
+    "assets/shared/wrappers/Object/RoboDojo/Rigid/watch/00001/object.usd": {
+      "sha256": "784f841f863653760ec721d7ff7a5543f88063bf668330ce71ac6c60975b1792",
+      "bytes": 1411
+    },
+    "assets/shared/Assets/Object/RoboDojo/Geometry/basket/00002/download_receipt.json": {
+      "sha256": "47c23772bd86066931b2fe8f35be4d45a31c46be7af346681b172955c6a6eddf",
+      "bytes": 672
+    },
+    "assets/shared/Assets/Object/RoboDojo/Geometry/basket/00002/object.usdz": {
+      "sha256": "437f8357aba77943b451b57e0848d91a8d77cd6a00af367111cde21beac6548e",
+      "bytes": 4485089
+    },
+    "assets/shared/Assets/Object/RoboDojo/Geometry/basket/00003/download_receipt.json": {
+      "sha256": "49710b57eb19adc07e0e66157f3e7d2d64feede673f0b3d418ad9ca3246d9eed",
+      "bytes": 671
+    },
+    "assets/shared/Assets/Object/RoboDojo/Geometry/basket/00003/object.usdz": {
+      "sha256": "90720dd68441a1ec4c43c2833e7bca2b4000753d3bd28885a2e958c1e83ef9fa",
+      "bytes": 4485471
+    },
+    "assets/shared/Assets/Object/RoboDojo/Geometry/basket/00004/download_receipt.json": {
+      "sha256": "b788b4e7c7d9fc95fcbe82c43871c7bc8dfdd7989cfd41810ff827ea152f5a93",
+      "bytes": 671
+    },
+    "assets/shared/Assets/Object/RoboDojo/Geometry/basket/00004/object.usdz": {
+      "sha256": "8903f95dad09cee4387b6a51bb375aaa230f29afaed5c9b10534527540fc6ba3",
+      "bytes": 4485428
+    },
+    "assets/shared/Assets/Object/RoboDojo/Rigid/figurine/00000/download_receipt.json": {
+      "sha256": "39eda59dffbd713ff1e0f9180eb1615ce350123a466bce892b5ec9cd19ebb373",
+      "bytes": 672
+    },
+    "assets/shared/Assets/Object/RoboDojo/Rigid/figurine/00000/object.usdz": {
+      "sha256": "f95df3387a6c71b6842bcb5ce7b8d17b090db1fca62b41bfe1686309846965f3",
+      "bytes": 19957947
+    },
+    "assets/shared/Assets/Object/RoboDojo/Rigid/pen/00000/download_receipt.json": {
+      "sha256": "ba8a003ccdb9a89c9f6079ff749e10bc20cc843551e95a57882cc3083fb7be06",
+      "bytes": 663
+    },
+    "assets/shared/Assets/Object/RoboDojo/Rigid/pen/00000/object.usdz": {
+      "sha256": "6b557305841de9ea67ebccfb237cc0c69d55a6de806f0b12a3224f33f6ab6340",
+      "bytes": 26609991
+    },
+    "assets/shared/Assets/Object/RoboDojo/Rigid/watch/00001/download_receipt.json": {
+      "sha256": "e93bbf0007072e802b50cf075344d85671f1eb86ea2abfc18567599c1741bc97",
+      "bytes": 665
+    },
+    "assets/shared/Assets/Object/RoboDojo/Rigid/watch/00001/object.usdz": {
+      "sha256": "f3cc7b021c6770469985bdcd66d83d5485adf71fd6cca340e6a87548172309c8",
+      "bytes": 4967176
+    },
+    "assets/shared/wrappers/Object/RoboDojo/Geometry/basket/00002/description.json": {
+      "sha256": "f347e990b1b1424be03f108e895e1324651c4132722d88d8726101e9481e9f93",
+      "bytes": 132
+    },
+    "assets/shared/wrappers/Object/RoboDojo/Geometry/basket/00002/metadata.json": {
+      "sha256": "a412eb448b02f97844c424eb91050d7f6fc88afb04bcd98b65bfc86ce7931bfc",
+      "bytes": 3416
+    },
+    "assets/shared/wrappers/Object/RoboDojo/Geometry/basket/00003/metadata.json": {
+      "sha256": "b262e257c7219a77c4985cb069bb6546d3becb1387bbcdc66df0c31385d27f4f",
+      "bytes": 3416
+    },
+    "assets/shared/wrappers/Object/RoboDojo/Geometry/basket/00004/metadata.json": {
+      "sha256": "e731ac52776f57cf91529b9894f2944242af8fb696f53d66990e20f4efeddf99",
+      "bytes": 3416
+    },
+    "assets/shared/wrappers/Object/RoboDojo/Rigid/figurine/00000/description.json": {
+      "sha256": "04efbd91d031b75a3349cd9d528a8cfc2b553b00f1b05073f1bb04f10f9949e3",
+      "bytes": 136
+    },
+    "assets/shared/wrappers/Object/RoboDojo/Rigid/figurine/00000/metadata.json": {
+      "sha256": "3c93259efae206d37615d6b9bae50b7bab6ddb7ed3654de448431469e3e583ba",
+      "bytes": 3474
+    },
+    "assets/shared/wrappers/Object/RoboDojo/Rigid/pen/00000/description.json": {
+      "sha256": "e251588b79cf1ca8894eab3e94de37ce1ae5f57d4e28f5c393c245e6bf72faf7",
+      "bytes": 126
+    },
+    "assets/shared/wrappers/Object/RoboDojo/Rigid/pen/00000/metadata.json": {
+      "sha256": "c4a0f01a63c26c87d12b32fd7fc81d3c636bcaf2e16fdddc83105d1de3fdcebb",
+      "bytes": 3459
+    },
+    "assets/shared/wrappers/Object/RoboDojo/Rigid/watch/00001/description.json": {
+      "sha256": "e88bbcf9eed68cbd9a2135671e517c44da17d124ad844d4ed494230789c4b0f9",
+      "bytes": 130
+    },
+    "assets/shared/wrappers/Object/RoboDojo/Rigid/watch/00001/metadata.json": {
+      "sha256": "2b0a7f7cb67c8042227b9fd768b2e2b649a1e7f0fff0a567ab14bfc435e9c506",
+      "bytes": 5151
+    }
+  }
+}

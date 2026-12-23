@@ -1,8 +1,10 @@
 # Franka expert collection
 
-The shared launcher selects Franka with `--robot franka`. Each task keeps its
-own controller and collection configuration under `embodiments/franka/`.
-Task-local resources use `assets/`. Reusable Franka GPU, pose, capture, grasp
+The shared launcher selects Franka with `--robot franka`. Franka task
+registrations live in `configs/franka_collection.json` alongside the X5
+registration, where present. Native entry and frozen plan paths in a Franka
+registration are relative to `collection_tools/franka/`. Task-local resources use
+`assets/`. Reusable Franka GPU, pose, capture, grasp
 planning, and geometry utilities live in `src/core/common/franka/collection_tools/`.
 
 From the repository root, inspect the selected worker and its inputs:
@@ -27,7 +29,7 @@ ICL059 takes an explicit layout. The included sample points at the matching
 source layout in the same task package.
 
 ```sh
-layout=src/tasks/ICL059_push_T/embodiments/franka/native/configs/pilot_layout.json
+layout=src/tasks/ICL059_push_T/collection_tools/franka/native/configs/pilot_layout.json
 python scripts/collect.py --robot franka --task ICL059 --split clean \
     --franka-layout "$layout" --franka-preflight --output /path/to/new-output
 ```
@@ -61,7 +63,7 @@ The included Push T layout and its matching source layout were checked in the
 CPU preflight on 196kn with locally resolved hardware paths. Regular pilot
 execution checks its native result for acceptance. Each pilot
 takes one layout, uses the layout's own seed and keeps its output under
-\`outputs/<task>/franka/<split>/\` unless \`--output\` is supplied.
+`outputs/<task>/franka/<split>/` unless `--output` is supplied.
 
 See [the source inventory](franka-sources.md) for provenance and support.
 The remaining source candidates can be inspected, with dependencies and
@@ -88,11 +90,17 @@ coherent local snapshot found and label it as a fallback.
 
 ## Extending the Franka collector
 
+The launcher creates a `FrankaTask` from each registration and a
+`FrankaCollection` for the requested split. Together they select the native
+worker and inputs, implement `--check` and `--dry-run`, launch the isolated
+worker, and check the result. This interface also represents source-only
+registrations, which report their source without launching a worker.
+
 `FrankaCollector` in `src/core/common/franka/collection_tools/collector.py`
 loads a frozen case, starts the simulator, configures the two arms and cameras,
 records synchronized frames, runs the expert, returns the arms home, evaluates
 success, and closes the writers. A task keeps its subclass and configuration
-under `embodiments/franka/`. Reuse `move()`, `run_path()` and `tick()` when the
+under `collection_tools/franka/`. Reuse `move()`, `run_path()` and `tick()` when the
 native task uses the shared motion and capture conventions.
 
 | Task hook | Task responsibility |
@@ -119,26 +127,28 @@ and the [robosuite Stack environment](https://github.com/ARISE-Initiative/robosu
 
 ## Repository layout
 
-\`\`\`text
+```text
 src/
-├── collection_pipeline/                 shared CLI with embodiment selection
-├── core/common/franka/                  shared Franka configuration utilities
+├── collection_pipeline/                 shared entry and robot selection
+├── core/common/franka/                  shared Franka configuration and runtime
 └── tasks/ICLxxx_task_name/
-    ├── collect.py                       shared task entry, when provided
-    ├── configs/collection.json          existing X5 configuration, when supplied
-    ├── collection_tools/                current task logic and X5 entries
+    ├── collect.py                       per-task entry
+    ├── configs/
+    │   ├── collection.json              X5 registration, where provided
+    │   ├── modules.json                 X5 module selection, where provided
+    │   └── franka_collection.json       Franka registration and source evidence
     ├── assets/                          task assets and source references
-    └── embodiments/
+    └── collection_tools/
+        ├── ...                          existing X5 task implementation
         └── franka/
-            ├── collection.json          source provenance, entry and pilot status
-            ├── collector.py             task subclass, for migrated Franka workers
-            └── native/                  entry and source implementation
-\`\`\`
+            ├── collector.py             task subclass, for migrated workers
+            ├── native/                  primary native implementation
+            └── variants/                split-specific implementations and source evidence
+```
 
-The eventual task layout can also put X5-specific implementation in
-\`embodiments/x5/\`. This change keeps the current X5 paths and configuration
-so their existing entry points continue to work while the Franka backend
-is introduced.
+ICL016 and ICL018 currently supply source candidates. Their registrations
+record the recovered task code and NAS evidence; the old resident workers
+require their original frozen inputs and runtime before they can be adapted.
 
 ## Mapping an X5 task to Franka
 
@@ -172,3 +182,8 @@ Acceptance should validate task success separately from recording integrity. A s
 ## Out of scope for the code contribution
 
 Do not commit collected episode batches, videos, runtime caches, machine-specific absolute paths, credentials, server launch/supervision scripts, or unreviewed historical variants. Keep dataset delivery evidence separate from reusable task code. Include only assets that are necessary, redistributable, and small enough for the repository's asset policy; otherwise document the source and retrieval procedure.
+## Validated single-sample scope
+
+The source inventory lists one verified Clean and one verified Hard case for each of26 active tasks. Run the recorded case with its packaged plan or native layout arguments. Every accepted example produced seven synchronized Parquet streams and five fully decoded videos.
+
+ICL017 and ICL040 Hard freeze public Hard augmentation around their accepted primary scenes. ICL028 and ICL060 Hard physically execute pinned source expert targets with new recording. The selected source and frozen dependencies remain recorded per task.

@@ -15,9 +15,16 @@ Fresh attempts run locally. Only episodes passing the native task's success chec
 
 ## Franka
 
-See [the source inventory](../../../docs/franka-sources.md) for the selection policy.
+The registered Clean000 and Hard000 samples use the LJX physical insertion controller with the shared Franka hardware. Delivery Hard000 corresponds to source hard/episode002. Each selected source layout, primary model and Hard visual dependency is pinned in the packaged plan.
 
-- clean `sim_franka/ICL011_plug_in_charger/clean/episode000/task_code.zip` → `native`.
-- hard `sim_franka/ICL011_plug_in_charger/hard/episode000/task_code.zip` → `variants/hard`.
+Install the task dependency in the RoboDojo environment, then run either registered split from the repository root.
 
-These are source candidates. Check local dependencies, assets, and launch paths before running collection or policy evaluation.
+```bash
+python -m pip install -r src/tasks/ICL011_plug_in_charger/collection_tools/franka/requirements.txt
+python scripts/collect.py --robot franka --task ICL011 --split clean --start-episode 0 --gpu 0 --output outputs/ICL011_franka_clean
+python scripts/collect.py --robot franka --task ICL011 --split hard --start-episode 0 --gpu 0 --output outputs/ICL011_franka_hard
+```
+
+Clean000 and Hard000 passed fresh physical collection, seven synchronized Parquet streams and full decoding of five videos. Hard uses the charger-nearest arm as the first candidate and collision-checks pickup, reorientation and insertion.
+
+See [the source inventory](../../../docs/franka-sources.md) for source selection.

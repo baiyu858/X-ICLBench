@@ -1,0 +1,43 @@
+{
+  "source_bundle": "/nas/ouziyi/datasets/sim_franka/ICL049_align_blocks/ICL049_hard_shared_assets.tar.gz",
+  "source_reproduction": "/nas/ouziyi/datasets/sim_franka/ICL049_align_blocks/ICL049_hard_reproduction.tar.gz",
+  "scene_records": 75,
+  "roots": [
+    "assets/shared/objects/Rigid/cube/00000/object.usd",
+    "assets/shared/objects/Rigid/triangular_prism/00001/object.usd"
+  ],
+  "source_wrappers_sha256": {},
+  "runtime_shader_dependencies": [
+    "gltf/pbr.mdl"
+  ],
+  "files": {
+    "assets/shared/objects/Rigid/cube/00000/description.json": {
+      "sha256": "6e5e51b5224551b83afb4f461083501909d651f82d7d1cea3d0ed223d35a6167",
+      "bytes": 6898
+    },
+    "assets/shared/objects/Rigid/cube/00000/metadata.json": {
+      "sha256": "4a7909bedcb340743b84164cc5d9ca8c10d9cff96d3d4d7a8695a9a4c9ab591b",
+      "bytes": 4372
+    },
+    "assets/shared/objects/Rigid/cube/00000/object.usd": {
+      "sha256": "4e2e835a12fcb1c2d4f13e86b5ef31e07f304da56d1a905937b572eb05d13f9b",
+      "bytes": 6726
+    },
+    "assets/shared/objects/Rigid/triangular_prism/00001/adaptation.json": {
+      "sha256": "72876cd3b5d32683631b7f077a5844bf33ab08427395fb8accab590142e61789",
+      "bytes": 792
+    },
+    "assets/shared/objects/Rigid/triangular_prism/00001/description.json": {
+      "sha256": "0439d57d66cd172072e7c45c35c18a06a52659b2938287480e6e2a60c233fe4e",
+      "bytes": 177
+    },
+    "assets/shared/objects/Rigid/triangular_prism/00001/metadata.json": {
+      "sha256": "bbc50b1a1993a93afa99c3226811b3f925048bff21ba00a34416c85652b595e2",
+      "bytes": 2711
+    },
+    "assets/shared/objects/Rigid/triangular_prism/00001/object.usd": {
+      "sha256": "43ff97f61f22ce75f3278e1db403b7c8d8f77c6e47c96dc29e5b1b5134463b1b",
+      "bytes": 7063538
+    }
+  }
+}

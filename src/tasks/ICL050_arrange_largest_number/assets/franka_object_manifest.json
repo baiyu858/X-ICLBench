@@ -1,0 +1,83 @@
+{
+  "original_models": {
+    "assets/models/050/Rigid/number/00002/object.usd": "ca31e5f46e5c277715bdd09fc95c84b6b1f0911db17a6a07746b74ed10175ea7",
+    "assets/models/050/Rigid/number/00008/object.usd": "0981a2865b522cd3e76a2d0132e29931c1adf58c7a3273c3ad1b30163428df3c",
+    "assets/models/050/Rigid/number/00007/object.usd": "3a9cc8461643853c088fee4894fe841f14835c0cb618581cea1d17c520360c89",
+    "assets/models/050/Rigid/number/00000/object.usd": "c471e9b513801706b1368d598fa502148548000c40d928b5f67463d68cd3b064",
+    "assets/models/050/Geometry/cube_cushion/00001/object.usd": "66a8ade8ed32115797c7914ec3dad8d4dd397dbae771b842021e217ea960ca36"
+  },
+  "source_manifests": [
+    "/nas/ouziyi/datasets/sim_franka/ICL050_arrange_largest_number/clean/episode000/source_correspondence.json",
+    "/nas/ouziyi/datasets/sim_franka/ICL050_arrange_largest_number/hard/episode000/source_correspondence.json"
+  ],
+  "source_archives": [
+    "/data0/kangning/_franka_057_050_049_035_20261117/task_models_050_049.tar.gz",
+    "/data0/kangning/_franka_057_050_049_035_20261117/050_shader_packages.tar.gz"
+  ],
+  "cushion_texture_package": "/data0/ouziyi/workspace/RoboDojo/Assets/Object/RoboDojo/Geometry/cube_cushion/00001/object.usdz",
+  "runtime_shader_dependencies": [
+    "OmniPBR.mdl"
+  ],
+  "files": {
+    "assets/models/050/Geometry/cube_cushion/00001/object.usd": {
+      "sha256": "812cef942f8e6507d17f6f8dce3f057e5007e57681605731ea3c62938db094c7",
+      "bytes": 10076
+    },
+    "assets/models/050/Geometry/cube_cushion/00001/metadata.json": {
+      "sha256": "3c82040b4ee36d5aabfebc19c0640aad6952ed79e941951506956093b5a39798",
+      "bytes": 3985
+    },
+    "assets/models/050/Geometry/cube_cushion/00001/object.usdz": {
+      "sha256": "9c992024c6baa8c0c2b6d8615e21eb6879dffaaa7f1dd60b6ddeb4752c56ccc3",
+      "bytes": 12596771
+    },
+    "assets/models/050/Geometry/cube_cushion/00001/description.json": {
+      "sha256": "dcdc54274c84fca2be7f025620452f5c29f6578b8910e3ee22d16734349d0b1f",
+      "bytes": 6465
+    },
+    "assets/models/050/Rigid/number/00002/object.usd": {
+      "sha256": "e4db99072354bdf42cedff4c76907fe8fbc38c98dc04f05f6c98d0ff4a7af2fa",
+      "bytes": 141652
+    },
+    "assets/models/050/Rigid/number/00002/metadata.json": {
+      "sha256": "9f809d066f04d40e0db8dd4f648f02c302de4714927d22b2fbb434b2fde74142",
+      "bytes": 3971
+    },
+    "assets/models/050/Rigid/number/00008/object.usd": {
+      "sha256": "18885ae51984dc9536b1cb6716bc6fb1d773fc5c8b0b3f5c7a1822715c94b015",
+      "bytes": 315981
+    },
+    "assets/models/050/Rigid/number/00008/metadata.json": {
+      "sha256": "3e1ff58dcfbff2b9e0e69fff28c6af4b947ab3e968bdbcc06fc67e02528038da",
+      "bytes": 3932
+    },
+    "assets/models/050/Rigid/number/00000/object.usd": {
+      "sha256": "7bdfe38d2dc7c04be7449405176b1ad36e6e1c0d088826a43840fbfc75876fc2",
+      "bytes": 107515
+    },
+    "assets/models/050/Rigid/number/00000/metadata.json": {
+      "sha256": "faf13e7ff15809eca972fe22383b65b7fc0e07d75f292c7b07cec5f693df3714",
+      "bytes": 3939
+    },
+    "assets/models/050/Rigid/number/00007/object.usd": {
+      "sha256": "15d8ae5b0e3902d2defb180af22a75d0ca0ea73c162252145db1294c4c5385c6",
+      "bytes": 102660
+    },
+    "assets/models/050/Rigid/number/00007/metadata.json": {
+      "sha256": "23b8e3d5f55511f966b9f0a491cbbbf78b403b861094bc5f514910aad620c5f5",
+      "bytes": 3961
+    },
+    "assets/models/050/shaders/SubUSDs/materials/ABS_Soft_Leather.mdl": {
+      "sha256": "8240bebd75e42f8f7b7e49e7f42a3e6d5e25d4f2c411f9a0f8081362698e9ddc",
+      "bytes": 36218
+    },
+    "assets/models/050/shaders/SubUSDs/textures/ABS_Soft_Leather/abs_soft_leather_multi_R_rough_G_height_B_ao.jpg": {
+      "sha256": "5c3479ae8cc05873b64f67fd8e2548b16760e2c3a6c3aeac6f8c14bdb6c46f3b",
+      "bytes": 2024674
+    },
+    "assets/models/050/shaders/SubUSDs/textures/ABS_Soft_Leather/abs_soft_leather_norm.jpg": {
+      "sha256": "7b7ef6cfc5f75fc276532f63013962f83a9f42be33578c7944e0510beabc5a9f",
+      "bytes": 2301506
+    }
+  }
+}

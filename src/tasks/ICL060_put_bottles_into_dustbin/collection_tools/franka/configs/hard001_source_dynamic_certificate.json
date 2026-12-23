@@ -1,0 +1,224 @@
+{
+  "asset_representatives_qualified": true,
+  "provenance": "schema-compatible replay of current NAS source runtime contacts and hashed source layout; no new qualification trial claimed",
+  "source": "/nas/ouziyi/datasets/sim/ICL060_put_bottles_into_dustbin/hard/episode001",
+  "source_official_scene_sha256": "2cfec02c0f3c62e96b6ec3d9d806475352925417b5acc15ad8b43e7443c81169",
+  "objects": {
+    "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/mango/variants/pose_01/object.usdc": {
+      "asset_sha256": "fe94227980185b50bbe915c8d89fa394fd1c1034c5399dcdbda233c8e8290539",
+      "reference_scale": [
+        1.3401350742003313,
+        0.9191038095689873,
+        1.1098302807341949
+      ],
+      "rest_offset_m": 0.003577289151255071,
+      "rest_offset_scaling": "absolute_native_m",
+      "approximation": "convexDecomposition",
+      "mass_kg": 0.1
+    },
+    "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/mandarin/variants/pose_01/object.usdc": {
+      "asset_sha256": "56b5447b3fc244adaca2c44d43d7c58b9b1890667137d1a3878eef0895bf09b2",
+      "reference_scale": [
+        1.0636468498489782,
+        1.26733156672716,
+        1.161031105812206
+      ],
+      "rest_offset_m": 0.004044412746186708,
+      "rest_offset_scaling": "absolute_native_m",
+      "approximation": "convexDecomposition",
+      "mass_kg": 0.1
+    },
+    "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/peach/variants/pose_01/object.usdc": {
+      "asset_sha256": "9de486d95359620a357644507f6486a95a7f59b62605c6334fdbb24f40c40524",
+      "reference_scale": [
+        1.2414428561076811,
+        1.274942487047943,
+        1.2580811748427956
+      ],
+      "rest_offset_m": 0.0034501226261592854,
+      "rest_offset_scaling": "absolute_native_m",
+      "approximation": "convexHull",
+      "mass_kg": 0.1
+    },
+    "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/cube_pink/variants/pose_00/object.usdc": {
+      "asset_sha256": "b416eefb16982e656f5004751d17f46572a35a9aa161a7e6748e3b6f144cffc8",
+      "reference_scale": [
+        1.747227359041293,
+        1.7156656379545543,
+        1.731374581539544
+      ],
+      "rest_offset_m": 0.00017381408926339708,
+      "rest_offset_scaling": "absolute_native_m",
+      "approximation": "convexDecomposition",
+      "mass_kg": 0.1
+    },
+    "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/carrot/variants/pose_00/object.usdc": {
+      "asset_sha256": "e36d681299076ae5dae2f7ed9f37c126661586e1699282c2444b34ad313b8fc0",
+      "reference_scale": [
+        0.7895892579156395,
+        0.7890549678969888,
+        0.789322067698878
+      ],
+      "rest_offset_m": 0.0006486206104735529,
+      "rest_offset_scaling": "absolute_native_m",
+      "approximation": "convexDecomposition",
+      "mass_kg": 0.1
+    },
+    "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/starfruit/variants/pose_01/object.usdc": {
+      "asset_sha256": "eab7d3db63d7d9e79d91e1fc315fbcf5beec0c55791a933a2ab3ddb828c6d295",
+      "reference_scale": [
+        1.2527164053721516,
+        0.6263582026860759,
+        0.8858042651422844
+      ],
+      "rest_offset_m": 0.00046218471257144074,
+      "rest_offset_scaling": "absolute_native_m",
+      "approximation": "convexDecomposition",
+      "mass_kg": 0.1
+    },
+    "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/button_green/variants/pose_04/object.usdc": {
+      "asset_sha256": "22cb3286db68e3bf309fed08d8e8e54af3516eea2bf702df6e52746c0f8a7691",
+      "reference_scale": [
+        0.9902940757712156,
+        1.132596915758692,
+        1.0590580795747622
+      ],
+      "rest_offset_m": 0.00015006998706076837,
+      "rest_offset_scaling": "absolute_native_m",
+      "approximation": "convexDecomposition",
+      "mass_kg": 0.1
+    },
+    "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/green_long_pepper/variants/pose_00/object.usdc": {
+      "asset_sha256": "1bab7fbcc2ce77e70713e34915d8f64d7dacda8a9efd91f706565eed54d09169",
+      "reference_scale": [
+        0.9064238118038558,
+        0.45321190590194077,
+        0.6409384239554745
+      ],
+      "rest_offset_m": 0.0011291409264487398,
+      "rest_offset_scaling": "absolute_native_m",
+      "approximation": "convexHull",
+      "mass_kg": 0.1
+    },
+    "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/button_yellow/variants/pose_00/object.usdc": {
+      "asset_sha256": "2a2d560c2467d7906a567792ef93874e99d4661b35f4fa932c128e0aada48236",
+      "reference_scale": [
+        0.7137227987320597,
+        0.8394729352593099,
+        0.7740484305346093
+      ],
+      "rest_offset_m": 0.0001469612959314111,
+      "rest_offset_scaling": "absolute_native_m",
+      "approximation": "convexDecomposition",
+      "mass_kg": 0.1
+    },
+    "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/mug_rack/variants/pose_00/object.usdc": {
+      "asset_sha256": "39301cb18ff777718d93600da68125fca3714ce9ef3b87bbdf07aaa4ed3a9525",
+      "reference_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rest_offset_m": 0.00015001333793403972,
+      "rest_offset_scaling": "absolute_native_m",
+      "approximation": "convexDecomposition",
+      "mass_kg": 0.1
+    },
+    "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/camera/variants/pose_00/object.usdc": {
+      "asset_sha256": "9aeb365d351794bb2a39ef72a8235a72a6ac4b57594cc59189bc96b5a220603b",
+      "reference_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rest_offset_m": 0.0011659978614107613,
+      "rest_offset_scaling": "absolute_native_m",
+      "approximation": "convexDecomposition",
+      "mass_kg": 0.1
+    },
+    "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/plate_pale_green/variants/pose_02/object.usdc": {
+      "asset_sha256": "ba59d3640014500d9ac9fc873db1c243542e33bb593a5f73ccce8d068b474d4e",
+      "reference_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rest_offset_m": 0.00015750577669949864,
+      "rest_offset_scaling": "absolute_native_m",
+      "approximation": "convexDecomposition",
+      "mass_kg": 0.1
+    },
+    "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/pumpkin/variants/pose_00/object.usdc": {
+      "asset_sha256": "e7343c5b3d52b6334ec3a4aeccc3a58c61881f38e735b6ea61006c5bab7f24a3",
+      "reference_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rest_offset_m": 0.0008019458620422118,
+      "rest_offset_scaling": "absolute_native_m",
+      "approximation": "convexDecomposition",
+      "mass_kg": 0.1
+    },
+    "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/eggplant/variants/pose_00/object.usdc": {
+      "asset_sha256": "bd615ed15249b5c8f7fbe67e74336b740fba268ed8b9ac27c21b9c2c1da6d95c",
+      "reference_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rest_offset_m": 0.002004302378133043,
+      "rest_offset_scaling": "absolute_native_m",
+      "approximation": "convexHull",
+      "mass_kg": 0.1
+    },
+    "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/bowl_blue/variants/pose_00/object.usdc": {
+      "asset_sha256": "99fe9d7127461d0e40c257b7e1b03ae9fe268536b2b1a45765184d15a51f81c4",
+      "reference_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rest_offset_m": 0.0002715204450049563,
+      "rest_offset_scaling": "absolute_native_m",
+      "approximation": "convexDecomposition",
+      "mass_kg": 0.1
+    },
+    "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/ceramic_cup/variants/pose_00/object.usdc": {
+      "asset_sha256": "52c59047793f43c4e2a8f7eff55c6c2d1ae21a61cb00695928884b076df77469",
+      "reference_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rest_offset_m": 0.00015555202240028504,
+      "rest_offset_scaling": "absolute_native_m",
+      "approximation": "convexDecomposition",
+      "mass_kg": 0.1
+    },
+    "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/coaster/variants/pose_00/object.usdc": {
+      "asset_sha256": "252026812c1baebd274c9f239305284e4dc58b49276d41b54ee0fc73fb68c0c4",
+      "reference_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rest_offset_m": 0.0001562472713765903,
+      "rest_offset_scaling": "absolute_native_m",
+      "approximation": "convexDecomposition",
+      "mass_kg": 0.1
+    },
+    "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/comb/variants/pose_00/object.usdc": {
+      "asset_sha256": "b17bed8203b5d1bdb091d5a8d0e6bdf1cb8d981aa340275c144c55ca365356a9",
+      "reference_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rest_offset_m": 0.00015002271181599155,
+      "rest_offset_scaling": "absolute_native_m",
+      "approximation": "convexDecomposition",
+      "mass_kg": 0.1
+    }
+  }
+}

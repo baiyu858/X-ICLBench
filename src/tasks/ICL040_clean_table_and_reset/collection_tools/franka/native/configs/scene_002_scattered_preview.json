@@ -1,0 +1,312 @@
+{
+  "task": "ICL040_clean_table_and_reset",
+  "seed": 40,
+  "instruction": "Stack the plates on the right, group the round objects at upper left, blocks at middle left and produce at lower left; wipe the cleared center and return the cloth to lower right, then return both arms home.",
+  "objects": [
+    {
+      "name": "plate_bottom",
+      "category": "plates",
+      "initial": [
+        0.25,
+        0.25,
+        0.75
+      ],
+      "goal_xy": [
+        0.35,
+        0.1
+      ],
+      "arm": "right",
+      "usd": "assets/robodojo/Object/RoboDojo/Rigid/plate/00002/object.usdz",
+      "scale": [
+        1.8532818532818531,
+        1.8532818532818531,
+        1.8532818532818531
+      ],
+      "mass_kg": 0.08
+    },
+    {
+      "name": "plate_top",
+      "category": "plates",
+      "initial": [
+        0.07,
+        -0.23,
+        0.75
+      ],
+      "goal_xy": [
+        0.35,
+        0.1
+      ],
+      "arm": "right",
+      "usd": "assets/robodojo/Object/RoboDojo/Rigid/plate/00002/object.usdz",
+      "scale": [
+        1.8532818532818531,
+        1.8532818532818531,
+        1.8532818532818531
+      ],
+      "mass_kg": 0.08
+    },
+    {
+      "name": "round_blue",
+      "category": "round",
+      "initial": [
+        -0.3,
+        -0.1,
+        0.75
+      ],
+      "goal_xy": [
+        -0.4,
+        0.11
+      ],
+      "arm": "left",
+      "usd": "assets/robodojo/Object/RoboDojo/Rigid/bowl/00001/object.usdz",
+      "scale": [
+        1.272727272727273,
+        1.272727272727273,
+        1.272727272727273
+      ],
+      "mass_kg": 0.08
+    },
+    {
+      "name": "round_green",
+      "category": "round",
+      "initial": [
+        0.0,
+        0.14,
+        0.75
+      ],
+      "goal_xy": [
+        -0.22,
+        0.11
+      ],
+      "arm": "left",
+      "usd": "assets/robodojo/Object/RoboDojo/Rigid/bowl/00001/object.usdz",
+      "scale": [
+        1.272727272727273,
+        1.272727272727273,
+        1.272727272727273
+      ],
+      "mass_kg": 0.08
+    },
+    {
+      "name": "block_red_1",
+      "category": "blocks",
+      "initial": [
+        -0.42,
+        0.26,
+        0.75
+      ],
+      "goal_xy": [
+        -0.33,
+        -0.04
+      ],
+      "arm": "left",
+      "usd": "assets/robodojo/Object/RoboDojo/Rigid/small_cube/00000/object.usdz",
+      "scale": [
+        3.125,
+        3.125,
+        3.125
+      ],
+      "mass_kg": 0.08
+    },
+    {
+      "name": "block_red_2",
+      "category": "blocks",
+      "initial": [
+        -0.17,
+        0.28,
+        0.75
+      ],
+      "goal_xy": [
+        -0.23,
+        -0.04
+      ],
+      "arm": "left",
+      "usd": "assets/robodojo/Object/RoboDojo/Rigid/small_cube/00000/object.usdz",
+      "scale": [
+        3.125,
+        3.125,
+        3.125
+      ],
+      "mass_kg": 0.08
+    },
+    {
+      "name": "block_green",
+      "category": "blocks",
+      "initial": [
+        -0.46,
+        -0.28,
+        0.75
+      ],
+      "goal_xy": [
+        -0.33,
+        -0.14
+      ],
+      "arm": "left",
+      "usd": "assets/robodojo/Object/RoboDojo/Rigid/small_cube/00000/object.usdz",
+      "scale": [
+        3.125,
+        3.125,
+        3.125
+      ],
+      "mass_kg": 0.08
+    },
+    {
+      "name": "block_blue",
+      "category": "blocks",
+      "initial": [
+        -0.06,
+        -0.07,
+        0.75
+      ],
+      "goal_xy": [
+        -0.23,
+        -0.14
+      ],
+      "arm": "left",
+      "usd": "assets/robodojo/Object/RoboDojo/Rigid/small_cube/00000/object.usdz",
+      "scale": [
+        3.125,
+        3.125,
+        3.125
+      ],
+      "mass_kg": 0.08
+    },
+    {
+      "name": "produce_green",
+      "category": "produce",
+      "initial": [
+        -0.32,
+        -0.28,
+        0.75
+      ],
+      "goal_xy": [
+        -0.4,
+        -0.25
+      ],
+      "arm": "left",
+      "usd": "assets/robodojo/Object/RoboDojo/Rigid/pepper/00000/object.usdz",
+      "scale": [
+        1.3725490196078434,
+        1.3725490196078434,
+        1.3725490196078434
+      ],
+      "mass_kg": 0.08
+    },
+    {
+      "name": "produce_yellow",
+      "category": "produce",
+      "initial": [
+        -0.28,
+        0.07,
+        0.75
+      ],
+      "goal_xy": [
+        -0.29,
+        -0.25
+      ],
+      "arm": "left",
+      "usd": "assets/robodojo/Object/RoboDojo/Rigid/pepper/00001/object.usdz",
+      "scale": [
+        1.5384615384615385,
+        1.5384615384615385,
+        1.5384615384615385
+      ],
+      "mass_kg": 0.08
+    },
+    {
+      "name": "cloth",
+      "category": "cloth",
+      "initial": [
+        0.43,
+        -0.2,
+        0.75
+      ],
+      "goal_xy": [
+        0.43,
+        -0.2
+      ],
+      "arm": "right",
+      "usd": "assets/cloth_flexible_preview.usda",
+      "scale": [
+        2,
+        2,
+        2
+      ],
+      "mass_kg": 0.05
+    }
+  ],
+  "target_regions": {},
+  "table": {
+    "width_m": 1.8,
+    "depth_m": 1.4,
+    "surface_z_m": 0.74
+  },
+  "wipe": {
+    "bounds_xy": [
+      -0.05,
+      -0.2,
+      0.13,
+      0.1
+    ],
+    "tool_width_m": 0.18,
+    "lane_spacing_m": 0.09,
+    "minimum_coverage": 0.95,
+    "contact_tolerance_m": 0.003
+  },
+  "hard_randomization": {
+    "table_style": "clean"
+  },
+  "reference": "ICL040_clean_session_028_head.mp4",
+  "size_revision": "objects_2x_v2",
+  "stack_goal": {
+    "bottom": "plate_bottom",
+    "top": "plate_top",
+    "same_xy_tolerance_m": 0.025,
+    "top_bottom_clearance_m": 0.003,
+    "measured_plate_height_m": 0.066,
+    "goal_top_bottom_z_m": 0.809
+  },
+  "size_policy": {
+    "factor": 2.0,
+    "source": "first RoboDojo native scene",
+    "all_11_objects": true,
+    "object_size_m": {
+      "plate_diameter": 0.24,
+      "round_diameter": 0.14,
+      "block_edge": 0.06,
+      "cloth": [
+        0.32,
+        0.24
+      ]
+    }
+  },
+  "motion": {
+    "travel_gain": 1.8,
+    "travel_joint_step_rad": 0.07,
+    "travel_position_step_m": 0.032,
+    "precision_distance_m": 0.06,
+    "precision_gain": 1.0,
+    "precision_joint_step_rad": 0.04,
+    "precision_position_step_m": 0.018,
+    "home_interpolation_s": 2.5,
+    "skip_home_between_same_arm_objects": true,
+    "backend": "curobo",
+    "curobo_time_scale": 1.0,
+    "single_target_near_offset_m": 0.04,
+    "self_collision_buffer_overrides_m": {
+      "panda_link1": 0.035
+    },
+    "approach_height_m": 0.14,
+    "transfer_clearance_m": 0.16,
+    "retreat_height_m": 0.1,
+    "placement_settle_s": 0.2,
+    "contact_slow_distance_m": 0.035,
+    "gripper_ramp_s": 0.6,
+    "pregrasp_settle_s": 0.15,
+    "lift_height_m": 0.1
+  },
+  "layout_revision": "scattered_categories_v1; physically separated 2x assets; final target regions unchanged",
+  "source_scene": "scene_001.json",
+  "preview_only": true,
+  "preview_note": "Static layout screenshot; flexible grasp physics is still unverified."
+}

@@ -1,0 +1,2648 @@
+{
+  "success": true,
+  "score": 100,
+  "seed": 2026113900,
+  "environment": "official",
+  "expert_implementation": "t11_native_official_measured_expert_v1",
+  "planner_backend": "curobo",
+  "failure_reasons": [],
+  "success_contract_version": "t11_physical_plug_in_charger_v1",
+  "success_contract": {
+    "success": true,
+    "score": 100,
+    "contract_version": "t11_physical_plug_in_charger_v1",
+    "failure_reasons": [],
+    "socket_pair": "socket/2",
+    "stable_window_s": 0.5,
+    "position_spans_m": {
+      "charger": 8.302192231024573e-06,
+      "socket": 4.220371251218696e-07
+    },
+    "last": {
+      "passed": true,
+      "official_geometry_passed": true,
+      "official_bbox_depth_m": 0.018399284897136936,
+      "official_xy_inside": true,
+      "charger_up_angle_deg": 0.014664245044596222,
+      "blades": [
+        {
+          "slot_index": 0,
+          "tip_socket_local_m": [
+            -0.0355223665849545,
+            0.006499867096438097,
+            0.004971950151321285
+          ],
+          "depth_m": 0.01519369070947469,
+          "floor_clearance_m": 0.0026322001444175768,
+          "sections_checked": 4,
+          "sections_inside": true,
+          "passed": true
+        },
+        {
+          "slot_index": 1,
+          "tip_socket_local_m": [
+            -0.023781032181628158,
+            0.006503272785489525,
+            0.004970131536114265
+          ],
+          "depth_m": 0.01519550932468171,
+          "floor_clearance_m": 0.002630381529210557,
+          "sections_checked": 4,
+          "sections_inside": true,
+          "passed": true
+        }
+      ],
+      "body_shell_penetration_proxy_m": 3.5478978456408156e-05,
+      "distinct_slots": true
+    },
+    "scope": "official bbox predicates plus sampled blade cross-sections and body-shell proxy; no electrical verification or full contact-force proof"
+  },
+  "official_reward": [
+    1.0
+  ],
+  "hard_runtime_validation": {
+    "status": "passed",
+    "method": "measured_usd_AABB_rejection_v1",
+    "checked_physics_steps": 8096,
+    "checked_view_frames": 854,
+    "continuous_collision_certified": false
+  },
+  "dataset_split": "hard",
+  "hard_scene": {
+    "policy_version": "shared_hard_scene_v5_icl053_room_lighting",
+    "seed": 2026113900,
+    "split": "hard",
+    "status": "applied",
+    "config": {
+      "table_styles": [
+        "red_white_diamond",
+        "sage_white_woven",
+        "yellow_white_woven",
+        "beige",
+        "purple",
+        "blue"
+      ],
+      "light_intensity_scale": [
+        1.0,
+        1.0
+      ],
+      "light_exposure_ev": [
+        0.0,
+        0.0
+      ],
+      "light_rotation_jitter_deg": 0.0,
+      "distractor_count": [
+        5,
+        11
+      ],
+      "distractor_scale": [
+        0.8,
+        1.2
+      ],
+      "distractor_tags": [],
+      "distractor_asset_ids": [
+        "button_red",
+        "eraser",
+        "headphones",
+        "mineral_water_bottle",
+        "mug_rack",
+        "onion",
+        "pear",
+        "plate_blue",
+        "plate_purple",
+        "potato",
+        "remote_control",
+        "screw",
+        "square_block_1",
+        "tape_roll",
+        "tissue_box"
+      ],
+      "clutter_split": "train",
+      "clutter_pool_sha256": "ddd1d1003dfd1d939f60bbd99c894dd99b6d796c7a54024456884d0fc6a293f9",
+      "clearance_m": 0.04,
+      "max_placement_attempts": 2000,
+      "catalog_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/curated_catalog.json"
+    },
+    "table": {
+      "policy": "distinct_table_styles_v1",
+      "seed": 2026113900,
+      "style": "beige",
+      "kind": "solid",
+      "base_color_rgb": [
+        0.9607843137254902,
+        0.8117647058823529,
+        0.4392156862745098
+      ],
+      "texture_seed": 1803044286,
+      "grain_direction": 0,
+      "roughness": 0.78,
+      "texture_file": null,
+      "physics_modified": false
+    },
+    "lighting": [
+      {
+        "prim_path": "/World/SharedHardICL053Light",
+        "type": "dome",
+        "policy_version": "icl053_dome1000_preserve_room_v3",
+        "color_name": "red",
+        "color_rgb": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "actual_intensity": 1000.0,
+        "actual_exposure_ev": 0.0,
+        "actual_color_rgb": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "actual_enable_color_temperature": false,
+        "texture": "/autodl-fs/data/ouziyi/Assets/Background/brown_photostudio_02_4k.hdr",
+        "texture_sha256": "368251c254a47dc7aaf532a515c0bd9ad3708ce5a3c5bb520b1628bcb9a37bc0",
+        "disabled_native_lights": [
+          {
+            "prim_path": "/World/background",
+            "base_intensity": 1000.0,
+            "base_active": true
+          }
+        ],
+        "preserved_native_lights": [
+          {
+            "prim_path": "/World/envs/env_0/Rooms/Simple_Room_nolight/Simple_Room_nolight_0_4/simple_room/RectLight",
+            "type": "RectLight",
+            "intensity": 15000.0,
+            "exposure_ev": 1.0,
+            "color_rgb": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    ],
+    "lighting_profile": "icl053_dome1000_preserve_room_v3",
+    "lighting_generalization": {
+      "episode_index": 19,
+      "enabled": true,
+      "color_name": "red",
+      "color_rgb": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "batch_seed": 0,
+      "policy_version": "hard75_rgb_half_v1",
+      "schedule_sha256": "8a65ce93fe18ffa15f5b7b45c91bc8a329b875e7ba8ffe7b714e30558cc6ae91"
+    },
+    "distractors": [
+      {
+        "asset": {
+          "id": "plate_blue",
+          "label_zh": "\u84dd\u76d8\u5b50",
+          "kind": "usd",
+          "path": "models/plate_blue/object.usdc",
+          "size_m": [
+            0.15,
+            0.15,
+            0.015
+          ],
+          "pivot": "bottom_center",
+          "up_axis": "Z",
+          "meters_per_unit": 1,
+          "sha256": "7d0e7978dbd052d8ec60fc150d6e89797da275f3bb638e2f10bc0ae0e62d92b9",
+          "dependencies": {},
+          "tags": [
+            "train",
+            "curated",
+            "plate_blue"
+          ],
+          "provenance": {
+            "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/plate_pale_green/object.usda",
+            "source_sha256": "784d656ca6eb066dec5bd9f5b57899365ebf90f760142b5827c79ec390721a4f",
+            "import_method": "visual_mesh_default_pose",
+            "color_override": [
+              0.1,
+              0.45,
+              0.9
+            ],
+            "source_note": "existing repository asset",
+            "recipe_sha256": "e645b82563c8533fedf62bd14378b65b07096b1856c2f071c15e0c9036d15cce"
+          },
+          "resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/plate_blue/object.usdc",
+          "catalog_directory": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors"
+        },
+        "scale": 0.8947874823980347,
+        "size_m": [
+          0.1342181223597052,
+          0.1342181223597052,
+          0.013421812235970521
+        ],
+        "position_xyz_m": [
+          -0.022248201765774134,
+          0.3290913704795486,
+          0.7650000099092722
+        ],
+        "yaw_deg": 93.64446543556261,
+        "footprint_radius_m": 0.09490654447867333,
+        "prim_path": "/World/SharedHardDistractors/item_000",
+        "actual_bounds_world_m": [
+          [
+            -0.09348733849755272,
+            0.25785223374777017,
+            0.765000009909272
+          ],
+          [
+            0.04899093496600443,
+            0.4003305072113273,
+            0.7784218219647894
+          ]
+        ]
+      },
+      {
+        "asset": {
+          "id": "headphones",
+          "label_zh": "\u8033\u673a",
+          "kind": "usd",
+          "path": "models/headphones/object.usdc",
+          "size_m": [
+            0.18811490375091688,
+            0.08455211714338998,
+            0.2
+          ],
+          "pivot": "bottom_center",
+          "up_axis": "Z",
+          "meters_per_unit": 1,
+          "sha256": "c4c78f3da09bdb993a71383cf6fb1cd26394c798e9bca05f7a3b93440760cbef",
+          "dependencies": {},
+          "tags": [
+            "train",
+            "curated",
+            "headphones"
+          ],
+          "provenance": {
+            "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T11_plug_in_charger/assets/hard/distractors/models/headphones/object.usdc",
+            "source_sha256": "4c06da05ac86c343b903d36b1c88527be5b2a0a8df72e5baf82b6df71c608b70",
+            "import_method": "visual_mesh_default_pose",
+            "color_override": null,
+            "source_note": "existing repository asset",
+            "recipe_sha256": "43fd0e0a687e73c69cec1f7b93a20e49ea95e28de119c1b6d9887980255a6783"
+          },
+          "resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/headphones/object.usdc",
+          "catalog_directory": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors"
+        },
+        "scale": 0.849741403173603,
+        "size_m": [
+          0.1598490222711714,
+          0.07184743466272306,
+          0.16994828063472062
+        ],
+        "position_xyz_m": [
+          -0.31649613303288837,
+          0.25707348147828535,
+          0.7650000099092722
+        ],
+        "yaw_deg": 54.3334431319588,
+        "footprint_radius_m": 0.08762671366179338,
+        "prim_path": "/World/SharedHardDistractors/item_001",
+        "actual_bounds_world_m": [
+          [
+            -0.3922827743896532,
+            0.17119495597444181,
+            0.765000009909272
+          ],
+          [
+            -0.24070949167612368,
+            0.3429520069821288,
+            0.9349482922993342
+          ]
+        ]
+      },
+      {
+        "asset": {
+          "id": "mug_rack",
+          "label_zh": "\u9a6c\u514b\u676f\u67b6",
+          "kind": "usd",
+          "path": "models/mug_rack/object.usdc",
+          "size_m": [
+            0.12440095849647398,
+            0.12440101999988382,
+            0.24
+          ],
+          "pivot": "bottom_center",
+          "up_axis": "Z",
+          "meters_per_unit": 1,
+          "sha256": "b4310953c3df705ed748788a9c6838fef1aaabc836da041b11d99422881f1060",
+          "dependencies": {
+            "models/mug_rack/texture_000.png": "7f7e2916133b088dce1223ce49bbceb5539cee386284d48446eb068fa50aaf6e"
+          },
+          "tags": [
+            "train",
+            "curated",
+            "mug_rack"
+          ],
+          "provenance": {
+            "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T02_hanging_mug/assets/t02_usd_bundle/assets/cup_holder/00000/object.usdz",
+            "source_sha256": "8a5aab5c880d741c34030104e3f52ebf0fd68e4680d286f973b5cb6654f1e77c",
+            "import_method": "visual_mesh_default_pose",
+            "color_override": null,
+            "source_note": "existing repository asset; glTF MDL baseColor texture preserved",
+            "recipe_sha256": "a9dde29e73e28701d3ed5fd39988263151ef7596f5ca17fc3a5f864d4b08d056"
+          },
+          "resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/mug_rack/object.usdc",
+          "catalog_directory": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors"
+        },
+        "scale": 0.9017848989493338,
+        "size_m": [
+          0.11218290578694305,
+          0.11218296124978928,
+          0.2164283757478401
+        ],
+        "position_xyz_m": [
+          0.3576096404478123,
+          0.21091124152349328,
+          0.7650000099092722
+        ],
+        "yaw_deg": -170.87136138283736,
+        "footprint_radius_m": 0.07932531302423879,
+        "prim_path": "/World/SharedHardDistractors/item_002",
+        "actual_bounds_world_m": [
+          [
+            0.2933296097422616,
+            0.1466311885468467,
+            0.765000009909272
+          ],
+          [
+            0.4218896711533628,
+            0.2751912945001396,
+            0.9814283803158614
+          ]
+        ]
+      },
+      {
+        "asset": {
+          "id": "button_red",
+          "label_zh": "\u7ea2\u8272\u6309\u94ae",
+          "kind": "usd",
+          "path": "models/button_red/object.usdc",
+          "size_m": [
+            0.08,
+            0.08,
+            0.025
+          ],
+          "pivot": "bottom_center",
+          "up_axis": "Z",
+          "meters_per_unit": 1,
+          "sha256": "18915bbecbabeb97a5bf128d1f84a2f9755b9877da8f478c21f209a6f5343a9e",
+          "dependencies": {},
+          "tags": [
+            "train",
+            "curated",
+            "button_red"
+          ],
+          "provenance": {
+            "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/button_green/object.usda",
+            "source_sha256": "a7ed3e6d9044fc3423a691e31526e9ac4d6e74d502d74a2a9d0e56c87e184b3a",
+            "import_method": "visual_mesh_default_pose",
+            "color_override": [
+              0.85,
+              0.03,
+              0.03
+            ],
+            "source_note": "Existing layered button mesh; requested color variant",
+            "recipe_sha256": "d31556d1c12af551dceac34c96428912685590563d8424cdaf032b250ff1fe8f"
+          },
+          "resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/button_red/object.usdc",
+          "catalog_directory": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors"
+        },
+        "scale": 1.0286366014332848,
+        "size_m": [
+          0.08229092811466279,
+          0.08229092811466279,
+          0.02571591503583212
+        ],
+        "position_xyz_m": [
+          0.24412200912093818,
+          0.36591262482539233,
+          0.7650000099092722
+        ],
+        "yaw_deg": -56.35177546852522,
+        "footprint_radius_m": 0.058188473300012776,
+        "prim_path": "/World/SharedHardDistractors/item_003",
+        "actual_bounds_world_m": [
+          [
+            0.18707186869692854,
+            0.3088624844013827,
+            0.765000009909272
+          ],
+          [
+            0.3011721495449478,
+            0.42296276524940196,
+            0.7907159246610984
+          ]
+        ]
+      },
+      {
+        "asset": {
+          "id": "onion",
+          "label_zh": "\u6d0b\u8471",
+          "kind": "usd",
+          "path": "models/onion/object.usdc",
+          "size_m": [
+            0.06818181956725673,
+            0.06818181956725673,
+            0.075
+          ],
+          "pivot": "bottom_center",
+          "up_axis": "Z",
+          "meters_per_unit": 1,
+          "sha256": "c3b63c1ca02d805847a2909232fb3fa819cd2eace52c370bf0a284fbc92984dd",
+          "dependencies": {},
+          "tags": [
+            "train",
+            "curated",
+            "onion"
+          ],
+          "provenance": {
+            "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/purple_onion_like/object.usda",
+            "source_sha256": "071916f0738a1122fc180bf9055ffbf61d40bd2931846acf6eb61d05c14528d0",
+            "import_method": "visual_mesh_default_pose",
+            "color_override": null,
+            "source_note": "Existing repository procedural semantic mesh",
+            "recipe_sha256": "e60a523a42bab45d0a1f03094db4e7f51140170d29159a1cff2f72db508a6bfe"
+          },
+          "resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/onion/object.usdc",
+          "catalog_directory": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors"
+        },
+        "scale": 1.1218523377507728,
+        "size_m": [
+          0.07648993367362834,
+          0.07648993367362834,
+          0.08413892533130796
+        ],
+        "position_xyz_m": [
+          0.1344146767051695,
+          0.18422252778027037,
+          0.7650000099092722
+        ],
+        "yaw_deg": -150.57788246352206,
+        "footprint_radius_m": 0.05408655079313185,
+        "prim_path": "/World/SharedHardDistractors/item_004",
+        "actual_bounds_world_m": [
+          [
+            0.08231492664114132,
+            0.13212277771624217,
+            0.7650000099092717
+          ],
+          [
+            0.18651442676919758,
+            0.23632227784429846,
+            0.849138934155858
+          ]
+        ]
+      },
+      {
+        "asset": {
+          "id": "screw",
+          "label_zh": "\u87ba\u4e1d",
+          "kind": "usd",
+          "path": "models/screw/object.usdc",
+          "size_m": [
+            0.027428569157918383,
+            0.03165714104062042,
+            0.04
+          ],
+          "pivot": "bottom_center",
+          "up_axis": "Z",
+          "meters_per_unit": 1,
+          "sha256": "5ddaff431e53f375222b66bd0d86ba38596748ec0a742a004ae8d08a196e2a1d",
+          "dependencies": {},
+          "tags": [
+            "train",
+            "curated",
+            "screw"
+          ],
+          "provenance": {
+            "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T14_fasten_screws/assets/fasten_screws_usd_bundle/assets/factory_bolt/00000/object.usdz",
+            "source_sha256": "c58fafd54d9c583431fb0094f185d5d4f93f6aa3f05975d15d00a2e2fced757d",
+            "import_method": "visual_mesh_default_pose",
+            "color_override": null,
+            "source_note": "existing repository asset",
+            "recipe_sha256": "bd384819ea8146b82dd82f51714bc7f0d998dbbfcdaa05dbf32f10ebb985adf4"
+          },
+          "resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/screw/object.usdc",
+          "catalog_directory": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors"
+        },
+        "scale": 1.0876361279687163,
+        "size_m": [
+          0.029832302754640504,
+          0.034431450303979934,
+          0.043505445118748653
+        ],
+        "position_xyz_m": [
+          -0.4264263071900394,
+          0.006076263703531759,
+          0.7650000099092722
+        ],
+        "yaw_deg": 100.39419383389242,
+        "footprint_radius_m": 0.022778778817574764,
+        "prim_path": "/World/SharedHardDistractors/item_005",
+        "actual_bounds_world_m": [
+          [
+            -0.4460506822157708,
+            -0.0117011622980498,
+            0.7650000099092724
+          ],
+          [
+            -0.40680193216430816,
+            0.023853689705113326,
+            0.8085054534635223
+          ]
+        ]
+      },
+      {
+        "asset": {
+          "id": "square_block_1",
+          "label_zh": "\u65b9\u5f62\u7269\u57571\uff0825mm\uff09",
+          "kind": "usd",
+          "path": "models/square_block_1/object.usdc",
+          "size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "pivot": "bottom_center",
+          "up_axis": "Z",
+          "meters_per_unit": 1,
+          "sha256": "23321ea35d839520234adf5c8c3d12d8e1e455435b9db49cd71b17ad56c0e9bd",
+          "dependencies": {},
+          "tags": [
+            "train",
+            "curated",
+            "square_block_1"
+          ],
+          "provenance": {
+            "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/cube_wood_small/object.usda",
+            "source_sha256": "d10b1db81841c2419f0910b6e2e0d2b5ea18a71dd95c152ec26185031ab9cdc5",
+            "import_method": "visual_mesh_default_pose",
+            "color_override": null,
+            "source_note": "existing repository asset",
+            "recipe_sha256": "7b2409b0123c27925bd8d49a6d7c262979d2ffab8becb5e54cb46a8e890b1481"
+          },
+          "resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/square_block_1/object.usdc",
+          "catalog_directory": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors"
+        },
+        "scale": 1.1249941984416825,
+        "size_m": [
+          0.028124854961042063,
+          0.028124854961042063,
+          0.028124854961042063
+        ],
+        "position_xyz_m": [
+          -0.5325010977667805,
+          0.3729431765662644,
+          0.7650000099092722
+        ],
+        "yaw_deg": -94.82833272327787,
+        "footprint_radius_m": 0.019887275662840955,
+        "prim_path": "/World/SharedHardDistractors/item_006",
+        "actual_bounds_world_m": [
+          [
+            -0.5476972649723496,
+            0.3577470093606952,
+            0.7650000099092722
+          ],
+          [
+            -0.5173049305612113,
+            0.3881393437718334,
+            0.7931248642969855
+          ]
+        ]
+      },
+      {
+        "asset": {
+          "id": "eraser",
+          "label_zh": "\u6a61\u76ae",
+          "kind": "usd",
+          "path": "models/eraser/object.usdc",
+          "size_m": [
+            0.021999537410211916,
+            0.015291149644818397,
+            0.045
+          ],
+          "pivot": "bottom_center",
+          "up_axis": "Z",
+          "meters_per_unit": 1,
+          "sha256": "d197970ad21e65263e40870cbf8f35cc58240234fb2fc5c158782fb9bff8f35b",
+          "dependencies": {},
+          "tags": [
+            "train",
+            "curated",
+            "eraser"
+          ],
+          "provenance": {
+            "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T11_plug_in_charger/assets/hard/distractors/models/eraser/object.usdc",
+            "source_sha256": "e67ab9025fe8a7540afb58fc9ad7cf0fc5a0695e4909b7d554bffec1565199eb",
+            "import_method": "visual_mesh_default_pose",
+            "color_override": null,
+            "source_note": "existing repository asset",
+            "recipe_sha256": "01b0192f9b47602077cda35bc61d5c1996b8886f76501d626987e686cb71bab1"
+          },
+          "resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/eraser/object.usdc",
+          "catalog_directory": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors"
+        },
+        "scale": 1.1168986521359558,
+        "size_m": [
+          0.024571253681080225,
+          0.017078664427906867,
+          0.05026043934611801
+        ],
+        "position_xyz_m": [
+          0.41256708113539864,
+          -0.035158969387138694,
+          0.7650000099092722
+        ],
+        "yaw_deg": -83.35631520013644,
+        "footprint_radius_m": 0.014961845525377625,
+        "prim_path": "/World/SharedHardDistractors/item_007",
+        "actual_bounds_world_m": [
+          [
+            0.40266371228883324,
+            -0.04835005045627519,
+            0.7650000099092717
+          ],
+          [
+            0.42247044998196404,
+            -0.021967888318002195,
+            0.815260451421556
+          ]
+        ]
+      }
+    ],
+    "catalog": {
+      "path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/curated_catalog.json",
+      "sha256": "2df47d1ad459f4e9b5fc725b72b09e935f19e1fd26a5013e662ff809d8437f55",
+      "schema_version": 1,
+      "snapshot_file": "distractor_catalog.json"
+    },
+    "placement": {
+      "table_bounds_xy": [
+        -0.699999988079071,
+        -0.600000012665987,
+        0.699999988079071,
+        0.5000000111758709
+      ],
+      "tabletop_z": 0.7650000099092722,
+      "protected_regions": [
+        [
+          -0.34,
+          -0.600000012665987,
+          0.34,
+          0.08
+        ],
+        [
+          -0.38,
+          -0.55,
+          -0.22,
+          -0.36
+        ],
+        [
+          0.22,
+          -0.55,
+          0.38,
+          -0.36
+        ],
+        [
+          -0.18330642059584173,
+          -0.27528689394859734,
+          -0.06330642059584174,
+          -0.13528689394859733
+        ],
+        [
+          0.08487428452746297,
+          -0.18518121020565903,
+          0.30487428452746296,
+          -0.06518121020565903
+        ],
+        [
+          -0.1469927786037683,
+          -0.22165773363069727,
+          -0.10142117581677533,
+          -0.15626703958952035
+        ],
+        [
+          0.11490269140098722,
+          -0.16976694793039537,
+          0.27484588843758423,
+          -0.08059546066985905
+        ]
+      ]
+    },
+    "perturbations": [
+      "table_appearance",
+      "visual_distractors",
+      "rgb_lighting"
+    ],
+    "distractor_physics": "visual_only_no_collisions",
+    "capture_contract": "shared five RGB + joint/ee_pose/ee_delta + uint16-mm depth Parquet",
+    "placement_policy": "head_complete_perimeter_adaptive_count_4cm_v2",
+    "head_view_validation": {
+      "status": "passed",
+      "camera": "shared_official_head",
+      "method": "complete_projected_AABBs",
+      "image_margin": 0.02,
+      "placement_policy": "head_complete_perimeter_adaptive_count_4cm_v2",
+      "distractors": [
+        {
+          "id": "plate_blue",
+          "normalized_image_bounds": [
+            0.42243088902559245,
+            0.12652654729487772,
+            0.5406491758073018,
+            0.2544660011900012
+          ]
+        },
+        {
+          "id": "headphones",
+          "normalized_image_bounds": [
+            0.0961905125303057,
+            0.03265637133604138,
+            0.31020305576655516,
+            0.3336870851462521
+          ]
+        },
+        {
+          "id": "mug_rack",
+          "normalized_image_bounds": [
+            0.7383355687315272,
+            0.04536877986687832,
+            0.9673703562435829,
+            0.3573351516989471
+          ]
+        },
+        {
+          "id": "button_red",
+          "normalized_image_bounds": [
+            0.6425273370282876,
+            0.0991880081662993,
+            0.7470943873196254,
+            0.2106771333678637
+          ]
+        },
+        {
+          "id": "onion",
+          "normalized_image_bounds": [
+            0.5680722880492076,
+            0.21043845368956876,
+            0.6773485759330187,
+            0.37156501657456464
+          ]
+        },
+        {
+          "id": "screw",
+          "normalized_image_bounds": [
+            0.06282723990327849,
+            0.4600175359404932,
+            0.1273435395574305,
+            0.5241602573553829
+          ]
+        },
+        {
+          "id": "square_block_1",
+          "normalized_image_bounds": [
+            0.05939340376132146,
+            0.12446986479019156,
+            0.09999882884694505,
+            0.1705308163259085
+          ]
+        },
+        {
+          "id": "eraser",
+          "normalized_image_bounds": [
+            0.877639412312663,
+            0.5099181163461186,
+            0.9258755552469958,
+            0.5667375914462855
+          ]
+        }
+      ]
+    },
+    "plan_sha256": "e5f78b81c689fe7f9331770662fc8a92d96ac63cc1a439bfd24ade1d9042f20e",
+    "applied_table": {
+      "policy": "distinct_table_styles_v1",
+      "seed": 2026113900,
+      "style": "beige",
+      "kind": "solid",
+      "base_color_rgb": [
+        0.9607843137254902,
+        0.8117647058823529,
+        0.4392156862745098
+      ],
+      "texture_seed": 1803044286,
+      "grain_direction": 0,
+      "roughness": 0.78,
+      "texture_file": null,
+      "physics_modified": false,
+      "table_path": "/World/envs/env_0/Table/material_0122/material_0122_0_5",
+      "mapped_meshes": 0,
+      "verified_geometry_count": 1
+    },
+    "overrides_file": "hard_scene_overrides.usda",
+    "overrides_sha256": "e31860ce3daeb6f56ea8545fb06ecd47e7bb675a33316272254579b39bc719a6",
+    "task_appearance": {
+      "policy": "t11_darker_task_diffuse_v1",
+      "factor": 0.16,
+      "changes": [
+        {
+          "object": "charger",
+          "shader": "/World/envs/env_0/rigid/charger/charger_0_1/materials/mat_A9A5CB7BA9134CE9/PBRShader",
+          "input": "diffuseColor",
+          "factor": 0.16
+        },
+        {
+          "object": "charger",
+          "shader": "/World/envs/env_0/rigid/charger/charger_0_1/materials/mat_7B4B419A6809A439/PBRShader",
+          "input": "diffuseColor",
+          "factor": 0.16
+        },
+        {
+          "object": "charger",
+          "shader": "/World/envs/env_0/rigid/charger/charger_0_1/materials/mat_CAAA222DEE444B54/PBRShader",
+          "input": "diffuseColor",
+          "factor": 0.16
+        },
+        {
+          "object": "charger",
+          "shader": "/World/envs/env_0/rigid/charger/charger_0_1/materials/mat_3AFFDB63581C003B/PBRShader",
+          "input": "diffuseColor",
+          "factor": 0.16
+        },
+        {
+          "object": "socket",
+          "shader": "/World/envs/env_0/rigid/socket/socket_0_2/materials/mat_7B4B419A6809A439/PBRShader",
+          "input": "diffuseColor",
+          "factor": 0.16
+        },
+        {
+          "object": "socket",
+          "shader": "/World/envs/env_0/rigid/socket/socket_0_2/materials/mat_1113DDE8CCEAF43D/PBRShader",
+          "input": "diffuseColor",
+          "factor": 0.16
+        }
+      ]
+    }
+  },
+  "hard_episode_index": 19,
+  "hard_batch_seed": 0,
+  "hard_motion_clearance": {
+    "status": "passed",
+    "checked_physics_steps": 7243,
+    "method": "t11_measured_visual_mesh_v1",
+    "clearance_m": 0.0,
+    "proximity_margin_m": 0.003,
+    "placement_policy": "head_complete_perimeter_adaptive_count_4cm_v2",
+    "broad_phase_candidates": 0,
+    "broad_phase_only_overlaps": 0,
+    "proximity_candidates": 0,
+    "interpolated_poses_used_for_rejection": false,
+    "continuous_collision_certified": false,
+    "open_mesh_components": 331
+  },
+  "physical_gpu": 0,
+  "gpu_selection": {
+    "physical_gpu": 0,
+    "cuda_gpu": 0,
+    "graphics_gpu": 0,
+    "isolated_cuda": true,
+    "cuda_visible_devices": "0"
+  },
+  "physics_dt_s": 0.004,
+  "state_hz": 250.0,
+  "video_fps": 30,
+  "steps_completed": 7242,
+  "video_frames": 854,
+  "camera_videos": {
+    "cam_head": {
+      "file": "video.mp4",
+      "frames": 854
+    },
+    "cam_left_wrist": {
+      "file": "video_left_wrist.mp4",
+      "frames": 854
+    },
+    "cam_right_wrist": {
+      "file": "video_right_wrist.mp4",
+      "frames": 854
+    },
+    "cam_left_front": {
+      "file": "video_left_front.mp4",
+      "frames": 854
+    },
+    "cam_right_front": {
+      "file": "video_right_front.mp4",
+      "frames": 854
+    }
+  },
+  "camera_validation": {
+    "cam_head": 854,
+    "cam_left_wrist": 854,
+    "cam_right_wrist": 854,
+    "cam_left_front": 854,
+    "cam_right_front": 854
+  },
+  "camera_frame_index": "video_frames.jsonl",
+  "video_start_step": 126,
+  "camera_depth": {
+    "cam_head": {
+      "file": "depth.parquet",
+      "frames": 854,
+      "dtype": "uint16_le",
+      "unit": "millimetre",
+      "scale_m": 0.001,
+      "meaning": "distance_to_image_plane"
+    },
+    "cam_left_wrist": {
+      "file": "depth.parquet",
+      "frames": 854,
+      "dtype": "uint16_le",
+      "unit": "millimetre",
+      "scale_m": 0.001,
+      "meaning": "distance_to_image_plane"
+    },
+    "cam_right_wrist": {
+      "file": "depth.parquet",
+      "frames": 854,
+      "dtype": "uint16_le",
+      "unit": "millimetre",
+      "scale_m": 0.001,
+      "meaning": "distance_to_image_plane"
+    },
+    "cam_left_front": {
+      "file": "depth.parquet",
+      "frames": 854,
+      "dtype": "uint16_le",
+      "unit": "millimetre",
+      "scale_m": 0.001,
+      "meaning": "distance_to_image_plane"
+    },
+    "cam_right_front": {
+      "file": "depth.parquet",
+      "frames": 854,
+      "dtype": "uint16_le",
+      "unit": "millimetre",
+      "scale_m": 0.001,
+      "meaning": "distance_to_image_plane"
+    }
+  },
+  "end_effector_pose_schema": {
+    "field": "trajectory.jsonl:robots[].ee_pose_world_xyz_wxyz",
+    "frame": "Isaac Sim world",
+    "position_unit": "meter",
+    "quaternion_order": "wxyz"
+  },
+  "end_effector_delta_schema": {
+    "field": "trajectory.jsonl:robots[].ee_delta_world_xyz_rotvec",
+    "translation_frame": "Isaac Sim world; current minus previous sampled position",
+    "rotation": "world-frame shortest-arc relative quaternion as rotation vector",
+    "position_unit": "meter",
+    "rotation_unit": "radian",
+    "first_sample": "zero"
+  },
+  "action_observation_alignment": {
+    "version": "t11_counted_warmup_v1",
+    "observation": "post_physics_step",
+    "action": "command at step s produces state at step s from state at step s-1",
+    "video_join": "video_frames.jsonl step -> trajectory.jsonl step; depth joins by camera and frame",
+    "native_physics_step": "backend counter recorded in both trajectory and video index"
+  },
+  "execution_profile": "fast30",
+  "simulation_elapsed_s": 28.968,
+  "timeline_validation": {
+    "file": "timeline_verification.json",
+    "status": "native_step_alignment_verified",
+    "usable_observation_rows": 854
+  },
+  "recording_complete": true,
+  "capture_profile": "t11_five_camera_rgbd_v1",
+  "recording_camera_names": [
+    "cam_head",
+    "cam_left_wrist",
+    "cam_right_wrist",
+    "cam_left_front",
+    "cam_right_front"
+  ],
+  "replay_timing_plan": {
+    "policy": "phase_aware_contact_slow_v2",
+    "source_action_count": 16548,
+    "executed_action_count": 6991,
+    "effective_time_scale": 0.4224330694385689,
+    "recorded_motion_duration_s": 27.964000000000002,
+    "predicted_video_frames": 839,
+    "predicted_video_duration_s": 27.966666666666665,
+    "motion_budget_s": 28.0,
+    "protected_phase_scales": {
+      "close_socket_body": 0.9,
+      "close_on_body": 0.9,
+      "lift_socket": 0.8,
+      "lift": 0.8,
+      "place_socket": 0.65,
+      "release_socket": 0.9,
+      "release": 1.0,
+      "approach_holes": 0.9,
+      "insert": 1.08
+    },
+    "preferred_transit_scales": {
+      "align_socket": 0.55,
+      "orient_socket": 0.35,
+      "orient_pins_down": 0.35,
+      "raise_clear": 0.4,
+      "transfer_socket": 0.3,
+      "transfer_above_socket": 0.3,
+      "withdraw": 0.3
+    },
+    "free_travel_budget_factor": 0.5881960388645697,
+    "reserved_contact_duration_s": 19.075440000000004
+  },
+  "replay_pose_feedback": {
+    "policy": "lateral/tilt-gated measured object servo; bounded axial catch-up; fixed wrist during insertion",
+    "route_planning_calls": 0,
+    "correction_updates": 728,
+    "entries": [
+      {
+        "phase": "align_socket",
+        "step": 3776,
+        "position_error_m": 0.002235994458864645,
+        "angular_error_deg": 5.526344940128814
+      },
+      {
+        "phase": "approach_holes",
+        "step": 4486,
+        "position_error_m": 2.031241733216257e-05,
+        "angular_error_deg": 0.008172146106575465
+      },
+      {
+        "phase": "insert",
+        "step": 5611,
+        "position_error_m": 5.7321930134703564e-06,
+        "angular_error_deg": 0.00413861602647806
+      }
+    ],
+    "last_error": {
+      "phase": "insert",
+      "position_m": 2.549460763693937e-06,
+      "rotation_deg": 0.0024249353586833344
+    },
+    "alignment_waits": [
+      {
+        "steps": 0,
+        "socket_local_error_m": [
+          1.8839245399417135e-06,
+          3.287131058014567e-06,
+          4.3015851123649524e-06
+        ],
+        "angular_error_deg": 0.00413861602647806,
+        "initial_error": {
+          "socket_local_error_m": [
+            1.8839245399417135e-06,
+            3.287131058014567e-06,
+            4.3015851123649524e-06
+          ],
+          "angular_error_deg": 0.00413861602647806
+        },
+        "maximum_wait_s": 0.9
+      }
+    ]
+  },
+  "recorded_motion_duration_s": 28.464000000000002,
+  "recorded_video_duration_s": 28.466666666666665,
+  "motion_budget_s": 30.0,
+  "within_motion_budget": true,
+  "wall_elapsed_s": 486.4940799437463,
+  "replay_time_scale": 0.4224330694385689,
+  "replay_executed_action_count": 6991,
+  "dataset_schema_version": "t11_episode_v3_five_camera",
+  "replay_reference": "replay_reference.json",
+  "visual_overrides": {
+    "table_path": "/World/envs/env_0/Table/material_0122/material_0122_0_5",
+    "color_rgb": [
+      0.9607843137254902,
+      0.8117647058823529,
+      0.4392156862745098
+    ],
+    "physics_modified": false,
+    "camera_profile": {
+      "position": [
+        0.0,
+        -0.34,
+        1.5150000000000001
+      ],
+      "quaternion_wxyz": [
+        0.9762960071,
+        0.2164396139,
+        0.0,
+        0.0
+      ],
+      "resolution": [
+        640,
+        480
+      ],
+      "focal_length_mm": 16.0,
+      "horizontal_aperture_mm": 20.955,
+      "vertical_aperture_mm": 15.71625,
+      "clipping_range_m": [
+        0.03,
+        10.0
+      ],
+      "fps": null,
+      "camera_name": "cam_head",
+      "native_camera": false
+    },
+    "scene_query_support": false,
+    "scene_interface": {
+      "interface_version": "official_scene_v1",
+      "profile": {
+        "camera": {
+          "position": [
+            0.0,
+            -0.34,
+            1.5150000000000001
+          ],
+          "quaternion_wxyz": [
+            0.9762960071,
+            0.2164396139,
+            0.0,
+            0.0
+          ],
+          "resolution": [
+            640,
+            480
+          ],
+          "focal_length_mm": 16.0,
+          "horizontal_aperture_mm": 20.955,
+          "vertical_aperture_mm": 15.71625,
+          "clipping_range_m": [
+            0.03,
+            10.0
+          ],
+          "fps": null,
+          "camera_name": "cam_head",
+          "native_camera": false
+        },
+        "table_color_mode": "fixed",
+        "fixed_table_color": [
+          0.352332,
+          0.250585,
+          0.149786
+        ],
+        "embodiment": "arx_x5"
+      },
+      "seed": 2026113900,
+      "table_color_rgb": [
+        0.9607843137254902,
+        0.8117647058823529,
+        0.4392156862745098
+      ],
+      "color_policy": "shared_hard_scene_v5_icl053_room_lighting",
+      "table_color_source": "shared_runtime.table_appearance",
+      "base_color_policy": "t11_episode002_clean_fixed_v1",
+      "dataset_split": "hard"
+    },
+    "hard_scene": {
+      "policy_version": "shared_hard_scene_v5_icl053_room_lighting",
+      "seed": 2026113900,
+      "split": "hard",
+      "status": "applied",
+      "config": {
+        "table_styles": [
+          "red_white_diamond",
+          "sage_white_woven",
+          "yellow_white_woven",
+          "beige",
+          "purple",
+          "blue"
+        ],
+        "light_intensity_scale": [
+          1.0,
+          1.0
+        ],
+        "light_exposure_ev": [
+          0.0,
+          0.0
+        ],
+        "light_rotation_jitter_deg": 0.0,
+        "distractor_count": [
+          5,
+          11
+        ],
+        "distractor_scale": [
+          0.8,
+          1.2
+        ],
+        "distractor_tags": [],
+        "distractor_asset_ids": [
+          "button_red",
+          "eraser",
+          "headphones",
+          "mineral_water_bottle",
+          "mug_rack",
+          "onion",
+          "pear",
+          "plate_blue",
+          "plate_purple",
+          "potato",
+          "remote_control",
+          "screw",
+          "square_block_1",
+          "tape_roll",
+          "tissue_box"
+        ],
+        "clutter_split": "train",
+        "clutter_pool_sha256": "ddd1d1003dfd1d939f60bbd99c894dd99b6d796c7a54024456884d0fc6a293f9",
+        "clearance_m": 0.04,
+        "max_placement_attempts": 2000,
+        "catalog_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/curated_catalog.json"
+      },
+      "table": {
+        "policy": "distinct_table_styles_v1",
+        "seed": 2026113900,
+        "style": "beige",
+        "kind": "solid",
+        "base_color_rgb": [
+          0.9607843137254902,
+          0.8117647058823529,
+          0.4392156862745098
+        ],
+        "texture_seed": 1803044286,
+        "grain_direction": 0,
+        "roughness": 0.78,
+        "texture_file": null,
+        "physics_modified": false
+      },
+      "lighting": [
+        {
+          "prim_path": "/World/SharedHardICL053Light",
+          "type": "dome",
+          "policy_version": "icl053_dome1000_preserve_room_v3",
+          "color_name": "red",
+          "color_rgb": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "actual_intensity": 1000.0,
+          "actual_exposure_ev": 0.0,
+          "actual_color_rgb": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "actual_enable_color_temperature": false,
+          "texture": "/autodl-fs/data/ouziyi/Assets/Background/brown_photostudio_02_4k.hdr",
+          "texture_sha256": "368251c254a47dc7aaf532a515c0bd9ad3708ce5a3c5bb520b1628bcb9a37bc0",
+          "disabled_native_lights": [
+            {
+              "prim_path": "/World/background",
+              "base_intensity": 1000.0,
+              "base_active": true
+            }
+          ],
+          "preserved_native_lights": [
+            {
+              "prim_path": "/World/envs/env_0/Rooms/Simple_Room_nolight/Simple_Room_nolight_0_4/simple_room/RectLight",
+              "type": "RectLight",
+              "intensity": 15000.0,
+              "exposure_ev": 1.0,
+              "color_rgb": [
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        }
+      ],
+      "lighting_profile": "icl053_dome1000_preserve_room_v3",
+      "lighting_generalization": {
+        "episode_index": 19,
+        "enabled": true,
+        "color_name": "red",
+        "color_rgb": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "batch_seed": 0,
+        "policy_version": "hard75_rgb_half_v1",
+        "schedule_sha256": "8a65ce93fe18ffa15f5b7b45c91bc8a329b875e7ba8ffe7b714e30558cc6ae91"
+      },
+      "distractors": [
+        {
+          "asset": {
+            "id": "plate_blue",
+            "label_zh": "\u84dd\u76d8\u5b50",
+            "kind": "usd",
+            "path": "models/plate_blue/object.usdc",
+            "size_m": [
+              0.15,
+              0.15,
+              0.015
+            ],
+            "pivot": "bottom_center",
+            "up_axis": "Z",
+            "meters_per_unit": 1,
+            "sha256": "7d0e7978dbd052d8ec60fc150d6e89797da275f3bb638e2f10bc0ae0e62d92b9",
+            "dependencies": {},
+            "tags": [
+              "train",
+              "curated",
+              "plate_blue"
+            ],
+            "provenance": {
+              "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/plate_pale_green/object.usda",
+              "source_sha256": "784d656ca6eb066dec5bd9f5b57899365ebf90f760142b5827c79ec390721a4f",
+              "import_method": "visual_mesh_default_pose",
+              "color_override": [
+                0.1,
+                0.45,
+                0.9
+              ],
+              "source_note": "existing repository asset",
+              "recipe_sha256": "e645b82563c8533fedf62bd14378b65b07096b1856c2f071c15e0c9036d15cce"
+            },
+            "resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/plate_blue/object.usdc",
+            "catalog_directory": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors"
+          },
+          "scale": 0.8947874823980347,
+          "size_m": [
+            0.1342181223597052,
+            0.1342181223597052,
+            0.013421812235970521
+          ],
+          "position_xyz_m": [
+            -0.022248201765774134,
+            0.3290913704795486,
+            0.7650000099092722
+          ],
+          "yaw_deg": 93.64446543556261,
+          "footprint_radius_m": 0.09490654447867333,
+          "prim_path": "/World/SharedHardDistractors/item_000",
+          "actual_bounds_world_m": [
+            [
+              -0.09348733849755272,
+              0.25785223374777017,
+              0.765000009909272
+            ],
+            [
+              0.04899093496600443,
+              0.4003305072113273,
+              0.7784218219647894
+            ]
+          ]
+        },
+        {
+          "asset": {
+            "id": "headphones",
+            "label_zh": "\u8033\u673a",
+            "kind": "usd",
+            "path": "models/headphones/object.usdc",
+            "size_m": [
+              0.18811490375091688,
+              0.08455211714338998,
+              0.2
+            ],
+            "pivot": "bottom_center",
+            "up_axis": "Z",
+            "meters_per_unit": 1,
+            "sha256": "c4c78f3da09bdb993a71383cf6fb1cd26394c798e9bca05f7a3b93440760cbef",
+            "dependencies": {},
+            "tags": [
+              "train",
+              "curated",
+              "headphones"
+            ],
+            "provenance": {
+              "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T11_plug_in_charger/assets/hard/distractors/models/headphones/object.usdc",
+              "source_sha256": "4c06da05ac86c343b903d36b1c88527be5b2a0a8df72e5baf82b6df71c608b70",
+              "import_method": "visual_mesh_default_pose",
+              "color_override": null,
+              "source_note": "existing repository asset",
+              "recipe_sha256": "43fd0e0a687e73c69cec1f7b93a20e49ea95e28de119c1b6d9887980255a6783"
+            },
+            "resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/headphones/object.usdc",
+            "catalog_directory": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors"
+          },
+          "scale": 0.849741403173603,
+          "size_m": [
+            0.1598490222711714,
+            0.07184743466272306,
+            0.16994828063472062
+          ],
+          "position_xyz_m": [
+            -0.31649613303288837,
+            0.25707348147828535,
+            0.7650000099092722
+          ],
+          "yaw_deg": 54.3334431319588,
+          "footprint_radius_m": 0.08762671366179338,
+          "prim_path": "/World/SharedHardDistractors/item_001",
+          "actual_bounds_world_m": [
+            [
+              -0.3922827743896532,
+              0.17119495597444181,
+              0.765000009909272
+            ],
+            [
+              -0.24070949167612368,
+              0.3429520069821288,
+              0.9349482922993342
+            ]
+          ]
+        },
+        {
+          "asset": {
+            "id": "mug_rack",
+            "label_zh": "\u9a6c\u514b\u676f\u67b6",
+            "kind": "usd",
+            "path": "models/mug_rack/object.usdc",
+            "size_m": [
+              0.12440095849647398,
+              0.12440101999988382,
+              0.24
+            ],
+            "pivot": "bottom_center",
+            "up_axis": "Z",
+            "meters_per_unit": 1,
+            "sha256": "b4310953c3df705ed748788a9c6838fef1aaabc836da041b11d99422881f1060",
+            "dependencies": {
+              "models/mug_rack/texture_000.png": "7f7e2916133b088dce1223ce49bbceb5539cee386284d48446eb068fa50aaf6e"
+            },
+            "tags": [
+              "train",
+              "curated",
+              "mug_rack"
+            ],
+            "provenance": {
+              "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T02_hanging_mug/assets/t02_usd_bundle/assets/cup_holder/00000/object.usdz",
+              "source_sha256": "8a5aab5c880d741c34030104e3f52ebf0fd68e4680d286f973b5cb6654f1e77c",
+              "import_method": "visual_mesh_default_pose",
+              "color_override": null,
+              "source_note": "existing repository asset; glTF MDL baseColor texture preserved",
+              "recipe_sha256": "a9dde29e73e28701d3ed5fd39988263151ef7596f5ca17fc3a5f864d4b08d056"
+            },
+            "resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/mug_rack/object.usdc",
+            "catalog_directory": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors"
+          },
+          "scale": 0.9017848989493338,
+          "size_m": [
+            0.11218290578694305,
+            0.11218296124978928,
+            0.2164283757478401
+          ],
+          "position_xyz_m": [
+            0.3576096404478123,
+            0.21091124152349328,
+            0.7650000099092722
+          ],
+          "yaw_deg": -170.87136138283736,
+          "footprint_radius_m": 0.07932531302423879,
+          "prim_path": "/World/SharedHardDistractors/item_002",
+          "actual_bounds_world_m": [
+            [
+              0.2933296097422616,
+              0.1466311885468467,
+              0.765000009909272
+            ],
+            [
+              0.4218896711533628,
+              0.2751912945001396,
+              0.9814283803158614
+            ]
+          ]
+        },
+        {
+          "asset": {
+            "id": "button_red",
+            "label_zh": "\u7ea2\u8272\u6309\u94ae",
+            "kind": "usd",
+            "path": "models/button_red/object.usdc",
+            "size_m": [
+              0.08,
+              0.08,
+              0.025
+            ],
+            "pivot": "bottom_center",
+            "up_axis": "Z",
+            "meters_per_unit": 1,
+            "sha256": "18915bbecbabeb97a5bf128d1f84a2f9755b9877da8f478c21f209a6f5343a9e",
+            "dependencies": {},
+            "tags": [
+              "train",
+              "curated",
+              "button_red"
+            ],
+            "provenance": {
+              "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/button_green/object.usda",
+              "source_sha256": "a7ed3e6d9044fc3423a691e31526e9ac4d6e74d502d74a2a9d0e56c87e184b3a",
+              "import_method": "visual_mesh_default_pose",
+              "color_override": [
+                0.85,
+                0.03,
+                0.03
+              ],
+              "source_note": "Existing layered button mesh; requested color variant",
+              "recipe_sha256": "d31556d1c12af551dceac34c96428912685590563d8424cdaf032b250ff1fe8f"
+            },
+            "resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/button_red/object.usdc",
+            "catalog_directory": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors"
+          },
+          "scale": 1.0286366014332848,
+          "size_m": [
+            0.08229092811466279,
+            0.08229092811466279,
+            0.02571591503583212
+          ],
+          "position_xyz_m": [
+            0.24412200912093818,
+            0.36591262482539233,
+            0.7650000099092722
+          ],
+          "yaw_deg": -56.35177546852522,
+          "footprint_radius_m": 0.058188473300012776,
+          "prim_path": "/World/SharedHardDistractors/item_003",
+          "actual_bounds_world_m": [
+            [
+              0.18707186869692854,
+              0.3088624844013827,
+              0.765000009909272
+            ],
+            [
+              0.3011721495449478,
+              0.42296276524940196,
+              0.7907159246610984
+            ]
+          ]
+        },
+        {
+          "asset": {
+            "id": "onion",
+            "label_zh": "\u6d0b\u8471",
+            "kind": "usd",
+            "path": "models/onion/object.usdc",
+            "size_m": [
+              0.06818181956725673,
+              0.06818181956725673,
+              0.075
+            ],
+            "pivot": "bottom_center",
+            "up_axis": "Z",
+            "meters_per_unit": 1,
+            "sha256": "c3b63c1ca02d805847a2909232fb3fa819cd2eace52c370bf0a284fbc92984dd",
+            "dependencies": {},
+            "tags": [
+              "train",
+              "curated",
+              "onion"
+            ],
+            "provenance": {
+              "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/purple_onion_like/object.usda",
+              "source_sha256": "071916f0738a1122fc180bf9055ffbf61d40bd2931846acf6eb61d05c14528d0",
+              "import_method": "visual_mesh_default_pose",
+              "color_override": null,
+              "source_note": "Existing repository procedural semantic mesh",
+              "recipe_sha256": "e60a523a42bab45d0a1f03094db4e7f51140170d29159a1cff2f72db508a6bfe"
+            },
+            "resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/onion/object.usdc",
+            "catalog_directory": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors"
+          },
+          "scale": 1.1218523377507728,
+          "size_m": [
+            0.07648993367362834,
+            0.07648993367362834,
+            0.08413892533130796
+          ],
+          "position_xyz_m": [
+            0.1344146767051695,
+            0.18422252778027037,
+            0.7650000099092722
+          ],
+          "yaw_deg": -150.57788246352206,
+          "footprint_radius_m": 0.05408655079313185,
+          "prim_path": "/World/SharedHardDistractors/item_004",
+          "actual_bounds_world_m": [
+            [
+              0.08231492664114132,
+              0.13212277771624217,
+              0.7650000099092717
+            ],
+            [
+              0.18651442676919758,
+              0.23632227784429846,
+              0.849138934155858
+            ]
+          ]
+        },
+        {
+          "asset": {
+            "id": "screw",
+            "label_zh": "\u87ba\u4e1d",
+            "kind": "usd",
+            "path": "models/screw/object.usdc",
+            "size_m": [
+              0.027428569157918383,
+              0.03165714104062042,
+              0.04
+            ],
+            "pivot": "bottom_center",
+            "up_axis": "Z",
+            "meters_per_unit": 1,
+            "sha256": "5ddaff431e53f375222b66bd0d86ba38596748ec0a742a004ae8d08a196e2a1d",
+            "dependencies": {},
+            "tags": [
+              "train",
+              "curated",
+              "screw"
+            ],
+            "provenance": {
+              "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T14_fasten_screws/assets/fasten_screws_usd_bundle/assets/factory_bolt/00000/object.usdz",
+              "source_sha256": "c58fafd54d9c583431fb0094f185d5d4f93f6aa3f05975d15d00a2e2fced757d",
+              "import_method": "visual_mesh_default_pose",
+              "color_override": null,
+              "source_note": "existing repository asset",
+              "recipe_sha256": "bd384819ea8146b82dd82f51714bc7f0d998dbbfcdaa05dbf32f10ebb985adf4"
+            },
+            "resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/screw/object.usdc",
+            "catalog_directory": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors"
+          },
+          "scale": 1.0876361279687163,
+          "size_m": [
+            0.029832302754640504,
+            0.034431450303979934,
+            0.043505445118748653
+          ],
+          "position_xyz_m": [
+            -0.4264263071900394,
+            0.006076263703531759,
+            0.7650000099092722
+          ],
+          "yaw_deg": 100.39419383389242,
+          "footprint_radius_m": 0.022778778817574764,
+          "prim_path": "/World/SharedHardDistractors/item_005",
+          "actual_bounds_world_m": [
+            [
+              -0.4460506822157708,
+              -0.0117011622980498,
+              0.7650000099092724
+            ],
+            [
+              -0.40680193216430816,
+              0.023853689705113326,
+              0.8085054534635223
+            ]
+          ]
+        },
+        {
+          "asset": {
+            "id": "square_block_1",
+            "label_zh": "\u65b9\u5f62\u7269\u57571\uff0825mm\uff09",
+            "kind": "usd",
+            "path": "models/square_block_1/object.usdc",
+            "size_m": [
+              0.025,
+              0.025,
+              0.025
+            ],
+            "pivot": "bottom_center",
+            "up_axis": "Z",
+            "meters_per_unit": 1,
+            "sha256": "23321ea35d839520234adf5c8c3d12d8e1e455435b9db49cd71b17ad56c0e9bd",
+            "dependencies": {},
+            "tags": [
+              "train",
+              "curated",
+              "square_block_1"
+            ],
+            "provenance": {
+              "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/cube_wood_small/object.usda",
+              "source_sha256": "d10b1db81841c2419f0910b6e2e0d2b5ea18a71dd95c152ec26185031ab9cdc5",
+              "import_method": "visual_mesh_default_pose",
+              "color_override": null,
+              "source_note": "existing repository asset",
+              "recipe_sha256": "7b2409b0123c27925bd8d49a6d7c262979d2ffab8becb5e54cb46a8e890b1481"
+            },
+            "resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/square_block_1/object.usdc",
+            "catalog_directory": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors"
+          },
+          "scale": 1.1249941984416825,
+          "size_m": [
+            0.028124854961042063,
+            0.028124854961042063,
+            0.028124854961042063
+          ],
+          "position_xyz_m": [
+            -0.5325010977667805,
+            0.3729431765662644,
+            0.7650000099092722
+          ],
+          "yaw_deg": -94.82833272327787,
+          "footprint_radius_m": 0.019887275662840955,
+          "prim_path": "/World/SharedHardDistractors/item_006",
+          "actual_bounds_world_m": [
+            [
+              -0.5476972649723496,
+              0.3577470093606952,
+              0.7650000099092722
+            ],
+            [
+              -0.5173049305612113,
+              0.3881393437718334,
+              0.7931248642969855
+            ]
+          ]
+        },
+        {
+          "asset": {
+            "id": "eraser",
+            "label_zh": "\u6a61\u76ae",
+            "kind": "usd",
+            "path": "models/eraser/object.usdc",
+            "size_m": [
+              0.021999537410211916,
+              0.015291149644818397,
+              0.045
+            ],
+            "pivot": "bottom_center",
+            "up_axis": "Z",
+            "meters_per_unit": 1,
+            "sha256": "d197970ad21e65263e40870cbf8f35cc58240234fb2fc5c158782fb9bff8f35b",
+            "dependencies": {},
+            "tags": [
+              "train",
+              "curated",
+              "eraser"
+            ],
+            "provenance": {
+              "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T11_plug_in_charger/assets/hard/distractors/models/eraser/object.usdc",
+              "source_sha256": "e67ab9025fe8a7540afb58fc9ad7cf0fc5a0695e4909b7d554bffec1565199eb",
+              "import_method": "visual_mesh_default_pose",
+              "color_override": null,
+              "source_note": "existing repository asset",
+              "recipe_sha256": "01b0192f9b47602077cda35bc61d5c1996b8886f76501d626987e686cb71bab1"
+            },
+            "resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/eraser/object.usdc",
+            "catalog_directory": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors"
+          },
+          "scale": 1.1168986521359558,
+          "size_m": [
+            0.024571253681080225,
+            0.017078664427906867,
+            0.05026043934611801
+          ],
+          "position_xyz_m": [
+            0.41256708113539864,
+            -0.035158969387138694,
+            0.7650000099092722
+          ],
+          "yaw_deg": -83.35631520013644,
+          "footprint_radius_m": 0.014961845525377625,
+          "prim_path": "/World/SharedHardDistractors/item_007",
+          "actual_bounds_world_m": [
+            [
+              0.40266371228883324,
+              -0.04835005045627519,
+              0.7650000099092717
+            ],
+            [
+              0.42247044998196404,
+              -0.021967888318002195,
+              0.815260451421556
+            ]
+          ]
+        }
+      ],
+      "catalog": {
+        "path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/curated_catalog.json",
+        "sha256": "2df47d1ad459f4e9b5fc725b72b09e935f19e1fd26a5013e662ff809d8437f55",
+        "schema_version": 1,
+        "snapshot_file": "distractor_catalog.json"
+      },
+      "placement": {
+        "table_bounds_xy": [
+          -0.699999988079071,
+          -0.600000012665987,
+          0.699999988079071,
+          0.5000000111758709
+        ],
+        "tabletop_z": 0.7650000099092722,
+        "protected_regions": [
+          [
+            -0.34,
+            -0.600000012665987,
+            0.34,
+            0.08
+          ],
+          [
+            -0.38,
+            -0.55,
+            -0.22,
+            -0.36
+          ],
+          [
+            0.22,
+            -0.55,
+            0.38,
+            -0.36
+          ],
+          [
+            -0.18330642059584173,
+            -0.27528689394859734,
+            -0.06330642059584174,
+            -0.13528689394859733
+          ],
+          [
+            0.08487428452746297,
+            -0.18518121020565903,
+            0.30487428452746296,
+            -0.06518121020565903
+          ],
+          [
+            -0.1469927786037683,
+            -0.22165773363069727,
+            -0.10142117581677533,
+            -0.15626703958952035
+          ],
+          [
+            0.11490269140098722,
+            -0.16976694793039537,
+            0.27484588843758423,
+            -0.08059546066985905
+          ]
+        ]
+      },
+      "perturbations": [
+        "table_appearance",
+        "visual_distractors",
+        "rgb_lighting"
+      ],
+      "distractor_physics": "visual_only_no_collisions",
+      "capture_contract": "shared five RGB + joint/ee_pose/ee_delta + uint16-mm depth Parquet",
+      "placement_policy": "head_complete_perimeter_adaptive_count_4cm_v2",
+      "head_view_validation": {
+        "status": "passed",
+        "camera": "shared_official_head",
+        "method": "complete_projected_AABBs",
+        "image_margin": 0.02,
+        "placement_policy": "head_complete_perimeter_adaptive_count_4cm_v2",
+        "distractors": [
+          {
+            "id": "plate_blue",
+            "normalized_image_bounds": [
+              0.42243088902559245,
+              0.12652654729487772,
+              0.5406491758073018,
+              0.2544660011900012
+            ]
+          },
+          {
+            "id": "headphones",
+            "normalized_image_bounds": [
+              0.0961905125303057,
+              0.03265637133604138,
+              0.31020305576655516,
+              0.3336870851462521
+            ]
+          },
+          {
+            "id": "mug_rack",
+            "normalized_image_bounds": [
+              0.7383355687315272,
+              0.04536877986687832,
+              0.9673703562435829,
+              0.3573351516989471
+            ]
+          },
+          {
+            "id": "button_red",
+            "normalized_image_bounds": [
+              0.6425273370282876,
+              0.0991880081662993,
+              0.7470943873196254,
+              0.2106771333678637
+            ]
+          },
+          {
+            "id": "onion",
+            "normalized_image_bounds": [
+              0.5680722880492076,
+              0.21043845368956876,
+              0.6773485759330187,
+              0.37156501657456464
+            ]
+          },
+          {
+            "id": "screw",
+            "normalized_image_bounds": [
+              0.06282723990327849,
+              0.4600175359404932,
+              0.1273435395574305,
+              0.5241602573553829
+            ]
+          },
+          {
+            "id": "square_block_1",
+            "normalized_image_bounds": [
+              0.05939340376132146,
+              0.12446986479019156,
+              0.09999882884694505,
+              0.1705308163259085
+            ]
+          },
+          {
+            "id": "eraser",
+            "normalized_image_bounds": [
+              0.877639412312663,
+              0.5099181163461186,
+              0.9258755552469958,
+              0.5667375914462855
+            ]
+          }
+        ]
+      },
+      "plan_sha256": "e5f78b81c689fe7f9331770662fc8a92d96ac63cc1a439bfd24ade1d9042f20e",
+      "applied_table": {
+        "policy": "distinct_table_styles_v1",
+        "seed": 2026113900,
+        "style": "beige",
+        "kind": "solid",
+        "base_color_rgb": [
+          0.9607843137254902,
+          0.8117647058823529,
+          0.4392156862745098
+        ],
+        "texture_seed": 1803044286,
+        "grain_direction": 0,
+        "roughness": 0.78,
+        "texture_file": null,
+        "physics_modified": false,
+        "table_path": "/World/envs/env_0/Table/material_0122/material_0122_0_5",
+        "mapped_meshes": 0,
+        "verified_geometry_count": 1
+      },
+      "overrides_file": "hard_scene_overrides.usda",
+      "overrides_sha256": "e31860ce3daeb6f56ea8545fb06ecd47e7bb675a33316272254579b39bc719a6",
+      "task_appearance": {
+        "policy": "t11_darker_task_diffuse_v1",
+        "factor": 0.16,
+        "changes": [
+          {
+            "object": "charger",
+            "shader": "/World/envs/env_0/rigid/charger/charger_0_1/materials/mat_A9A5CB7BA9134CE9/PBRShader",
+            "input": "diffuseColor",
+            "factor": 0.16
+          },
+          {
+            "object": "charger",
+            "shader": "/World/envs/env_0/rigid/charger/charger_0_1/materials/mat_7B4B419A6809A439/PBRShader",
+            "input": "diffuseColor",
+            "factor": 0.16
+          },
+          {
+            "object": "charger",
+            "shader": "/World/envs/env_0/rigid/charger/charger_0_1/materials/mat_CAAA222DEE444B54/PBRShader",
+            "input": "diffuseColor",
+            "factor": 0.16
+          },
+          {
+            "object": "charger",
+            "shader": "/World/envs/env_0/rigid/charger/charger_0_1/materials/mat_3AFFDB63581C003B/PBRShader",
+            "input": "diffuseColor",
+            "factor": 0.16
+          },
+          {
+            "object": "socket",
+            "shader": "/World/envs/env_0/rigid/socket/socket_0_2/materials/mat_7B4B419A6809A439/PBRShader",
+            "input": "diffuseColor",
+            "factor": 0.16
+          },
+          {
+            "object": "socket",
+            "shader": "/World/envs/env_0/rigid/socket/socket_0_2/materials/mat_1113DDE8CCEAF43D/PBRShader",
+            "input": "diffuseColor",
+            "factor": 0.16
+          }
+        ]
+      }
+    },
+    "dataset_split": "hard",
+    "table_appearance": {
+      "policy": "distinct_table_styles_v1",
+      "seed": 2026113900,
+      "style": "beige",
+      "kind": "solid",
+      "base_color_rgb": [
+        0.9607843137254902,
+        0.8117647058823529,
+        0.4392156862745098
+      ],
+      "texture_seed": 1803044286,
+      "grain_direction": 0,
+      "roughness": 0.78,
+      "texture_file": null,
+      "physics_modified": false
+    }
+  },
+  "environment_overrides": [
+    "camera",
+    "table_visual_color",
+    "charger_socket_physx_collision_and_solver",
+    "charger_socket_single_compound_rigid_body",
+    "shared_hard_table_appearance",
+    "shared_hard_rgb_lighting",
+    "t11_visual_distractors"
+  ],
+  "motion_speed": 2.0,
+  "scene": {
+    "task": "T11_plug_in_charger",
+    "source_layout": "source_layout.json",
+    "seed": 2026113900,
+    "robot_configs": [
+      {
+        "robot_type": "arm",
+        "robot_name": "x5",
+        "coupled": false,
+        "default_root_pos": [
+          -0.3,
+          -0.45,
+          0.765
+        ],
+        "default_root_rot": [
+          0.707,
+          0,
+          0,
+          0.707
+        ],
+        "grasp_perfect_direction": "top_down_little_right"
+      },
+      {
+        "robot_type": "arm",
+        "robot_name": "x5",
+        "coupled": false,
+        "default_root_pos": [
+          0.3,
+          -0.45,
+          0.765
+        ],
+        "default_root_rot": [
+          0.707,
+          0,
+          0,
+          0.707
+        ],
+        "grasp_perfect_direction": "top_down_little_left"
+      }
+    ],
+    "layout_adaptation": false,
+    "objects": {
+      "charger": {
+        "position_m": [
+          -0.12326924502849579,
+          -0.20526033639907837,
+          0.7785040736198425
+        ],
+        "quaternion_wxyz": [
+          0.9996098279953003,
+          -4.24817408202216e-05,
+          -1.093705463972583e-06,
+          0.02792910486459732
+        ],
+        "linear_velocity_m_s": [
+          4.535322204901604e-06,
+          8.464822712994646e-06,
+          -2.748769929894479e-06
+        ],
+        "angular_velocity_rad_s": [
+          -0.0001591871550772339,
+          -0.0003672548627946526,
+          0.00032758808811195195
+        ],
+        "speed": 9.988899364543613e-06,
+        "angular_speed": 0.0005172336241230369
+      },
+      "socket": {
+        "position_m": [
+          0.19493438303470612,
+          -0.12506964802742004,
+          0.7641823291778564
+        ],
+        "quaternion_wxyz": [
+          0.9839023351669312,
+          0.006065919995307922,
+          0.0007234830409288406,
+          -0.17860271036624908
+        ],
+        "linear_velocity_m_s": [
+          -0.0015972387045621872,
+          -0.014673884026706219,
+          -0.003364447271451354
+        ],
+        "angular_velocity_rad_s": [
+          1.4955554008483887,
+          -0.1605292558670044,
+          0.0011305888183414936
+        ],
+        "speed": 0.015139140188694,
+        "angular_speed": 1.5041465759277344
+      }
+    },
+    "source_layout_copy": "source_layout.json",
+    "replay_source_episode": "/autodl-fs/data/ouziyi/collection_runs/t11_replay_fast30_20261114/sources/episode019"
+  },
+  "native_config": {
+    "sim": {
+      "decimation": 1,
+      "dt": 0.004,
+      "render_interval": 10,
+      "scene": {
+        "num_envs": 1,
+        "env_spacing": 7
+      },
+      "seed": [
+        2026113900
+      ],
+      "enable_scene_query_support": false
+    },
+    "scene": {
+      "Room": {
+        "default": "Simple_Room_nolight",
+        "default_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "default_ori": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "Table": {
+        "default": "material_0122",
+        "scale": [
+          1.4,
+          1.1,
+          0.05
+        ],
+        "default_pos": [
+          0.0,
+          -0.05,
+          0.74
+        ],
+        "default_ori": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Background": {
+        "intensity": 1000,
+        "default": "brown_photostudio_02_4k.hdr"
+      },
+      "Ground": {
+        "geometry": "cube",
+        "thickness": 0.1,
+        "axis": "Z",
+        "default_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "materials": {
+          "type": "mdl",
+          "default": "material_0564"
+        },
+        "physics_material": {
+          "static_friction": 1.0,
+          "dynamic_friction": 1.0,
+          "restitution": 0.0,
+          "friction_combine_mode": "multiply",
+          "restitution_combine_mode": "multiply",
+          "compliant_contact_stiffness": 0.0,
+          "compliant_contact_damping": 0.0
+        }
+      }
+    },
+    "robot": {
+      "robots": [
+        {
+          "robot_type": "arm",
+          "robot_name": "x5",
+          "coupled": false,
+          "default_root_pos": [
+            -0.3,
+            -0.45,
+            0.765
+          ],
+          "default_root_rot": [
+            0.707,
+            0,
+            0,
+            0.707
+          ],
+          "grasp_perfect_direction": "top_down_little_right"
+        },
+        {
+          "robot_type": "arm",
+          "robot_name": "x5",
+          "coupled": false,
+          "default_root_pos": [
+            0.3,
+            -0.45,
+            0.765
+          ],
+          "default_root_rot": [
+            0.707,
+            0,
+            0,
+            0.707
+          ],
+          "grasp_perfect_direction": "top_down_little_left"
+        }
+      ],
+      "planner_device": "cuda:0",
+      "planner_override_path": "/autodl-fs/data/ouziyi/collection_runs/t11_contact_slow_four_20261115/runtime_tmp/lane_0/ego2sim_curobo_0/5b6c83d45ad0b406874bea245c081c9b24a6cf82c4cbe539322aa774db93f5f5.yml"
+    },
+    "camera": {
+      "annotator": {
+        "common": {
+          "enabled": true,
+          "rgb_capture": {
+            "type": "rgb",
+            "device": "cpu"
+          }
+        },
+        "cam_head": {
+          "enabled": true,
+          "rgb_capture": {
+            "type": "rgb",
+            "device": "cpu"
+          },
+          "distance_to_image_plane_capture": {
+            "type": "distance_to_image_plane",
+            "device": "cpu"
+          }
+        },
+        "cam_left_wrist": {
+          "enabled": true,
+          "rgb_capture": {
+            "type": "rgb",
+            "device": "cpu"
+          },
+          "distance_to_image_plane_capture": {
+            "type": "distance_to_image_plane",
+            "device": "cpu"
+          }
+        },
+        "cam_right_wrist": {
+          "enabled": true,
+          "rgb_capture": {
+            "type": "rgb",
+            "device": "cpu"
+          },
+          "distance_to_image_plane_capture": {
+            "type": "distance_to_image_plane",
+            "device": "cpu"
+          }
+        },
+        "capture_device": "cuda:0"
+      },
+      "cam_head": {
+        "camera": {
+          "type": "ego2sim_official_visual_only",
+          "mesh": "pinhole",
+          "pos": [
+            0.0,
+            -0.34,
+            1.5150000000000001
+          ],
+          "ori": [
+            0.9762960071270511,
+            0.21643961390599709,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "default_frequency": null,
+      "cam_left_wrist": {
+        "camera": {
+          "mount_link": "robot0/camera",
+          "pos": [
+            0,
+            0,
+            0.001
+          ],
+          "ori": [
+            0,
+            -80,
+            -90
+          ],
+          "type": "d435",
+          "mesh": "pinhole"
+        }
+      },
+      "cam_right_wrist": {
+        "camera": {
+          "mount_link": "robot1/camera",
+          "pos": [
+            0,
+            0,
+            0.001
+          ],
+          "ori": [
+            0,
+            -80,
+            -90
+          ],
+          "type": "d435",
+          "mesh": "pinhole"
+        }
+      }
+    },
+    "task_env": {
+      "Rigid": [
+        {
+          "common": {
+            "xlim": [
+              [
+                -0.45,
+                -0.1
+              ],
+              [
+                0.1,
+                0.45
+              ]
+            ],
+            "ylim": [
+              -0.25,
+              -0.1
+            ],
+            "rotate_deg": 30,
+            "rotate_rand": true,
+            "relative_plane": "Table"
+          },
+          "category": [
+            {
+              "name": "charger"
+            }
+          ],
+          "select_mode": {
+            "nums": 1,
+            "mode": "allow_duplicate",
+            "label": [
+              "charger"
+            ]
+          }
+        },
+        {
+          "common": {
+            "xlim": [
+              [
+                -0.4,
+                -0.15
+              ],
+              [
+                0.15,
+                0.4
+              ]
+            ],
+            "ylim": [
+              -0.15,
+              -0.05
+            ],
+            "rotate_deg": 30,
+            "rotate_rand": true,
+            "relative_plane": "Table"
+          },
+          "category": [
+            {
+              "name": "socket"
+            }
+          ],
+          "select_mode": {
+            "nums": 1,
+            "mode": "allow_duplicate",
+            "label": [
+              "socket"
+            ]
+          }
+        }
+      ],
+      "Geometry": [
+        {
+          "common": {
+            "xlim": [
+              0.0,
+              0.0
+            ],
+            "ylim": [
+              -0.47,
+              -0.47
+            ],
+            "zlim": [
+              0.715,
+              0.715
+            ],
+            "qpos": [
+              0.707,
+              -0.707,
+              0.0,
+              0.0
+            ],
+            "rotate_rand": false,
+            "relative_plane": "Ground"
+          },
+          "category": [
+            {
+              "name": "camera_stand",
+              "index": [
+                0
+              ]
+            }
+          ],
+          "select_mode": {
+            "nums": 1,
+            "mode": "unique",
+            "label": [
+              "camera_stand"
+            ]
+          }
+        }
+      ]
+    },
+    "eval_cfg": {
+      "config_name": "arx_x5",
+      "config": {
+        "sim": "sim_config",
+        "scene": "default",
+        "robot": "dual_x5",
+        "camera": "camera_config"
+      },
+      "observation": {
+        "collect_freq": 25,
+        "robot": {
+          "joint_states": true,
+          "world_ee_state": true
+        },
+        "vision": {
+          "approximate_depth": false,
+          "depth": false,
+          "intrinsic_matrix": false,
+          "extrinsic_matrix": false,
+          "shape": true
+        }
+      }
+    }
+  },
+  "task_body_initialization": {
+    "charger": {
+      "root_body": "/World/envs/env_0/rigid/charger/charger_0_1",
+      "disabled_descendant_bodies": [],
+      "enabled_rigid_body_count": 1,
+      "colliders": {
+        "/World/envs/env_0/rigid/charger/charger_0_1/E_body_562/P_9dbe0132b89ad8e0": {
+          "approximation": "sdf",
+          "sdf_resolution": 256
+        },
+        "/World/envs/env_0/rigid/charger/charger_0_1/E_body_562/E_part02_545/P_8a0ac7b7ff6ab698": {
+          "approximation": "sdf",
+          "sdf_resolution": 256
+        },
+        "/World/envs/env_0/rigid/charger/charger_0_1/E_body_562/E_part03_546/P_371b217d37787e98": {
+          "approximation": "sdf",
+          "sdf_resolution": 256
+        },
+        "/World/envs/env_0/rigid/charger/charger_0_1/E_body_562/E_part01_563/P_68f3f7542f1797e0": {
+          "approximation": "sdf",
+          "sdf_resolution": 256
+        },
+        "/World/envs/env_0/rigid/charger/charger_0_1/E_body_562/E_part04_582/P_204036384b927f57": {
+          "approximation": "sdf",
+          "sdf_resolution": 256
+        }
+      },
+      "policy": "one native wrapper body; preserve child transforms and enabled collision meshes"
+    },
+    "socket": {
+      "root_body": "/World/envs/env_0/rigid/socket/socket_0_2",
+      "disabled_descendant_bodies": [
+        "/World/envs/env_0/rigid/socket/socket_0_2/E_body_3",
+        "/World/envs/env_0/rigid/socket/socket_0_2/E_button_6"
+      ],
+      "enabled_rigid_body_count": 1,
+      "colliders": {
+        "/World/envs/env_0/rigid/socket/socket_0_2/E_body_3/P_3b880443a15aabc4": {
+          "approximation": "sdf",
+          "sdf_resolution": 256
+        },
+        "/World/envs/env_0/rigid/socket/socket_0_2/E_body_3/E_part01_25/P_89e168adb9a23b3c": {
+          "approximation": "sdf",
+          "sdf_resolution": 256
+        },
+        "/World/envs/env_0/rigid/socket/socket_0_2/E_button_6/P_80c68b0c268ffcdd": {
+          "approximation": "sdf",
+          "sdf_resolution": 256
+        }
+      },
+      "policy": "one native wrapper body; preserve child transforms and enabled collision meshes"
+    }
+  },
+  "collision_offsets": {
+    "/World/envs/env_0/rigid/charger/charger_0_1/E_body_562/P_9dbe0132b89ad8e0": {
+      "rest_offset_m": 0.0,
+      "contact_offset_m": 5e-05,
+      "sdf_resolution": 512
+    },
+    "/World/envs/env_0/rigid/charger/charger_0_1/E_body_562/E_part02_545/P_8a0ac7b7ff6ab698": {
+      "rest_offset_m": 0.0,
+      "contact_offset_m": 5e-05,
+      "sdf_resolution": 512
+    },
+    "/World/envs/env_0/rigid/charger/charger_0_1/E_body_562/E_part03_546/P_371b217d37787e98": {
+      "rest_offset_m": 0.0,
+      "contact_offset_m": 5e-05,
+      "sdf_resolution": 512
+    },
+    "/World/envs/env_0/rigid/charger/charger_0_1/E_body_562/E_part01_563/P_68f3f7542f1797e0": {
+      "rest_offset_m": 0.0,
+      "contact_offset_m": 5e-05,
+      "sdf_resolution": 512
+    },
+    "/World/envs/env_0/rigid/charger/charger_0_1/E_body_562/E_part04_582/P_204036384b927f57": {
+      "rest_offset_m": 0.0,
+      "contact_offset_m": 5e-05,
+      "sdf_resolution": 512
+    },
+    "/World/envs/env_0/rigid/socket/socket_0_2/E_body_3/P_3b880443a15aabc4": {
+      "rest_offset_m": 0.0,
+      "contact_offset_m": 5e-05,
+      "sdf_resolution": 512
+    },
+    "/World/envs/env_0/rigid/socket/socket_0_2/E_body_3/E_part01_25/P_89e168adb9a23b3c": {
+      "rest_offset_m": 0.0,
+      "contact_offset_m": 5e-05,
+      "sdf_resolution": 512
+    },
+    "/World/envs/env_0/rigid/socket/socket_0_2/E_button_6/P_80c68b0c268ffcdd": {
+      "rest_offset_m": 0.0,
+      "contact_offset_m": 5e-05,
+      "sdf_resolution": 512
+    }
+  },
+  "object_pose_commands_after_reset": 0,
+  "grasp_attachment_constraints": 0,
+  "layout_resampled": false,
+  "object_pose_source": "native simulated rigid-body state after official saved-layout reset",
+  "render_transform_sync": "physx_update_to_usd_enabled",
+  "replay_source_episode": "/autodl-fs/data/ouziyi/collection_runs/t11_replay_fast30_20261114/sources/episode019",
+  "replay_source_seed": 2026113900,
+  "replay_source_action_count": 16548,
+  "replay_source_layout": "source_layout.json",
+  "replay_camera_profile": "current shared official camera profile",
+  "replay_success_contract_version": "t11_physical_plug_in_charger_v1",
+  "replay_success_contract_socket_pair": "socket/2",
+  "replay_actions_completed": 7242,
+  "measured_sustained_lift_m": 0.11495447158813477,
+  "dataset_files": [
+    "trajectory.jsonl",
+    "joint_trajectory.jsonl",
+    "ee_pose_world.jsonl",
+    "ee_delta_world.jsonl",
+    "video.mp4",
+    "video_left_wrist.mp4",
+    "video_right_wrist.mp4",
+    "video_left_front.mp4",
+    "video_right_front.mp4",
+    "video_frames.jsonl",
+    "joint.parquet",
+    "ee_pose.parquet",
+    "ee_delta.parquet",
+    "depth.parquet",
+    "source_layout.json",
+    "replay_actions.json",
+    "replay_reference.json",
+    "result.json",
+    "observation_alignment.jsonl",
+    "timeline_verification.json",
+    "hard_scene.json",
+    "hard_scene_overrides.usda",
+    "distractor_catalog.json"
+  ],
+  "storage_profile": "compact_native_expert_v1"
+}

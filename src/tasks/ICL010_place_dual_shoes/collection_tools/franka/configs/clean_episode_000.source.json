@@ -1,0 +1,11 @@
+{
+  "source": "/nas/ouziyi/datasets/sim_franka/ICL010_place_dual_shoes/clean/episode_000",
+  "scene_sha256": "eb76c1d079e03a1a47a1c0b3c94bc663007c8274f5b0456faa3e341ec258cfa4",
+  "episode_id": 0,
+  "seed": 1011132026,
+  "model_sha256": {
+    "/autodl-fs/data/kangning/icl010_random_xyyaw_gap8_10_150_20261113_v3/code/assets/left.usda": "a6b116b8059b688c39aeb15b388fb37ba2f7fb5821988050b02380a709de5395",
+    "/autodl-fs/data/kangning/icl010_random_xyyaw_gap8_10_150_20261113_v3/code/assets/right.usda": "cb3717b73bab15cb770d514c19a5b26f72518b1fe43abbf7dee54c2278626035"
+  },
+  "fixture_sha256": "3ec443fb2271b6146711f1983cacdfcac9824da11337977051868fecf8617c43"
+}

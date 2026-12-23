@@ -1,0 +1,23 @@
+{
+  "source_archive": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/hard_followup_20261222_acWtrR/020_shared_assets_source.tar.gz",
+  "archive_sha256": "b76377dbc89b2ff148fcdc2509c279a4813992a753411d3ef896e0d1385e5382",
+  "selected_files": 16,
+  "selected_original_sha256": {
+    "autodl-fs/data/kangning/icl020_franka_150_20261116/assets/clutter/models/ceramic_cup/source.usdz": "899efbe9d6720e73dc3e2d1d572e0a3c3478094519067c44a489461fed1a1696",
+    "autodl-fs/data/kangning/icl020_franka_150_20261116/assets/clutter/models/pink_cup/source.usdz": "ae9ecbe6ebc5c0c68f9acb5065c3df8eebd569a6f818775c8e58e7c58bd2c8c9",
+    "autodl-fs/data/kangning/icl020_franka_150_20261116/assets/clutter/models/phone/texture_000.png": "4b86801e1784d3f98f75c6b503443de37567229e3cb203638e1cfb4d4d673101",
+    "autodl-fs/data/kangning/icl020_franka_150_20261116/assets/clutter/models/mango/object.usda": "99b6d214ba0ea4dedff9d9035d341b550f7afc05a83e18af49fa62abb5001603",
+    "autodl-fs/data/kangning/icl020_franka_150_20261116/assets/clutter/models/headphones/object.usda": "ed05159932d2789b31586ae6207f4fd3ef227ac67afe725a6ac18cd4efc879e3",
+    "autodl-fs/data/kangning/icl020_franka_150_20261116/assets/clutter/models/headphones/source.usdz": "785a0d4b827f7004f5a57e6cb2851e13285756ca9ce128066801bd4cb340df17",
+    "autodl-fs/data/kangning/icl020_franka_150_20261116/assets/clutter/models/ceramic_cup/object.usda": "0624d11481d51c6c48bc340a771af7f76930e6d77e456f38e2280785be037b7f",
+    "autodl-fs/data/kangning/icl020_franka_150_20261116/assets/clutter/models/mineral_water_bottle/source.usdz": "fec2193e0d35035440727001293b27dfdbef10feb715dde46811ef29d4e3f19e",
+    "autodl-fs/data/kangning/icl020_franka_150_20261116/assets/clutter/models/pumpkin/object.usda": "a99a0b0a0b949a9df6dd21ebfe6379a16b53bbea27a694b99de750073bdc5bc9",
+    "autodl-fs/data/kangning/icl020_franka_150_20261116/assets/clutter/models/pink_cup/object.usda": "1fec01c011812dca843894675414700c9b5781902f15e3ed2017ad6f87925dfc",
+    "autodl-fs/data/kangning/icl020_franka_150_20261116/assets/clutter/models/mango/source.usdz": "dcfd302c749ec1a893985aaa171fc70a4062a690acc6476a991435d4424c5531",
+    "autodl-fs/data/kangning/icl020_franka_150_20261116/assets/clutter/models/phone/normalTexture_000.png": "907e5d79a004fb464dbde60e4d757443e5da8a4066c78bf04631089717226764",
+    "autodl-fs/data/kangning/icl020_franka_150_20261116/assets/clutter/models/phone/metallicRoughnessTexture_000.png": "4d0b0a12acef121567b75de14bedb784eecdfe4e42783ff944f542a556c31a1e",
+    "autodl-fs/data/kangning/icl020_franka_150_20261116/assets/clutter/models/mineral_water_bottle/object.usda": "08d970207b1e1349653aa02c5e85085742dfed7b46e82e390387b285c0740400",
+    "autodl-fs/data/kangning/icl020_franka_150_20261116/assets/clutter/models/pumpkin/source.usdz": "49b894b64b0f67332e9364827b42042eb46e135d87f6ffb0299278784958eef9",
+    "autodl-fs/data/kangning/icl020_franka_150_20261116/assets/clutter/models/phone/object.usdc": "0c9862885e4a7df9b1b927a3b95dfec7926e752881dca22b0a9ec782cd098249"
+  }
+}

@@ -1,0 +1,1394 @@
+{
+  "task": "ICL010_place_dual_shoes",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "rows": [
+    {
+      "case_id": 18,
+      "split": "hard",
+      "seed": 1011250188,
+      "scene": {
+        "version": 1,
+        "environment": {
+          "room": {
+            "usd": "Room/Simple_Room_nolight/simple_room_nolight.usd",
+            "default_pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "default_ori": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              0.5,
+              0.5,
+              0.5
+            ]
+          },
+          "ground": {
+            "env_spacing": 7.0,
+            "geometry": "cube",
+            "thickness": 0.1,
+            "axis": "Z",
+            "default_pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "materials": {
+              "type": "mdl",
+              "default": "material_0564",
+              "random": false
+            },
+            "physics_material": {
+              "static_friction": 1.0,
+              "dynamic_friction": 1.0,
+              "restitution": 0.0,
+              "friction_combine_mode": "multiply",
+              "restitution_combine_mode": "multiply",
+              "compliant_contact_stiffness": 0.0,
+              "compliant_contact_damping": 0.0
+            }
+          }
+        },
+        "lights": {
+          "active": 0,
+          "presets": [
+            {
+              "name": "icl010_public_red",
+              "type": "dome",
+              "texture": "Background/brown_photostudio_02_4k.hdr",
+              "intensity": 1000.0,
+              "color_rgb": [
+                1.0,
+                0.45,
+                0.45
+              ],
+              "color_name": "red"
+            }
+          ]
+        },
+        "appearance": {
+          "defaults": {
+            "table_style": "clean",
+            "table_seed": 0,
+            "cabinet_color": "original"
+          },
+          "table_styles": [
+            {
+              "name": "clean",
+              "kind": "clean",
+              "rgb": [
+                0.352332,
+                0.250585,
+                0.149786
+              ]
+            },
+            {
+              "name": "ivory",
+              "kind": "solid",
+              "rgb": [
+                0.84,
+                0.8,
+                0.7
+              ]
+            },
+            {
+              "name": "walnut",
+              "kind": "wood",
+              "rgb": [
+                0.36,
+                0.21,
+                0.12
+              ]
+            },
+            {
+              "name": "slate_blue",
+              "kind": "solid",
+              "rgb": [
+                0.27,
+                0.4,
+                0.53
+              ]
+            },
+            {
+              "name": "maple",
+              "kind": "wood",
+              "rgb": [
+                0.83,
+                0.67,
+                0.43
+              ]
+            },
+            {
+              "name": "charcoal",
+              "kind": "solid",
+              "rgb": [
+                0.15,
+                0.18,
+                0.22
+              ]
+            },
+            {
+              "name": "mahogany",
+              "kind": "wood",
+              "rgb": [
+                0.52,
+                0.23,
+                0.14
+              ]
+            },
+            {
+              "name": "muted_teal",
+              "kind": "solid",
+              "rgb": [
+                0.22,
+                0.47,
+                0.46
+              ]
+            },
+            {
+              "name": "weathered_oak",
+              "kind": "wood",
+              "rgb": [
+                0.58,
+                0.57,
+                0.5
+              ]
+            },
+            {
+              "name": "clay",
+              "kind": "solid",
+              "rgb": [
+                0.65,
+                0.43,
+                0.32
+              ]
+            },
+            {
+              "name": "ebony",
+              "kind": "wood",
+              "rgb": [
+                0.22,
+                0.15,
+                0.1
+              ]
+            },
+            {
+              "name": "sand",
+              "kind": "solid",
+              "rgb": [
+                0.69,
+                0.63,
+                0.49
+              ]
+            },
+            {
+              "name": "golden_oak",
+              "kind": "wood",
+              "rgb": [
+                0.66,
+                0.43,
+                0.19
+              ]
+            },
+            {
+              "name": "red_white_check",
+              "kind": "pattern",
+              "rgb": [
+                0.87,
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "name": "yellow_white_diamond",
+              "kind": "pattern",
+              "rgb": [
+                0.95,
+                0.83,
+                0.5
+              ]
+            },
+            {
+              "name": "red_white_diamond",
+              "kind": "pattern",
+              "rgb": [
+                0.84,
+                0.22,
+                0.25
+              ]
+            },
+            {
+              "name": "sage_white_woven",
+              "kind": "pattern",
+              "rgb": [
+                0.58,
+                0.64,
+                0.46
+              ]
+            },
+            {
+              "name": "yellow_white_woven",
+              "kind": "pattern",
+              "rgb": [
+                0.87,
+                0.69,
+                0.2
+              ]
+            },
+            {
+              "name": "beige",
+              "kind": "solid",
+              "rgb": [
+                0.9607843137254902,
+                0.8117647058823529,
+                0.4392156862745098
+              ]
+            },
+            {
+              "name": "purple",
+              "kind": "solid",
+              "rgb": [
+                0.611764705882353,
+                0.47843137254901963,
+                0.7607843137254902
+              ]
+            },
+            {
+              "name": "blue",
+              "kind": "solid",
+              "rgb": [
+                0.37254901960784315,
+                0.7529411764705882,
+                0.8941176470588236
+              ]
+            }
+          ]
+        },
+        "t04_motion": {
+          "post_open_retreat_m": 0.12,
+          "waypoint_step_m": 0.02,
+          "corridor_tolerance_m": 0.01,
+          "gripper_front_clearance_m": 0.02
+        },
+        "t04_layout_sampling": {
+          "right_block_x_m": [
+            0.22,
+            0.35
+          ],
+          "block_y_m": [
+            -0.3,
+            -0.17
+          ],
+          "center_band_m": 0.03,
+          "min_center_dx_m": 0.25,
+          "swept_x_clearance_m": 0.05
+        },
+        "objects": {
+          "left": {
+            "usd": "assets/left.usda",
+            "pos": [
+              -0.3925,
+              -0.1021,
+              0.768
+            ],
+            "yaw_deg": -27.09,
+            "target_position": [
+              0.006,
+              0.0927,
+              0.773
+            ],
+            "target_yaw_deg": 180.0,
+            "asset_id": "left",
+            "workspace_side": "left",
+            "initial_shoebox_gap_m": 0.0957479806
+          },
+          "right": {
+            "usd": "assets/right.usda",
+            "pos": [
+              -0.1335,
+              -0.2637,
+              0.768
+            ],
+            "yaw_deg": -4.33,
+            "target_position": [
+              0.0119,
+              -0.0536,
+              0.773
+            ],
+            "target_yaw_deg": 180.0,
+            "asset_id": "right",
+            "workspace_side": "right",
+            "initial_shoebox_gap_m": 0.0879116347
+          }
+        },
+        "task": {
+          "id": "ICL010",
+          "instruction": "Pick up two shoes, tips left, and set them in the shoebox.",
+          "position_tolerance_m": 0.025,
+          "toe_tolerance_deg": 10,
+          "variant": "robotwin_place_dual_shoes_shoebox",
+          "reference": "https://github.com/RoboTwin-Platform/RoboTwin/blob/main/envs/place_dual_shoes.py"
+        },
+        "grasp": {
+          "pad_static_friction": 1.5,
+          "pad_dynamic_friction": 1.2,
+          "candidates": [
+            {
+              "forward_m": 0.105,
+              "tcp_height_m": 0.024599999999999997
+            },
+            {
+              "forward_m": 0.11,
+              "tcp_height_m": 0.023599999999999996
+            },
+            {
+              "forward_m": 0.1,
+              "tcp_height_m": 0.022599999999999995
+            }
+          ],
+          "tcp_reference_m": 0.1034,
+          "lateral_offset_m_by_asset": {
+            "left": 0.005,
+            "right": -0.005
+          }
+        },
+        "motion": {
+          "backend": "curobo",
+          "high_carry_for_right_shoe": true,
+          "time_scale": 1.5,
+          "source": "/data0/ouziyi/workspace/franka_validation_kn/custom_env/skills_lib.py",
+          "planner_collision_scope": "native self/table only; inter-arm and carried-shoe collision planning unvalidated",
+          "self_collision_buffer_overrides_m": {
+            "panda_link1": 0.035
+          },
+          "place_tracking_tolerance_m": 0.003,
+          "rim_release_clearance_m": 0.008,
+          "placement_strategy": "Low forefoot grasp: keep entire open-gripper collision model above rim and release shoe into box under gravity",
+          "phase_minimum_seconds": {
+            "dual_approach": 1.1,
+            "dual_grasp": 1.4,
+            "dual_grasp_probe": 1.1,
+            "dual_lift": 1.6,
+            "left_orient_above_box": 1.2,
+            "left_place_inside_box": 1.2,
+            "left_retreat_from_box": 1.2,
+            "left_park": 1.2,
+            "right_orient_above_box": 1.2,
+            "right_place_inside_box": 1.2,
+            "right_retreat_from_box": 1.2
+          },
+          "post_move_hold_s": 0.1,
+          "speed_profile": "fast"
+        },
+        "target_visual": {
+          "kind": "filled",
+          "left_rgb": [
+            0.95,
+            0.025,
+            0.38
+          ],
+          "right_rgb": [
+            0.43,
+            0.92,
+            0.035
+          ],
+          "border": "black_white_double",
+          "toe_marker": "black_white_triangle"
+        },
+        "workspace_policy": {
+          "table_front_y_m": -0.7999999999999999,
+          "target_y_m": -0.02,
+          "full_lift_tcp_above_table_m": 0.17,
+          "carry_tcp_above_table_m": 0.18,
+          "retreat_tcp_above_table_m": 0.2,
+          "reason": "Table geometry comes from common configuration; waypoint heights are relative to its top",
+          "source_y_m": -0.18,
+          "table_top_z_m": 0.765,
+          "table_source": "/autodl-fs/data/kangning/franka_config/franka.yml"
+        },
+        "layout_surface_z_m": 0.765,
+        "shoebox": {
+          "center_xy_m": [
+            0.0,
+            0.02
+          ],
+          "inner_size_xy_m": [
+            0.3,
+            0.27
+          ],
+          "wall_thickness_m": 0.008,
+          "wall_height_m": 0.085,
+          "floor_thickness_m": 0.008,
+          "outer_rgb": [
+            0.92,
+            0.22,
+            0.045
+          ],
+          "inner_rgb": [
+            0.7,
+            0.52,
+            0.34
+          ],
+          "asset_type": "procedural_open_cardboard_box_with_five_collision_cuboids",
+          "fit_specification": {
+            "shoe_nominal_width_m": 0.101074,
+            "shoe_nominal_length_m": 0.26,
+            "shoe_pair_gap_m": 0.018,
+            "nominal_side_clearance_m": 0.024926000000000004,
+            "nominal_toe_heel_clearance_m": 0.01999999999999999
+          }
+        },
+        "camera_preview_candidates": [
+          {
+            "name": "head_focal_19.0",
+            "pos": [
+              0.0,
+              -0.5,
+              1.6
+            ],
+            "look_at": [
+              0.0,
+              0.04,
+              0.765
+            ],
+            "focal_length_mm": 19.0,
+            "arm_joint_radians": {
+              "left": [
+                -1.625291642393368,
+                -1.4508256475244008,
+                0.12939793123648471,
+                -2.7138354047857627,
+                0.12928436936677867,
+                1.270513489100559,
+                0.7407597944903386
+              ],
+              "right": [
+                1.6252791510932851,
+                -1.4508241333589178,
+                -0.12939356774275157,
+                -2.713835749381367,
+                -0.12927969214038518,
+                1.2705150450351985,
+                0.8300260004149244
+              ]
+            },
+            "tcp_targets_world_m": {
+              "left": [
+                -0.17221900323800635,
+                -0.41225706518697613,
+                1.1999999999348203
+              ],
+              "right": [
+                0.17221900332798792,
+                -0.4122570652408634,
+                1.1999999999880306
+              ]
+            },
+            "elbow_targets_world_m": {
+              "left": [
+                -0.6029062883229334,
+                -0.4228152761751923,
+                1.2170420987926538
+              ],
+              "right": [
+                0.602906461777919,
+                -0.42281942643694803,
+                1.217042605121018
+              ]
+            },
+            "validation": {
+              "left": {
+                "position_error_m": 2.226597886325875e-05,
+                "orientation_error_rad": 0.00011692857708605932,
+                "self_table_audit": true
+              },
+              "right": {
+                "position_error_m": 2.2266068845133e-05,
+                "orientation_error_rad": 0.00011692856548416143,
+                "self_table_audit": true
+              }
+            },
+            "target_rotation_world": {
+              "left": [
+                [
+                  0.9989957473489567,
+                  0.0446453463377693,
+                  0.0037801890270487562
+                ],
+                [
+                  0.04466451534104948,
+                  -0.9989887776080159,
+                  -0.005148133894076273
+                ],
+                [
+                  0.0035465261945644287,
+                  0.005311804177755925,
+                  -0.9999796032361504
+                ]
+              ],
+              "right": [
+                [
+                  -0.9989957473489567,
+                  0.0446453463377693,
+                  -0.0037801890270487562
+                ],
+                [
+                  0.04466451534104948,
+                  0.9989887776080159,
+                  -0.005148133894076273
+                ],
+                [
+                  0.0035465261945644287,
+                  -0.005311804177755925,
+                  -0.9999796032361504
+                ]
+              ]
+            },
+            "initial_interarm_sphere_gap_m": 0.2555323169456808,
+            "elbow_mirror_error_m": 4.184629934085523e-06,
+            "previous_tcp_target_pixels": {
+              "left": [
+                40,
+                445
+              ],
+              "right": [
+                600,
+                445
+              ]
+            }
+          }
+        ],
+        "preview_box_fit": false,
+        "collection_plan": {
+          "split": "hard",
+          "episode_id": 18,
+          "seed": 1011250188,
+          "shoe_assets_swapped": false,
+          "layout_policy": "independent uniform XY/yaw rejection sampling; oriented outer-rectangle gap 8-10cm; initial center Y <= maximum box outer Y; full-turn yaw; no side strips",
+          "target_row_assignment": {
+            "left": "far_positive_y",
+            "right": "near_negative_y"
+          },
+          "source_y_max_m": 0.163,
+          "source_y_bound_reference": "initial shoe center; box max-Y outer contour",
+          "gap_metric": "minimum edge distance: yaw-rotated 0.260x0.101074m shoe outer rectangle to shoebox outer rectangle",
+          "clutter_y_policy": "opposite +Y side; entire clutter footprint beyond box maximum outer Y; shoe center Y upper bound does not apply to clutter",
+          "source_yaw_ranges_deg": {
+            "left": [
+              -180,
+              180
+            ],
+            "right": [
+              -180,
+              180
+            ]
+          },
+          "physical_initialization": "shoe oriented footprints must not interpenetrate",
+          "clean_hard_pose_pairing": false,
+          "minimum_pickup_gap_m": 0.08,
+          "maximum_pickup_gap_m": 0.1,
+          "final_target_jitter_m": {
+            "x": 0.003,
+            "y": 0.002
+          },
+          "light_color": "red"
+        },
+        "distractors": [
+          {
+            "name": "coaster",
+            "role": "distractor",
+            "category": "icl010_clutter_coaster",
+            "usd": "${XICLBENCH_SHARED_ASSETS}/distractors/models/coaster/object.usdc",
+            "asset_sha256": "b87d6596955e59ad2441c39514120575166d9974daf7fa0e40c63df97a7b48ed",
+            "pos_xy_m": [
+              -0.4432,
+              0.3335
+            ],
+            "yaw_deg": -147.06,
+            "initial_z_m": 0.765,
+            "extents_m": [
+              0.095,
+              0.095,
+              0.006
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "physics": "visual_only_no_collision",
+            "radius_xy_m": 0.06717514421272201,
+            "asset_catalog_sha256": "fc3e1f49e7a621fadd5f22c274c441a989155583fea89e08d860b3dbb9d8e795",
+            "catalog_size_m": [
+              0.095,
+              0.095,
+              0.006
+            ],
+            "planner_box": {
+              "center_m": [
+                -0.4432,
+                0.3335,
+                0.771
+              ],
+              "dims_m": [
+                0.149350288425444,
+                0.149350288425444,
+                0.020999999999999998
+              ]
+            }
+          },
+          {
+            "name": "mango",
+            "role": "distractor",
+            "category": "icl010_clutter_mango",
+            "usd": "${XICLBENCH_SHARED_ASSETS}/distractors/models/mango/object.usdc",
+            "asset_sha256": "52f2dd14ef1bc00c8f125d9957263b9145da52993a19d43a2387589202250039",
+            "pos_xy_m": [
+              0.5062,
+              0.2825
+            ],
+            "yaw_deg": 23.69,
+            "initial_z_m": 0.765,
+            "extents_m": [
+              0.1,
+              0.06499999664723878,
+              0.05499999888241293
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "physics": "visual_only_no_collision",
+            "radius_xy_m": 0.05963430129577493,
+            "asset_catalog_sha256": "fc3e1f49e7a621fadd5f22c274c441a989155583fea89e08d860b3dbb9d8e795",
+            "catalog_size_m": [
+              0.1,
+              0.06499999664723878,
+              0.05499999888241293
+            ],
+            "planner_box": {
+              "center_m": [
+                0.5062,
+                0.2825,
+                0.7954999994412065
+              ],
+              "dims_m": [
+                0.13426860259154988,
+                0.13426860259154988,
+                0.06999999888241293
+              ]
+            }
+          },
+          {
+            "name": "padlock",
+            "role": "distractor",
+            "category": "icl010_clutter_padlock",
+            "usd": "${XICLBENCH_SHARED_ASSETS}/distractors/models/padlock/object.usdc",
+            "asset_sha256": "31a5f3593b1be64f268453b2c5bdc5be3b9c0780c94e5b11928b41bdb38617b5",
+            "pos_xy_m": [
+              0.2862,
+              0.4238
+            ],
+            "yaw_deg": 64.81,
+            "initial_z_m": 0.765,
+            "extents_m": [
+              0.0694189211414204,
+              0.09,
+              0.035712176901456304
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "physics": "visual_only_no_collision",
+            "radius_xy_m": 0.05683086004196739,
+            "asset_catalog_sha256": "fc3e1f49e7a621fadd5f22c274c441a989155583fea89e08d860b3dbb9d8e795",
+            "catalog_size_m": [
+              0.0694189211414204,
+              0.09,
+              0.035712176901456304
+            ],
+            "planner_box": {
+              "center_m": [
+                0.2862,
+                0.4238,
+                0.7858560884507282
+              ],
+              "dims_m": [
+                0.12866172008393478,
+                0.12866172008393478,
+                0.0507121769014563
+              ]
+            }
+          },
+          {
+            "name": "potato",
+            "role": "distractor",
+            "category": "icl010_clutter_potato",
+            "usd": "${XICLBENCH_SHARED_ASSETS}/distractors/models/potato/object.usdc",
+            "asset_sha256": "e7010faec9be91bc3d2f849cf1d466c8bc9168d089beb277acdb348ae0b84cf5",
+            "pos_xy_m": [
+              -0.1577,
+              0.4143
+            ],
+            "yaw_deg": -39.3,
+            "initial_z_m": 0.765,
+            "extents_m": [
+              0.09,
+              0.0627857540386565,
+              0.05807867187476964
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "physics": "visual_only_no_collision",
+            "radius_xy_m": 0.05486813945770958,
+            "asset_catalog_sha256": "fc3e1f49e7a621fadd5f22c274c441a989155583fea89e08d860b3dbb9d8e795",
+            "catalog_size_m": [
+              0.09,
+              0.0627857540386565,
+              0.05807867187476964
+            ],
+            "planner_box": {
+              "center_m": [
+                -0.1577,
+                0.4143,
+                0.7970393359373849
+              ],
+              "dims_m": [
+                0.12473627891541916,
+                0.12473627891541916,
+                0.07307867187476963
+              ]
+            }
+          },
+          {
+            "name": "green_pepper",
+            "role": "distractor",
+            "category": "icl010_clutter_green_pepper",
+            "usd": "${XICLBENCH_SHARED_ASSETS}/distractors/models/green_pepper/object.usdc",
+            "asset_sha256": "419060bbe0ae9e733dd74d0543aa81b33f3d14ae79379a716ef32a3d5707cf34",
+            "pos_xy_m": [
+              0.1117,
+              0.2927
+            ],
+            "yaw_deg": -176.12,
+            "initial_z_m": 0.765,
+            "extents_m": [
+              0.075,
+              0.075,
+              0.075
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "physics": "visual_only_no_collision",
+            "radius_xy_m": 0.053033008588991064,
+            "asset_catalog_sha256": "fc3e1f49e7a621fadd5f22c274c441a989155583fea89e08d860b3dbb9d8e795",
+            "catalog_size_m": [
+              0.075,
+              0.075,
+              0.075
+            ],
+            "planner_box": {
+              "center_m": [
+                0.1117,
+                0.2927,
+                0.8055
+              ],
+              "dims_m": [
+                0.12106601717798213,
+                0.12106601717798213,
+                0.09
+              ]
+            }
+          },
+          {
+            "name": "starfruit",
+            "role": "distractor",
+            "category": "icl010_clutter_starfruit",
+            "usd": "${XICLBENCH_SHARED_ASSETS}/distractors/models/starfruit/object.usdc",
+            "asset_sha256": "8663374445c9e30da4f4f65bac8b5c9d6bd0a105ac14fa057a575fc1576949e8",
+            "pos_xy_m": [
+              0.4173,
+              0.3823
+            ],
+            "yaw_deg": -76.88,
+            "initial_z_m": 0.765,
+            "extents_m": [
+              0.09,
+              0.054999997516473234,
+              0.049999998758236616
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "physics": "visual_only_no_collision",
+            "radius_xy_m": 0.052737557126804946,
+            "asset_catalog_sha256": "fc3e1f49e7a621fadd5f22c274c441a989155583fea89e08d860b3dbb9d8e795",
+            "catalog_size_m": [
+              0.09,
+              0.054999997516473234,
+              0.049999998758236616
+            ],
+            "planner_box": {
+              "center_m": [
+                0.4173,
+                0.3823,
+                0.7929999993791184
+              ],
+              "dims_m": [
+                0.12047511425360989,
+                0.12047511425360989,
+                0.06499999875823662
+              ]
+            }
+          },
+          {
+            "name": "mandarin",
+            "role": "distractor",
+            "category": "icl010_clutter_mandarin",
+            "usd": "${XICLBENCH_SHARED_ASSETS}/distractors/models/mandarin/object.usdc",
+            "asset_sha256": "213934665a0efacdc8bbe13649620ee8d593e4df3bf9659100cb3d6e469e922d",
+            "pos_xy_m": [
+              0.1498,
+              0.4244
+            ],
+            "yaw_deg": 32.75,
+            "initial_z_m": 0.765,
+            "extents_m": [
+              0.065,
+              0.065,
+              0.05500000171936482
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "physics": "visual_only_no_collision",
+            "radius_xy_m": 0.04596194077712559,
+            "asset_catalog_sha256": "fc3e1f49e7a621fadd5f22c274c441a989155583fea89e08d860b3dbb9d8e795",
+            "catalog_size_m": [
+              0.065,
+              0.065,
+              0.05500000171936482
+            ],
+            "planner_box": {
+              "center_m": [
+                0.1498,
+                0.4244,
+                0.7955000008596824
+              ],
+              "dims_m": [
+                0.10692388155425119,
+                0.10692388155425119,
+                0.07000000171936482
+              ]
+            }
+          },
+          {
+            "name": "tape_roll",
+            "role": "distractor",
+            "category": "icl010_clutter_tape_roll",
+            "usd": "${XICLBENCH_SHARED_ASSETS}/distractors/models/tape_roll/object.usdc",
+            "asset_sha256": "bee68d0b29a2b2e7777dcc9f450e392a166586e85a0701adad9b07f54446a705",
+            "pos_xy_m": [
+              -0.1584,
+              0.294
+            ],
+            "yaw_deg": -37.89,
+            "initial_z_m": 0.765,
+            "extents_m": [
+              0.065,
+              0.0649999798213444,
+              0.028092242067498847
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "physics": "visual_only_no_collision",
+            "radius_xy_m": 0.04596193364289404,
+            "asset_catalog_sha256": "fc3e1f49e7a621fadd5f22c274c441a989155583fea89e08d860b3dbb9d8e795",
+            "catalog_size_m": [
+              0.065,
+              0.0649999798213444,
+              0.028092242067498847
+            ],
+            "planner_box": {
+              "center_m": [
+                -0.1584,
+                0.294,
+                0.7820461210337495
+              ],
+              "dims_m": [
+                0.10692386728578808,
+                0.10692386728578808,
+                0.04309224206749884
+              ]
+            }
+          },
+          {
+            "name": "building_block_blue",
+            "role": "distractor",
+            "category": "icl010_clutter_building_block_blue",
+            "usd": "${XICLBENCH_SHARED_ASSETS}/distractors/models/building_block_blue/object.usdc",
+            "asset_sha256": "65a52a180cd8faf3c94f5f99e7765fd55be0adf912163d545aae185f5f4a7187",
+            "pos_xy_m": [
+              -0.002,
+              0.466
+            ],
+            "yaw_deg": -165.67,
+            "initial_z_m": 0.765,
+            "extents_m": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "physics": "visual_only_no_collision",
+            "radius_xy_m": 0.04242640687119285,
+            "asset_catalog_sha256": "fc3e1f49e7a621fadd5f22c274c441a989155583fea89e08d860b3dbb9d8e795",
+            "catalog_size_m": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "planner_box": {
+              "center_m": [
+                -0.002,
+                0.466,
+                0.798
+              ],
+              "dims_m": [
+                0.0998528137423857,
+                0.0998528137423857,
+                0.075
+              ]
+            }
+          },
+          {
+            "name": "pear",
+            "role": "distractor",
+            "category": "icl010_clutter_pear",
+            "usd": "${XICLBENCH_SHARED_ASSETS}/distractors/models/pear/object.usdc",
+            "asset_sha256": "38e396360ddc90d96b07a047826006667e7742b704510fa63f4ccf9f11d59f09",
+            "pos_xy_m": [
+              -0.3035,
+              0.3419
+            ],
+            "yaw_deg": -128.21,
+            "initial_z_m": 0.765,
+            "extents_m": [
+              0.05878912569896689,
+              0.05817403483131475,
+              0.09000000000000001
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "physics": "visual_only_no_collision",
+            "radius_xy_m": 0.0413532937896244,
+            "asset_catalog_sha256": "fc3e1f49e7a621fadd5f22c274c441a989155583fea89e08d860b3dbb9d8e795",
+            "catalog_size_m": [
+              0.05878912569896689,
+              0.05817403483131475,
+              0.09000000000000001
+            ],
+            "planner_box": {
+              "center_m": [
+                -0.3035,
+                0.3419,
+                0.8130000000000001
+              ],
+              "dims_m": [
+                0.0977065875792488,
+                0.0977065875792488,
+                0.10500000000000001
+              ]
+            }
+          }
+        ],
+        "hard_randomization": {
+          "table_style": "purple",
+          "light_color": "red",
+          "clutter_names": [
+            "coaster",
+            "mango",
+            "padlock",
+            "potato",
+            "green_pepper",
+            "starfruit",
+            "mandarin",
+            "tape_roll",
+            "building_block_blue",
+            "pear"
+          ],
+          "shared_asset_catalog": "/data0/kangning/shared_runtime/distractors_material_v2/curated_catalog.json",
+          "shared_asset_catalog_sha256": "fc3e1f49e7a621fadd5f22c274c441a989155583fea89e08d860b3dbb9d8e795",
+          "clutter_pool_sha256": "b02765682afb3bcf006e86bd954dd2011a5d8cd642a7eb03488865bf58ba5c8c",
+          "clutter_scale_policy": "catalog dimensions, unit scale, ten visual-only objects",
+          "clutter_region": "opposite +Y side of shoebox; footprint beyond box max-Y; no shoe Y upper bound on clutter",
+          "clutter_clearance_policy": "initial shoe-clutter clearance only; no carry-path clearance gate"
+        },
+        "robots": {
+          "usd_path": "/autodl-fs/data/kangning/.runtime_cache/franka_wrist_visual/a90bd91f8468669f78c1b44bb481c1d31223b2b8854c210b9988c6be5e9efae9/franka_with_wrist_camera.usda",
+          "arm_joint_names": [
+            "panda_joint1",
+            "panda_joint2",
+            "panda_joint3",
+            "panda_joint4",
+            "panda_joint5",
+            "panda_joint6",
+            "panda_joint7"
+          ],
+          "finger_joint_names": [
+            "panda_finger_joint1",
+            "panda_finger_joint2"
+          ],
+          "tcp_parent_link": "panda_hand",
+          "tcp_offset_m": 0.1034,
+          "fingertip_offset_m": 0.1034,
+          "gripper_open_m": 0.04,
+          "gripper_close_m": 0.0,
+          "initial_joint_pos": [
+            -0.4627126619983589,
+            -1.2125111094681724,
+            0.25518614217230157,
+            -2.672792741127844,
+            0.23447820369642616,
+            1.4704977267393218,
+            1.9630860629943623
+          ],
+          "single_arm": "left",
+          "arms": {
+            "left": {
+              "base_pos": [
+                -0.35,
+                -0.45,
+                0.765
+              ],
+              "base_quat_wxyz": [
+                0.7071067811865476,
+                0.0,
+                0.0,
+                0.7071067811865476
+              ],
+              "initial_joint_pos": [
+                -1.625291642393368,
+                -1.4508256475244008,
+                0.12939793123648471,
+                -2.7138354047857627,
+                0.12928436936677867,
+                1.270513489100559,
+                0.7407597944903386
+              ]
+            },
+            "right": {
+              "base_pos": [
+                0.35,
+                -0.45,
+                0.765
+              ],
+              "base_quat_wxyz": [
+                0.7071067811865476,
+                0.0,
+                0.0,
+                0.7071067811865476
+              ],
+              "initial_joint_pos": [
+                1.6252791510932851,
+                -1.4508241333589178,
+                -0.12939356774275157,
+                -2.713835749381367,
+                -0.12927969214038518,
+                1.2705150450351985,
+                0.8300260004149244
+              ]
+            }
+          },
+          "type": "dual_franka",
+          "rest_joints": [
+            -0.4627126619983589,
+            -1.2125111094681724,
+            0.25518614217230157,
+            -2.672792741127844,
+            0.23447820369642616,
+            1.4704977267393218,
+            1.9630860629943623
+          ],
+          "urdf_path": "/autodl-fs/data/kangning/franka_config/robot_assets/franka/panda.urdf"
+        },
+        "cameras": {
+          "fps": 30,
+          "wrist": {
+            "mount_link": "panda_hand",
+            "pos": [
+              0.045000000000000005,
+              -4.329869796038111e-18,
+              0.042
+            ],
+            "quat_wxyz": [
+              -9.813077866773596e-17,
+              0.7071067811865477,
+              0.7071067811865475,
+              3.925231146709437e-17
+            ],
+            "resolution": [
+              640,
+              480
+            ],
+            "focal_length_mm": 13.0,
+            "horizontal_aperture_mm": 20.955,
+            "vertical_aperture_mm": 15.71625,
+            "clipping_range_m": [
+              0.0001,
+              10.0
+            ],
+            "visual": {
+              "enabled": true,
+              "usd_path": "/autodl-fs/data/kangning/franka_config/assets/d435_robotwin/robotwin_d435_with_mount.usdc",
+              "model": "RealSense D435 \u2014 RoboTwin Franka mount",
+              "mount_anchor_m": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "bracket_width_m": 0.018,
+              "bracket_thickness_m": 0.006,
+              "bracket_enabled": false
+            }
+          },
+          "front": {
+            "cam_left_front": {
+              "pos": [
+                -0.9140826900810081,
+                0.7661507563968648,
+                1.2744558081116855
+              ],
+              "look_at": [
+                0.0,
+                -0.2,
+                1.03
+              ],
+              "up": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "resolution": [
+                640,
+                480
+              ],
+              "focal_length_mm": 16.0,
+              "horizontal_aperture_mm": 20.955,
+              "vertical_aperture_mm": 15.71625,
+              "clipping_range_m": [
+                0.03,
+                10.0
+              ],
+              "quat_wxyz": [
+                0.28418601301296553,
+                0.236713827772542,
+                -0.5946278662237321,
+                -0.7138785432125533
+              ]
+            },
+            "cam_right_front": {
+              "pos": [
+                0.9140826900810081,
+                0.7661507563968648,
+                1.2744558081116855
+              ],
+              "look_at": [
+                0.0,
+                -0.2,
+                1.03
+              ],
+              "up": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "resolution": [
+                640,
+                480
+              ],
+              "focal_length_mm": 16.0,
+              "horizontal_aperture_mm": 20.955,
+              "vertical_aperture_mm": 15.71625,
+              "clipping_range_m": [
+                0.03,
+                10.0
+              ],
+              "quat_wxyz": [
+                0.28418601301296553,
+                0.236713827772542,
+                0.5946278662237321,
+                0.7138785432125533
+              ]
+            }
+          },
+          "head": {
+            "active": 0,
+            "presets": [
+              {
+                "pos": [
+                  0.0,
+                  -0.5,
+                  1.7
+                ],
+                "look_at": [
+                  0.0,
+                  0.04,
+                  0.765
+                ],
+                "up": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "resolution": [
+                  640,
+                  480
+                ],
+                "focal_length_mm": 19.0,
+                "horizontal_aperture_mm": 20.955,
+                "vertical_aperture_mm": 15.71625,
+                "clipping_range_m": [
+                  0.05,
+                  10.0
+                ],
+                "quat_wxyz": [
+                  0.9659074002458332,
+                  0.2588878022432417,
+                  -0.0,
+                  -0.0
+                ],
+                "name": "common_franka_head"
+              }
+            ]
+          }
+        },
+        "camera_stand": {
+          "usd": "/autodl-fs/data/kangning/franka_config/robot_assets/camera_stand/object.usd",
+          "source": "RoboDojo env_cfg/scene/default.yml Geometry.camera_stand",
+          "anchor_pos_m": [
+            0.0,
+            -0.65,
+            0.715
+          ],
+          "quat_wxyz": [
+            0.7071067811865476,
+            -0.7071067811865476,
+            0.0,
+            0.0
+          ],
+          "native_height_m": 0.6131525722528174,
+          "top_clearance_above_optical_center_m": 0.055,
+          "mounting_style": "level_table_native_flat_base",
+          "support_surface_z_m": 0.765
+        },
+        "physics_dt_s": 0.004,
+        "franka_config_source": {
+          "path": "/autodl-fs/data/kangning/franka_config/franka.yml",
+          "sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc"
+        },
+        "table": {
+          "size": [
+            1.7,
+            1.4,
+            0.05
+          ],
+          "center": [
+            0.0,
+            -0.1,
+            0.74
+          ]
+        },
+        "table_config_source": {
+          "path": "/autodl-fs/data/kangning/franka_config/franka.yml",
+          "sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc"
+        },
+        "table_appearance": {
+          "policy": "distinct_table_styles_v1",
+          "seed": 1011250188,
+          "style": "purple",
+          "kind": "solid",
+          "base_color_rgb": [
+            0.611764705882353,
+            0.47843137254901963,
+            0.7607843137254902
+          ],
+          "texture_seed": 27200736,
+          "grain_direction": 0,
+          "roughness": 0.78,
+          "texture_file": null,
+          "physics_modified": false
+        },
+        "future_hard_table_styles": [
+          "red_white_diamond",
+          "sage_white_woven",
+          "yellow_white_woven",
+          "beige",
+          "purple",
+          "blue"
+        ],
+        "frozen_source_catalog": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/configs/hard_source_catalog.json"
+      },
+      "assets": {
+        "source_catalog": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/configs/hard_source_catalog.json",
+        "left": "assets/left.usda",
+        "right": "assets/right.usda",
+        "distractor_coaster": "${XICLBENCH_SHARED_ASSETS}/distractors/models/coaster/object.usdc",
+        "distractor_mango": "${XICLBENCH_SHARED_ASSETS}/distractors/models/mango/object.usdc",
+        "distractor_padlock": "${XICLBENCH_SHARED_ASSETS}/distractors/models/padlock/object.usdc",
+        "distractor_potato": "${XICLBENCH_SHARED_ASSETS}/distractors/models/potato/object.usdc",
+        "distractor_green_pepper": "${XICLBENCH_SHARED_ASSETS}/distractors/models/green_pepper/object.usdc",
+        "distractor_starfruit": "${XICLBENCH_SHARED_ASSETS}/distractors/models/starfruit/object.usdc",
+        "distractor_mandarin": "${XICLBENCH_SHARED_ASSETS}/distractors/models/mandarin/object.usdc",
+        "distractor_tape_roll": "${XICLBENCH_SHARED_ASSETS}/distractors/models/tape_roll/object.usdc",
+        "distractor_building_block_blue": "${XICLBENCH_SHARED_ASSETS}/distractors/models/building_block_blue/object.usdc",
+        "distractor_pear": "${XICLBENCH_SHARED_ASSETS}/distractors/models/pear/object.usdc"
+      },
+      "asset_sha256": {
+        "source_catalog": "fc3e1f49e7a621fadd5f22c274c441a989155583fea89e08d860b3dbb9d8e795",
+        "left": "a6b116b8059b688c39aeb15b388fb37ba2f7fb5821988050b02380a709de5395",
+        "right": "cb3717b73bab15cb770d514c19a5b26f72518b1fe43abbf7dee54c2278626035",
+        "distractor_coaster": "b87d6596955e59ad2441c39514120575166d9974daf7fa0e40c63df97a7b48ed",
+        "distractor_mango": "52f2dd14ef1bc00c8f125d9957263b9145da52993a19d43a2387589202250039",
+        "distractor_padlock": "31a5f3593b1be64f268453b2c5bdc5be3b9c0780c94e5b11928b41bdb38617b5",
+        "distractor_potato": "e7010faec9be91bc3d2f849cf1d466c8bc9168d089beb277acdb348ae0b84cf5",
+        "distractor_green_pepper": "419060bbe0ae9e733dd74d0543aa81b33f3d14ae79379a716ef32a3d5707cf34",
+        "distractor_starfruit": "8663374445c9e30da4f4f65bac8b5c9d6bd0a105ac14fa057a575fc1576949e8",
+        "distractor_mandarin": "213934665a0efacdc8bbe13649620ee8d593e4df3bf9659100cb3d6e469e922d",
+        "distractor_tape_roll": "bee68d0b29a2b2e7777dcc9f450e392a166586e85a0701adad9b07f54446a705",
+        "distractor_building_block_blue": "65a52a180cd8faf3c94f5f99e7765fd55be0adf912163d545aae185f5f4a7187",
+        "distractor_pear": "38e396360ddc90d96b07a047826006667e7742b704510fa63f4ccf9f11d59f09"
+      },
+      "source_episode": "/nas/ouziyi/datasets/sim_franka/ICL010_place_dual_shoes/hard/episode_018",
+      "source_layout_sha256": "efab51897614929d3d21f33c4376feb4ff37a9a7f7b02a95f125d57cbd788180"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "task": "ICL010",
+  "assets": [
+    {
+      "side": "left",
+      "usd": "left.usda",
+      "dimensions_m": [
+        0.26,
+        0.10107285195154833,
+        0.13363232054517743
+      ],
+      "mass_kg": 0.25,
+      "toe_axis_local": [
+        1,
+        0,
+        0
+      ],
+      "sole_z_m": 0,
+      "grasp_candidate_local_m": [
+        0,
+        0,
+        0.045
+      ],
+      "vertices": 13540,
+      "triangles": 22700,
+      "collision": "single_convex_hull"
+    },
+    {
+      "side": "right",
+      "usd": "right.usda",
+      "dimensions_m": [
+        0.26,
+        0.10107285195154833,
+        0.13363232054517743
+      ],
+      "mass_kg": 0.25,
+      "toe_axis_local": [
+        1,
+        0,
+        0
+      ],
+      "sole_z_m": 0,
+      "grasp_candidate_local_m": [
+        0,
+        0,
+        0.045
+      ],
+      "vertices": 13540,
+      "triangles": 22700,
+      "collision": "single_convex_hull"
+    }
+  ],
+  "source_copyright": "2021 Shopify",
+  "license": "CC-BY-4.0",
+  "changes": "Normalized to length 0.26m and Z-up; mirrored pair; base color only; convex collision and mass added.",
+  "validation": {
+    "usd_reopened": true,
+    "physics_simulated": false,
+    "toe_axis_visually_verified": true,
+    "anatomical_left_right_verified": false
+  },
+  "notes": [
+    "Left/right labels provisionally identify mirrored counterparts; anatomical side requires visual review.",
+    "Toe +X inferred from lower toe-box height; visual confirmation pending.",
+    "Convex hull fills ankle opening; grasp candidate is unvalidated."
+  ]
+}

@@ -1,0 +1,2586 @@
+{
+  "task": "ICL020_press_button_sequence",
+  "native_task": "press_by_number",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "source_instruction_method_sha256": "bd4c71158d5f252aaa9fa7023bbccda054f778d8c7be8a9889e1ff1d1cc77008",
+  "rows": [
+    {
+      "split": "hard",
+      "episode_id": 0,
+      "source_episode": "/nas/ouziyi/datasets/sim/ICL020_press_button_sequence/hard/slot_000_attempt_01",
+      "source_success": true,
+      "source_layout": {
+        "Geometry": {
+          "camera_stand": [
+            {
+              "category": "camera_stand",
+              "category_idx": 0,
+              "xlim": [
+                0.0,
+                0.0
+              ],
+              "ylim": [
+                -0.47,
+                -0.47
+              ],
+              "zlim": [
+                0.715,
+                0.715
+              ],
+              "qpos": [
+                0.707,
+                -0.707,
+                0.0,
+                0.0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Ground",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "camera_stand",
+              "default_pos": [
+                0.0,
+                -0.47,
+                0.765
+              ],
+              "default_ori": [
+                0.707,
+                -0.707,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "geometry"
+              },
+              "visual": {}
+            }
+          ]
+        },
+        "Articulation": {
+          "SpringButton": [
+            {
+              "category": "SpringButton",
+              "category_idx": 2,
+              "xlim": [
+                0.15,
+                0.15
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button0",
+              "default_pos": [
+                0.15,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            },
+            {
+              "category": "SpringButton",
+              "category_idx": 3,
+              "xlim": [
+                -0.05,
+                -0.05
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button1",
+              "default_pos": [
+                -0.05,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            },
+            {
+              "category": "SpringButton",
+              "category_idx": 5,
+              "xlim": [
+                -0.15,
+                -0.15
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button2",
+              "default_pos": [
+                -0.15,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            },
+            {
+              "category": "SpringButton",
+              "category_idx": 4,
+              "xlim": [
+                0.05,
+                0.05
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button3",
+              "default_pos": [
+                0.05,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            }
+          ]
+        },
+        "Room": {
+          "default": "Simple_Room_nolight",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "default_rot": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "Table": {
+          "default": "material_0122",
+          "scale": [
+            1.4,
+            1.1,
+            0.05
+          ],
+          "default_pos": [
+            0.0,
+            -0.05,
+            0.74
+          ],
+          "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Ground": {
+          "geometry": "cube",
+          "thickness": 0.1,
+          "axis": "Z",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "materials": {
+            "type": "mdl",
+            "default": "material_0564",
+            "random": false
+          },
+          "physics_material": {
+            "static_friction": 1.0,
+            "dynamic_friction": 1.0,
+            "restitution": 0.0,
+            "friction_combine_mode": "multiply",
+            "restitution_combine_mode": "multiply",
+            "compliant_contact_stiffness": 0.0,
+            "compliant_contact_damping": 0.0
+          }
+        },
+        "Background": {
+          "intensity": 1000,
+          "category_name": "brown_photostudio_02_4k.hdr"
+        }
+      },
+      "source_layout_sha256": "d216e6da06e101298ee64b854efe0b51b0c82c790e2c9f4fd2fc457bd128ce0d",
+      "selected_layout": {
+        "Geometry": {
+          "camera_stand": [
+            {
+              "category": "camera_stand",
+              "category_idx": 0,
+              "xlim": [
+                0.0,
+                0.0
+              ],
+              "ylim": [
+                -0.47,
+                -0.47
+              ],
+              "zlim": [
+                0.715,
+                0.715
+              ],
+              "qpos": [
+                0.707,
+                -0.707,
+                0.0,
+                0.0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Ground",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "camera_stand",
+              "default_pos": [
+                0.0,
+                -0.47,
+                0.765
+              ],
+              "default_ori": [
+                0.707,
+                -0.707,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "geometry"
+              },
+              "visual": {}
+            }
+          ]
+        },
+        "Articulation": {
+          "SpringButton": [
+            {
+              "category": "SpringButton",
+              "category_idx": 2,
+              "xlim": [
+                0.15,
+                0.15
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button0",
+              "default_pos": [
+                0.15,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            },
+            {
+              "category": "SpringButton",
+              "category_idx": 3,
+              "xlim": [
+                -0.05,
+                -0.05
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button1",
+              "default_pos": [
+                -0.05,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            },
+            {
+              "category": "SpringButton",
+              "category_idx": 5,
+              "xlim": [
+                -0.15,
+                -0.15
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button2",
+              "default_pos": [
+                -0.15,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            },
+            {
+              "category": "SpringButton",
+              "category_idx": 4,
+              "xlim": [
+                0.05,
+                0.05
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button3",
+              "default_pos": [
+                0.05,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            }
+          ]
+        },
+        "Room": {
+          "default": "Simple_Room_nolight",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "default_rot": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "Table": {
+          "default": "material_0122",
+          "scale": [
+            1.4,
+            1.1,
+            0.05
+          ],
+          "default_pos": [
+            0.0,
+            -0.05,
+            0.74
+          ],
+          "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Ground": {
+          "geometry": "cube",
+          "thickness": 0.1,
+          "axis": "Z",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "materials": {
+            "type": "mdl",
+            "default": "material_0564",
+            "random": false
+          },
+          "physics_material": {
+            "static_friction": 1.0,
+            "dynamic_friction": 1.0,
+            "restitution": 0.0,
+            "friction_combine_mode": "multiply",
+            "restitution_combine_mode": "multiply",
+            "compliant_contact_stiffness": 0.0,
+            "compliant_contact_damping": 0.0
+          }
+        },
+        "Background": {
+          "intensity": 1000,
+          "category_name": "brown_photostudio_02_4k.hdr"
+        }
+      },
+      "source_task_duration_s": 23.456,
+      "source_result_sha256": "4ddc912f1cd0f73f5925b08dcd1a6352ff04e390bee04586b5d543ebea784a01",
+      "success_contract": {
+        "sequence": [
+          "red",
+          "blue",
+          "yellow",
+          "green"
+        ],
+        "each_press_requires_depress_below_50_percent_and_release_above_90_percent": true,
+        "both_robots_return_to_origin": true
+      },
+      "layout_policy": "seeded_button_row_nearest_arm_full_curobo_preflight",
+      "arm_assignment": {
+        "button0": 1,
+        "button1": 0,
+        "button2": 0,
+        "button3": 1
+      },
+      "source_environment": "official",
+      "hard_scene": {
+        "policy_version": "shared_hard_scene_v5_icl053_room_lighting",
+        "seed": 21009,
+        "split": "hard",
+        "status": "applied",
+        "config": {
+          "table_styles": [
+            "red_white_diamond",
+            "sage_white_woven",
+            "yellow_white_woven",
+            "beige",
+            "purple",
+            "blue"
+          ],
+          "light_intensity_scale": [
+            1.0,
+            1.0
+          ],
+          "light_exposure_ev": [
+            0.0,
+            0.0
+          ],
+          "light_rotation_jitter_deg": 0.0,
+          "distractor_count": [
+            6,
+            11
+          ],
+          "distractor_scale": [
+            0.8,
+            1.2
+          ],
+          "distractor_tags": [],
+          "distractor_asset_ids": [
+            "banana",
+            "bowl_blue",
+            "camera",
+            "ceramic_cup",
+            "eggplant",
+            "headphones",
+            "mango",
+            "mineral_water_bottle",
+            "notebook",
+            "phone",
+            "pink_cup",
+            "pumpkin",
+            "remote_control",
+            "sealed_water_bottle",
+            "tissue_box"
+          ],
+          "clutter_split": "train",
+          "clutter_pool_sha256": "50be81ee755b6a6039f591a5519ed66f4941ed430720c9edbb6eab1e1aa33fc3",
+          "clearance_m": 0.04,
+          "max_placement_attempts": 300,
+          "catalog_path": "/root/autodl-tmp/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/curated_catalog_local.json"
+        },
+        "table": {
+          "policy": "distinct_table_styles_v1",
+          "seed": 21009,
+          "style": "yellow_white_woven",
+          "kind": "pattern",
+          "base_color_rgb": [
+            0.87,
+            0.69,
+            0.2
+          ],
+          "texture_seed": 324046193,
+          "grain_direction": 1,
+          "roughness": 0.82,
+          "texture_file": "table_texture.png",
+          "physics_modified": false,
+          "pattern_scale_version": "dense_28x22_v2"
+        },
+        "lighting": [
+          {
+            "prim_path": "/World/SharedHardICL053Light",
+            "type": "dome",
+            "policy_version": "icl053_dome1000_preserve_room_v3",
+            "color_name": "green",
+            "color_rgb": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "actual_intensity": 1000.0,
+            "actual_exposure_ev": 0.0,
+            "actual_color_rgb": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "actual_enable_color_temperature": false,
+            "texture": "/autodl-fs/data/ouziyi/Assets/Background/brown_photostudio_02_4k.hdr",
+            "texture_sha256": "368251c254a47dc7aaf532a515c0bd9ad3708ce5a3c5bb520b1628bcb9a37bc0",
+            "disabled_native_lights": [
+              {
+                "prim_path": "/World/background",
+                "base_intensity": 1000.0,
+                "base_active": true
+              }
+            ],
+            "preserved_native_lights": [
+              {
+                "prim_path": "/World/envs/env_0/Rooms/Simple_Room_nolight/Simple_Room_nolight_0_6/simple_room/RectLight",
+                "type": "RectLight",
+                "intensity": 15000.0,
+                "exposure_ev": 1.0,
+                "color_rgb": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              }
+            ]
+          }
+        ],
+        "lighting_profile": "icl053_dome1000_preserve_room_v3",
+        "lighting_generalization": {
+          "episode_index": 0,
+          "enabled": true,
+          "color_name": "green",
+          "color_rgb": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "batch_seed": 0,
+          "policy_version": "hard75_rgb_half_v1",
+          "schedule_sha256": "8a65ce93fe18ffa15f5b7b45c91bc8a329b875e7ba8ffe7b714e30558cc6ae91"
+        },
+        "distractors": [
+          {
+            "asset": {
+              "id": "headphones",
+              "label_zh": "\u8033\u673a",
+              "kind": "usd",
+              "path": "models/headphones/object.usda",
+              "size_m": [
+                0.18811490375091688,
+                0.08455211714338998,
+                0.2
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "ed05159932d2789b31586ae6207f4fd3ef227ac67afe725a6ac18cd4efc879e3",
+              "dependencies": {
+                "models/headphones/source.usdz": "785a0d4b827f7004f5a57e6cb2851e13285756ca9ce128066801bd4cb340df17"
+              },
+              "tags": [
+                "train",
+                "curated",
+                "headphones"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T11_plug_in_charger/assets/hard/distractors/models/headphones/object.usdc",
+                "source_sha256": "4c06da05ac86c343b903d36b1c88527be5b2a0a8df72e5baf82b6df71c608b70",
+                "import_method": "original_usd_material_graph_package_v2",
+                "color_override": null,
+                "source_note": "existing repository asset",
+                "recipe_sha256": "43fd0e0a687e73c69cec1f7b93a20e49ea95e28de119c1b6d9887980255a6783"
+              },
+              "runtime_shader_modules": {},
+              "resolved_path": "${XICLBENCH_TASK_ROOT}/assets/hard_000/models/headphones/object.usda",
+              "catalog_directory": "${XICLBENCH_TASK_ROOT}/assets/hard_000"
+            },
+            "scale": 0.8854184499223253,
+            "size_m": [
+              0.16656040648642426,
+              0.07486400449875122,
+              0.17708368998446508
+            ],
+            "footprint_radius_m": 0.09130578866987558,
+            "position_xyz_m": [
+              0.20897031769774355,
+              0.22710195977327197,
+              0.7650000099092722
+            ],
+            "yaw_deg": 124.26537253064333,
+            "head_bbox_px": [
+              385.1362791275303,
+              20.495263680188344,
+              517.5279233460428,
+              178.26173517080326
+            ],
+            "prim_path": "/World/SharedHardDistractors/item_000",
+            "actual_bounds_world_m": [
+              [
+                0.13114608359548258,
+                0.13720075833987536,
+                0.7650000099092722
+              ],
+              [
+                0.28679455180000424,
+                0.3170031612066682,
+                0.9420837021990058
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "mineral_water_bottle",
+              "label_zh": "\u77ff\u6cc9\u6c34\u74f6",
+              "kind": "usd",
+              "path": "models/mineral_water_bottle/object.usda",
+              "size_m": [
+                0.06363636723160357,
+                0.06363636723160357,
+                0.2
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "08d970207b1e1349653aa02c5e85085742dfed7b46e82e390387b285c0740400",
+              "dependencies": {
+                "models/mineral_water_bottle/source.usdz": "fec2193e0d35035440727001293b27dfdbef10feb715dde46811ef29d4e3f19e"
+              },
+              "tags": [
+                "train",
+                "curated",
+                "mineral_water_bottle"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/ICL060_put_bottles_into_dustbin/assets/usd/bottle_left.usda",
+                "source_sha256": "d446bfd3b441332b038ff84fd84d15d045691bc18ba999a16a2786ed44d6b114",
+                "import_method": "original_usd_material_graph_package_v2",
+                "color_override": null,
+                "source_note": "Existing neutral PET water bottle variant; no mineral-water brand reconstruction",
+                "recipe_sha256": "a4559b2246ae537e0232545b6707f0c555157ef87f3f903070c3d153e6edb354"
+              },
+              "runtime_shader_modules": {},
+              "resolved_path": "${XICLBENCH_TASK_ROOT}/assets/hard_000/models/mineral_water_bottle/object.usda",
+              "catalog_directory": "${XICLBENCH_TASK_ROOT}/assets/hard_000"
+            },
+            "scale": 0.9364842488475108,
+            "size_m": [
+              0.05959445556627262,
+              0.05959445556627262,
+              0.18729684976950217
+            ],
+            "footprint_radius_m": 0.04213964365203176,
+            "position_xyz_m": [
+              0.40026850553254123,
+              0.2646711257636475,
+              0.7650000099092722
+            ],
+            "yaw_deg": 15.229578009196388,
+            "head_bbox_px": [
+              504.61639098644497,
+              22.258716376300043,
+              608.0892512431465,
+              137.1412563973281
+            ],
+            "prim_path": "/World/SharedHardDistractors/item_001",
+            "actual_bounds_world_m": [
+              [
+                0.3636903722338422,
+                0.22809299246494863,
+                0.7650000125774946
+              ],
+              [
+                0.43684663883124003,
+                0.3012492590623464,
+                0.9522968626907268
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "pink_cup",
+              "label_zh": "\u7c89\u8272\u676f\u5b50",
+              "kind": "usd",
+              "path": "models/pink_cup/object.usda",
+              "size_m": [
+                0.07000000186264518,
+                0.07000000186264518,
+                0.12
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "1fec01c011812dca843894675414700c9b5781902f15e3ed2017ad6f87925dfc",
+              "dependencies": {
+                "models/pink_cup/source.usdz": "ae9ecbe6ebc5c0c68f9acb5065c3df8eebd569a6f818775c8e58e7c58bd2c8c9"
+              },
+              "tags": [
+                "train",
+                "curated",
+                "pink_cup"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/purple_tumbler/object.usda",
+                "source_sha256": "08369ca775a9cf2f184c35ee20047a7c4373ab0dffc7ab095080df44f60913e4",
+                "import_method": "original_usd_material_graph_package_v2",
+                "color_override": null,
+                "source_note": "Existing repository procedural semantic mesh",
+                "recipe_sha256": "08fbc4c732f47491a6ae22a300ea6bd8a2f12860a0d1fc14549b4b9fcff78a64"
+              },
+              "runtime_shader_modules": {},
+              "resolved_path": "${XICLBENCH_TASK_ROOT}/assets/hard_000/models/pink_cup/object.usda",
+              "catalog_directory": "${XICLBENCH_TASK_ROOT}/assets/hard_000"
+            },
+            "scale": 0.8977456956491074,
+            "size_m": [
+              0.06284220036761921,
+              0.06284220036761921,
+              0.10772948347789289
+            ],
+            "footprint_radius_m": 0.044436146024627296,
+            "position_xyz_m": [
+              0.04923047280228332,
+              0.18772202748331746,
+              0.7650000099092722
+            ],
+            "yaw_deg": 71.52295268807671,
+            "head_bbox_px": [
+              323.4239255192926,
+              92.9695681392966,
+              377.31311090668504,
+              173.20720964504113
+            ],
+            "prim_path": "/World/SharedHardDistractors/item_002",
+            "actual_bounds_world_m": [
+              [
+                0.009470985711214828,
+                0.14796254039224876,
+                0.7650000099092713
+              ],
+              [
+                0.08898995989335175,
+                0.2274815145743856,
+                0.8727294877679008
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "ceramic_cup",
+              "label_zh": "\u9676\u74f7\u676f",
+              "kind": "usd",
+              "path": "models/ceramic_cup/object.usda",
+              "size_m": [
+                0.12,
+                0.09514494824979482,
+                0.06152471739086398
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "0624d11481d51c6c48bc340a771af7f76930e6d77e456f38e2280785be037b7f",
+              "dependencies": {
+                "models/ceramic_cup/source.usdz": "899efbe9d6720e73dc3e2d1d572e0a3c3478094519067c44a489461fed1a1696"
+              },
+              "tags": [
+                "train",
+                "curated",
+                "ceramic_cup"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T02_hanging_mug/assets/t02_usd_bundle/assets/mug/00000/object.usdz",
+                "source_sha256": "899efbe9d6720e73dc3e2d1d572e0a3c3478094519067c44a489461fed1a1696",
+                "import_method": "original_usd_material_graph_package_v2",
+                "color_override": null,
+                "source_note": "existing repository asset",
+                "recipe_sha256": "808fdb780e16bab14a5789c8887e16356e85dd9a809b5964e0fa2dc564a4e66a"
+              },
+              "runtime_shader_modules": {},
+              "resolved_path": "${XICLBENCH_TASK_ROOT}/assets/hard_000/models/ceramic_cup/object.usda",
+              "catalog_directory": "${XICLBENCH_TASK_ROOT}/assets/hard_000"
+            },
+            "scale": 1.0635284461308006,
+            "size_m": [
+              0.12762341353569606,
+              0.10118935896929972,
+              0.06543328708534221
+            ],
+            "footprint_radius_m": 0.0814355911919369,
+            "position_xyz_m": [
+              -0.06441071912054297,
+              0.2883934759475497,
+              0.7650000099092722
+            ],
+            "yaw_deg": -152.78484304776276,
+            "head_bbox_px": [
+              235.3849022837499,
+              52.50305168824704,
+              330.6132302857797,
+              143.1958276393475
+            ],
+            "prim_path": "/World/SharedHardDistractors/item_003",
+            "actual_bounds_world_m": [
+              [
+                -0.1442968058442369,
+                0.21421664467337467,
+                0.7650000088012873
+              ],
+              [
+                0.01547536760685438,
+                0.36257030722581046,
+                0.8304332964051433
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "pumpkin",
+              "label_zh": "\u5357\u74dc",
+              "kind": "usd",
+              "path": "models/pumpkin/object.usda",
+              "size_m": [
+                0.09,
+                0.09,
+                0.0692307728017577
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "a99a0b0a0b949a9df6dd21ebfe6379a16b53bbea27a694b99de750073bdc5bc9",
+              "dependencies": {
+                "models/pumpkin/source.usdz": "49b894b64b0f67332e9364827b42042eb46e135d87f6ffb0299278784958eef9"
+              },
+              "tags": [
+                "train",
+                "curated",
+                "pumpkin"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/orange_lobed_fruit/object.usda",
+                "source_sha256": "15f4f8ce3570daca5f6c721370c472ad05b366d51464b6ddb5c468913c4bc145",
+                "import_method": "original_usd_material_graph_package_v2",
+                "color_override": null,
+                "source_note": "Existing repository procedural semantic mesh",
+                "recipe_sha256": "b6846e2bb7263a869fd40924bdd50193054ef7cd79e74d6f1e4b6bd8366647d8"
+              },
+              "runtime_shader_modules": {},
+              "resolved_path": "${XICLBENCH_TASK_ROOT}/assets/hard_000/models/pumpkin/object.usda",
+              "catalog_directory": "${XICLBENCH_TASK_ROOT}/assets/hard_000"
+            },
+            "scale": 0.9229403851474525,
+            "size_m": [
+              0.08306463466327071,
+              0.08306463466327071,
+              0.06389587611371003
+            ],
+            "footprint_radius_m": 0.05873556644718188,
+            "position_xyz_m": [
+              -0.2595956897474681,
+              0.2469759469010655,
+              0.7650000099092722
+            ],
+            "yaw_deg": 40.28691628990052,
+            "head_bbox_px": [
+              133.44076040438722,
+              76.38103611398932,
+              218.81624329949983,
+              154.65160764040004
+            ],
+            "prim_path": "/World/SharedHardDistractors/item_004",
+            "actual_bounds_world_m": [
+              [
+                -0.3181326492153843,
+                0.18843898743314924,
+                0.7650000099092726
+              ],
+              [
+                -0.20105873027955165,
+                0.3055129063689818,
+                0.8288958845601074
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "mango",
+              "label_zh": "\u8292\u679c",
+              "kind": "usd",
+              "path": "models/mango/object.usda",
+              "size_m": [
+                0.1,
+                0.06499999664723878,
+                0.05499999888241293
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "99b6d214ba0ea4dedff9d9035d341b550f7afc05a83e18af49fa62abb5001603",
+              "dependencies": {
+                "models/mango/source.usdz": "dcfd302c749ec1a893985aaa171fc70a4062a690acc6476a991435d4424c5531"
+              },
+              "tags": [
+                "train",
+                "curated",
+                "mango"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/mango_red_yellow/object.usda",
+                "source_sha256": "4eedc2210e12ce05377ed2cdda651fb200f4fbd074f487bb742856689e89679b",
+                "import_method": "original_usd_material_graph_package_v2",
+                "color_override": null,
+                "source_note": "Existing repository procedural semantic mesh",
+                "recipe_sha256": "d151f9dec831ed32addc56b9ba00c13653fcdb571920d3ab37add44759c9f0a0"
+              },
+              "runtime_shader_modules": {},
+              "resolved_path": "${XICLBENCH_TASK_ROOT}/assets/hard_000/models/mango/object.usda",
+              "catalog_directory": "${XICLBENCH_TASK_ROOT}/assets/hard_000"
+            },
+            "scale": 1.0583200302288107,
+            "size_m": [
+              0.10583200302288108,
+              0.06879079841657834,
+              0.05820760047981981
+            ],
+            "footprint_radius_m": 0.06311217555001852,
+            "position_xyz_m": [
+              -0.4196595877020606,
+              0.1981263660840954,
+              0.7650000099092722
+            ],
+            "yaw_deg": 118.37887956670994,
+            "head_bbox_px": [
+              36.42376993158899,
+              97.57699540351885,
+              131.74739154571284,
+              179.19702772622333
+            ],
+            "prim_path": "/World/SharedHardDistractors/item_005",
+            "actual_bounds_world_m": [
+              [
+                -0.47507245474653403,
+                0.1352214738662074,
+                0.7650000099092722
+              ],
+              [
+                -0.3642467206575871,
+                0.2610312583019833,
+                0.8232076120947838
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "phone",
+              "label_zh": "\u624b\u673a",
+              "kind": "usd",
+              "path": "models/phone/object.usdc",
+              "size_m": [
+                0.0731462418052307,
+                0.15,
+                0.013520587044799217
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "0c9862885e4a7df9b1b927a3b95dfec7926e752881dca22b0a9ec782cd098249",
+              "dependencies": {
+                "models/phone/texture_000.png": "4b86801e1784d3f98f75c6b503443de37567229e3cb203638e1cfb4d4d673101",
+                "models/phone/metallicRoughnessTexture_000.png": "4d0b0a12acef121567b75de14bedb784eecdfe4e42783ff944f542a556c31a1e",
+                "models/phone/normalTexture_000.png": "907e5d79a004fb464dbde60e4d757443e5da8a4066c78bf04631089717226764"
+              },
+              "tags": [
+                "train",
+                "curated",
+                "phone"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/077_phone/visual/base0.glb",
+                "source_sha256": "d1f6392eba9eb06f63a07645f79edf8b45bfc0468d4df55d17697a31a208736e",
+                "import_method": "visual_mesh_default_pose",
+                "color_override": null,
+                "source_note": "existing repository asset"
+              },
+              "runtime_shader_modules": {},
+              "resolved_path": "${XICLBENCH_TASK_ROOT}/assets/hard_000/models/phone/object.usdc",
+              "catalog_directory": "${XICLBENCH_TASK_ROOT}/assets/hard_000"
+            },
+            "scale": 0.8671621366711157,
+            "size_m": [
+              0.06342965133328594,
+              0.13007432050066736,
+              0.011724541150815896
+            ],
+            "footprint_radius_m": 0.07235787711433454,
+            "position_xyz_m": [
+              0.47594497981884887,
+              0.10110352757131491,
+              0.7650000099092722
+            ],
+            "yaw_deg": 173.93470973851163,
+            "head_bbox_px": [
+              556.2294511820736,
+              155.08626364156035,
+              627.2643974051457,
+              229.99525457987323
+            ],
+            "prim_path": "/World/SharedHardDistractors/item_006",
+            "actual_bounds_world_m": [
+              [
+                0.43753575360653113,
+                0.03307939350365806,
+                0.7650000099092717
+              ],
+              [
+                0.5143542060311659,
+                0.1691276616389717,
+                0.7767245508436664
+              ]
+            ]
+          }
+        ],
+        "catalog": {
+          "path": "/root/autodl-tmp/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/curated_catalog_local.json",
+          "sha256": "9062d19200c4c55308158feb664b48e1f17e8ac5a5f5eab83bfa26f7b39cac70",
+          "schema_version": 1,
+          "snapshot_file": "distractor_catalog.json"
+        },
+        "placement": {
+          "table_bounds_xy": [
+            -0.699999988079071,
+            -0.600000012665987,
+            0.699999988079071,
+            0.5000000111758709
+          ],
+          "tabletop_z": 0.7650000099092722,
+          "protected_regions": [
+            [
+              0.099723005220294,
+              -0.21027614779770373,
+              0.20027644045650958,
+              -0.10972271256148815
+            ],
+            [
+              -0.10027700521051884,
+              -0.21027614779770373,
+              0.00027643002569675487,
+              -0.10972271256148815
+            ],
+            [
+              -0.20027700670063495,
+              -0.21027614779770373,
+              -0.09972357146441936,
+              -0.10972271256148815
+            ],
+            [
+              -0.000277003720402718,
+              -0.21027614779770373,
+              0.10027643151581288,
+              -0.10972271256148815
+            ],
+            [
+              -0.17000000492884523,
+              -0.5349999985446159,
+              0.17000000492884523,
+              -0.3823978420646095
+            ]
+          ]
+        },
+        "perturbations": [
+          "table_appearance",
+          "visual_distractors",
+          "rgb_lighting"
+        ],
+        "distractor_physics": "visual_only_no_collisions",
+        "capture_contract": "shared five RGB + joint/ee_pose/ee_delta + uint16-mm depth Parquet",
+        "placement_policy": "camera_visible_metric_v2",
+        "visual_layout": {
+          "head_camera": {
+            "camera_to_world": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.9063077890410867,
+                -0.422618257442171,
+                -0.34000000357627874
+              ],
+              [
+                0.0,
+                0.422618257442171,
+                0.9063077890410867,
+                1.5149999856948853
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "fx": 488.6661912327498,
+            "fy": 488.6661764064272,
+            "resolution": [
+              640,
+              480
+            ],
+            "prim_path": "/World/envs/env_0/Camera_0/cam_head"
+          },
+          "frame_margin_px": 12,
+          "all_objects_fully_in_head_frame": true,
+          "task_boxes_px": [
+            [
+              389.1160499924034,
+              306.83897480388816,
+              450.9923146495254,
+              366.22127413746483
+            ],
+            [
+              257.78628674951284,
+              306.83897480388816,
+              314.4603862855737,
+              366.22127413746483
+            ],
+            [
+              189.0072958934852,
+              306.83897480388816,
+              250.88359000772795,
+              366.22127413746483
+            ],
+            [
+              325.5392489777173,
+              306.83897480388816,
+              382.2133186690637,
+              366.22127413746483
+            ]
+          ],
+          "projected_bbox_union_fraction": 0.210908203125,
+          "packing_restart": 4,
+          "source_metric_sizes_preserved": true,
+          "workspace_height_aware": true,
+          "footprint_test": "oriented_bbox_4cm_v1",
+          "projection_enclosure": "world_aabb_plus3mm_v1"
+        },
+        "swept_workspace": {
+          "model": "complete_robot_enclosure_union_v1",
+          "point_count": 58887,
+          "sampling_error_m": 0.03299038105676658,
+          "link_radius_m": 0.0,
+          "additional_padding_m": 0.035,
+          "voxel_grid_m": 0.015
+        },
+        "density_contract": {
+          "policy": "visual_density_over_fixed_count_v1",
+          "minimum_bbox_coverage": 0.18,
+          "target_bbox_coverage": 0.25,
+          "count_range": [
+            6,
+            11
+          ]
+        },
+        "plan_sha256": "22cea63d22c5052b0b4534982a03f6a275a9a3134066a2e598637152e1d60606",
+        "applied_table": {
+          "policy": "distinct_table_styles_v1",
+          "seed": 21009,
+          "style": "yellow_white_woven",
+          "kind": "pattern",
+          "base_color_rgb": [
+            0.87,
+            0.69,
+            0.2
+          ],
+          "texture_seed": 324046193,
+          "grain_direction": 1,
+          "roughness": 0.82,
+          "texture_file": "table_texture.png",
+          "physics_modified": false,
+          "pattern_scale_version": "dense_28x22_v2",
+          "table_path": "/World/envs/env_0/Table/material_0122/material_0122_0_7",
+          "mapped_meshes": 1,
+          "verified_geometry_count": 1,
+          "texture_sha256": "c3b23d1faf4fff07a7a195ef9405092c16807ff02ea4794dc31aa180667b2b1a"
+        },
+        "overrides_file": "hard_scene_overrides.usda",
+        "overrides_sha256": "668761a63285dadaa24c585897a345dd8d79509097a96924717d0f3186a49bcb"
+      },
+      "hard_scene_sha256": "19649d3477f6b438ae227e3ca651f81b98c600be7804f20b0a06c52033bc3f27",
+      "layout": {
+        "Geometry": {
+          "camera_stand": [
+            {
+              "category": "camera_stand",
+              "category_idx": 0,
+              "xlim": [
+                0.0,
+                0.0
+              ],
+              "ylim": [
+                -0.47,
+                -0.47
+              ],
+              "zlim": [
+                0.715,
+                0.715
+              ],
+              "qpos": [
+                0.707,
+                -0.707,
+                0.0,
+                0.0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Ground",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "camera_stand",
+              "default_pos": [
+                0.0,
+                -0.47,
+                0.765
+              ],
+              "default_ori": [
+                0.707,
+                -0.707,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "geometry"
+              },
+              "visual": {}
+            }
+          ]
+        },
+        "Articulation": {
+          "SpringButton": [
+            {
+              "category": "SpringButton",
+              "category_idx": 2,
+              "xlim": [
+                0.15,
+                0.15
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button0",
+              "default_pos": [
+                0.15,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            },
+            {
+              "category": "SpringButton",
+              "category_idx": 3,
+              "xlim": [
+                -0.05,
+                -0.05
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button1",
+              "default_pos": [
+                -0.05,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            },
+            {
+              "category": "SpringButton",
+              "category_idx": 5,
+              "xlim": [
+                -0.15,
+                -0.15
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button2",
+              "default_pos": [
+                -0.15,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            },
+            {
+              "category": "SpringButton",
+              "category_idx": 4,
+              "xlim": [
+                0.05,
+                0.05
+              ],
+              "ylim": [
+                -0.16,
+                -0.16
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "button3",
+              "default_pos": [
+                0.05,
+                -0.16,
+                0.7652
+              ],
+              "default_ori": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "articulation",
+                "reset_drive": true
+              },
+              "visual": {}
+            }
+          ]
+        },
+        "Room": {
+          "default": "Simple_Room_nolight",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "default_rot": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "Table": {
+          "default": "material_0122",
+          "scale": [
+            1.4,
+            1.1,
+            0.05
+          ],
+          "default_pos": [
+            0.0,
+            -0.05,
+            0.74
+          ],
+          "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Ground": {
+          "geometry": "cube",
+          "thickness": 0.1,
+          "axis": "Z",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "materials": {
+            "type": "mdl",
+            "default": "material_0564",
+            "random": false
+          },
+          "physics_material": {
+            "static_friction": 1.0,
+            "dynamic_friction": 1.0,
+            "restitution": 0.0,
+            "friction_combine_mode": "multiply",
+            "restitution_combine_mode": "multiply",
+            "compliant_contact_stiffness": 0.0,
+            "compliant_contact_damping": 0.0
+          }
+        },
+        "Background": {
+          "intensity": 1000,
+          "category_name": "brown_photostudio_02_4k.hdr"
+        }
+      },
+      "case_id": 0,
+      "assets": {
+        "button0": "assets/objects/spring_button/00002/object.usdz",
+        "button1": "assets/objects/spring_button/00003/object.usdz",
+        "button2": "assets/objects/spring_button/00005/object.usdz",
+        "button3": "assets/objects/spring_button/00004/object.usdz"
+      },
+      "asset_sha256": {
+        "button0": "0b5e0adeeaa15179b3ab14a56a581c960fe118d4917957b6914e3ecdd7a1330d",
+        "button1": "4be7c9213bff9aceaa5ea385707aeeb7b982bc63bed891a14ad95812e256aecd",
+        "button2": "fa74862917393b24cfb50857a61c402637d97abe16fe5cec5fab1b5d356e1b27",
+        "button3": "c7a5e5d7955980ca1843e72c371aacaadba77c268af6a5b507670ebc7f10a3df"
+      },
+      "instruction": [
+        "Press the red, blue, yellow, and green buttons in that order."
+      ],
+      "sequence_colors": [
+        "red",
+        "blue",
+        "yellow",
+        "green"
+      ],
+      "sequence_labels": [
+        "button0",
+        "button1",
+        "button2",
+        "button3"
+      ],
+      "sequence_model_indices": [
+        2,
+        3,
+        5,
+        4
+      ],
+      "hard_scene_original": {
+        "policy_version": "shared_hard_scene_v5_icl053_room_lighting",
+        "seed": 21009,
+        "split": "hard",
+        "status": "applied",
+        "config": {
+          "table_styles": [
+            "red_white_diamond",
+            "sage_white_woven",
+            "yellow_white_woven",
+            "beige",
+            "purple",
+            "blue"
+          ],
+          "light_intensity_scale": [
+            1.0,
+            1.0
+          ],
+          "light_exposure_ev": [
+            0.0,
+            0.0
+          ],
+          "light_rotation_jitter_deg": 0.0,
+          "distractor_count": [
+            6,
+            11
+          ],
+          "distractor_scale": [
+            0.8,
+            1.2
+          ],
+          "distractor_tags": [],
+          "distractor_asset_ids": [
+            "banana",
+            "bowl_blue",
+            "camera",
+            "ceramic_cup",
+            "eggplant",
+            "headphones",
+            "mango",
+            "mineral_water_bottle",
+            "notebook",
+            "phone",
+            "pink_cup",
+            "pumpkin",
+            "remote_control",
+            "sealed_water_bottle",
+            "tissue_box"
+          ],
+          "clutter_split": "train",
+          "clutter_pool_sha256": "50be81ee755b6a6039f591a5519ed66f4941ed430720c9edbb6eab1e1aa33fc3",
+          "clearance_m": 0.04,
+          "max_placement_attempts": 300,
+          "catalog_path": "/root/autodl-tmp/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/curated_catalog_local.json"
+        },
+        "table": {
+          "policy": "distinct_table_styles_v1",
+          "seed": 21009,
+          "style": "yellow_white_woven",
+          "kind": "pattern",
+          "base_color_rgb": [
+            0.87,
+            0.69,
+            0.2
+          ],
+          "texture_seed": 324046193,
+          "grain_direction": 1,
+          "roughness": 0.82,
+          "texture_file": "table_texture.png",
+          "physics_modified": false,
+          "pattern_scale_version": "dense_28x22_v2"
+        },
+        "lighting": [
+          {
+            "prim_path": "/World/SharedHardICL053Light",
+            "type": "dome",
+            "policy_version": "icl053_dome1000_preserve_room_v3",
+            "color_name": "green",
+            "color_rgb": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "actual_intensity": 1000.0,
+            "actual_exposure_ev": 0.0,
+            "actual_color_rgb": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "actual_enable_color_temperature": false,
+            "texture": "/autodl-fs/data/ouziyi/Assets/Background/brown_photostudio_02_4k.hdr",
+            "texture_sha256": "368251c254a47dc7aaf532a515c0bd9ad3708ce5a3c5bb520b1628bcb9a37bc0",
+            "disabled_native_lights": [
+              {
+                "prim_path": "/World/background",
+                "base_intensity": 1000.0,
+                "base_active": true
+              }
+            ],
+            "preserved_native_lights": [
+              {
+                "prim_path": "/World/envs/env_0/Rooms/Simple_Room_nolight/Simple_Room_nolight_0_6/simple_room/RectLight",
+                "type": "RectLight",
+                "intensity": 15000.0,
+                "exposure_ev": 1.0,
+                "color_rgb": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              }
+            ]
+          }
+        ],
+        "lighting_profile": "icl053_dome1000_preserve_room_v3",
+        "lighting_generalization": {
+          "episode_index": 0,
+          "enabled": true,
+          "color_name": "green",
+          "color_rgb": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "batch_seed": 0,
+          "policy_version": "hard75_rgb_half_v1",
+          "schedule_sha256": "8a65ce93fe18ffa15f5b7b45c91bc8a329b875e7ba8ffe7b714e30558cc6ae91"
+        },
+        "distractors": [
+          {
+            "asset": {
+              "id": "headphones",
+              "label_zh": "\u8033\u673a",
+              "kind": "usd",
+              "path": "models/headphones/object.usda",
+              "size_m": [
+                0.18811490375091688,
+                0.08455211714338998,
+                0.2
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "ed05159932d2789b31586ae6207f4fd3ef227ac67afe725a6ac18cd4efc879e3",
+              "dependencies": {
+                "models/headphones/source.usdz": "785a0d4b827f7004f5a57e6cb2851e13285756ca9ce128066801bd4cb340df17"
+              },
+              "tags": [
+                "train",
+                "curated",
+                "headphones"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T11_plug_in_charger/assets/hard/distractors/models/headphones/object.usdc",
+                "source_sha256": "4c06da05ac86c343b903d36b1c88527be5b2a0a8df72e5baf82b6df71c608b70",
+                "import_method": "original_usd_material_graph_package_v2",
+                "color_override": null,
+                "source_note": "existing repository asset",
+                "recipe_sha256": "43fd0e0a687e73c69cec1f7b93a20e49ea95e28de119c1b6d9887980255a6783"
+              },
+              "runtime_shader_modules": {},
+              "resolved_path": "/root/autodl-tmp/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/headphones/object.usda",
+              "catalog_directory": "/root/autodl-tmp/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107"
+            },
+            "scale": 0.8854184499223253,
+            "size_m": [
+              0.16656040648642426,
+              0.07486400449875122,
+              0.17708368998446508
+            ],
+            "footprint_radius_m": 0.09130578866987558,
+            "position_xyz_m": [
+              0.20897031769774355,
+              0.22710195977327197,
+              0.7650000099092722
+            ],
+            "yaw_deg": 124.26537253064333,
+            "head_bbox_px": [
+              385.1362791275303,
+              20.495263680188344,
+              517.5279233460428,
+              178.26173517080326
+            ],
+            "prim_path": "/World/SharedHardDistractors/item_000",
+            "actual_bounds_world_m": [
+              [
+                0.13114608359548258,
+                0.13720075833987536,
+                0.7650000099092722
+              ],
+              [
+                0.28679455180000424,
+                0.3170031612066682,
+                0.9420837021990058
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "mineral_water_bottle",
+              "label_zh": "\u77ff\u6cc9\u6c34\u74f6",
+              "kind": "usd",
+              "path": "models/mineral_water_bottle/object.usda",
+              "size_m": [
+                0.06363636723160357,
+                0.06363636723160357,
+                0.2
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "08d970207b1e1349653aa02c5e85085742dfed7b46e82e390387b285c0740400",
+              "dependencies": {
+                "models/mineral_water_bottle/source.usdz": "fec2193e0d35035440727001293b27dfdbef10feb715dde46811ef29d4e3f19e"
+              },
+              "tags": [
+                "train",
+                "curated",
+                "mineral_water_bottle"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/ICL060_put_bottles_into_dustbin/assets/usd/bottle_left.usda",
+                "source_sha256": "d446bfd3b441332b038ff84fd84d15d045691bc18ba999a16a2786ed44d6b114",
+                "import_method": "original_usd_material_graph_package_v2",
+                "color_override": null,
+                "source_note": "Existing neutral PET water bottle variant; no mineral-water brand reconstruction",
+                "recipe_sha256": "a4559b2246ae537e0232545b6707f0c555157ef87f3f903070c3d153e6edb354"
+              },
+              "runtime_shader_modules": {},
+              "resolved_path": "/root/autodl-tmp/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/mineral_water_bottle/object.usda",
+              "catalog_directory": "/root/autodl-tmp/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107"
+            },
+            "scale": 0.9364842488475108,
+            "size_m": [
+              0.05959445556627262,
+              0.05959445556627262,
+              0.18729684976950217
+            ],
+            "footprint_radius_m": 0.04213964365203176,
+            "position_xyz_m": [
+              0.40026850553254123,
+              0.2646711257636475,
+              0.7650000099092722
+            ],
+            "yaw_deg": 15.229578009196388,
+            "head_bbox_px": [
+              504.61639098644497,
+              22.258716376300043,
+              608.0892512431465,
+              137.1412563973281
+            ],
+            "prim_path": "/World/SharedHardDistractors/item_001",
+            "actual_bounds_world_m": [
+              [
+                0.3636903722338422,
+                0.22809299246494863,
+                0.7650000125774946
+              ],
+              [
+                0.43684663883124003,
+                0.3012492590623464,
+                0.9522968626907268
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "pink_cup",
+              "label_zh": "\u7c89\u8272\u676f\u5b50",
+              "kind": "usd",
+              "path": "models/pink_cup/object.usda",
+              "size_m": [
+                0.07000000186264518,
+                0.07000000186264518,
+                0.12
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "1fec01c011812dca843894675414700c9b5781902f15e3ed2017ad6f87925dfc",
+              "dependencies": {
+                "models/pink_cup/source.usdz": "ae9ecbe6ebc5c0c68f9acb5065c3df8eebd569a6f818775c8e58e7c58bd2c8c9"
+              },
+              "tags": [
+                "train",
+                "curated",
+                "pink_cup"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/purple_tumbler/object.usda",
+                "source_sha256": "08369ca775a9cf2f184c35ee20047a7c4373ab0dffc7ab095080df44f60913e4",
+                "import_method": "original_usd_material_graph_package_v2",
+                "color_override": null,
+                "source_note": "Existing repository procedural semantic mesh",
+                "recipe_sha256": "08fbc4c732f47491a6ae22a300ea6bd8a2f12860a0d1fc14549b4b9fcff78a64"
+              },
+              "runtime_shader_modules": {},
+              "resolved_path": "/root/autodl-tmp/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/pink_cup/object.usda",
+              "catalog_directory": "/root/autodl-tmp/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107"
+            },
+            "scale": 0.8977456956491074,
+            "size_m": [
+              0.06284220036761921,
+              0.06284220036761921,
+              0.10772948347789289
+            ],
+            "footprint_radius_m": 0.044436146024627296,
+            "position_xyz_m": [
+              0.04923047280228332,
+              0.18772202748331746,
+              0.7650000099092722
+            ],
+            "yaw_deg": 71.52295268807671,
+            "head_bbox_px": [
+              323.4239255192926,
+              92.9695681392966,
+              377.31311090668504,
+              173.20720964504113
+            ],
+            "prim_path": "/World/SharedHardDistractors/item_002",
+            "actual_bounds_world_m": [
+              [
+                0.009470985711214828,
+                0.14796254039224876,
+                0.7650000099092713
+              ],
+              [
+                0.08898995989335175,
+                0.2274815145743856,
+                0.8727294877679008
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "ceramic_cup",
+              "label_zh": "\u9676\u74f7\u676f",
+              "kind": "usd",
+              "path": "models/ceramic_cup/object.usda",
+              "size_m": [
+                0.12,
+                0.09514494824979482,
+                0.06152471739086398
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "0624d11481d51c6c48bc340a771af7f76930e6d77e456f38e2280785be037b7f",
+              "dependencies": {
+                "models/ceramic_cup/source.usdz": "899efbe9d6720e73dc3e2d1d572e0a3c3478094519067c44a489461fed1a1696"
+              },
+              "tags": [
+                "train",
+                "curated",
+                "ceramic_cup"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T02_hanging_mug/assets/t02_usd_bundle/assets/mug/00000/object.usdz",
+                "source_sha256": "899efbe9d6720e73dc3e2d1d572e0a3c3478094519067c44a489461fed1a1696",
+                "import_method": "original_usd_material_graph_package_v2",
+                "color_override": null,
+                "source_note": "existing repository asset",
+                "recipe_sha256": "808fdb780e16bab14a5789c8887e16356e85dd9a809b5964e0fa2dc564a4e66a"
+              },
+              "runtime_shader_modules": {},
+              "resolved_path": "/root/autodl-tmp/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/ceramic_cup/object.usda",
+              "catalog_directory": "/root/autodl-tmp/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107"
+            },
+            "scale": 1.0635284461308006,
+            "size_m": [
+              0.12762341353569606,
+              0.10118935896929972,
+              0.06543328708534221
+            ],
+            "footprint_radius_m": 0.0814355911919369,
+            "position_xyz_m": [
+              -0.06441071912054297,
+              0.2883934759475497,
+              0.7650000099092722
+            ],
+            "yaw_deg": -152.78484304776276,
+            "head_bbox_px": [
+              235.3849022837499,
+              52.50305168824704,
+              330.6132302857797,
+              143.1958276393475
+            ],
+            "prim_path": "/World/SharedHardDistractors/item_003",
+            "actual_bounds_world_m": [
+              [
+                -0.1442968058442369,
+                0.21421664467337467,
+                0.7650000088012873
+              ],
+              [
+                0.01547536760685438,
+                0.36257030722581046,
+                0.8304332964051433
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "pumpkin",
+              "label_zh": "\u5357\u74dc",
+              "kind": "usd",
+              "path": "models/pumpkin/object.usda",
+              "size_m": [
+                0.09,
+                0.09,
+                0.0692307728017577
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "a99a0b0a0b949a9df6dd21ebfe6379a16b53bbea27a694b99de750073bdc5bc9",
+              "dependencies": {
+                "models/pumpkin/source.usdz": "49b894b64b0f67332e9364827b42042eb46e135d87f6ffb0299278784958eef9"
+              },
+              "tags": [
+                "train",
+                "curated",
+                "pumpkin"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/orange_lobed_fruit/object.usda",
+                "source_sha256": "15f4f8ce3570daca5f6c721370c472ad05b366d51464b6ddb5c468913c4bc145",
+                "import_method": "original_usd_material_graph_package_v2",
+                "color_override": null,
+                "source_note": "Existing repository procedural semantic mesh",
+                "recipe_sha256": "b6846e2bb7263a869fd40924bdd50193054ef7cd79e74d6f1e4b6bd8366647d8"
+              },
+              "runtime_shader_modules": {},
+              "resolved_path": "/root/autodl-tmp/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/pumpkin/object.usda",
+              "catalog_directory": "/root/autodl-tmp/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107"
+            },
+            "scale": 0.9229403851474525,
+            "size_m": [
+              0.08306463466327071,
+              0.08306463466327071,
+              0.06389587611371003
+            ],
+            "footprint_radius_m": 0.05873556644718188,
+            "position_xyz_m": [
+              -0.2595956897474681,
+              0.2469759469010655,
+              0.7650000099092722
+            ],
+            "yaw_deg": 40.28691628990052,
+            "head_bbox_px": [
+              133.44076040438722,
+              76.38103611398932,
+              218.81624329949983,
+              154.65160764040004
+            ],
+            "prim_path": "/World/SharedHardDistractors/item_004",
+            "actual_bounds_world_m": [
+              [
+                -0.3181326492153843,
+                0.18843898743314924,
+                0.7650000099092726
+              ],
+              [
+                -0.20105873027955165,
+                0.3055129063689818,
+                0.8288958845601074
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "mango",
+              "label_zh": "\u8292\u679c",
+              "kind": "usd",
+              "path": "models/mango/object.usda",
+              "size_m": [
+                0.1,
+                0.06499999664723878,
+                0.05499999888241293
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "99b6d214ba0ea4dedff9d9035d341b550f7afc05a83e18af49fa62abb5001603",
+              "dependencies": {
+                "models/mango/source.usdz": "dcfd302c749ec1a893985aaa171fc70a4062a690acc6476a991435d4424c5531"
+              },
+              "tags": [
+                "train",
+                "curated",
+                "mango"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/mango_red_yellow/object.usda",
+                "source_sha256": "4eedc2210e12ce05377ed2cdda651fb200f4fbd074f487bb742856689e89679b",
+                "import_method": "original_usd_material_graph_package_v2",
+                "color_override": null,
+                "source_note": "Existing repository procedural semantic mesh",
+                "recipe_sha256": "d151f9dec831ed32addc56b9ba00c13653fcdb571920d3ab37add44759c9f0a0"
+              },
+              "runtime_shader_modules": {},
+              "resolved_path": "/root/autodl-tmp/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/mango/object.usda",
+              "catalog_directory": "/root/autodl-tmp/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107"
+            },
+            "scale": 1.0583200302288107,
+            "size_m": [
+              0.10583200302288108,
+              0.06879079841657834,
+              0.05820760047981981
+            ],
+            "footprint_radius_m": 0.06311217555001852,
+            "position_xyz_m": [
+              -0.4196595877020606,
+              0.1981263660840954,
+              0.7650000099092722
+            ],
+            "yaw_deg": 118.37887956670994,
+            "head_bbox_px": [
+              36.42376993158899,
+              97.57699540351885,
+              131.74739154571284,
+              179.19702772622333
+            ],
+            "prim_path": "/World/SharedHardDistractors/item_005",
+            "actual_bounds_world_m": [
+              [
+                -0.47507245474653403,
+                0.1352214738662074,
+                0.7650000099092722
+              ],
+              [
+                -0.3642467206575871,
+                0.2610312583019833,
+                0.8232076120947838
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "phone",
+              "label_zh": "\u624b\u673a",
+              "kind": "usd",
+              "path": "models/phone/object.usdc",
+              "size_m": [
+                0.0731462418052307,
+                0.15,
+                0.013520587044799217
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "0c9862885e4a7df9b1b927a3b95dfec7926e752881dca22b0a9ec782cd098249",
+              "dependencies": {
+                "models/phone/texture_000.png": "4b86801e1784d3f98f75c6b503443de37567229e3cb203638e1cfb4d4d673101",
+                "models/phone/metallicRoughnessTexture_000.png": "4d0b0a12acef121567b75de14bedb784eecdfe4e42783ff944f542a556c31a1e",
+                "models/phone/normalTexture_000.png": "907e5d79a004fb464dbde60e4d757443e5da8a4066c78bf04631089717226764"
+              },
+              "tags": [
+                "train",
+                "curated",
+                "phone"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/077_phone/visual/base0.glb",
+                "source_sha256": "d1f6392eba9eb06f63a07645f79edf8b45bfc0468d4df55d17697a31a208736e",
+                "import_method": "visual_mesh_default_pose",
+                "color_override": null,
+                "source_note": "existing repository asset"
+              },
+              "runtime_shader_modules": {},
+              "resolved_path": "/root/autodl-tmp/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/phone/object.usdc",
+              "catalog_directory": "/root/autodl-tmp/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107"
+            },
+            "scale": 0.8671621366711157,
+            "size_m": [
+              0.06342965133328594,
+              0.13007432050066736,
+              0.011724541150815896
+            ],
+            "footprint_radius_m": 0.07235787711433454,
+            "position_xyz_m": [
+              0.47594497981884887,
+              0.10110352757131491,
+              0.7650000099092722
+            ],
+            "yaw_deg": 173.93470973851163,
+            "head_bbox_px": [
+              556.2294511820736,
+              155.08626364156035,
+              627.2643974051457,
+              229.99525457987323
+            ],
+            "prim_path": "/World/SharedHardDistractors/item_006",
+            "actual_bounds_world_m": [
+              [
+                0.43753575360653113,
+                0.03307939350365806,
+                0.7650000099092717
+              ],
+              [
+                0.5143542060311659,
+                0.1691276616389717,
+                0.7767245508436664
+              ]
+            ]
+          }
+        ],
+        "catalog": {
+          "path": "/root/autodl-tmp/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/curated_catalog_local.json",
+          "sha256": "9062d19200c4c55308158feb664b48e1f17e8ac5a5f5eab83bfa26f7b39cac70",
+          "schema_version": 1,
+          "snapshot_file": "distractor_catalog.json"
+        },
+        "placement": {
+          "table_bounds_xy": [
+            -0.699999988079071,
+            -0.600000012665987,
+            0.699999988079071,
+            0.5000000111758709
+          ],
+          "tabletop_z": 0.7650000099092722,
+          "protected_regions": [
+            [
+              0.099723005220294,
+              -0.21027614779770373,
+              0.20027644045650958,
+              -0.10972271256148815
+            ],
+            [
+              -0.10027700521051884,
+              -0.21027614779770373,
+              0.00027643002569675487,
+              -0.10972271256148815
+            ],
+            [
+              -0.20027700670063495,
+              -0.21027614779770373,
+              -0.09972357146441936,
+              -0.10972271256148815
+            ],
+            [
+              -0.000277003720402718,
+              -0.21027614779770373,
+              0.10027643151581288,
+              -0.10972271256148815
+            ],
+            [
+              -0.17000000492884523,
+              -0.5349999985446159,
+              0.17000000492884523,
+              -0.3823978420646095
+            ]
+          ]
+        },
+        "perturbations": [
+          "table_appearance",
+          "visual_distractors",
+          "rgb_lighting"
+        ],
+        "distractor_physics": "visual_only_no_collisions",
+        "capture_contract": "shared five RGB + joint/ee_pose/ee_delta + uint16-mm depth Parquet",
+        "placement_policy": "camera_visible_metric_v2",
+        "visual_layout": {
+          "head_camera": {
+            "camera_to_world": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.9063077890410867,
+                -0.422618257442171,
+                -0.34000000357627874
+              ],
+              [
+                0.0,
+                0.422618257442171,
+                0.9063077890410867,
+                1.5149999856948853
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "fx": 488.6661912327498,
+            "fy": 488.6661764064272,
+            "resolution": [
+              640,
+              480
+            ],
+            "prim_path": "/World/envs/env_0/Camera_0/cam_head"
+          },
+          "frame_margin_px": 12,
+          "all_objects_fully_in_head_frame": true,
+          "task_boxes_px": [
+            [
+              389.1160499924034,
+              306.83897480388816,
+              450.9923146495254,
+              366.22127413746483
+            ],
+            [
+              257.78628674951284,
+              306.83897480388816,
+              314.4603862855737,
+              366.22127413746483
+            ],
+            [
+              189.0072958934852,
+              306.83897480388816,
+              250.88359000772795,
+              366.22127413746483
+            ],
+            [
+              325.5392489777173,
+              306.83897480388816,
+              382.2133186690637,
+              366.22127413746483
+            ]
+          ],
+          "projected_bbox_union_fraction": 0.210908203125,
+          "packing_restart": 4,
+          "source_metric_sizes_preserved": true,
+          "workspace_height_aware": true,
+          "footprint_test": "oriented_bbox_4cm_v1",
+          "projection_enclosure": "world_aabb_plus3mm_v1"
+        },
+        "swept_workspace": {
+          "model": "complete_robot_enclosure_union_v1",
+          "point_count": 58887,
+          "sampling_error_m": 0.03299038105676658,
+          "link_radius_m": 0.0,
+          "additional_padding_m": 0.035,
+          "voxel_grid_m": 0.015
+        },
+        "density_contract": {
+          "policy": "visual_density_over_fixed_count_v1",
+          "minimum_bbox_coverage": 0.18,
+          "target_bbox_coverage": 0.25,
+          "count_range": [
+            6,
+            11
+          ]
+        },
+        "plan_sha256": "22cea63d22c5052b0b4534982a03f6a275a9a3134066a2e598637152e1d60606",
+        "applied_table": {
+          "policy": "distinct_table_styles_v1",
+          "seed": 21009,
+          "style": "yellow_white_woven",
+          "kind": "pattern",
+          "base_color_rgb": [
+            0.87,
+            0.69,
+            0.2
+          ],
+          "texture_seed": 324046193,
+          "grain_direction": 1,
+          "roughness": 0.82,
+          "texture_file": "table_texture.png",
+          "physics_modified": false,
+          "pattern_scale_version": "dense_28x22_v2",
+          "table_path": "/World/envs/env_0/Table/material_0122/material_0122_0_7",
+          "mapped_meshes": 1,
+          "verified_geometry_count": 1,
+          "texture_sha256": "c3b23d1faf4fff07a7a195ef9405092c16807ff02ea4794dc31aa180667b2b1a"
+        },
+        "overrides_file": "hard_scene_overrides.usda",
+        "overrides_sha256": "668761a63285dadaa24c585897a345dd8d79509097a96924717d0f3186a49bcb"
+      },
+      "source_evidence": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL020_press_button_sequence/source/x5/hard/episode000",
+      "source_video_duration_s": 23.466666,
+      "duration_limit_s": 27.466666,
+      "source_fresh_sha256": {
+        "result.json": "4ddc912f1cd0f73f5925b08dcd1a6352ff04e390bee04586b5d543ebea784a01",
+        "source_layout.json": "d216e6da06e101298ee64b854efe0b51b0c82c790e2c9f4fd2fc457bd128ce0d",
+        "hard_scene.json": "19649d3477f6b438ae227e3ca651f81b98c600be7804f20b0a06c52033bc3f27"
+      }
+    }
+  ],
+  "source": "/nas/ouziyi/datasets/sim_franka/ICL020_press_button_sequence/hard/episode000/source_correspondence.json",
+  "source_sha256": "9c3a7d9ff7da668cf4c01611ecde330cd23a3d33581a0a9729e5fea4da5970fd"
+}

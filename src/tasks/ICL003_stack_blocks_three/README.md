@@ -21,3 +21,19 @@ See [the source inventory](../../../docs/franka-sources.md) for the selection po
 - hard `sim_franka/ICL003_stack_blocks_three/hard/episode001/code_snapshot.tar.gz` → `variants/hard`.
 
 These are source candidates. Check local dependencies, assets, and launch paths before running collection or policy evaluation.
+
+## Franka Hard sample
+
+The registered Hard example is original case001. It passed a fresh395-frame
+rollout with seven Parquet streams, five fully decoded videos and normal
+process exit.
+
+```bash
+python scripts/collect.py --robot franka --task ICL003 --split hard --start-episode 1 --gpu 0
+```
+
+The recovered source assets and dependency manifest are under
+`assets/hard_001/`. Geometry, object poses and table material attributes are
+preserved. An outer transform matches the visual table to the shared physical
+table. Three missing phone textures use the material's authored fallback values.
+Original and imported hashes are recorded in the asset manifest.

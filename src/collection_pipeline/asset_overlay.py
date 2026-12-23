@@ -3,10 +3,11 @@ import os
 from pathlib import Path
 
 
-def reference_overlay(source, destination):
+def reference_overlay(source, destination, *, writable_dirs=()):
     source, destination = Path(source), Path(destination)
     mutable = {'Object', 'Object/RoboDojo', 'Object/RoboDojo/Rigid', 'Object/RoboDojo/Geometry',
                'Object/RoboDojo/Rigid/block', 'Object/RoboDojo/Geometry/reference_clutter'}
+    mutable.update(writable_dirs)
     def link_tree(base, target, relative=''):
         target.mkdir(parents=True, exist_ok=True)
         for entry in base.iterdir():

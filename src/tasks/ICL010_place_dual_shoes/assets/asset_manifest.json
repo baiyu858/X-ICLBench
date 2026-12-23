@@ -1,0 +1,25 @@
+{
+  "source": "/data0/kangning/workspace/franka_release_review_20261213/source/workspace/franka_validation_kn/native_tasks/icl010/assets",
+  "files": {
+    "assets/left.usda": {
+      "sha256": "a6b116b8059b688c39aeb15b388fb37ba2f7fb5821988050b02380a709de5395",
+      "bytes": 1393782
+    },
+    "assets/right.usda": {
+      "sha256": "cb3717b73bab15cb770d514c19a5b26f72518b1fe43abbf7dee54c2278626035",
+      "bytes": 1396910
+    },
+    "assets/base_color.png": {
+      "sha256": "8a73c730b9b9003ba8dae433c27ef9951c158b8b9b7e4500721a4006da0e4cec",
+      "bytes": 4058670
+    },
+    "assets/pair_metadata.json": {
+      "sha256": "456fbf092e641695ff58ddba84f166c9e3bdb255f7015fd80044c2b5c099b5bd",
+      "bytes": 1563
+    },
+    "assets/SOURCE_LICENSE.txt": {
+      "sha256": "a5eb163b7f8736fea910c4e41a25a01c034d4ce4f29dec7ac1394260952aa144",
+      "bytes": 1470
+    }
+  }
+}

@@ -1,0 +1,871 @@
+{
+  "task": "ICL003_stack_blocks_three",
+  "native_task": "stack_blocks",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "rows": [
+    {
+      "split": "hard",
+      "source_name": "episode001",
+      "source_episode": "/nas/ouziyi/datasets/sim/ICL003_stack_blocks_three/hard/episode001",
+      "delivery_episode": "episode001",
+      "episode_id": 1,
+      "case_id": 1,
+      "source_head_video": "/nas/ouziyi/datasets/sim/ICL003_stack_blocks_three/hard/episode001/video.mp4",
+      "source_duration_s": 38.63333333333333,
+      "duration_limit_s": 42.63333333333333,
+      "layout": {
+        "Rigid": {
+          "block": [
+            {
+              "category": "block",
+              "category_idx": 92024,
+              "group": "size1",
+              "xlim": [
+                -0.45,
+                0.45
+              ],
+              "ylim": [
+                -0.25,
+                0.0
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "block_0",
+              "default_pos": [
+                -0.042668284951422275,
+                0.03298589474282888,
+                0.7883491813363075
+              ],
+              "default_ori": [
+                0.827242542906427,
+                0,
+                0,
+                0.5618449743529867
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "rigid",
+                "mass": 0.25
+              },
+              "visual": {}
+            },
+            {
+              "category": "block",
+              "category_idx": 92025,
+              "group": "size1",
+              "xlim": [
+                -0.45,
+                0.45
+              ],
+              "ylim": [
+                -0.25,
+                0.0
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "block_1",
+              "default_pos": [
+                0.11407893764592551,
+                -0.08862059734424717,
+                0.7883836538230216
+              ],
+              "default_ori": [
+                0.9766505909740768,
+                0,
+                0,
+                0.214833943197965
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "rigid",
+                "mass": 0.25
+              },
+              "visual": {}
+            },
+            {
+              "category": "block",
+              "category_idx": 92026,
+              "group": "size1",
+              "xlim": [
+                -0.45,
+                0.45
+              ],
+              "ylim": [
+                -0.25,
+                0.0
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "block_2",
+              "default_pos": [
+                -0.1173450075917613,
+                -0.1331677609396976,
+                0.7896562376876353
+              ],
+              "default_ori": [
+                -0.5228219810902062,
+                0,
+                0,
+                -0.8524418901537583
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "rigid",
+                "mass": 0.25
+              },
+              "visual": {}
+            }
+          ]
+        },
+        "Geometry": {
+          "camera_stand": [
+            {
+              "category": "camera_stand",
+              "category_idx": 0,
+              "group": null,
+              "xlim": [
+                0.0,
+                0.0
+              ],
+              "ylim": [
+                -0.47,
+                -0.47
+              ],
+              "zlim": [
+                0.715,
+                0.715
+              ],
+              "qpos": [
+                0.707,
+                -0.707,
+                0.0,
+                0.0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Ground",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "camera_stand",
+              "default_pos": [
+                0.0,
+                -0.47,
+                0.765
+              ],
+              "default_ori": [
+                0.707,
+                -0.707,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "geometry"
+              },
+              "visual": {}
+            }
+          ],
+          "reference_clutter": [
+            {
+              "category": "reference_clutter",
+              "category_idx": 92020,
+              "group": "size1",
+              "xlim": [
+                -0.45,
+                0.45
+              ],
+              "ylim": [
+                -0.25,
+                0.0
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "mug",
+              "default_pos": [
+                -0.38986538540026344,
+                0.23341835008910794,
+                0.8264430842930542
+              ],
+              "default_ori": [
+                0.49763705075095305,
+                0,
+                0,
+                -0.8673853617164019
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "geometry",
+                "collision": true
+              },
+              "visual": {}
+            },
+            {
+              "category": "reference_clutter",
+              "category_idx": 92021,
+              "group": "size1",
+              "xlim": [
+                -0.45,
+                0.45
+              ],
+              "ylim": [
+                -0.25,
+                0.0
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "ballpoint_pen",
+              "default_pos": [
+                -0.4032386648304187,
+                0.07907011555212332,
+                0.7729138079488573
+              ],
+              "default_ori": [
+                0.8882273099748773,
+                0,
+                0,
+                0.4594042292086494
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "geometry",
+                "collision": true
+              },
+              "visual": {}
+            },
+            {
+              "category": "reference_clutter",
+              "category_idx": 92022,
+              "group": "size1",
+              "xlim": [
+                -0.45,
+                0.45
+              ],
+              "ylim": [
+                -0.25,
+                0.0
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "notebook",
+              "default_pos": [
+                0.254335813365062,
+                0.22555501068848915,
+                0.778222101585581
+              ],
+              "default_ori": [
+                -0.6085017201190936,
+                0,
+                0,
+                0.7935525544109251
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "geometry",
+                "collision": true
+              },
+              "visual": {}
+            },
+            {
+              "category": "reference_clutter",
+              "category_idx": 92023,
+              "group": "size1",
+              "xlim": [
+                -0.45,
+                0.45
+              ],
+              "ylim": [
+                -0.25,
+                0.0
+              ],
+              "zlim": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.01,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "phone",
+              "default_pos": [
+                0.42440491089205035,
+                0.04512519914691671,
+                0.7733510158288184
+              ],
+              "default_ori": [
+                0.7634514397150512,
+                0,
+                0,
+                -0.6458652329991261
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "geometry",
+                "collision": true
+              },
+              "visual": {}
+            }
+          ]
+        },
+        "Room": {
+          "default": "Simple_Room_nolight",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "default_rot": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "Table": {
+          "default": "material_0122",
+          "scale": [
+            1.4,
+            1.1,
+            0.05
+          ],
+          "default_pos": [
+            0.0,
+            -0.05,
+            0.74
+          ],
+          "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Ground": {
+          "geometry": "cube",
+          "thickness": 0.1,
+          "axis": "Z",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "materials": {
+            "type": "mdl",
+            "default": "material_0564",
+            "random": false
+          },
+          "physics_material": {
+            "static_friction": 1.0,
+            "dynamic_friction": 1.0,
+            "restitution": 0.0,
+            "friction_combine_mode": "multiply",
+            "restitution_combine_mode": "multiply",
+            "compliant_contact_stiffness": 0.0,
+            "compliant_contact_damping": 0.0
+          }
+        },
+        "Background": {
+          "intensity": 1000,
+          "category_name": "brown_photostudio_02_4k.hdr"
+        }
+      },
+      "existing_path": "/nas/ouziyi/datasets/sim_franka/ICL003_stack_blocks_three/hard/episode001",
+      "status": "requires_recollection",
+      "issues": [
+        "legacy_codec_profile244_and_optional_public_envelope; normalize and revalidate without re-simulation"
+      ],
+      "existing_video_measurements": [
+        {
+          "kind": "sim_franka",
+          "split": "hard",
+          "source_name": "episode001",
+          "path": "/nas/ouziyi/datasets/sim_franka/ICL003_stack_blocks_three/hard/episode001/video.mp4",
+          "size": 8435166,
+          "movie": {
+            "timescale": 1000,
+            "duration_ticks": 13900,
+            "duration_s": 13.9
+          },
+          "video": {
+            "timescale": 15360,
+            "duration_ticks": 213504,
+            "duration_s": 13.9,
+            "handler": "vide",
+            "sample_count": 417,
+            "sample_duration_ticks": 213504,
+            "stts": [
+              [
+                417,
+                512
+              ]
+            ]
+          },
+          "actual_duration_s": 13.9,
+          "video_media_duration_s": 13.9,
+          "moov_sha256": "062f05b2f358575f9a2dd9f4a657b4caa84b9e719b0d008e68986f447934c015",
+          "measured_unix": 1795501294.8295016,
+          "method": "read_only_actual_MP4_mvhd_mdhd_stts"
+        },
+        {
+          "kind": "sim_franka",
+          "split": "hard",
+          "source_name": "episode001",
+          "path": "/nas/ouziyi/datasets/sim_franka/ICL003_stack_blocks_three/hard/episode001/video_left_front.mp4",
+          "size": 8362374,
+          "movie": {
+            "timescale": 1000,
+            "duration_ticks": 13900,
+            "duration_s": 13.9
+          },
+          "video": {
+            "timescale": 15360,
+            "duration_ticks": 213504,
+            "duration_s": 13.9,
+            "handler": "vide",
+            "sample_count": 417,
+            "sample_duration_ticks": 213504,
+            "stts": [
+              [
+                417,
+                512
+              ]
+            ]
+          },
+          "actual_duration_s": 13.9,
+          "video_media_duration_s": 13.9,
+          "moov_sha256": "22467cac2e8746b77bb5875ff67705d84f11cfdbb0ed9674c8efa4e6a1e0e2c5",
+          "measured_unix": 1795501294.8295653,
+          "method": "read_only_actual_MP4_mvhd_mdhd_stts"
+        },
+        {
+          "kind": "sim_franka",
+          "split": "hard",
+          "source_name": "episode001",
+          "path": "/nas/ouziyi/datasets/sim_franka/ICL003_stack_blocks_three/hard/episode001/video_left_wrist.mp4",
+          "size": 21223932,
+          "movie": {
+            "timescale": 1000,
+            "duration_ticks": 13900,
+            "duration_s": 13.9
+          },
+          "video": {
+            "timescale": 15360,
+            "duration_ticks": 213504,
+            "duration_s": 13.9,
+            "handler": "vide",
+            "sample_count": 417,
+            "sample_duration_ticks": 213504,
+            "stts": [
+              [
+                417,
+                512
+              ]
+            ]
+          },
+          "actual_duration_s": 13.9,
+          "video_media_duration_s": 13.9,
+          "moov_sha256": "15d5a68605f8360cac728c0d9fcda1d9de6988ef3aeb2e0210106db9bb1fd1a4",
+          "measured_unix": 1795501294.8296156,
+          "method": "read_only_actual_MP4_mvhd_mdhd_stts"
+        },
+        {
+          "kind": "sim_franka",
+          "split": "hard",
+          "source_name": "episode001",
+          "path": "/nas/ouziyi/datasets/sim_franka/ICL003_stack_blocks_three/hard/episode001/video_right_front.mp4",
+          "size": 7024694,
+          "movie": {
+            "timescale": 1000,
+            "duration_ticks": 13900,
+            "duration_s": 13.9
+          },
+          "video": {
+            "timescale": 15360,
+            "duration_ticks": 213504,
+            "duration_s": 13.9,
+            "handler": "vide",
+            "sample_count": 417,
+            "sample_duration_ticks": 213504,
+            "stts": [
+              [
+                417,
+                512
+              ]
+            ]
+          },
+          "actual_duration_s": 13.9,
+          "video_media_duration_s": 13.9,
+          "moov_sha256": "56a11668052ce6396d422677d32689104444ef1b3a5f46f1a5a06464c12d0f10",
+          "measured_unix": 1795501294.829664,
+          "method": "read_only_actual_MP4_mvhd_mdhd_stts"
+        },
+        {
+          "kind": "sim_franka",
+          "split": "hard",
+          "source_name": "episode001",
+          "path": "/nas/ouziyi/datasets/sim_franka/ICL003_stack_blocks_three/hard/episode001/video_right_wrist.mp4",
+          "size": 6803433,
+          "movie": {
+            "timescale": 1000,
+            "duration_ticks": 13900,
+            "duration_s": 13.9
+          },
+          "video": {
+            "timescale": 15360,
+            "duration_ticks": 213504,
+            "duration_s": 13.9,
+            "handler": "vide",
+            "sample_count": 417,
+            "sample_duration_ticks": 213504,
+            "stts": [
+              [
+                417,
+                512
+              ]
+            ]
+          },
+          "actual_duration_s": 13.9,
+          "video_media_duration_s": 13.9,
+          "moov_sha256": "48e35a6fcd5b3999b0fb33d51915d7877941b6328bbc73231ae92f78be68cd60",
+          "measured_unix": 1795501294.8297076,
+          "method": "read_only_actual_MP4_mvhd_mdhd_stts"
+        }
+      ],
+      "assets": {
+        "block_0": "assets/hard_001/8ac336b7653e9671/object.usd",
+        "block_1": "assets/hard_001/ecba218688eb94a0/object.usd",
+        "block_2": "assets/hard_001/c63d0ee84fb26bcb/object.usd",
+        "mug": "assets/hard_001/aea990a9800b37ee/object.usd",
+        "ballpoint_pen": "assets/hard_001/e837242c852b2354/object.usd",
+        "notebook": "assets/hard_001/14b8380786fb399c/object.usd",
+        "phone": "assets/hard_001/e1e2b8bf62a5e116/object.usd"
+      },
+      "asset_sha256": {
+        "block_0": "be52420a75007b606963ff0c834127ea3b47251f304df275d947f17beb377f9c",
+        "block_1": "8515b65ca6eaca362b9999c6a0ffc0ae01dcde00581cd3d9a05d456f149bf955",
+        "block_2": "123462ead87e8e0489a4255048ca9b8eb9cc32be0df10213cca13e7a3dfeb61f",
+        "mug": "17e53ea3b63af04796a956182f695bbb5d37e61cbe039f3b34e2f539b7e84605",
+        "ballpoint_pen": "5788d6b423f826f14c9f92e35ce36b5f0962ffc423e55d893c838c95f5c98d84",
+        "notebook": "f977c26950ed23892301aea1ddf5246c02ef6362e67b564fbe7777e8ba7a7289",
+        "phone": "7cac8ec9ca4d83ca06bf2fc6da8719bdf49761be69d3acd8a652e5012dcefcc2"
+      },
+      "source_files_sha256": {
+        "layout.json": "4f9714f552b58eff875833b6cb012c8b7f3b02b5dc2695f20d22dd72cd63e619",
+        "layout_provenance.json": "3bdd7823fc5d01c0cd430bbdafbafe12285014d6732b68235b8f2ef5a1dee0d5",
+        "result.json": "84a32e4b84d16b54941e385c79dc408af475dc0f4b862c82c00fa6276f6676aa",
+        "source_layout.json": "4f9714f552b58eff875833b6cb012c8b7f3b02b5dc2695f20d22dd72cd63e619",
+        "hard_scene.json": "04daf48d1c6965afa55ca95da17c90db0cb56d760433a56063a915c1980dcac3",
+        "layout_intersection_check.json": "77192af0d9de1d61a5acbc75e94712a6872cf675eae006fb01fc2a9f91a0fae5",
+        "official_scene.json": "f974cc2358de2860f7239df11ff263ed220614f19dd0eba96e54c2d5f06b3a14",
+        "progress.json": "47fc28de2a4ac49877b1643fecdacaaba36b4ce097a4c09340dea792ed1ef716",
+        "reachability_checks.json": "5aba0d68c386d3ad45f951c4c586b2a0224573ab47a58f05e85f36c01db43058"
+      },
+      "scene_metadata": {},
+      "hard_scene": {
+        "status": "applied",
+        "policy_version": "icl003_human_library_v4_candidate_native_integration_v1",
+        "reference_session": 1,
+        "source_scene": "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/ICL003_stack_blocks_three/layout/human_hard/library_v4/scenes/session_001.usda",
+        "distractors": [
+          {
+            "asset": {
+              "id": "mug"
+            },
+            "prim_path": "/World/envs/env_0/geometry/reference_clutter/reference_clutter_92020_5",
+            "physics": "static_source_geometry"
+          },
+          {
+            "asset": {
+              "id": "ballpoint_pen"
+            },
+            "prim_path": "/World/envs/env_0/geometry/reference_clutter/reference_clutter_92021_6",
+            "physics": "static_source_geometry"
+          },
+          {
+            "asset": {
+              "id": "notebook"
+            },
+            "prim_path": "/World/envs/env_0/geometry/reference_clutter/reference_clutter_92022_7",
+            "physics": "static_source_geometry"
+          },
+          {
+            "asset": {
+              "id": "phone"
+            },
+            "prim_path": "/World/envs/env_0/geometry/reference_clutter/reference_clutter_92023_8",
+            "physics": "static_source_geometry"
+          }
+        ],
+        "lighting_generalization": {
+          "episode_index": 0,
+          "enabled": true,
+          "color_name": "blue",
+          "color_rgb": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "batch_seed": 3,
+          "policy_version": "hard75_rgb_half_v1",
+          "schedule_sha256": "94b358a68fbb3d3bf45eff1b4b35a24fd5deea2cb170101e44f3fa5a05b6881e"
+        },
+        "lighting": [
+          {
+            "prim_path": "/World/SharedHardICL053Light",
+            "type": "dome",
+            "policy_version": "icl053_dome1000_preserve_room_v3",
+            "color_name": "blue",
+            "color_rgb": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "actual_intensity": 1000.0,
+            "actual_exposure_ev": 0.0,
+            "actual_color_rgb": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "actual_enable_color_temperature": false,
+            "texture": "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Background/brown_photostudio_02_4k.hdr",
+            "texture_sha256": "368251c254a47dc7aaf532a515c0bd9ad3708ce5a3c5bb520b1628bcb9a37bc0",
+            "disabled_native_lights": [
+              {
+                "prim_path": "/World/background",
+                "base_intensity": 1000.0,
+                "base_active": true
+              }
+            ],
+            "preserved_native_lights": [
+              {
+                "prim_path": "/World/envs/env_0/Rooms/Simple_Room_nolight/Simple_Room_nolight_0_9/simple_room/RectLight",
+                "type": "RectLight",
+                "intensity": 15000.0,
+                "exposure_ev": 1.0,
+                "color_rgb": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              }
+            ]
+          }
+        ],
+        "source_object_count": 7,
+        "random_clutter_added": false,
+        "production_approved": false
+      },
+      "reference_scene": "${XICLBENCH_TASK_ROOT}/assets/hard_001/b4c4472a01e59a67/session_001.usda",
+      "reference_scene_sha256": "fe6b6f3812c8b896e06c57d234d8f3f503970d6e23b461b79ba98502eaae8e57",
+      "source_appearance": {
+        "mode": "source_usd",
+        "reference_scene": "${XICLBENCH_TASK_ROOT}/assets/hard_001/b4c4472a01e59a67/session_001.usda",
+        "reference_scene_sha256": "fe6b6f3812c8b896e06c57d234d8f3f503970d6e23b461b79ba98502eaae8e57",
+        "source_metadata_path": "/nas/ouziyi/datasets/sim/ICL003_stack_blocks_three/hard/episode001/result.json",
+        "source_metadata_sha256": "84a32e4b84d16b54941e385c79dc408af475dc0f4b862c82c00fa6276f6676aa",
+        "table_geometry": {
+          "default": "material_0122",
+          "scale": [
+            1.4,
+            1.1,
+            0.05
+          ],
+          "default_pos": [
+            0.0,
+            -0.05,
+            0.74
+          ],
+          "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "repair_mode": "legacy_compatibility_preserve_physics",
+      "legacy_source_record": "legacy_repair_provenance.json",
+      "original_assets": {
+        "block_0": "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Object/RoboDojo/Rigid/block/92024/object.usd",
+        "block_1": "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Object/RoboDojo/Rigid/block/92025/object.usd",
+        "block_2": "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Object/RoboDojo/Rigid/block/92026/object.usd",
+        "mug": "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Object/RoboDojo/Geometry/reference_clutter/92020/object.usd",
+        "ballpoint_pen": "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Object/RoboDojo/Geometry/reference_clutter/92021/object.usd",
+        "notebook": "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Object/RoboDojo/Geometry/reference_clutter/92022/object.usd",
+        "phone": "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Object/RoboDojo/Geometry/reference_clutter/92023/object.usd"
+      },
+      "original_asset_sha256": {
+        "block_0": "8ac336b7653e967166ceb2ee037b32d2c2f2fc831ca4c09e63d9e7092d161d68",
+        "block_1": "ecba218688eb94a0f37eea91084d59eac4ed41f777cca4a32908b522fd1af5dd",
+        "block_2": "c63d0ee84fb26bcbb1593b4bdfb45bbd83e29886d5671f1705c6f29d99278ac0",
+        "mug": "aea990a9800b37ee28630b51661ebae03b639f67f1650f239d405615359a769d",
+        "ballpoint_pen": "e837242c852b2354118a4875a2e8073290e0a4b7485a10d6da616f372e701bea",
+        "notebook": "14b8380786fb399c2eafe4d16d4a02f43ce9bb4c696cfa63e306e01783b3ca8e",
+        "phone": "e1e2b8bf62a5e116f410aa6e389b2e90c025319a7cfbe4b4020e54c134d93bfd"
+      },
+      "original_reference_scene_sha256": "b4c4472a01e59a67593b28053df7f082ba06841ed7c4ef3c11ea9afbbac0a4ab",
+      "delivered_case_id": 1001,
+      "material_repairs": [
+        {
+          "source": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/phone/object.usdc",
+          "original_sha256": "0c9862885e4a7df9b1b927a3b95dfec7926e752881dca22b0a9ec782cd098249",
+          "missing_texture": "texture_000.png",
+          "consumers": [
+            {
+              "input": "/Asset/Looks/Material_0/Surface.inputs:diffuseColor",
+              "authored_default": "(0.7, 0.7, 0.7)"
+            }
+          ],
+          "repair": "Use the material authored fallback values and remove the disconnected texture shader"
+        },
+        {
+          "source": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/phone/object.usdc",
+          "original_sha256": "0c9862885e4a7df9b1b927a3b95dfec7926e752881dca22b0a9ec782cd098249",
+          "missing_texture": "metallicRoughnessTexture_000.png",
+          "consumers": [
+            {
+              "input": "/Asset/Looks/Material_0/Surface.inputs:metallic",
+              "authored_default": "0.0"
+            },
+            {
+              "input": "/Asset/Looks/Material_0/Surface.inputs:roughness",
+              "authored_default": "0.6000000238418579"
+            }
+          ],
+          "repair": "Use the material authored fallback values and remove the disconnected texture shader"
+        },
+        {
+          "source": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/phone/object.usdc",
+          "original_sha256": "0c9862885e4a7df9b1b927a3b95dfec7926e752881dca22b0a9ec782cd098249",
+          "missing_texture": "normalTexture_000.png",
+          "consumers": [
+            {
+              "input": "/Asset/Looks/Material_0/Surface.inputs:normal",
+              "authored_default": "None"
+            }
+          ],
+          "repair": "Use the material authored fallback values and remove the disconnected texture shader"
+        }
+      ]
+    }
+  ],
+  "source": "/nas/ouziyi/datasets/sim_franka/ICL003_stack_blocks_three/hard/episode001/source_correspondence.json",
+  "source_sha256": "4d1ac2b061debd627a37aeeac2ce70eec8e97ec4c44b486e17df5ccd4a970121"
+}

@@ -1,0 +1,15 @@
+{
+  "path": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/figurine/00000/object.usdz",
+  "output": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL030_classify_objects_bins/assets/shared/Assets/Object/RoboDojo/Rigid/figurine/00000/object.usdz",
+  "bytes_read": 19957947,
+  "expected_size": 19957947,
+  "sha256": "f95df3387a6c71b6842bcb5ce7b8d17b090db1fca62b41bfe1686309846965f3",
+  "resumed_bytes": 0,
+  "transferred_bytes": 19957947,
+  "payload_elapsed_s": 1.397053949534893,
+  "payload_bytes_per_s": 14285738.21837331,
+  "payload_KiB_per_s": 13950.916228880185,
+  "read_requests": 16,
+  "read_chunk_size": 131072,
+  "peak_read_slots": 16
+}

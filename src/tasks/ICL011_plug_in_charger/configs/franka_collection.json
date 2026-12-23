@@ -1,0 +1,35 @@
+{
+  "source": "sim_franka/ICL011_plug_in_charger/clean/episode000/task_code.zip",
+  "entry": "native/launch_pilot.py",
+  "verified_splits": [],
+  "source_selection": "nas_delivery",
+  "source_variants": [
+    {
+      "scope": "clean",
+      "artifact": "L20 ljx ICL011 migration reference",
+      "entry": "variants/ljx_clean/run_franka.py",
+      "directory": "variants/ljx_clean",
+      "selection": "integrated_frozen_sample"
+    },
+    {
+      "scope": "hard",
+      "artifact": "sim_franka/ICL011_plug_in_charger/hard/episode000/task_code.zip",
+      "source_file_count": 5,
+      "imported_content_sha256": "5c03054dd44daec51bd3672f92d8c5037d166997dec0bfb96d490152eed1b154",
+      "artifact_sha256": "0783ce2a53066b4c6849f14363edbe5e14b7c5ca81b9877ce84073f241f33f7d",
+      "directory": "variants/ljx_clean",
+      "entry": "variants/ljx_clean/run_franka.py",
+      "selection": "integrated_frozen_sample"
+    }
+  ],
+  "sample_cases": {
+    "clean": {
+      "id": 0,
+      "plan": "variants/ljx_clean/configs/clean_sample.json"
+    },
+    "hard": {
+      "id": 0,
+      "plan": "variants/ljx_clean/configs/hard_sample.json"
+    }
+  }
+}

@@ -1,0 +1,482 @@
+{
+  "task": "ICL040_clean_table_and_reset",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "rows": [
+    {
+      "case_id": 0,
+      "source_episode": "/nas/ouziyi/datasets/sim_franka/ICL040_clean_table_and_reset/clean/episode_000",
+      "scene": {
+        "task": "ICL040_clean_table_and_reset",
+        "seed": 41000,
+        "instruction": "Group the two colored call buttons at upper left, the four wooden blocks at middle left, the green pepper and yellow ribbed produce at lower right, and stack the pale blue and green dishes at upper right. Grasp the flexible blue cloth, wipe the cleared center for three complete back-and-forth cycles, return the cloth, and return both arms home.",
+        "objects": [
+          {
+            "name": "produce_green",
+            "category": "produce",
+            "arm": "right",
+            "initial": [
+              0.45318419568422635,
+              0.17456566463460674,
+              0.8
+            ],
+            "goal_xy": [
+              0.4,
+              -0.16
+            ],
+            "usd": "assets/robodojo/Object/RoboDojo/Rigid/pepper/00001/object.usdz",
+            "scale": [
+              1.45,
+              1.45,
+              1.45
+            ],
+            "mass_kg": 0.08,
+            "grasp_height_fraction": 0.67
+          },
+          {
+            "name": "plate_bottom",
+            "category": "plates",
+            "arm": "right",
+            "initial": [
+              0.20552623459788588,
+              0.2275947449298139,
+              0.8
+            ],
+            "goal_xy": [
+              0.35,
+              0.23
+            ],
+            "usd": "assets/robodojo/Object/RoboDojo/Rigid/plate/00002/object.usdz",
+            "scale": [
+              1.54,
+              1.54,
+              1.54
+            ],
+            "mass_kg": 0.08,
+            "color_rgb": [
+              0.65,
+              0.82,
+              0.61
+            ],
+            "lift_height_m": 0.11
+          },
+          {
+            "name": "plate_top",
+            "category": "plates",
+            "arm": "right",
+            "initial": [
+              0.3756731292645302,
+              0.0027357824574343785,
+              0.8
+            ],
+            "goal_xy": [
+              0.35,
+              0.23
+            ],
+            "usd": "assets/robodojo/Object/RoboDojo/Rigid/plate/00002/object.usdz",
+            "scale": [
+              1.54,
+              1.54,
+              1.54
+            ],
+            "mass_kg": 0.08,
+            "color_rgb": [
+              0.49,
+              0.73,
+              0.85
+            ],
+            "lift_height_m": 0.11
+          },
+          {
+            "name": "produce_yellow",
+            "category": "produce",
+            "arm": "right",
+            "initial": [
+              0.10025430918422831,
+              0.0506710528207441,
+              0.8
+            ],
+            "goal_xy": [
+              0.47,
+              -0.03
+            ],
+            "usd": "assets/human_reference/yellow_ribbed_produce.usda",
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "mass_kg": 0.08,
+            "grasp_height_fraction": 0.67,
+            "grasp_position_tolerance_m": 0.006,
+            "grasp_bounds_mode": "mesh"
+          },
+          {
+            "name": "round_blue",
+            "category": "round",
+            "arm": "left",
+            "initial": [
+              -0.3579266184263226,
+              0.19362223176552076,
+              0.8
+            ],
+            "goal_xy": [
+              -0.39,
+              0.23
+            ],
+            "usd": "assets/human_reference/call_button_blue.usda",
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "mass_kg": 0.08,
+            "grasp_xy_mode": "center",
+            "grasp_height_fraction": 0.64
+          },
+          {
+            "name": "round_green",
+            "category": "round",
+            "arm": "left",
+            "initial": [
+              -0.14818040614681346,
+              0.22655000902101494,
+              0.8
+            ],
+            "goal_xy": [
+              -0.22,
+              0.23
+            ],
+            "usd": "assets/human_reference/call_button_green.usda",
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "mass_kg": 0.08,
+            "grasp_xy_mode": "center",
+            "grasp_height_fraction": 0.64
+          },
+          {
+            "name": "block_red_1",
+            "category": "blocks",
+            "arm": "left",
+            "initial": [
+              -0.36733269922252726,
+              0.027056319838791757,
+              0.8
+            ],
+            "goal_xy": [
+              -0.4,
+              0.0
+            ],
+            "usd": "assets/human_reference/red_cube.usda",
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "mass_kg": 0.08
+          },
+          {
+            "name": "block_red_2",
+            "category": "blocks",
+            "arm": "left",
+            "initial": [
+              -0.14744373315541634,
+              -0.00742304657696961,
+              0.8
+            ],
+            "goal_xy": [
+              -0.28,
+              0.0
+            ],
+            "usd": "assets/human_reference/red_cube.usda",
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "mass_kg": 0.08
+          },
+          {
+            "name": "block_green",
+            "category": "blocks",
+            "arm": "left",
+            "initial": [
+              -0.3573733652352463,
+              -0.19416538183494714,
+              0.8
+            ],
+            "goal_xy": [
+              -0.4,
+              -0.12
+            ],
+            "usd": "assets/human_reference/green_oblong.usda",
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "mass_kg": 0.08
+          },
+          {
+            "name": "block_blue",
+            "category": "blocks",
+            "arm": "left",
+            "initial": [
+              -0.15813435777661378,
+              -0.239614708034832,
+              0.8
+            ],
+            "goal_xy": [
+              -0.28,
+              -0.12
+            ],
+            "usd": "assets/human_reference/blue_arch.usda",
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "mass_kg": 0.08
+          },
+          {
+            "name": "sponge",
+            "category": "cloth",
+            "initial": [
+              0.18,
+              -0.12,
+              0.8
+            ],
+            "goal_xy": [
+              0.18,
+              -0.12
+            ],
+            "arm": "right",
+            "usd": "assets/sponge_blue.usda",
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "mass_kg": 0.05
+          }
+        ],
+        "target_regions": {},
+        "table": {
+          "width_m": 1.7,
+          "depth_m": 1.4,
+          "thickness_m": 0.05,
+          "center_m": [
+            0.0,
+            -0.1,
+            0.74
+          ],
+          "surface_z_m": 0.765
+        },
+        "wipe": {
+          "bounds_xy": [
+            -0.08,
+            -0.17,
+            0.1,
+            0.18
+          ],
+          "tool_width_m": 0.18,
+          "lane_spacing_m": 0.09,
+          "minimum_coverage": 0.95,
+          "contact_tolerance_m": 0.003,
+          "tool_extent_xy_m": [
+            0.18,
+            0.1
+          ],
+          "passes": 6,
+          "pressed_contact": {
+            "tcp_height_above_table_m": 0.014,
+            "minimum_tcp_height_m": 0.012,
+            "contact_band_m": 0.004,
+            "minimum_contact_fraction": 0.2,
+            "settle_at_turn_s": 0.35,
+            "slack_adjustment_m": 0.0,
+            "contact_measurement": "projected_lower_surface",
+            "contact_grid_cell_m": 0.005
+          },
+          "round_trips": 3,
+          "collapse_duplicate_waypoints": true
+        },
+        "hard_randomization": {
+          "table_style": "clean"
+        },
+        "reference": "/nas/ouziyi/datasets/ICL040_clean_table_and_reset_clean/clean/clean/session_028/head/chunk_000.mp4",
+        "size_revision": "human_reference_full_10_rigid_plus_folded_cloth",
+        "size_policy": {
+          "note": "Native proxy dishes about 20 cm diameter; other proxies about human-object scale; dimensions require pilot review"
+        },
+        "motion": {
+          "travel_gain": 4.4,
+          "travel_joint_step_rad": 0.18,
+          "travel_position_step_m": 0.075,
+          "precision_distance_m": 0.06,
+          "precision_gain": 2.8,
+          "precision_joint_step_rad": 0.1,
+          "precision_position_step_m": 0.04,
+          "home_interpolation_s": 1.25,
+          "skip_home_between_same_arm_objects": true,
+          "backend": "curobo",
+          "curobo_time_scale": 1.0,
+          "single_target_near_offset_m": 0.04,
+          "self_collision_buffer_overrides_m": {
+            "panda_link1": 0.035
+          },
+          "approach_height_m": 0.11,
+          "transfer_clearance_m": 0.16,
+          "retreat_height_m": 0.1,
+          "placement_settle_s": 0.034,
+          "contact_slow_distance_m": 0.025,
+          "gripper_ramp_s": 0.16,
+          "pregrasp_settle_s": 0.034,
+          "lift_height_m": 0.1,
+          "speed_revision": "clean_under60_candidate_v1",
+          "wipe_gain_scale": 1.0,
+          "carried_bowl_time_scale": 1.1,
+          "bowl_contact_gain_scale": 1.0,
+          "bowl_contact_joint_step_rad": 0.055,
+          "keep_arm_between_consecutive_objects": true,
+          "bowl_transfer_settle_s": 0.1,
+          "cloth_grasp_height_bias_m": 0.006,
+          "parallel_sorting": true,
+          "linear_wipe_tracking": true,
+          "wipe_reference_speed_m_s": 0.3,
+          "wipe_position_step_m": 0.012,
+          "wipe_joint_step_rad": 0.04,
+          "wipe_tracking_gain": 1.0,
+          "wipe_velocity_feedforward": true,
+          "wipe_max_joint_velocity_rad_s": 0.8,
+          "wipe_max_joint_acceleration_rad_s2": 3.0,
+          "target_video_seconds": 60.0,
+          "object_lift_height_m": 0.085,
+          "transfer_above_destination_m": 0.08,
+          "object_retreat_height_m": 0.1,
+          "skip_clearance_below_m": 0.005,
+          "gripper_minimum_settle_s": 0.067,
+          "delicate_pregrasp_settle_s": 0.067,
+          "delicate_placement_settle_s": 0.12,
+          "recorded_initial_hold_s": 0.1,
+          "skip_verified_open_gripper": true,
+          "overlap_open_with_approach": true,
+          "skip_right_home_before_cloth": true,
+          "final_stability_window_s": 1.0,
+          "final_settling_max_s": 6.0,
+          "cloth_retreat_position_tolerance_m": 0.02
+        },
+        "layout_revision": "clean75_reference_linked_fast_v1",
+        "source_scene": "scene_025_parallel_folded_wipe.json",
+        "wipe_tool_name": "sponge",
+        "preview_only": false,
+        "visual_revision": "human_reference_assets_cpu_candidate_v1",
+        "ordered_goal_clearance_m": 0.039,
+        "preflight_all_approaches": true,
+        "deformable_wipe_tool": {
+          "name": "sponge",
+          "layers": 4,
+          "grid_x": 41,
+          "grid_y": 81,
+          "grasp_mode": "contact_gated_attachment",
+          "release_mode": "remove_attachment",
+          "return_xy_bias_m": [
+            0.0,
+            0.0
+          ],
+          "release_lower_extra_m": 0.0,
+          "explicit_particle_anchors": true,
+          "kinematic_grasp_frame": true,
+          "local_particle_patch": true,
+          "return_center_feedback": true,
+          "balanced_grasp_layers": true,
+          "particle_damping": 0.2
+        },
+        "diagnostic_note": "Revalidate the previously rejected first layout with constant cloth damping and continuous final stability measurements; complete motion retained.",
+        "classification_groups": {
+          "plates": [
+            "plate_bottom",
+            "plate_top"
+          ],
+          "call_buttons": [
+            "round_blue",
+            "round_green"
+          ],
+          "blocks": [
+            "block_red_1",
+            "block_red_2",
+            "block_green",
+            "block_blue"
+          ],
+          "produce": [
+            "produce_green",
+            "produce_yellow"
+          ]
+        },
+        "initial_visibility_audit": true,
+        "initial_settle": {
+          "minimum_seconds": 1.0,
+          "maximum_seconds": 6.0,
+          "stable_window_seconds": 0.4
+        },
+        "stack_goal": {
+          "bottom": "plate_bottom",
+          "top": "plate_top",
+          "measured_plate_height_m": 0.054978000000000006,
+          "same_xy_tolerance_m": 0.025,
+          "minimum_center_gap_m": 0.0162,
+          "maximum_center_gap_m": 0.09,
+          "maximum_tilt_rad": 0.13962634015954636,
+          "calibration": "plate_shell_calibration.json; sampled maximum vertical shell thickness 0.01615458 m"
+        },
+        "plate_command_x_offset_m": {
+          "plate_bottom": -0.055,
+          "plate_top": -0.055
+        },
+        "human_reference": {
+          "session": "session_028",
+          "dataset": "/nas/ouziyi/datasets/ICL040_clean_table_and_reset_clean/clean/clean",
+          "video": "/nas/ouziyi/datasets/ICL040_clean_table_and_reset_clean/clean/clean/session_028/head/chunk_000.mp4",
+          "meta_sha256": "4f590f8d74a29879dca005c8021a544a7c25d0898dc6c84673b6e4f7a22f41cb",
+          "object_models": "../../human_reference/model_mapping.json",
+          "observed_human_table_color": "yellow",
+          "table_color_status": "Public clean beige only",
+          "layout_source": "reference-linked constrained Franka layout; not calibrated human 3D replay",
+          "layout_delta_blend": 1.0
+        },
+        "split": "clean",
+        "goal_order_note": "Pepper clears the dish goal first; dishes clear the yellow-produce goal next.",
+        "episode_id": 0,
+        "target_region_visuals": {}
+      },
+      "assets": {
+        "produce_green": "assets/robodojo/Object/RoboDojo/Rigid/pepper/00001/object.usdz",
+        "plate_bottom": "assets/robodojo/Object/RoboDojo/Rigid/plate/00002/object.usdz",
+        "plate_top": "assets/robodojo/Object/RoboDojo/Rigid/plate/00002/object.usdz",
+        "produce_yellow": "assets/human_reference/yellow_ribbed_produce.usda",
+        "round_blue": "assets/human_reference/call_button_blue.usda",
+        "round_green": "assets/human_reference/call_button_green.usda",
+        "block_red_1": "assets/human_reference/red_cube.usda",
+        "block_red_2": "assets/human_reference/red_cube.usda",
+        "block_green": "assets/human_reference/green_oblong.usda",
+        "block_blue": "assets/human_reference/blue_arch.usda",
+        "sponge": "assets/sponge_blue.usda"
+      },
+      "asset_sha256": {
+        "produce_green": "56bf99e71201c9e56f013dd63452b990a58aacef27dac43bb66c722dfd6dfe8d",
+        "plate_bottom": "c63472e16a20fb12e856d89c4f92e33546677285124838766c6555f8abfbf473",
+        "plate_top": "c63472e16a20fb12e856d89c4f92e33546677285124838766c6555f8abfbf473",
+        "produce_yellow": "b415301982256a7fa509e0fd0a0ef749dae97aebfa9248212460946311e642fa",
+        "round_blue": "9421b646482d81b6f9cef152a2ced80380de4212aab4f370742bc18c2bad0d6b",
+        "round_green": "9bdbcdae804bb57a93b8819c09bfcc1049f11141f6be1932f40eb576be009e3a",
+        "block_red_1": "6e256dad29e462072db8b7dd6bed96a1f66b26c8127572a7d1e4366a63875bcf",
+        "block_red_2": "6e256dad29e462072db8b7dd6bed96a1f66b26c8127572a7d1e4366a63875bcf",
+        "block_green": "538edf0e6c3b0d9553ac0714f9055651b37cc3ba74173f8119afbdb158555fec",
+        "block_blue": "a22646d8eecd640dc2b703a8ccb0797ab000f3dbb58ab53130b0520e8c19d8bc",
+        "sponge": "88540822e0f25177f7eb80940466232fddcc48dc532176e4ab09e39049a7c066"
+      }
+    }
+  ]
+}

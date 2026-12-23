@@ -1,0 +1,22 @@
+{
+  "task": "ICL001_pick_place_block",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "rows": [
+    {
+      "source_case": "clean/episode000",
+      "split": "clean",
+      "source_episode": "episode000",
+      "arm": "right",
+      "seed": 840,
+      "layout_sha256": "9cfe0ff9f7e143ba8c70ae07092e29cb4dc56e9aa00df6edcf3ff2abdd1bc849",
+      "source_layout_sha256": "004bb050347c467edc5ca21f0918cd21311b60cceb95f1e5844795a1c2007202",
+      "source_randomization_sha256": "6842b779aebf24257b704572ef175b8208d3182ce0a773251ded22bfafcee581",
+      "max_video_duration_s": 14.633333,
+      "x5_duration_s": 10.633333,
+      "case_id": 0,
+      "assets": {},
+      "asset_sha256": {},
+      "layout": "clean_episode000/layout.json"
+    }
+  ]
+}

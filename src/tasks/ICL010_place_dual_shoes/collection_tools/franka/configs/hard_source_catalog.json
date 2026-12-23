@@ -1,0 +1,2607 @@
+{
+  "schema_version": 1,
+  "description": "Curated train50/eval25 visual clutter library",
+  "assets": [
+    {
+      "id": "ceramic_cup",
+      "label_zh": "陶瓷杯",
+      "kind": "usd",
+      "path": "models/ceramic_cup/object.usdc",
+      "size_m": [
+        0.12,
+        0.09514494824979482,
+        0.06152471739086398
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "b7678ffc63933b39981bc64912ae03f679d8046515445bdc082a5f431555edc4",
+      "dependencies": {
+        "models/ceramic_cup/texture_000.png": "e21ffcc63d365c73175e8bc549058dfffca20781c33e3aade884ee468de410f4"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "ceramic_cup"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T02_hanging_mug/assets/t02_usd_bundle/assets/mug/00000/object.usdz",
+        "source_sha256": "899efbe9d6720e73dc3e2d1d572e0a3c3478094519067c44a489461fed1a1696",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "808fdb780e16bab14a5789c8887e16356e85dd9a809b5964e0fa2dc564a4e66a"
+      }
+    },
+    {
+      "id": "sealed_water_bottle",
+      "label_zh": "封闭水瓶",
+      "kind": "usd",
+      "path": "models/sealed_water_bottle/object.usdc",
+      "size_m": [
+        0.08437983951769888,
+        0.08164907649063427,
+        0.2
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "dd77325b02638c89500ea8b98b9295a1f436adf6ecfe36e66b3f4b3f6b09b61f",
+      "dependencies": {
+        "models/sealed_water_bottle/texture_000.png": "b92134ab7956c6c7bb2052372c03388aa1c24b974437f97dce1b73d9f5ebc4f6"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "sealed_water_bottle"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/001_bottle/visual/base18.glb",
+        "source_sha256": "c6c2077e1511e8e8d1b364b9d2888ae6a26dff208f7879899cce44678b04c165",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "Existing capped reusable water bottle mesh",
+        "recipe_sha256": "d54d8189819bb671ff35c71ccbcab277add3a25fddd26b0e3cef6ff82ba609a8"
+      }
+    },
+    {
+      "id": "notebook",
+      "label_zh": "笔记本",
+      "kind": "usd",
+      "path": "models/notebook/object.usdc",
+      "size_m": [
+        0.16,
+        0.12,
+        0.018
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "6890c034198dcdc08a7fb5d8f66db253fb551ba434b3e08a42394df9811d7713",
+      "dependencies": {
+        "models/notebook/texture_000.png": "c22b21971d11dbd4c261d8e36794863c042d2fdc6ab7bb4ba0934a7ef961c369"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "notebook"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/043_book/visual/base0.glb",
+        "source_sha256": "5af1fb5c6e73081ddbf4bdffde1e0f2c17360f0eb88e975bd016b693ac48dfde",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "Existing book mesh used as a paper notebook; not a laptop",
+        "recipe_sha256": "a8810c5fd2440c601a27bd9a6566ae67a70e754fe86eb87ea04a8e40841f465b"
+      }
+    },
+    {
+      "id": "ballpoint_pen",
+      "label_zh": "圆珠笔",
+      "kind": "usd",
+      "path": "models/ballpoint_pen/object.usdc",
+      "size_m": [
+        0.013324136791210906,
+        0.01235861901340755,
+        0.14
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "e94f2623dcaa79a03443bf02c3b7a63ad341013e934f5a0da34189b8f56368f9",
+      "dependencies": {
+        "models/ballpoint_pen/texture_000.png": "5aae9b320a5e326b20847ff2851f4c9e9606598258c6101bed1791583c66da32"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "ballpoint_pen"
+      ],
+      "provenance": {
+        "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/pen/00001/object.usdz",
+        "source_sha256": "41e4041e99bf385d7279935e02761e0d4ecc61f526377b38d990da3fe6eaced5",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "77866f4981a6142c395434d23b828120edf207a97761163db0634fd34467fe0b"
+      }
+    },
+    {
+      "id": "eraser",
+      "label_zh": "橡皮",
+      "kind": "usd",
+      "path": "models/eraser/object.usdc",
+      "size_m": [
+        0.021999537410211916,
+        0.015291149644818397,
+        0.045
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "d197970ad21e65263e40870cbf8f35cc58240234fb2fc5c158782fb9bff8f35b",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "eraser"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T11_plug_in_charger/assets/hard/distractors/models/eraser/object.usdc",
+        "source_sha256": "e67ab9025fe8a7540afb58fc9ad7cf0fc5a0695e4909b7d554bffec1565199eb",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "01b0192f9b47602077cda35bc61d5c1996b8886f76501d626987e686cb71bab1"
+      }
+    },
+    {
+      "id": "tape_roll",
+      "label_zh": "胶带卷",
+      "kind": "usd",
+      "path": "models/tape_roll/object.usdc",
+      "size_m": [
+        0.065,
+        0.0649999798213444,
+        0.028092242067498847
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "bee68d0b29a2b2e7777dcc9f450e392a166586e85a0701adad9b07f54446a705",
+      "dependencies": {
+        "models/tape_roll/texture_000.png": "0827cc25775076034172a6484888158e16bf183c40bff21ff0d0641ca92b20ba"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "tape_roll"
+      ],
+      "provenance": {
+        "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/tape_roll/00000/object.usdz",
+        "source_sha256": "a2c23459e19f53a9503d9e761c24a6b677be482928bbac3d0d9b0584997b7b83",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "bbf952002e1705f9d700f81fe7d71c9f4b2246da7fa97c14722d07193dcc00f8"
+      }
+    },
+    {
+      "id": "tissue_box",
+      "label_zh": "纸巾盒",
+      "kind": "usd",
+      "path": "models/tissue_box/object.usdc",
+      "size_m": [
+        0.18,
+        0.1041703484752541,
+        0.0973503049228271
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "e279ce5c690335ff6a9a53b3e85ed393287348d8bf4a98af64053b812a251df6",
+      "dependencies": {
+        "models/tissue_box/texture_000.png": "cd2a9a71b99effc28cf03b3592307be0cbf62767829988a20820eaea5d39b09b"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "tissue_box"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/023_tissue-box/visual/base0.glb",
+        "source_sha256": "92cf401b009bda8b6e1cedea624036aedde4b25ea6f55add0b49a7c1ec272e21",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "432f1940982a0b5676a2682181294ea2764bd569ceaa2ac3a3b584aa40490f22"
+      }
+    },
+    {
+      "id": "key",
+      "label_zh": "钥匙",
+      "kind": "usd",
+      "path": "models/key/object.usdc",
+      "size_m": [
+        0.02529527266205858,
+        0.011138210242380058,
+        0.07
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "c49a698917f78977d99c92129b1315df74dd810a159319feedd3f2703b1b4780",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "key"
+      ],
+      "provenance": {
+        "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/key/00000/object.usdz",
+        "source_sha256": "b1f712655c6e2ad36aea7cc680841aa96d7762b63d38a9d4fd4ffc6cbe0c87ea",
+        "import_method": "visual_mesh_material_subsets_v2",
+        "color_override": null,
+        "source_note": "Material repair v2: original face material subsets, base colors/textures, roughness and metalness retained",
+        "recipe_sha256": "d840c0bc6d7aaafda6eaf5f7c8086820fa593e8f381d925686e7826d34769894"
+      }
+    },
+    {
+      "id": "remote_control",
+      "label_zh": "遥控器",
+      "kind": "usd",
+      "path": "models/remote_control/object.usdc",
+      "size_m": [
+        0.03428172354068379,
+        0.16,
+        0.0236087524979396
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "62409298bc2e179d53791e063ab16f994642e53c34940cb519151d60200ce8a8",
+      "dependencies": {
+        "models/remote_control/texture_000.png": "bd2e49f9d4710a4caf9b2ec187c3db9682aa3549e0acb0e24938711cfe114b7d"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "remote_control"
+      ],
+      "provenance": {
+        "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/remote/00000/object.usdz",
+        "source_sha256": "9a9d29d189ce8c249767dd23a57990ab09b72a7998963039ccc8299470c4464b",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset; glTF MDL baseColor texture preserved",
+        "recipe_sha256": "5bd3b0efc5f787abeb61fc71ad7558eca527c2f5d17198c4d2ed89125ecb0cf1"
+      }
+    },
+    {
+      "id": "coaster",
+      "label_zh": "杯垫",
+      "kind": "usd",
+      "path": "models/coaster/object.usdc",
+      "size_m": [
+        0.095,
+        0.095,
+        0.006
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "b87d6596955e59ad2441c39514120575166d9974daf7fa0e40c63df97a7b48ed",
+      "dependencies": {
+        "models/coaster/texture_000.png": "9b1b13803e79d4fc9ab3349b304aaa3a149bd716c3ec21b3d2bad6f70f6b78c3"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "coaster"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/019_coaster/visual/base0.glb",
+        "source_sha256": "982bb9441fa9296c183b952004069161a833a5031ec67e3229114dc430b4a382",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "d22ec5de928c78e62f7c02941332ff2e4ab6e2ab7c444faa933aac972cdd9ba5"
+      }
+    },
+    {
+      "id": "comb",
+      "label_zh": "梳子",
+      "kind": "usd",
+      "path": "models/comb/object.usdc",
+      "size_m": [
+        0.05298106101389807,
+        0.16,
+        0.02360243539281111
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "b7edd9850415b5923e8f1e1466af2673f77be9c93fd77eee703dc2632c22862c",
+      "dependencies": {
+        "models/comb/texture_000.png": "5f3f9ebb375c188f8262d8f5251679def25690ac79e6ba1477be6bf595cf4d21"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "comb"
+      ],
+      "provenance": {
+        "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Clutter/comb/00000/object.usdz",
+        "source_sha256": "a3891ae5dd1d5f4e9c0605a24b6320e45bf07ba171cbc8e66dce2b505ec7f929",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset; glTF MDL baseColor texture preserved",
+        "recipe_sha256": "f6102e2b478de85740ad038172deeacfd62d0eae5148db48452401c689c01d40"
+      }
+    },
+    {
+      "id": "phone",
+      "label_zh": "手机",
+      "kind": "usd",
+      "path": "models/phone/object.usdc",
+      "size_m": [
+        0.0731462418052307,
+        0.15,
+        0.013520587044799217
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "b89e4211319076a930541bc9cc19c315ea34f1646b97cfe5c4659756056af2cc",
+      "dependencies": {
+        "models/phone/texture_000.png": "4b86801e1784d3f98f75c6b503443de37567229e3cb203638e1cfb4d4d673101"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "phone"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/077_phone/visual/base0.glb",
+        "source_sha256": "d1f6392eba9eb06f63a07645f79edf8b45bfc0468d4df55d17697a31a208736e",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "70f473244c34d92b7bce8d3832a39219988ad8af3054232e202005ab7e678d38"
+      }
+    },
+    {
+      "id": "starfruit",
+      "label_zh": "杨桃",
+      "kind": "usd",
+      "path": "models/starfruit/object.usdc",
+      "size_m": [
+        0.09,
+        0.054999997516473234,
+        0.049999998758236616
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "8663374445c9e30da4f4f65bac8b5c9d6bd0a105ac14fa057a575fc1576949e8",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "starfruit"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/yellow_ridged_fruit/object.usda",
+        "source_sha256": "ece5baf8898f299416158eb39aa6c93bf66da0e744d6cdd03bc992114688614b",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "Existing repository procedural semantic mesh",
+        "recipe_sha256": "b2bd52df78a8cd823c73f66fa4fca73e4cdaef56bbd76bdedb922a88c3b0142c"
+      }
+    },
+    {
+      "id": "banana",
+      "label_zh": "香蕉",
+      "kind": "usd",
+      "path": "models/banana/object.usdc",
+      "size_m": [
+        0.109890106424089,
+        0.18,
+        0.03705974148473177
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "e1a4063280da5b01f03653119330dd2109febb183aff5a01c24b692846d98341",
+      "dependencies": {
+        "models/banana/texture_000.png": "c4afcf46fef1c38045a76d00da42db5385f8094e9a0b34475fb889442c330e28"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "banana"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T11_plug_in_charger/assets/hard/distractors/models/banana/object.usdc",
+        "source_sha256": "19e2ca035aebc95d0d7f735f9fcdea00d7b6a58f33d69531e764d15f8e3e79a3",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "a04affc9c4e0a6bb33ea23444400bc59c17c9f7ebbbaa4394eb133eab5bae2e0"
+      }
+    },
+    {
+      "id": "mandarin",
+      "label_zh": "橘子",
+      "kind": "usd",
+      "path": "models/mandarin/object.usdc",
+      "size_m": [
+        0.065,
+        0.065,
+        0.05500000171936482
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "213934665a0efacdc8bbe13649620ee8d593e4df3bf9659100cb3d6e469e922d",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "mandarin"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/mandarin/object.usda",
+        "source_sha256": "57fb98cfb67f1735d73e55d23d37077e40cd1d0cfa5c6e6c62471323a509e1c4",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "Existing repository procedural semantic mesh",
+        "recipe_sha256": "6a02c641a216e5bece674d8fb8060032a4fe4fe98fa663dba400d60203f52f54"
+      }
+    },
+    {
+      "id": "red_food_tongs",
+      "label_zh": "红色食品夹",
+      "kind": "usd",
+      "path": "models/red_food_tongs/object.usdc",
+      "size_m": [
+        0.2,
+        0.05,
+        0.011999999925494198
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "e2728502746ce0337bb879b91062ebbaf8cf0282e2d5c6ef50da70cacc049fae",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "red_food_tongs"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/red_tongs/object.usda",
+        "source_sha256": "ce37348372680b38824e116d96069d74d2c71cf4d31d70c5d5c6b0c6dc9b01b2",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "Existing repository procedural semantic mesh",
+        "recipe_sha256": "df88072b2c596c23b3a8b823abf696cf628df7e6a4a923cd56b75a49b5900f8a"
+      }
+    },
+    {
+      "id": "peach",
+      "label_zh": "桃子",
+      "kind": "usd",
+      "path": "models/peach/object.usdc",
+      "size_m": [
+        0.065,
+        0.065,
+        0.060000000859682406
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "bf42920aa8d47f2efd2a2ec069ef9a98c3d238ed70b93a731db993d9686c3c2f",
+      "dependencies": {
+        "models/peach/texture_000.png": "329959a8a54589be867efa6ad912f7338ccbf729f43dba8eff4f3c5cc0888c31"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "peach"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/peach/object.usda",
+        "source_sha256": "be0dfe58e090c856e9218d939683837e7b6ca4c30b216fe957b8fb0bfbe25505",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "Existing repository procedural semantic mesh",
+        "recipe_sha256": "29b742a0524e45c8fb1157115a6b7cbf9f05436610dddfe2907c7a9286f191d1"
+      }
+    },
+    {
+      "id": "pear",
+      "label_zh": "梨",
+      "kind": "usd",
+      "path": "models/pear/object.usdc",
+      "size_m": [
+        0.05878912569896689,
+        0.05817403483131475,
+        0.09000000000000001
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "38e396360ddc90d96b07a047826006667e7742b704510fa63f4ccf9f11d59f09",
+      "dependencies": {
+        "models/pear/texture_000.png": "a7ae7328cd4e67bd5eb0c8eff9f3bd80b7bbfeb98bee140add2eb9424643f5ae"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "pear"
+      ],
+      "provenance": {
+        "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/ego2sim_fruit_pear/00000/object.usd",
+        "source_sha256": "2fedd73e195c6e0e2aaf2018403138b3b3481f4f9d7de3514b252f3b057fa156",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "70209a30d075e15c2dbc495bdea18e83ce5e4d31b0503d01638aef12344ac20b"
+      }
+    },
+    {
+      "id": "xylophone",
+      "label_zh": "八音琴",
+      "kind": "usd",
+      "path": "models/xylophone/object.usdc",
+      "size_m": [
+        0.28,
+        0.14133333106268023,
+        0.01533333308765926
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "898794c88116c20a4b11f5c6f20d9d6873ca5e2b9dcb22157c28ac352d680395",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "xylophone"
+      ],
+      "provenance": {
+        "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Geometry/xylophone/00000/object.usdz",
+        "source_sha256": "c58597cf8b7f8d046fc3463ba0a3e4575f574bee1266fb2753e09eaec9993d32",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset; glTF MDL baseColor texture preserved",
+        "recipe_sha256": "2cc85475c84e93d0c66b976daa8e6f5c9958048e95c321c04c24094c0a1e41f4"
+      }
+    },
+    {
+      "id": "toaster",
+      "label_zh": "吐司机",
+      "kind": "usd",
+      "path": "models/toaster/object.usdc",
+      "size_m": [
+        0.23,
+        0.15771416389723508,
+        0.22773929584786415
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "55c7e1e66c58014ba3c0ac2921e2553d5e24cd450e126e2fbe8319d97282064d",
+      "dependencies": {
+        "models/toaster/texture_029.png": "4c49f06a18f6426b4f9f278c5414493588aea89ee10e2fa3fd6e1e37a7a5377a",
+        "models/toaster/texture_030.png": "4c49f06a18f6426b4f9f278c5414493588aea89ee10e2fa3fd6e1e37a7a5377a"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "toaster"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T11_plug_in_charger/assets/hard/distractors/models/toaster/with_two_slices.usdc",
+        "source_sha256": "7b7aa03bc5189dd5cac4ab67a3e68ca410e6ae17d19f7a370e4293d58e354575",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "bf6e17ca5c127f9bb0496b88b0334c1019f39c904711b3f88001da62d71b4bcb"
+      }
+    },
+    {
+      "id": "pen",
+      "label_zh": "笔",
+      "kind": "usd",
+      "path": "models/pen/object.usdc",
+      "size_m": [
+        0.14,
+        0.01434535195441319,
+        0.017444655991930565
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "465d17b2180e1485f0e7b469ec08fb8c247e016ad11463f3b4c0a652e4b4e410",
+      "dependencies": {
+        "models/pen/texture_000.png": "fb1395bf150dd6d7b792e1d583841b6987293043febf58b10ed44463c3968e55"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "pen"
+      ],
+      "provenance": {
+        "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/pen/00000/object.usdz",
+        "source_sha256": "6b557305841de9ea67ebccfb237cc0c69d55a6de806f0b12a3224f33f6ab6340",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "90bc8f91e18b662ab1e94b7eda8ba4f306446a69bf51c9f729be6a99b00eab43"
+      }
+    },
+    {
+      "id": "pink_cup",
+      "label_zh": "粉色杯子",
+      "kind": "usd",
+      "path": "models/pink_cup/object.usdc",
+      "size_m": [
+        0.07000000186264518,
+        0.07000000186264518,
+        0.12
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "5d9dac4ab2bea5c83f2d759a29ddb5831dc34b5a44e24b70b8aa887eac9cf31a",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "pink_cup"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/purple_tumbler/object.usda",
+        "source_sha256": "08369ca775a9cf2f184c35ee20047a7c4373ab0dffc7ab095080df44f60913e4",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "Existing repository procedural semantic mesh",
+        "recipe_sha256": "08fbc4c732f47491a6ae22a300ea6bd8a2f12860a0d1fc14549b4b9fcff78a64"
+      }
+    },
+    {
+      "id": "mango",
+      "label_zh": "芒果",
+      "kind": "usd",
+      "path": "models/mango/object.usdc",
+      "size_m": [
+        0.1,
+        0.06499999664723878,
+        0.05499999888241293
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "52f2dd14ef1bc00c8f125d9957263b9145da52993a19d43a2387589202250039",
+      "dependencies": {
+        "models/mango/texture_000.png": "bd3f421fec41858f1476bccfbc94f91592ba48877f5b48363876eb0837dea442"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "mango"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/mango_red_yellow/object.usda",
+        "source_sha256": "4eedc2210e12ce05377ed2cdda651fb200f4fbd074f487bb742856689e89679b",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "Existing repository procedural semantic mesh",
+        "recipe_sha256": "d151f9dec831ed32addc56b9ba00c13653fcdb571920d3ab37add44759c9f0a0"
+      }
+    },
+    {
+      "id": "pumpkin",
+      "label_zh": "南瓜",
+      "kind": "usd",
+      "path": "models/pumpkin/object.usdc",
+      "size_m": [
+        0.09,
+        0.09,
+        0.0692307728017577
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "a4d7c41092ce87321b18c1cb6a2a0eb355718ef49d5453887ab814dde2fa75c2",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "pumpkin"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/orange_lobed_fruit/object.usda",
+        "source_sha256": "15f4f8ce3570daca5f6c721370c472ad05b366d51464b6ddb5c468913c4bc145",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "Existing repository procedural semantic mesh",
+        "recipe_sha256": "b6846e2bb7263a869fd40924bdd50193054ef7cd79e74d6f1e4b6bd8366647d8"
+      }
+    },
+    {
+      "id": "onion",
+      "label_zh": "洋葱",
+      "kind": "usd",
+      "path": "models/onion/object.usdc",
+      "size_m": [
+        0.06818181956725673,
+        0.06818181956725673,
+        0.075
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "c3b63c1ca02d805847a2909232fb3fa819cd2eace52c370bf0a284fbc92984dd",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "onion"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/purple_onion_like/object.usda",
+        "source_sha256": "071916f0738a1122fc180bf9055ffbf61d40bd2931846acf6eb61d05c14528d0",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "Existing repository procedural semantic mesh",
+        "recipe_sha256": "e60a523a42bab45d0a1f03094db4e7f51140170d29159a1cff2f72db508a6bfe"
+      }
+    },
+    {
+      "id": "potato",
+      "label_zh": "土豆",
+      "kind": "usd",
+      "path": "models/potato/object.usdc",
+      "size_m": [
+        0.09,
+        0.0627857540386565,
+        0.05807867187476964
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "e7010faec9be91bc3d2f849cf1d466c8bc9168d089beb277acdb348ae0b84cf5",
+      "dependencies": {
+        "models/potato/texture_000.png": "9b74d94f9fddb1f2860e7987828ed98fbbf8f14f87c7664fd9571819230860e9"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "potato"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/069_vagetable/visual/base0.glb",
+        "source_sha256": "9c89039d7b5e060a76a6a029797c4b97a4f2518ecd3324d3a6c838218e07ab35",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "4e3151e862ea62a1310d0d0fc634952dfbc49139ce7d9cdd616afb245330e3fb"
+      }
+    },
+    {
+      "id": "eggplant",
+      "label_zh": "茄子",
+      "kind": "usd",
+      "path": "models/eggplant/object.usdc",
+      "size_m": [
+        0.06883767545073163,
+        0.16,
+        0.10991945537714669
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "6306427bb5b458cc516536031710e7bab36f2333d32ffdb53b16f5f23c7b7a50",
+      "dependencies": {
+        "models/eggplant/texture_000.png": "953d57bb53d268e7598e4190724c81028c7195e51a730be2a801a9dd8b0ba123"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "eggplant"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/069_vagetable/visual/base4.glb",
+        "source_sha256": "66cd980c16514e0e5d6624dda6d84771bb2adc93149051367209fdf0576ecc45",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "c2e5fc05cf00751d2f778944f78358e40bc162d509c53abe39a95a3f69fa7cce"
+      }
+    },
+    {
+      "id": "green_pepper",
+      "label_zh": "青椒",
+      "kind": "usd",
+      "path": "models/green_pepper/object.usdc",
+      "size_m": [
+        0.075,
+        0.075,
+        0.075
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "419060bbe0ae9e733dd74d0543aa81b33f3d14ae79379a716ef32a3d5707cf34",
+      "dependencies": {
+        "models/green_pepper/texture_000.png": "a2c5867d6284d6fe8719b22b11350c69351359b5bfa70f9db7df3e236b4b6bd9"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "green_pepper"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/green_bell_pepper/object.usda",
+        "source_sha256": "1973b00c271b49895a03b6df38c8e0ea77a3c5219874664890f9ad8a8f60bf4f",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "Existing repository procedural semantic mesh",
+        "recipe_sha256": "8c304ae769a06be434f39ade0168f9143ae360c30df8d2f1ad8758cc58643ca4"
+      }
+    },
+    {
+      "id": "headphones",
+      "label_zh": "耳机",
+      "kind": "usd",
+      "path": "models/headphones/object.usdc",
+      "size_m": [
+        0.18811490375091688,
+        0.08455211714338998,
+        0.2
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "c4c78f3da09bdb993a71383cf6fb1cd26394c798e9bca05f7a3b93440760cbef",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "headphones"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T11_plug_in_charger/assets/hard/distractors/models/headphones/object.usdc",
+        "source_sha256": "4c06da05ac86c343b903d36b1c88527be5b2a0a8df72e5baf82b6df71c608b70",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "43fd0e0a687e73c69cec1f7b93a20e49ea95e28de119c1b6d9887980255a6783"
+      }
+    },
+    {
+      "id": "square_block_1",
+      "label_zh": "方形物块1（25mm）",
+      "kind": "usd",
+      "path": "models/square_block_1/object.usdc",
+      "size_m": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "23321ea35d839520234adf5c8c3d12d8e1e455435b9db49cd71b17ad56c0e9bd",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "square_block_1"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/cube_wood_small/object.usda",
+        "source_sha256": "d10b1db81841c2419f0910b6e2e0d2b5ea18a71dd95c152ec26185031ab9cdc5",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "7b2409b0123c27925bd8d49a6d7c262979d2ffab8becb5e54cb46a8e890b1481"
+      }
+    },
+    {
+      "id": "square_block_2",
+      "label_zh": "方形物块2（35mm）",
+      "kind": "usd",
+      "path": "models/square_block_2/object.usdc",
+      "size_m": [
+        0.035,
+        0.035,
+        0.035
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "bddf729683448033b9273f6ba36c90c7ae64197fee4f91d2b7563a8b3462f91c",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "square_block_2"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/cube_wood_small/object.usda",
+        "source_sha256": "d10b1db81841c2419f0910b6e2e0d2b5ea18a71dd95c152ec26185031ab9cdc5",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "9738bdb3ac8e6862f4e18181402547876291edf92918e9af7c4870054e363d9f"
+      }
+    },
+    {
+      "id": "square_block_3",
+      "label_zh": "方形物块3（45mm）",
+      "kind": "usd",
+      "path": "models/square_block_3/object.usdc",
+      "size_m": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "1d41845af37ff3ab4ee711b2c7b38534240576e00de519488b809ef07ef1a9e6",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "square_block_3"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/cube_wood_small/object.usda",
+        "source_sha256": "d10b1db81841c2419f0910b6e2e0d2b5ea18a71dd95c152ec26185031ab9cdc5",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "01fe96452b73cd99000bfef7a823064dbceaf98a57960cc46da44fcecaf71bca"
+      }
+    },
+    {
+      "id": "square_block_4",
+      "label_zh": "方形物块4（55mm）",
+      "kind": "usd",
+      "path": "models/square_block_4/object.usdc",
+      "size_m": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "8fc3a95859c6102bda384b0ee33b47bec16ad7873e622df4a1a9e7dc4ee3898f",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "square_block_4"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/cube_wood_small/object.usda",
+        "source_sha256": "d10b1db81841c2419f0910b6e2e0d2b5ea18a71dd95c152ec26185031ab9cdc5",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "e1f0e516ff723435e77440c5425e1d5dd61c6389f0aae2b32ebe0ce987a0b57b"
+      }
+    },
+    {
+      "id": "square_block_5",
+      "label_zh": "方形物块5（65mm）",
+      "kind": "usd",
+      "path": "models/square_block_5/object.usdc",
+      "size_m": [
+        0.065,
+        0.065,
+        0.065
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "d880edf9ea55646ad58116e3c27f89574c796433ca3f6d0c2b5647a1b7cac7b8",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "square_block_5"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/cube_wood_small/object.usda",
+        "source_sha256": "d10b1db81841c2419f0910b6e2e0d2b5ea18a71dd95c152ec26185031ab9cdc5",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "dbd65a1d3f9aed26701cda2bb97ca164a37fa9c7a8a5a1a04e384522a93243a7"
+      }
+    },
+    {
+      "id": "building_block_red",
+      "label_zh": "红色积木",
+      "kind": "usd",
+      "path": "models/building_block_red/object.usdc",
+      "size_m": [
+        0.06,
+        0.06,
+        0.06
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "f75431404d40d5d757c75a9f21c588c9cd691117a15e9d29452a6ef33b94bf6c",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "building_block_red"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/cube_blue/object.usda",
+        "source_sha256": "ae0f9cd136bf2741f6163eebb8a8d2de3b37dca242e4f8b921179823fc9e680f",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": [
+          0.85,
+          0.03,
+          0.03
+        ],
+        "source_note": "Existing solid toy block mesh; requested color variant",
+        "recipe_sha256": "8da2e72252771ce6596024b73da1af2205b893fd6f53e5029e79b5c89c802b91"
+      }
+    },
+    {
+      "id": "button_red",
+      "label_zh": "红色按钮",
+      "kind": "usd",
+      "path": "models/button_red/object.usdc",
+      "size_m": [
+        0.08,
+        0.08,
+        0.025
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "18915bbecbabeb97a5bf128d1f84a2f9755b9877da8f478c21f209a6f5343a9e",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "button_red"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/button_green/object.usda",
+        "source_sha256": "a7ed3e6d9044fc3423a691e31526e9ac4d6e74d502d74a2a9d0e56c87e184b3a",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": [
+          0.85,
+          0.03,
+          0.03
+        ],
+        "source_note": "Existing layered button mesh; requested color variant",
+        "recipe_sha256": "d31556d1c12af551dceac34c96428912685590563d8424cdaf032b250ff1fe8f"
+      }
+    },
+    {
+      "id": "building_block_yellow",
+      "label_zh": "黄色积木",
+      "kind": "usd",
+      "path": "models/building_block_yellow/object.usdc",
+      "size_m": [
+        0.06,
+        0.06,
+        0.06
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "2399b442fb38e0f5246ea7bb820ce6e1cb11a889437131c3ea9e2ed5b3744366",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "building_block_yellow"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/cube_blue/object.usda",
+        "source_sha256": "ae0f9cd136bf2741f6163eebb8a8d2de3b37dca242e4f8b921179823fc9e680f",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": [
+          1,
+          0.7,
+          0.02
+        ],
+        "source_note": "Existing solid toy block mesh; requested color variant",
+        "recipe_sha256": "5b33f2fa48d3051857878e0cd8c4e28ebf13456e5b332e36ed8fda7a8920343e"
+      }
+    },
+    {
+      "id": "button_yellow",
+      "label_zh": "黄色按钮",
+      "kind": "usd",
+      "path": "models/button_yellow/object.usdc",
+      "size_m": [
+        0.08,
+        0.08,
+        0.025
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "ec0b5e92979e4fd89bafe1bdae8553f33de6279d4cd9c1a128e16f24b5132ab4",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "button_yellow"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/button_green/object.usda",
+        "source_sha256": "a7ed3e6d9044fc3423a691e31526e9ac4d6e74d502d74a2a9d0e56c87e184b3a",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": [
+          1,
+          0.7,
+          0.02
+        ],
+        "source_note": "Existing layered button mesh; requested color variant",
+        "recipe_sha256": "226f7b305b65de326f4bcf3029fecced93c772b419b7da5ec434baddc9b418d1"
+      }
+    },
+    {
+      "id": "building_block_blue",
+      "label_zh": "蓝色积木",
+      "kind": "usd",
+      "path": "models/building_block_blue/object.usdc",
+      "size_m": [
+        0.06,
+        0.06,
+        0.06
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "65a52a180cd8faf3c94f5f99e7765fd55be0adf912163d545aae185f5f4a7187",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "building_block_blue"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/cube_blue/object.usda",
+        "source_sha256": "ae0f9cd136bf2741f6163eebb8a8d2de3b37dca242e4f8b921179823fc9e680f",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": [
+          0.04,
+          0.25,
+          0.85
+        ],
+        "source_note": "Existing solid toy block mesh; requested color variant",
+        "recipe_sha256": "e28284bb8dc5e88b634ef75bf8abb3809eb3f49413cb987c0ba87e5c6c7ee310"
+      }
+    },
+    {
+      "id": "button_blue",
+      "label_zh": "蓝色按钮",
+      "kind": "usd",
+      "path": "models/button_blue/object.usdc",
+      "size_m": [
+        0.08,
+        0.08,
+        0.025
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "6137ac2f1c27be792a2ac216c6674f45e4e5a314c1e575f4f93770cc7cb12be2",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "button_blue"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/button_green/object.usda",
+        "source_sha256": "a7ed3e6d9044fc3423a691e31526e9ac4d6e74d502d74a2a9d0e56c87e184b3a",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": [
+          0.04,
+          0.25,
+          0.85
+        ],
+        "source_note": "Existing layered button mesh; requested color variant",
+        "recipe_sha256": "30ac9f0d8768bd19b890669e893732688162700a34a3b674fed2482efc856787"
+      }
+    },
+    {
+      "id": "building_block_green",
+      "label_zh": "绿色积木",
+      "kind": "usd",
+      "path": "models/building_block_green/object.usdc",
+      "size_m": [
+        0.06,
+        0.06,
+        0.06
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "ec703d85a699bdf909efc7b139531620a39f9c431a908fc7600fed1cc26dd375",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "building_block_green"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/cube_blue/object.usda",
+        "source_sha256": "ae0f9cd136bf2741f6163eebb8a8d2de3b37dca242e4f8b921179823fc9e680f",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": [
+          0.04,
+          0.65,
+          0.16
+        ],
+        "source_note": "Existing solid toy block mesh; requested color variant",
+        "recipe_sha256": "968fe70e014a406360be996919704c3aee58b47525c8282fdc975907b9ea3d59"
+      }
+    },
+    {
+      "id": "button_green",
+      "label_zh": "绿色按钮",
+      "kind": "usd",
+      "path": "models/button_green/object.usdc",
+      "size_m": [
+        0.08,
+        0.08,
+        0.025
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "6bc4d6bea6b9f7a8787e2089b9b1a5e0df89aebfaac4a4e78b38ae6bccefaa3c",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "button_green"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/button_green/object.usda",
+        "source_sha256": "a7ed3e6d9044fc3423a691e31526e9ac4d6e74d502d74a2a9d0e56c87e184b3a",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": [
+          0.04,
+          0.65,
+          0.16
+        ],
+        "source_note": "Existing layered button mesh; requested color variant",
+        "recipe_sha256": "558610da26dc43963728af12fd7cd18f5558ef949c665831e9d104c28523b380"
+      }
+    },
+    {
+      "id": "padlock",
+      "label_zh": "锁头",
+      "kind": "usd",
+      "path": "models/padlock/object.usdc",
+      "size_m": [
+        0.0694189211414204,
+        0.09,
+        0.035712176901456304
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "31a5f3593b1be64f268453b2c5bdc5be3b9c0780c94e5b11928b41bdb38617b5",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "padlock"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T13_insert_key/assets/padlock.usda",
+        "source_sha256": "a940f1fe33aa609b1bd93b0eb0f9c6d9defe64680ef1d75fadfa362c9001c924",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "f1d40fe9e23dcf6f732de7c13ab4e286c573293182c5e5c8aac18e391b6257be"
+      }
+    },
+    {
+      "id": "mineral_water_bottle",
+      "label_zh": "矿泉水瓶",
+      "kind": "usd",
+      "path": "models/mineral_water_bottle/object.usdc",
+      "size_m": [
+        0.06363636723160357,
+        0.06363636723160357,
+        0.2
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "f84276eec0eb0b26d2308033e5fabb3bb7775c6bd2220b0773bf14f3e06152fe",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "mineral_water_bottle"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/ICL060_put_bottles_into_dustbin/assets/usd/bottle_left.usda",
+        "source_sha256": "d446bfd3b441332b038ff84fd84d15d045691bc18ba999a16a2786ed44d6b114",
+        "import_method": "visual_mesh_material_subsets_v2",
+        "color_override": null,
+        "source_note": "Material repair v2: original face material subsets, base colors/textures, roughness and metalness retained",
+        "recipe_sha256": "f9969acd432466adda60496e83b8aae537470517a208a7ea162e7bd68e81017c"
+      }
+    },
+    {
+      "id": "screw",
+      "label_zh": "螺丝",
+      "kind": "usd",
+      "path": "models/screw/object.usdc",
+      "size_m": [
+        0.027428569157918383,
+        0.03165714104062042,
+        0.04
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "5ddaff431e53f375222b66bd0d86ba38596748ec0a742a004ae8d08a196e2a1d",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "screw"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T14_fasten_screws/assets/fasten_screws_usd_bundle/assets/factory_bolt/00000/object.usdz",
+        "source_sha256": "c58fafd54d9c583431fb0094f185d5d4f93f6aa3f05975d15d00a2e2fced757d",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "bd384819ea8146b82dd82f51714bc7f0d998dbbfcdaa05dbf32f10ebb985adf4"
+      }
+    },
+    {
+      "id": "nut",
+      "label_zh": "螺母",
+      "kind": "usd",
+      "path": "models/nut/object.usdc",
+      "size_m": [
+        0.03469879948461016,
+        0.04,
+        0.018795184657085958
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "5b1ad568df188924923072bb1c7db470d30a5b20a0cdb139a1f40060938f4d7f",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "nut"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T14_fasten_screws/assets/fasten_screws_usd_bundle/assets/factory_nut/00000/object.usdz",
+        "source_sha256": "081a57cdc19d11717cbdb7dcbd88697c0d9df7d7d0e95383289ef7f0a0e4d450",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "88eb998152b9182c5f02e01eaddb8e5477daf8cc5464d58a0b3997b23a4d7789"
+      }
+    },
+    {
+      "id": "plug",
+      "label_zh": "插头",
+      "kind": "usd",
+      "path": "models/plug/object.usdc",
+      "size_m": [
+        0.05659972601140529,
+        0.085,
+        0.03639102420540889
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "c910332ff473520e0cc660d896b9f8e03dbdd6e05fca83b25803a46168c57b88",
+      "dependencies": {
+        "models/plug/texture_003.png": "8bf477dd35d86f170954dafa16f9820dba9d6f92c21e0404b7386a07dc7fa40a"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "plug"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T11_plug_in_charger/assets/objects/charger/00000/object.usdz",
+        "source_sha256": "50532876b868d0cc5a0add9c35be0aa8b72f89e02e06e04a6fd021de95b1ecd0",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "421ae25b03defc1709b0c88566e9414e9029b2ff7f363d5a552ca001bb3b3e84"
+      }
+    },
+    {
+      "id": "socket",
+      "label_zh": "插座",
+      "kind": "usd",
+      "path": "models/socket/object.usdc",
+      "size_m": [
+        0.085,
+        0.019644714101997265,
+        0.01124985484873508
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "df1dd975f7c05d6e529c20561b16cda1e5a2af55e7c786566c8d30fab29189ed",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "socket"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T11_plug_in_charger/assets/objects/socket/00000/object.usdz",
+        "source_sha256": "3539a25ac55c7379d35ac547734fc7a6b573e14615e55fae89a11d2176e78e92",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "d60e6921a768085a2e4160565a2b5c16b4b7507309b394f1611136969a96b37f"
+      }
+    },
+    {
+      "id": "bowl_pink",
+      "label_zh": "粉碗",
+      "kind": "usd",
+      "path": "models/bowl_pink/object.usdc",
+      "size_m": [
+        0.15,
+        0.15,
+        0.06
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "38e6df9a3f2a7491f0a222dfc6e336f6972ce0130ba231c13f9875bda6ab386c",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "bowl_pink"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T11_plug_in_charger/assets/hard/distractors/models/icl062_bowl_blue/object.usdc",
+        "source_sha256": "561b393078169cda08ec918414f4e04aed936154f27e4125b51ecd2c6c3fcef6",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": [
+          0.95,
+          0.4,
+          0.65
+        ],
+        "source_note": "existing repository asset",
+        "recipe_sha256": "39698e6958a72d5492e454038b3f7b49b59a2a54cdbf7e612854a3ccad1565cf"
+      }
+    },
+    {
+      "id": "bowl_blue",
+      "label_zh": "蓝碗",
+      "kind": "usd",
+      "path": "models/bowl_blue/object.usdc",
+      "size_m": [
+        0.15,
+        0.15,
+        0.06
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "9de7615e580dbf1019b4b5c76255cba79f9c81fc592c92b0c4672869f1bfa089",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "bowl_blue"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T11_plug_in_charger/assets/hard/distractors/models/icl062_bowl_blue/object.usdc",
+        "source_sha256": "561b393078169cda08ec918414f4e04aed936154f27e4125b51ecd2c6c3fcef6",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": [
+          0.1,
+          0.45,
+          0.9
+        ],
+        "source_note": "existing repository asset",
+        "recipe_sha256": "3e0fc9726555f55d07b0e38bf9fb4a8fe3931cde00487e2e49cc32e7b25fd0ee"
+      }
+    },
+    {
+      "id": "bowl_green",
+      "label_zh": "绿碗",
+      "kind": "usd",
+      "path": "models/bowl_green/object.usdc",
+      "size_m": [
+        0.15,
+        0.15,
+        0.06
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "3c2bac89fab49afbaa62474059a523a738665821f606665cc2e97b87a30874ba",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "bowl_green"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T11_plug_in_charger/assets/hard/distractors/models/icl062_bowl_blue/object.usdc",
+        "source_sha256": "561b393078169cda08ec918414f4e04aed936154f27e4125b51ecd2c6c3fcef6",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": [
+          0.2,
+          0.7,
+          0.3
+        ],
+        "source_note": "existing repository asset",
+        "recipe_sha256": "c32ce60f7f35ac209a722bd8ed44651f532395a7e3b08e0de11069841d07e2bc"
+      }
+    },
+    {
+      "id": "plate_purple",
+      "label_zh": "紫盘子",
+      "kind": "usd",
+      "path": "models/plate_purple/object.usdc",
+      "size_m": [
+        0.15,
+        0.15,
+        0.015
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "6958b7d820682853562c82efcadfd3aa4535dfe932798d64ba0fc7a9a286001b",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "plate_purple"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/plate_pale_green/object.usda",
+        "source_sha256": "784d656ca6eb066dec5bd9f5b57899365ebf90f760142b5827c79ec390721a4f",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": [
+          0.55,
+          0.2,
+          0.8
+        ],
+        "source_note": "existing repository asset",
+        "recipe_sha256": "67d2634457b2ad93933dfea2025318b651c9d42dac7297b16fc2b8231019852f"
+      }
+    },
+    {
+      "id": "plate_pink",
+      "label_zh": "粉盘子",
+      "kind": "usd",
+      "path": "models/plate_pink/object.usdc",
+      "size_m": [
+        0.15,
+        0.15,
+        0.015
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "083654a7180af74fb0959fac91866761051c4b1a73459336e9323b27fa16c303",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "plate_pink"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/plate_pale_green/object.usda",
+        "source_sha256": "784d656ca6eb066dec5bd9f5b57899365ebf90f760142b5827c79ec390721a4f",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": [
+          0.95,
+          0.4,
+          0.65
+        ],
+        "source_note": "existing repository asset",
+        "recipe_sha256": "0d788369d0f9c311622bc0bb31e1b8d2be3a8524dac160529dd24dd190fd5aa5"
+      }
+    },
+    {
+      "id": "plate_blue",
+      "label_zh": "蓝盘子",
+      "kind": "usd",
+      "path": "models/plate_blue/object.usdc",
+      "size_m": [
+        0.15,
+        0.15,
+        0.015
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "7d0e7978dbd052d8ec60fc150d6e89797da275f3bb638e2f10bc0ae0e62d92b9",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "plate_blue"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/plate_pale_green/object.usda",
+        "source_sha256": "784d656ca6eb066dec5bd9f5b57899365ebf90f760142b5827c79ec390721a4f",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": [
+          0.1,
+          0.45,
+          0.9
+        ],
+        "source_note": "existing repository asset",
+        "recipe_sha256": "e645b82563c8533fedf62bd14378b65b07096b1856c2f071c15e0c9036d15cce"
+      }
+    },
+    {
+      "id": "plate_green",
+      "label_zh": "绿盘子",
+      "kind": "usd",
+      "path": "models/plate_green/object.usdc",
+      "size_m": [
+        0.15,
+        0.15,
+        0.015
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "075e70acea21583c8a19d4d2eb118080d4404386c18c4575f829d5c3d4632e8b",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "plate_green"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/plate_pale_green/object.usda",
+        "source_sha256": "784d656ca6eb066dec5bd9f5b57899365ebf90f760142b5827c79ec390721a4f",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": [
+          0.2,
+          0.7,
+          0.3
+        ],
+        "source_note": "existing repository asset",
+        "recipe_sha256": "ce81d6d41f37b8cc18e30cb4ce0de36a4ca31cff9426182921806acef19c0185"
+      }
+    },
+    {
+      "id": "camera",
+      "label_zh": "相机",
+      "kind": "usd",
+      "path": "models/camera/object.usdc",
+      "size_m": [
+        0.09887541704364025,
+        0.0810691617224169,
+        0.11999999999999998
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "c6f623a9a04b34d39df4f8624984d72188ba8361b742f044e1751cb456bbb37f",
+      "dependencies": {
+        "models/camera/texture_003.png": "c6b990027c4a59e58e20128deb9830e43d377af4759b3aef6469d8efe346a20d",
+        "models/camera/texture_010.png": "dd93405fb2cea6652035e58eed97fb2bcf85363312349053c9d0f5afb2a3130e",
+        "models/camera/texture_013.png": "e24d582cf3d01a539eb8c92f4adfb851adb60d157645095c59823582c89a8c00",
+        "models/camera/texture_015.png": "a7a22b5d44c112e9f0bf717cf955036508da196bd2d31098b188222a35f5c648"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "camera"
+      ],
+      "provenance": {
+        "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/camera/00002/object.usdz",
+        "source_sha256": "01a120e80eed8719a7aeb5f2dc66d23d05ba7ba4457688ff1ba17ca4ca0a4a86",
+        "import_method": "visual_mesh_material_subsets_v2",
+        "color_override": null,
+        "source_note": "Material repair v2: original face material subsets, base colors/textures, roughness and metalness retained",
+        "recipe_sha256": "81f769235fd057db65335c8b6d35457a410e2490a50026621afe4e252efd6d6d"
+      }
+    },
+    {
+      "id": "mug_rack",
+      "label_zh": "马克杯架",
+      "kind": "usd",
+      "path": "models/mug_rack/object.usdc",
+      "size_m": [
+        0.12440095849647398,
+        0.12440101999988382,
+        0.24
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "b4310953c3df705ed748788a9c6838fef1aaabc836da041b11d99422881f1060",
+      "dependencies": {
+        "models/mug_rack/texture_000.png": "7f7e2916133b088dce1223ce49bbceb5539cee386284d48446eb068fa50aaf6e"
+      },
+      "tags": [
+        "train",
+        "curated",
+        "mug_rack"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T02_hanging_mug/assets/t02_usd_bundle/assets/cup_holder/00000/object.usdz",
+        "source_sha256": "8a5aab5c880d741c34030104e3f52ebf0fd68e4680d286f973b5cb6654f1e77c",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset; glTF MDL baseColor texture preserved",
+        "recipe_sha256": "a9dde29e73e28701d3ed5fd39988263151ef7596f5ca17fc3a5f864d4b08d056"
+      }
+    },
+    {
+      "id": "cereal_box",
+      "label_zh": "麦片盒",
+      "kind": "usd",
+      "path": "models/cereal_box/object.usdc",
+      "size_m": [
+        0.14314050844077278,
+        0.10433049002647923,
+        0.22
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "dc648175c9b45e8348282f86f3e27ab65abb2cb9d8b89343cb0755be28d9506d",
+      "dependencies": {
+        "models/cereal_box/texture_000.png": "4be66d75792c845dad7ee6ad86bd9dfb760c28f7ad8bc3dbfbf0fcfb2b3a355f"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "cereal_box"
+      ],
+      "provenance": {
+        "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Clutter/cereal/00000/object.usdz",
+        "source_sha256": "e2895fcdc911e564d0c4320fa507c5b89333d82a9f5f7d1f1c7a7365ecd4763e",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset; glTF MDL baseColor texture preserved",
+        "recipe_sha256": "80617043284388df6d6fe67a1571d0e3618a99843038ea9993aeb835dce6fa1e"
+      }
+    },
+    {
+      "id": "badminton_racket",
+      "label_zh": "羽毛球拍",
+      "kind": "usd",
+      "path": "models/badminton_racket/object.usdc",
+      "size_m": [
+        0.11752522420550308,
+        0.02054408401955649,
+        0.4
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "1b59f8829ae559656446e901645dba795f05f1936bc3314d3ac130a6f0a7df35",
+      "dependencies": {
+        "models/badminton_racket/texture_000.png": "92811c102afd6654177de02f4d7b8d614c58a079ef849a6293c553b59b58bf79"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "badminton_racket"
+      ],
+      "provenance": {
+        "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Clutter/racket/00004/object.usdz",
+        "source_sha256": "a4fce62eb96794d85a81d3f1a889a7c806be347482fd50755e4593738803ff07",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "6e7d459df0aee7f3c6a6e98fcb6341a972c71f6b17adc94b7468034adad8dca2"
+      }
+    },
+    {
+      "id": "table_tennis_paddle",
+      "label_zh": "乒乓球拍",
+      "kind": "usd",
+      "path": "models/table_tennis_paddle/object.usdc",
+      "size_m": [
+        0.14702718549339522,
+        0.25,
+        0.023933764180220446
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "ab6213b504839e410b3102e2abbf503b511f86c54ba860fe46fc531903a061f1",
+      "dependencies": {},
+      "tags": [
+        "eval",
+        "curated",
+        "table_tennis_paddle"
+      ],
+      "provenance": {
+        "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Clutter/racket/00002/object.usdz",
+        "source_sha256": "b21ad22e34a080d4852a33e320b4742486e9cc2c82e20dbe901de7a69b13108c",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "Visually checked round table-tennis paddle with short handle",
+        "recipe_sha256": "4e2ecd7e7ab42618f383a325a21261bbc3ff98865a0b9df5a9bdb2ed328a5f34"
+      }
+    },
+    {
+      "id": "laptop",
+      "label_zh": "笔记本电脑",
+      "kind": "usd",
+      "path": "models/laptop/object.usdc",
+      "size_m": [
+        0.32,
+        0.3076917963598751,
+        0.17899914114885487
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "e8d3e194ac71462c3109d65992c3496f8eab7c2f001c624366a40f3783e73ff3",
+      "dependencies": {
+        "models/laptop/texture_036.png": "233e1d2b481bf0c34be65018c289813049aee2aff8eb87b6edffb0821e96f204",
+        "models/laptop/texture_040.png": "233e1d2b481bf0c34be65018c289813049aee2aff8eb87b6edffb0821e96f204",
+        "models/laptop/texture_041.png": "233e1d2b481bf0c34be65018c289813049aee2aff8eb87b6edffb0821e96f204",
+        "models/laptop/texture_053.png": "d11affeca602b4b5a7c0f80d2543965c887cb563bf94eb754ab634c70d887bbe",
+        "models/laptop/texture_074.png": "233e1d2b481bf0c34be65018c289813049aee2aff8eb87b6edffb0821e96f204",
+        "models/laptop/texture_075.png": "233e1d2b481bf0c34be65018c289813049aee2aff8eb87b6edffb0821e96f204",
+        "models/laptop/texture_086.png": "233e1d2b481bf0c34be65018c289813049aee2aff8eb87b6edffb0821e96f204",
+        "models/laptop/texture_107.png": "233e1d2b481bf0c34be65018c289813049aee2aff8eb87b6edffb0821e96f204"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "laptop"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/015_laptop/visual/base0.glb",
+        "source_sha256": "bd9bf2dcf31a8255e7b0ee848cd7f22ec75c8cb26f8e1bcefa294dd67c51fddd",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "874fd33dd6611448eaba8b2b715740bd4ed2ca08243d892d89ffb0a5793f8316"
+      }
+    },
+    {
+      "id": "calculator",
+      "label_zh": "计算器",
+      "kind": "usd",
+      "path": "models/calculator/object.usdc",
+      "size_m": [
+        0.08878817686449139,
+        0.18,
+        0.03720892687172374
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "3afddfdea6db611565c25ab48e476c06a40565a311fc01ea43e6041350affbef",
+      "dependencies": {
+        "models/calculator/texture_000.png": "fc9f2d7de79ff89f2b310b993bc6e0fc8ace9a20d6023c8a47217a8f1676f715"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "calculator"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/017_calculator/visual/base4.glb",
+        "source_sha256": "7bfb858ca9c0c76a818fe3325096edef769a245083be72c4513ac3eeda4177e7",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "Visually checked handheld calculator variant with LCD",
+        "recipe_sha256": "3de1612f29f1e64a94c79e43e30ac63e550e62e01a6d8cbd8dfce895033de60d"
+      }
+    },
+    {
+      "id": "toy_car",
+      "label_zh": "玩具车",
+      "kind": "usd",
+      "path": "models/toy_car/object.usdc",
+      "size_m": [
+        0.13,
+        0.08706762920505548,
+        0.05511383734621928
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "471ca09b4f564bdabe4d6b3d702a02f6cc5bd2eb96000935461a7bbbcda620b8",
+      "dependencies": {
+        "models/toy_car/texture_000.png": "231ae57e3012e640fc140eeec3e00064d41089ab919ea8fa6cc5a2beb2b8a891"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "toy_car"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T11_plug_in_charger/assets/hard/distractors/models/toy_car/object.usdc",
+        "source_sha256": "dc55dec4168a55e610731e94dca8ecf9bfecd0d6af4429f7fc6d229799281dda",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "4e98727102fac609f27ff9877c45f31e61c43c51f66eda163eb98d2f13902c4f"
+      }
+    },
+    {
+      "id": "gamepad",
+      "label_zh": "游戏手柄",
+      "kind": "usd",
+      "path": "models/gamepad/object.usdc",
+      "size_m": [
+        0.16,
+        0.05560142194538259,
+        0.10438503754021501
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "5dd223bc7ee7b1830ef915fa27de0ade40732dafea9623097e5bf6fce9c5d4a1",
+      "dependencies": {
+        "models/gamepad/texture_000.png": "8b88397f6f774f6a997a2afbeb5e6908f2a1e37ce350b6da9386b6e6022e2354"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "gamepad"
+      ],
+      "provenance": {
+        "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Clutter/gamepad/00000/object.usdz",
+        "source_sha256": "de381ac675a423b23e9b6bdadbec4782bcbe755ff84e0e24b2ea94e1eb9c3b10",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "1ecfc453ce5e8347b1d206d1955744c1181894d3c490c525a89ecddda9a81b8a"
+      }
+    },
+    {
+      "id": "mini_fan",
+      "label_zh": "迷你风扇",
+      "kind": "usd",
+      "path": "models/mini_fan/object.usdc",
+      "size_m": [
+        0.12224931902643799,
+        0.2,
+        0.11522930251848182
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "527d8785c5ad491c8ed3ab08da438e0fd7b1543773ec357fbfae0e9c708493e7",
+      "dependencies": {
+        "models/mini_fan/texture_000.png": "34e3c6aefd27fe333fc7a433df6d23708f0fc33ee7b1b4e143fb37c0aa7799b2"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "mini_fan"
+      ],
+      "provenance": {
+        "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Clutter/mini_fan/00000/object.usdz",
+        "source_sha256": "2ba6a0641b7bb131a48fac86a2999688a57688088d081b5ca44d8969f5dd1a71",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset; glTF MDL baseColor texture preserved",
+        "recipe_sha256": "80b56b1bcfa69aa5d66402b648c610fda4837f70e47947b6b5acbfc0616243f4"
+      }
+    },
+    {
+      "id": "alarm_clock",
+      "label_zh": "闹钟",
+      "kind": "usd",
+      "path": "models/alarm_clock/object.usdc",
+      "size_m": [
+        0.12,
+        0.03735422269302702,
+        0.07720453881950089
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "4f8db01665072b0829b5e5a7ea2e6289c24e28a251bf72b31ffaeccafe4dd740",
+      "dependencies": {
+        "models/alarm_clock/texture_000.png": "cdc529f4c35397fbbd3199935e2caabec4e85f364bb095baaf62a90e1684e3c1"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "alarm_clock"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/046_alarm-clock/visual/base0.glb",
+        "source_sha256": "556915c1adc732ff4169049143bc9f19255eff42646e0836e418146923d88801",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "6dd24eb392b015e4f95372459294cd0e3c29374207579b5b86da2962e27ca210"
+      }
+    },
+    {
+      "id": "stapler",
+      "label_zh": "订书机",
+      "kind": "usd",
+      "path": "models/stapler/object.usdc",
+      "size_m": [
+        0.029104896027985674,
+        0.13,
+        0.06280288343928407
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "d4eb0bd5e8e8f35029806986098d671d9520ded160ff11d5d35de7b56ae79609",
+      "dependencies": {
+        "models/stapler/texture_000.png": "11fc7e68aa9fe24e59884400f2bc17d2fbf34a9d523ed94f10e6dbbb66f26837"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "stapler"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/048_stapler/visual/base0.glb",
+        "source_sha256": "92f7f99b39160e18a6037263283f5f4d30e815822257e0d7e5a397f9afd4ce7c",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "4e3fd93bf86cfad5e4bddb1721fcdcfc4fd8c367f0a5a721988acc4429e89035"
+      }
+    },
+    {
+      "id": "scissors",
+      "label_zh": "剪刀",
+      "kind": "usd",
+      "path": "models/scissors/object.usdc",
+      "size_m": [
+        0.05491501319705633,
+        0.009796724655965495,
+        0.15999999999999998
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "e622d26d5082a420c4683301d3cc3c424129543c03902a7af4d0f2fc3de5927c",
+      "dependencies": {
+        "models/scissors/texture_000.png": "8bdbf8a999d464fdf5f51c3aa06812675231caacc7e6a664fc135c4f447b85b2"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "scissors"
+      ],
+      "provenance": {
+        "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/scissor/00000/object.usdz",
+        "source_sha256": "2a66fb3a38baf987cbf6788365fa39e476f770396dd883df9659a317b490594e",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "07ea08930944905d78267c6d118b24d2d0dad33bbe2cb657545cb861c8fc2cef"
+      }
+    },
+    {
+      "id": "screwdriver",
+      "label_zh": "螺丝刀",
+      "kind": "usd",
+      "path": "models/screwdriver/object.usdc",
+      "size_m": [
+        0.027458332405100285,
+        0.027280449599588582,
+        0.18
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "998b2019a552bf9a4911b59b3a6db12e609f4290741d64fdcef645153553d5f5",
+      "dependencies": {
+        "models/screwdriver/texture_000.png": "0d163a690b43dcbbba432988539ff79ed82eb9cc36a79a905aa4f650473ca637"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "screwdriver"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/032_screwdriver/visual/base0.glb",
+        "source_sha256": "800789c5692a9b791b37b2a06f9caf1f069a6a1266e07bd48683548f7d737c8b",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "afb9068195f6808dcbe0d947eb434b8b14eda71e7c72db88ce11796db8b2d804"
+      }
+    },
+    {
+      "id": "desk_lamp",
+      "label_zh": "台灯",
+      "kind": "usd",
+      "path": "models/desk_lamp/object.usdc",
+      "size_m": [
+        0.06153251879348685,
+        0.1539485915726306,
+        0.17
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "074cd94cbd2c078869e3e3935188fdeffec6dbf3cdb9f9b4230e0c0a8131cfe5",
+      "dependencies": {
+        "models/desk_lamp/texture_000.png": "f7fbe27e381c07030004b4301d3fb60548527a261a2dba7b7d42ebbeb0699568"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "desk_lamp"
+      ],
+      "provenance": {
+        "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Clutter/lamp/00000/object.usdz",
+        "source_sha256": "ac5b3ded4a49c0447f35ef35c9c9e8f71b0b3f0aa81f6588fd585a1bec7c532d",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "b825c3a18bdd8c4b1075a9542c02257894ba169b51eae146cb3caa9a118174b2"
+      }
+    },
+    {
+      "id": "pencil_case",
+      "label_zh": "文具盒",
+      "kind": "usd",
+      "path": "models/pencil_case/object.usdc",
+      "size_m": [
+        0.2,
+        0.07617791647899105,
+        0.029830243600120567
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "1935c22a0fd262d4fae699fbbe1c58aff9912f1c771c8005b9f80b2a334a2b06",
+      "dependencies": {
+        "models/pencil_case/texture_000.png": "710bd52c157456e61d7c10414e4f416753d65a889fd52bf143eced203eb0aead"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "pencil_case"
+      ],
+      "provenance": {
+        "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Clutter/pencil_case/00000/object.usdz",
+        "source_sha256": "c65989300d7060ec87e1f6fb1c35a506add6ed3f4a3d57190eb79a5d152913df",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "e09a338b174956f07a40c8b36970313393dba19c5fc393f48d06d471345cade5"
+      }
+    },
+    {
+      "id": "milk_carton",
+      "label_zh": "牛奶盒",
+      "kind": "usd",
+      "path": "models/milk_carton/object.usdc",
+      "size_m": [
+        0.08858933249439795,
+        0.08416533161572612,
+        0.16
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "45e0ae29567350717f0fd1e8f732468a4ed5368c87f898145b59d5b4b894d5b7",
+      "dependencies": {
+        "models/milk_carton/texture_000.png": "889c005e3264cd6a423f420c77abcfd0ec9906da90513c8ce96694dd894467f3"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "milk_carton"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/038_milk-box/visual/base0.glb",
+        "source_sha256": "b07e78afac24ba71fb1c896ffffd2f27cb1e3aae3677a2ccb868e5b417573389",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "a54747ea7dae72e3f7826c357a5fe68046c19597c9224c342d3422dc20c33748"
+      }
+    },
+    {
+      "id": "rubiks_cube",
+      "label_zh": "魔方",
+      "kind": "usd",
+      "path": "models/rubiks_cube/object.usdc",
+      "size_m": [
+        0.05064529540083346,
+        0.06,
+        0.05278265189953051
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "5eb94177b38520d5a62f9da4c9a3a59976754ec6529d0a536d90e27e0f83d037",
+      "dependencies": {
+        "models/rubiks_cube/texture_000.png": "b63c2ef00757fea9573952ff04308f52c0c6a46842a520c02fc2f2ae3fd34851"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "rubiks_cube"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/073_rubikscube/visual/base0.glb",
+        "source_sha256": "bae57f36990f3287887c7889f01b680ed579250e6915147ce9bb885e1db1c98f",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "81b18f91d82a6d2050014a5d1430ae0047f0dfa40b13108641f88b87141c182f"
+      }
+    },
+    {
+      "id": "mouse",
+      "label_zh": "鼠标",
+      "kind": "usd",
+      "path": "models/mouse/object.usdc",
+      "size_m": [
+        0.04886518894110471,
+        0.1,
+        0.02906047552160236
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "b55d4c780163396e63c36a91af72bbd454356493749f51f9e228a8d27064976c",
+      "dependencies": {
+        "models/mouse/texture_000.png": "928de1ec7857228ab0393727034110f0762c1699358db85ed41dd7ca09180f99"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "mouse"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/047_mouse/visual/base0.glb",
+        "source_sha256": "29ea5540e000591c21a7bc88a4b3a84f8c5482f9c4f8b560758004afc566209b",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "e9d4804826500ecb3e84cf1502e491f28af741e559151b2834c7dfec365d015d"
+      }
+    },
+    {
+      "id": "keyboard",
+      "label_zh": "键盘",
+      "kind": "usd",
+      "path": "models/keyboard/object.usdc",
+      "size_m": [
+        0.3,
+        0.09924597226060046,
+        0.031188468783978844
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "7f13ecc5a3c8bd0154d0c69fdee822710bf4aa5ac793cbd52245901490fc8cdb",
+      "dependencies": {
+        "models/keyboard/texture_000.png": "97ec874e39a2393034648086adda26d7e6fe056b718046ff64812b1439c467ce"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "keyboard"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/116_keyboard/visual/base0.glb",
+        "source_sha256": "65bd6037630ac09d8afbfe459dee304c75ff7fe2b804927af9840b6db24a31bc",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "36812dfcfcbd5a1c5a479d22192427a64c47e02abdee5ed69a349b5852009154"
+      }
+    },
+    {
+      "id": "small_speaker",
+      "label_zh": "小音箱",
+      "kind": "usd",
+      "path": "models/small_speaker/object.usdc",
+      "size_m": [
+        0.14,
+        0.13958675241160903,
+        0.13961048930066117
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "41124759423a1315c521c1c7c43ed8a610891061a18a120adb09b2daeb636bf5",
+      "dependencies": {
+        "models/small_speaker/texture_000.png": "b212110a49297ac2d854e8d4e9107a0b9f40d7821ea813c063e93825d9c7057c"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "small_speaker"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/055_small-speaker/visual/base1.glb",
+        "source_sha256": "9ae8c9f06b4a26ef557e77fb87b9b96ccb452c51772a40bb575dec5a15219680",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "28bc0ffc91a5d828f1de4a0a86c85e2000c46564f2b550786f53de39371b15cd"
+      }
+    },
+    {
+      "id": "perfume",
+      "label_zh": "香水瓶",
+      "kind": "usd",
+      "path": "models/perfume/object.usdc",
+      "size_m": [
+        0.08280418660747427,
+        0.03347120544665633,
+        0.12
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "2aa6862fee10a46da73a9ed91c66d3e5b86f3eb3ebf2819edb6af39fce7b638d",
+      "dependencies": {
+        "models/perfume/texture_000.png": "d57bc9947633b7d131878c76db97b2a4edfc7547c171ce0d1201920e24a39123"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "perfume"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/115_perfume/visual/base0.glb",
+        "source_sha256": "5f5486590297950e25fd9db67e8a43a454b730466fbf31c2e967cd174075fbec",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "4a761ce58a0cdf39737f3b8dab04215b394c1c1aa82d5320a9a4cbe4095ba9b8"
+      }
+    },
+    {
+      "id": "shampoo",
+      "label_zh": "洗发水瓶",
+      "kind": "usd",
+      "path": "models/shampoo/object.usdc",
+      "size_m": [
+        0.0746567926820553,
+        0.04591473415279069,
+        0.18999999999999997
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "9703370588b239041f495386bf3dc0abe7b7818228f6bea3dbc8b37ab6e0cdfd",
+      "dependencies": {
+        "models/shampoo/texture_000.png": "e542f6405b075af707ca4c591c75e363318f75eb6a7b2744e40342ce910ba08a"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "shampoo"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/049_shampoo/visual/base1.glb",
+        "source_sha256": "6fc3ee36638c9f54e6cbab40bcc9379918c6c8065522b3d43301e41062c1f99a",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "98d22341407cb499b8d057b7db1989229a3d9dc602a3c326275bab213705b585"
+      }
+    },
+    {
+      "id": "kettle",
+      "label_zh": "水壶",
+      "kind": "usd",
+      "path": "models/kettle/object.usdc",
+      "size_m": [
+        0.19753302073895826,
+        0.21999999999999997,
+        0.19439156565780266
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "6c629d2004e486d0118ae2f59363d39db2c73aa212242926be65d067a603a329",
+      "dependencies": {
+        "models/kettle/texture_002.png": "677ce71db1dc63af46dd9485217a9d0c9c77e4349fd3b279bcd18f268a6411f7",
+        "models/kettle/texture_003.png": "050e3371ca876c7a7bcec071acf96dc91b1bab4434a504a03bb79a4b241ae84a",
+        "models/kettle/texture_004.png": "1f78bdb20ee23a9b3e30d3da242d8ab4dab458b75b4b7aefa7c8518b3f3698a5"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "kettle"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/009_kettle/visual/base0.glb",
+        "source_sha256": "ab82c23c300d7726a8055413465729874b21125b63b450b458e37fa8cd72619d",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "9c403d95e0ce8a78c92888385062ab42da5a56c081f3f135db761e2c52b888fb"
+      }
+    },
+    {
+      "id": "globe",
+      "label_zh": "地球仪",
+      "kind": "usd",
+      "path": "models/globe/object.usdc",
+      "size_m": [
+        0.13081207446512252,
+        0.1433839346330258,
+        0.2
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "185c7e45c77dd4db0c3d2ec06f803af66fcac0046362149aa3bc40ee45c8c42d",
+      "dependencies": {
+        "models/globe/texture_000.png": "bd7e617fb1415e2fe2473941e97deb136b520a3d544d1e319a7f7014e5421537"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "globe"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/089_globe/visual/base2.glb",
+        "source_sha256": "b2d137c342c11750166b401248337a5a461686345d9198d57dfbf2644a5cb1c2",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "43ced19392c55e654794bec5ebebb8300d3147d95c35e5ab0831340b3e43557b"
+      }
+    },
+    {
+      "id": "trophy",
+      "label_zh": "奖杯",
+      "kind": "usd",
+      "path": "models/trophy/object.usdc",
+      "size_m": [
+        0.1775799682822995,
+        0.10477355924961004,
+        0.22
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "17b761ea7956787d49584f29df4e8ef8303dd5b49c420f784f6cddaf15e4ee9e",
+      "dependencies": {
+        "models/trophy/texture_000.png": "b1485055a9b780f8d63b6f8ee5e3aa6aad44f1fd950e38123c980fcd4539d0f4"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "trophy"
+      ],
+      "provenance": {
+        "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/090_trophy/visual/base0.glb",
+        "source_sha256": "f07e444308490446bfef80eefbf86122fd56f255c465edd0f9e13f4815462f96",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "9b5c80463051aa6e4161f8cc449fa71d23c92fac7b21b40de008c1f79104e969"
+      }
+    },
+    {
+      "id": "toy_airplane",
+      "label_zh": "玩具飞机",
+      "kind": "usd",
+      "path": "models/toy_airplane/object.usdc",
+      "size_m": [
+        0.22,
+        0.2027486544393334,
+        0.12324949574426741
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "9559feb4194f99227795fa51d6ef34c7c8f9679e7a869ed76d01d1cf5ca1e138",
+      "dependencies": {
+        "models/toy_airplane/texture_000.png": "21addc220ae3025562c4fe46a1ab6f166bfba862db5bbbaeeece12238a47e4c8"
+      },
+      "tags": [
+        "eval",
+        "curated",
+        "toy_airplane"
+      ],
+      "provenance": {
+        "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Clutter/toy_plane/00000/object.usdz",
+        "source_sha256": "066dc5617a35672437f5e3fcf800e819ca8400399a04103435c985e5aec1e9ee",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "existing repository asset",
+        "recipe_sha256": "7cb2bf6575a607442f1814117f7a6d017428ce9b1961f5392a93fd73bfe853c4"
+      }
+    },
+    {
+      "id": "earbud_case",
+      "label_zh": "耳机盒",
+      "kind": "usd",
+      "path": "models/earbud_case/object.usdc",
+      "size_m": [
+        0.06883897503845406,
+        0.05758081052172901,
+        0.1
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "4fcfd0744dbf2884736998a31801d60bd8d6ae5de289e066100c6e9a5460c3f7",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "earbud_case"
+      ],
+      "provenance": {
+        "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Clutter/earbuds/00000/object.usdz",
+        "source_sha256": "df14807cfee0bca04cb4ed8fa9e1652c0d435dd0d85b92f027f1c207d896620c",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "Visually verified open hinged earbud charging case, not individual earbuds",
+        "recipe_sha256": "1b3bd83edd1fe6480534d4bf97a526a875c7f5e429d57c622b3d37364f574ffa"
+      }
+    },
+    {
+      "id": "glasses",
+      "label_zh": "眼镜",
+      "kind": "usd",
+      "path": "models/glasses/object.usdc",
+      "size_m": [
+        0.14410257320969305,
+        0.15,
+        0.0418097396829695
+      ],
+      "pivot": "bottom_center",
+      "up_axis": "Z",
+      "meters_per_unit": 1,
+      "sha256": "73f6df087b1e7b3a62893182767896def5cb4181cbbc3baa7de3842d0940b7a9",
+      "dependencies": {},
+      "tags": [
+        "train",
+        "curated",
+        "glasses"
+      ],
+      "provenance": {
+        "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Clutter/glasses/00000/object.usdz",
+        "source_sha256": "3416aa9a20485720f4e80c11552db11ce4200e6967c00447bfe51b14e90207d3",
+        "import_method": "visual_mesh_default_pose",
+        "color_override": null,
+        "source_note": "User-approved substitution for requested glasses case; existing eyeglasses model, listed as glasses",
+        "recipe_sha256": "0f27f2176bc1232274e8eb52373da980004ed102b5386195dbc5f0d4f98ef0ea"
+      }
+    }
+  ]
+}

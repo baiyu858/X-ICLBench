@@ -1,0 +1,30 @@
+{
+  "source": "sim_franka/ICL061_solve_equation/clean/episode_000/source",
+  "entry": "native/icl061_demo.py",
+  "verified_splits": [],
+  "source_selection": "nas_delivery",
+  "source_variants": [
+    {
+      "scope": "clean",
+      "artifact": "sim_franka/ICL061_solve_equation/clean/episode_000/source",
+      "source_file_count": 22,
+      "imported_content_sha256": "23f380acb64fd0df6cae1308d0f57e2edd7e85244f6825a224b34daac4fdb6b7",
+      "directory": "native",
+      "entry": "native/icl061_demo.py"
+    },
+    {
+      "scope": "hard",
+      "artifact": "sim_franka/ICL061_solve_equation/hard/episode000/source",
+      "source_file_count": 35,
+      "imported_content_sha256": "464a15bf4c2a27800db0b6cda63662b2021911c0d7348f38e413e33aeb9b4d25",
+      "directory": "variants/hard",
+      "entry": "variants/hard/icl061_demo.py"
+    }
+  ],
+  "sample_cases": {
+    "hard": {
+      "id": 0,
+      "plan": "configs/hard_sample.json"
+    }
+  }
+}

@@ -5,18 +5,18 @@ import os
 from pathlib import Path
 import sys
 
-from collection_pipeline.resource_paths import configure
+from collection_pipeline.resource_paths import configure, expand_config
 from .assets import require_asset, task_asset_path
 
 
 def load_case(plan_path, case_id, task_root):
-    plan = json.loads(plan_path.read_text())
+    configure(task_root.name)
+    plan = expand_config(json.loads(plan_path.read_text()))
     if plan['task'] != task_root.name:
         raise ValueError(f'{plan_path} is for {plan["task"]}, expected {task_root.name}')
     row = next((item for item in plan['rows'] if item['case_id'] == case_id), None)
     if row is None:
         raise ValueError(f'Case {case_id} is absent from {plan_path}')
-    configure(task_root.name)
     for label, ref in row['assets'].items():
         path = task_asset_path(task_root, ref) if ref.startswith('assets/') else require_asset(ref, plan_path)
         if hashlib.sha256(path.read_bytes()).hexdigest() != row['asset_sha256'][label]:

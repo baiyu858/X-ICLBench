@@ -11,6 +11,7 @@ import json
 import os
 from pathlib import Path
 import sys
+from tempfile import TemporaryDirectory
 import time
 import traceback
 
@@ -37,6 +38,7 @@ class FrankaCollector(ABC):
     this instance as their context, including the shared motion/capture methods.
     """
 
+    supported_splits = ('clean',)
     use_fabric = True
     per_arm_home = False
     settle_frames = 60
@@ -84,8 +86,8 @@ class FrankaCollector(ABC):
         )
         self.plan_path = (self.args.plan or self.root / default_plan).resolve()
         self.plan, self.row = load_case(self.plan_path, self.args.case, self.task_root)
-        if self.row['split'] != 'clean':
-            raise ValueError('This worker handles the Clean split')
+        if self.row['split'] not in self.supported_splits:
+            raise ValueError('Unsupported split for this collector: ' + self.row['split'])
         self.prepare_source()
         default_hardware = (
             self.root / 'configs/franka.yml'
@@ -141,9 +143,9 @@ class FrankaCollector(ABC):
         """Validate and resolve task-specific frozen inputs."""
 
     def create_layout(self):
-        layout = copy.deepcopy(self.row['layout'])
-        layout.get('Geometry', {}).pop('camera_stand', None)
-        return layout
+        from franka_config import apply_native_table
+
+        return apply_native_table(self.row['layout'], self.common)
 
     def validate_layout(self):
         for section in ('Rigid', 'Geometry', 'Articulation'):
@@ -428,9 +430,9 @@ class FrankaCollector(ABC):
             )
             return original_setup(manager, arm)
 
-        def attach(manager, robot_name, robots, index, config):
-            result = original_attach(manager, robot_name, robots, index, config)
-            side = self.arm_sides[index]
+        def attach(manager, robot_name, robots, idx, cfg):
+            result = original_attach(manager, robot_name, robots, idx, cfg)
+            side = self.arm_sides[idx]
             joints = dict(
                 zip(
                     self.r['arm_joint_names'], self.r['arms'][side]['initial_joint_pos']
@@ -486,8 +488,24 @@ class FrankaCollector(ABC):
         self.velocities = {side: np.zeros(7) for side in self.arm_sides}
         self.before_recording()
         self.modalities = ICL061Modalities(
-            self.out, self.env, self.robots, self.rm, self.common, fps=self.fps
+            self.out, self.env, self.robots, self.rm, self.common,
+            fps=self.fps, video_warmup_frames=0,
         )
+        # Warmup records one frame per camera in the legacy runtime. Warm into
+        # disposable files so frame zero in each final MP4 aligns with Parquet.
+        with TemporaryDirectory(prefix='.camera-warmup-', dir=self.out) as warmup:
+            for index, (camera, filename) in enumerate(VIDEO_FILES.items()):
+                recorder = RGBVideoRecorder(
+                    self.env,
+                    Path(warmup) / filename,
+                    camera_name=camera,
+                    fps=self.fps,
+                    every_steps=1,
+                )
+                try:
+                    recorder.warmup(render_frames=10 if index == 0 else 1)
+                finally:
+                    recorder.close()
         for camera, filename in VIDEO_FILES.items():
             recorder = RGBVideoRecorder(
                 self.env,
@@ -498,7 +516,6 @@ class FrankaCollector(ABC):
                 episode_writer=self.modalities,
             )
             self.recorders[camera] = recorder
-            recorder.warmup(render_frames=10 if len(self.recorders) == 1 else 1)
         self.validate_recording()
         self.modalities.arm_after_warmup()
         self.origin = int(self.env.sim.sim.current_time_step_index)
@@ -859,4 +876,4 @@ class FrankaCollector(ABC):
         sys.stdout.flush()
         sys.stderr.flush()
         if self.resident_app is None and self.app is not None:
-            self.app.close()
+            self.app.close(wait_for_replicator=False, skip_cleanup=True)

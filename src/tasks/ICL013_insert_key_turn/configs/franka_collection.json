@@ -1,0 +1,46 @@
+{
+  "source": "sim_franka/ICL013_insert_key_turn/task_reproduction.tar.gz",
+  "entry": "native/run_pilot.py",
+  "verified_splits": [],
+  "source_selection": "nas_delivery",
+  "source_variants": [
+    {
+      "scope": "hard",
+      "entry": "variants/ljx_clean/run_franka.py",
+      "directory": "variants/ljx_clean",
+      "artifact": "Pinned ICL013 recovery archives and Hard000 motion recipe",
+      "selection": "integrated_frozen_sample"
+    },
+    {
+      "scope": "clean",
+      "artifact": "L20 ljx ICL013_franka_code_backup_20261214T225444+0800",
+      "entry": "variants/ljx_clean/run_franka.py",
+      "directory": "variants/ljx_clean",
+      "selection": "integrated_frozen_sample"
+    },
+    {
+      "scope": "delivery",
+      "artifact": "sim_franka/ICL013_insert_key_turn/task_reproduction.tar.gz",
+      "source_file_count": 77,
+      "imported_content_sha256": "c1aa6b1ba42e6de2aa766e4d7cad8af17652b8fff6ff209fa6d5895e926e9b89",
+      "artifact_sha256": "af874e16a18743f1fdaafb2fae51184ea549ee0d5a3500e15c8cc0b78ce781c5",
+      "directory": "native",
+      "entry": "native/run_pilot.py"
+    },
+    {
+      "scope": "hard example",
+      "artifact": "sim_franka/ICL013_insert_key_turn/hard/episode074/executed_motion_source",
+      "directory": "variants/hard_executed"
+    }
+  ],
+  "sample_cases": {
+    "clean": {
+      "id": 0,
+      "plan": "variants/ljx_clean/configs/clean_sample.json"
+    },
+    "hard": {
+      "id": 0,
+      "plan": "variants/ljx_clean/configs/hard_sample.json"
+    }
+  }
+}

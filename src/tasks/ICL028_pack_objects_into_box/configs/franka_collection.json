@@ -1,0 +1,37 @@
+{
+  "source": "sim_franka/ICL028_pack_objects_into_box/clean/episode000/code_snapshot.tar.gz",
+  "entry": "native/run_franka.py",
+  "verified_splits": [],
+  "source_selection": "nas_delivery",
+  "source_variants": [
+    {
+      "scope": "clean",
+      "artifact": "sim_franka/ICL028_pack_objects_into_box/clean/episode000/code_snapshot.tar.gz",
+      "source_file_count": 28,
+      "imported_content_sha256": "8073122a494429f4272689dcfcfdd5888225d4fd9ee1e137e1cb313b6046c3d9",
+      "artifact_sha256": "acf8f956de0b82920086301b79c6a8e9a2621aefb5eb0aef7ea2ee870d560899",
+      "directory": "native",
+      "entry": "native/run_franka.py"
+    },
+    {
+      "scope": "hard",
+      "artifact": "sim_franka/ICL028_pack_objects_into_box/hard/episode000/code_snapshot.tar.gz",
+      "source_file_count": 32,
+      "imported_content_sha256": "cf22c2cced86f145d65b26d3619484a3fb37f3c5887fa207a97aa3e9f4f134a4",
+      "artifact_sha256": "06713032d30b4cd91c98dc43225bfdd18e86f9e0b4ee5fbc0f0d2fcde6933408",
+      "directory": "native",
+      "entry": "native/run_franka.py",
+      "controller_source": "PackingCollector with original Hard011 scene"
+    }
+  ],
+  "sample_cases": {
+    "clean": {
+      "id": 0,
+      "plan": "configs/clean_sample.json"
+    },
+    "hard": {
+      "id": 11,
+      "plan": "configs/hard_sample.json"
+    }
+  }
+}

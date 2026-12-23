@@ -28,7 +28,7 @@ class CollectionContract(unittest.TestCase):
                     self.assertFalse(any('/nas/' in arg or '/autodl-fs/' in arg for arg in command))
 
     def test_franka_pilot_command_targets_the_franka_implementation(self):
-        layout = (ROOT / 'src/tasks/ICL059_push_T/embodiments/franka/native'
+        layout = (ROOT / 'src/tasks/ICL059_push_T/collection_tools/franka/native'
                   / 'configs/pilot_layout.json')
         with contextlib.redirect_stdout(io.StringIO()) as output:
             self.assertEqual(collection.main([
@@ -38,29 +38,73 @@ class CollectionContract(unittest.TestCase):
         report = json.loads(output.getvalue())
         command = report['commands'][0]
         self.assertEqual(report['robot'], 'franka')
-        self.assertTrue(command[1].endswith('embodiments/franka/native/run_icl059.py'))
+        self.assertTrue(command[1].endswith('collection_tools/franka/native/run_icl059.py'))
         self.assertEqual(command[command.index('--layout') + 1], str(layout))
         self.assertEqual(report['verified_splits'], [])
 
     def test_franka_sample_routes_to_the_registered_expert_and_plan(self):
-        for task in ('ICL003', 'ICL020', 'ICL028'):
-            with self.subTest(task=task), contextlib.redirect_stdout(io.StringIO()) as output:
+        for task, split, case, entry in [
+            ('ICL001', 'clean', '0', 'native/run_icl001.py'),
+            ('ICL001', 'hard', '0', 'native/run_icl001.py'),
+            ('ICL005', 'hard', '4', 'native/run_icl005.py'),
+            ('ICL010', 'hard', '18', 'native/run_franka.py'),
+            ('ICL032', 'hard', '0', 'native/run_x5_clean.py'),
+            ('ICL002', 'clean', '0', 'variants/local_clean/run_icl002.py'),
+            ('ICL002', 'hard', '0', 'variants/local_clean/run_icl002.py'),
+            ('ICL003', 'clean', '0', 'native/run_franka.py'),
+            ('ICL003', 'hard', '1', 'native/run_franka.py'),
+            ('ICL011', 'clean', '0', 'variants/ljx_clean/run_franka.py'),
+            ('ICL011', 'hard', '0', 'variants/ljx_clean/run_franka.py'),
+            ('ICL013', 'clean', '0', 'variants/ljx_clean/run_franka.py'),
+            ('ICL013', 'hard', '0', 'variants/ljx_clean/run_franka.py'),
+            ('ICL012', 'clean', '0', 'native/run_franka.py'),
+            ('ICL012', 'hard', '0', 'native/run_franka.py'),
+            ('ICL014', 'clean', '1', 'native/run_franka.py'),
+            ('ICL014', 'hard', '1', 'native/run_franka.py'),
+            ('ICL030', 'clean', '0', 'native/run_franka.py'),
+            ('ICL030', 'hard', '0', 'native/run_franka.py'),
+            ('ICL053', 'clean', '0', 'native/run_franka.py'),
+            ('ICL053', 'hard', '0', 'native/run_franka.py'),
+            ('ICL016', 'clean', '0', 'native/run_franka.py'),
+            ('ICL016', 'hard', '0', 'native/run_franka.py'),
+            ('ICL017', 'clean', '0', 'native/run_icl017_shared_red_tongs_natural_v39.py'),
+            ('ICL017', 'hard', '0', 'native/run_icl017_shared_red_tongs_natural_v39.py'),
+            ('ICL018', 'clean', '0', 'native/run_franka.py'),
+            ('ICL018', 'hard', '5', 'native/run_franka.py'),
+            ('ICL020', 'clean', '0', 'native/run_franka.py'),
+            ('ICL020', 'hard', '0', 'native/run_franka.py'),
+            ('ICL028', 'clean', '0', 'native/run_franka.py'),
+            ('ICL028', 'hard', '11', 'native/run_franka.py'),
+            ('ICL035', 'clean', '0', 'native/run_franka.py'),
+            ('ICL035', 'hard', '0', 'native/run_franka.py'),
+            ('ICL040', 'clean', '0', 'native/run_franka.py'),
+            ('ICL040', 'hard', '0', 'native/run_franka.py'),
+            ('ICL050', 'clean', '0', 'variants/local_clean/run_franka.py'),
+            ('ICL049', 'hard', '0', 'variants/local_clean/run_franka.py'),
+            ('ICL050', 'hard', '0', 'variants/local_clean/run_franka.py'),
+            ('ICL057', 'hard', '0', 'native/run_franka.py'),
+            ('ICL060', 'hard', '1', 'native/run_icl060_franka.py'),
+            ('ICL059', 'hard', '0', 'native/run_icl059.py'),
+            ('ICL061', 'hard', '0', 'variants/hard/icl061_demo.py'),
+            ('ICL062', 'hard', '3', 'variants/hard/run_icl062_safe.py'),
+        ]:
+            with self.subTest(task=task, split=split), contextlib.redirect_stdout(io.StringIO()) as output:
                 self.assertEqual(collection.main([
-                    '--robot', 'franka', '--task', task, '--split', 'clean',
-                    '--dry-run', '--franka-preflight',
+                    '--robot', 'franka', '--task', task, '--split', split,
+                    '--start-episode', case, '--dry-run', '--franka-preflight',
                 ]), 0)
             report = json.loads(output.getvalue())
             command = report['commands'][0]
             self.assertFalse(report['requires_native_arguments'])
             self.assertIn('--preflight', command)
-            self.assertEqual(command[command.index('--case') + 1], '0')
+            self.assertEqual(command[command.index('--case') + 1], case)
             self.assertTrue(Path(command[command.index('--plan') + 1]).is_file())
-            self.assertTrue(command[1].endswith('/embodiments/franka/native/run_franka.py'))
+            self.assertTrue(command[1].endswith('/collection_tools/franka/' + entry))
 
     def test_franka_class_entry_exposes_shared_native_arguments(self):
         from collection_pipeline.franka import native_entry_contract
         for task in ('ICL003', 'ICL020', 'ICL028'):
-            entry = next((ROOT / 'src/tasks').glob(task + '*/embodiments/franka/native/run_franka.py'))
+            entry = next((ROOT / 'src/tasks').glob(task + '*/collection_tools/franka/native/run_franka.py'))
             contract = native_entry_contract(entry)
             with self.subTest(task=task):
                 self.assertTrue(contract['main_guard'])
@@ -84,14 +128,37 @@ class CollectionContract(unittest.TestCase):
             self.assertIn('failed acceptance', errors.getvalue())
 
     def test_franka_source_candidate_does_not_fall_back_to_x5(self):
-        with contextlib.redirect_stdout(io.StringIO()) as output:
+        from collection_pipeline.franka import registrations
+
+        name = 'ICL003_stack_blocks_three'
+        config = registrations(ROOT)[name]
+        config.pop('sample_cases')
+        with (
+            patch('collection_pipeline.franka.registrations', return_value={name: config}),
+            contextlib.redirect_stdout(io.StringIO()) as output,
+        ):
             self.assertEqual(collection.main([
-                '--robot', 'franka', '--task', 'ICL001', '--check',
+                '--robot', 'franka', '--task', name, '--check',
             ]), 2)
         report = json.loads(output.getvalue())
         self.assertFalse(report['ready'])
         self.assertTrue(report['source_available'])
         self.assertFalse(report['integrated_pilot'])
+
+    def test_private_task_is_excluded_from_franka_public_commands(self):
+        from collection_pipeline.franka import registrations
+
+        self.assertNotIn('ICL036_organize_table', registrations(ROOT))
+        with contextlib.redirect_stdout(io.StringIO()) as output:
+            self.assertEqual(collection.main(['--robot', 'franka', '--list']), 0)
+        self.assertNotIn('ICL036', output.getvalue())
+        with (
+            contextlib.redirect_stderr(io.StringIO()) as errors,
+            self.assertRaises(SystemExit) as exited,
+        ):
+            collection.main(['--robot', 'franka', '--task', 'ICL036', '--check'])
+        self.assertEqual(exited.exception.code, 2)
+        self.assertIn('Unknown task', errors.getvalue())
 
     def test_franka_native_entry_uses_selected_task_and_split(self):
         with contextlib.redirect_stdout(io.StringIO()) as output:
@@ -102,9 +169,9 @@ class CollectionContract(unittest.TestCase):
             ]), 0)
         report = json.loads(output.getvalue())
         self.assertEqual(report['mode'], 'native-entry')
-        self.assertEqual(report['entry'], 'variants/hard/run_icl001.py')
+        self.assertEqual(report['entry'], 'native/run_icl001.py')
         self.assertEqual(report['commands'][0][1], str(
-            ROOT / 'src/tasks/ICL001_pick_place_block/embodiments/franka/variants/hard/run_icl001.py'))
+            ROOT / 'src/tasks/ICL001_pick_place_block/collection_tools/franka/native/run_icl001.py'))
         self.assertEqual(report['commands'][0][-1], '--preflight')
 
     def test_franka_shared_capture_helper_preserves_clock_contract(self):
@@ -115,10 +182,14 @@ class CollectionContract(unittest.TestCase):
 
     def test_franka_check_uses_the_selected_split_source(self):
         for split, expected_entry, expected_selection in [
-            ('clean', 'variants/local_clean/run_icl002.py', 'local_fallback'),
-            ('hard', 'native/collect_episode.py', 'nas_delivery'),
+            ('clean', 'variants/local_clean/run_icl002.py', 'l20_delivered_controller'),
+            ('hard', 'variants/local_clean/run_icl002.py', 'integrated_frozen_sample'),
         ]:
-            with self.subTest(split=split), contextlib.redirect_stdout(io.StringIO()) as output:
+            with (
+                self.subTest(split=split),
+                patch.dict(os.environ, {'ROBODOJO_ROOT': '/nonexistent-robodojo'}),
+                contextlib.redirect_stdout(io.StringIO()) as output,
+            ):
                 self.assertEqual(collection.main([
                     '--robot', 'franka', '--task', 'ICL002', '--split', split, '--check',
                 ]), 2)

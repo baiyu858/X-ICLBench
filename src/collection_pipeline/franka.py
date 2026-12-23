@@ -13,8 +13,8 @@ from core.common.franka.collection_tools.assets import missing_assets
 
 
 def registrations(root):
-    pattern = 'src/tasks/*/embodiments/franka/collection.json'
-    return {path.parents[2].name: json.loads(path.read_text()) for path in root.glob(pattern)}
+    pattern = 'src/tasks/*/configs/franka_collection.json'
+    return {path.parents[1].name: json.loads(path.read_text()) for path in root.glob(pattern)}
 
 
 def native_entry_contract(entry):
@@ -102,175 +102,227 @@ def hardware_issues(path):
         return [f'Invalid Franka hardware configuration: {error}']
 
 
-def run_franka(args, parser, resolve_task, stop_worker):
-    root = repository_root()
-    configs = registrations(root)
-    if args.list:
-        for task, config in sorted(configs.items()):
-            splits = config.get('pilot_splits', ())
-            samples = config.get('sample_cases', {})
-            label = 'source candidate'
+class FrankaTask:
+    """One registered task and its Franka source and collection configuration."""
+
+    def __init__(self, root, name, config):
+        self.root = root
+        self.name = name
+        self.config = config
+        self.task_dir = root / 'src/tasks' / name
+        self.source_dir = self.task_dir / 'collection_tools/franka'
+
+    def support_label(self):
+        for key, label in (('pilot_splits', 'pilot'), ('sample_cases', 'sample')):
+            splits = self.config.get(key)
             if splits:
-                label = 'pilot:' + ','.join(splits)
-            elif samples:
-                label = 'sample:' + ','.join(samples)
-            print(task, label)
-        return 0
-    if not args.task:
-        parser.error('--task is required; use --list')
-    try:
-        task = resolve_task(args.task, configs)
-    except ValueError as error:
-        parser.error(str(error))
-    configure(task)
-    config = configs[task]
-    split = args.split or 'clean'
-    folder = root / 'src/tasks' / task / 'embodiments/franka'
-    variants = config.get('source_variants')
-    chosen = config
-    if variants:
-        chosen = next((variant for variant in variants if variant['scope'] == split), None)
-        if chosen is None:
-            chosen = next((variant for variant in variants
-                           if variant['scope'] in {'delivery', 'active', 'task'}), {})
-    entry_name = chosen.get('entry')
-    entry = folder / entry_name if entry_name else None
-    if entry is not None and folder.resolve() not in entry.resolve().parents:
-        parser.error('The Franka entry must be inside its embodiment')
-    pilot = split in config.get('pilot_splits', ())
-    sample = config.get('sample_cases', {}).get(split)
-    entry_contract = native_entry_contract(entry)
-    issues = runtime_issues(entry, pilot or bool(sample))
-    hardware = args.franka_config
-    if hardware is None and pilot:
-        hardware = folder / config['robot_config']
-    if hardware is None and sample:
-        hardware = root / 'src/core/common/franka/franka_config/nas_collection.yml'
-    if hardware is not None:
-        hardware = hardware.expanduser().resolve()
-    if hardware is not None:
-        issues.extend(hardware_issues(hardware))
-    if sample and args.check:
-        from core.common.franka.collection_tools.frozen_case import load_case
-        try:
-            load_case(folder / sample['plan'], sample['id'], folder.parents[1])
-        except (OSError, ValueError, KeyError) as error:
-            issues.append(f'Frozen sample: {error}')
-    if args.check:
+                return label + ':' + ','.join(splits)
+        return 'source candidate'
+
+    def source_for(self, split):
+        variants = self.config.get('source_variants')
+        if not variants:
+            return self.config
+        for variant in variants:
+            if variant['scope'] == split:
+                return variant
+        return next((variant for variant in variants
+                     if variant['scope'] in {'delivery', 'active', 'task'}), {})
+
+    def collection(self, args, parser, stop_worker):
+        configure(self.name)
+        return FrankaCollection(self, args, parser, stop_worker)
+
+
+class FrankaCollection:
+    """Inspect, launch and validate one task's selected Franka split."""
+
+    def __init__(self, task, args, parser, stop_worker):
+        self.task = task
+        self.args = args
+        self.parser = parser
+        self.stop_worker = stop_worker
+        self.split = args.split or 'clean'
+        self.folder = task.source_dir
+        self.source = task.source_for(self.split)
+        self.entry_name = self.source.get('entry')
+        self.entry = self.folder / self.entry_name if self.entry_name else None
+        if self.entry is not None and self.folder.resolve() not in self.entry.resolve().parents:
+            parser.error('The Franka entry must be inside collection_tools/franka')
+        self.pilot = self.split in task.config.get('pilot_splits', ())
+        self.sample = task.config.get('sample_cases', {}).get(self.split)
+        self.contract = native_entry_contract(self.entry)
+        self.hardware = self.hardware_path()
+
+    def hardware_path(self):
+        path = self.args.franka_config
+        if path is None and self.pilot:
+            path = self.folder / self.task.config['robot_config']
+        if path is None and self.sample:
+            path = self.task.root / 'src/core/common/franka/franka_config/nas_collection.yml'
+        return path.expanduser().resolve() if path is not None else None
+
+    def readiness(self):
+        issues = runtime_issues(self.entry, self.pilot or bool(self.sample))
+        source_files = self.task.config.get('source_files', {})
+        missing_sources = [name for name in source_files if not (self.folder / name).is_file()]
+        if missing_sources:
+            issues.append('Missing recovered Franka source files: ' + ', '.join(missing_sources))
+        if self.hardware is not None:
+            issues.extend(hardware_issues(self.hardware))
+        sources_present = bool(source_files) and not missing_sources
+        return issues, sources_present
+
+    def report(self):
+        issues, sources_present = self.readiness()
+        if self.sample:
+            from core.common.franka.collection_tools.frozen_case import load_case
+            try:
+                load_case(self.folder / self.sample['plan'], self.sample['id'], self.task.task_dir)
+            except (OSError, ValueError, KeyError) as error:
+                issues.append(f'Frozen sample: {error}')
+        config = self.task.config
         print(json.dumps({
-            'task': task, 'robot': 'franka', 'split': split,
-            'entry': entry_name, 'verified_splits': config['verified_splits'],
-            'source': chosen.get('artifact', chosen.get('source')),
-            'source_selection': chosen.get('selection', config.get('source_selection')) if chosen else None,
-            'source_available': bool(entry and entry.is_file()),
-            'entry_contract': entry_contract,
-            'integrated_pilot': pilot,
-            'sample_case': sample,
-            'task_assets_directory': (root / 'src/tasks' / task / 'assets').is_dir(),
-            'franka_config_registered': hardware is not None,
+            'task': self.task.name, 'robot': 'franka', 'split': self.split,
+            'entry': self.entry_name, 'verified_splits': config['verified_splits'],
+            'source': self.source.get('artifact', self.source.get('source')),
+            'source_selection': self.source.get('selection', config.get('source_selection'))
+                                if self.source else None,
+            'source_available': sources_present or self.contract['exists'],
+            'entry_contract': self.contract,
+            'integrated_pilot': self.pilot,
+            'sample_case': self.sample,
+            'task_assets_directory': (self.task.task_dir / 'assets').is_dir(),
+            'franka_config_registered': self.hardware is not None,
             'ready': not issues, 'issues': issues,
         }, indent=2))
         return 2 if issues else 0
-    native_arguments = args.native_arguments[1:] if args.native_arguments[:1] == ['--'] else args.native_arguments
-    if not pilot:
-        if not entry_contract['main_guard'] or not entry_contract['cli']:
-            parser.error(f'{task} Franka {split} entry is a helper, not a command-line collector; see --check')
-        command = [sys.executable, str(entry), *native_arguments]
+
+    def output_root(self):
+        default = self.task.root / 'outputs' / self.task.name / 'franka' / self.split
+        return (self.args.output or default).expanduser().resolve()
+
+    def native_command(self, native_arguments):
+        if not self.contract['main_guard'] or not self.contract['cli']:
+            self.parser.error(f'{self.task.name} Franka {self.split} entry is a helper, '
+                              'not a command-line collector; see --check')
+        command = [sys.executable, str(self.entry), *native_arguments]
         destination = None
-        if sample and not native_arguments:
-            if (args.gpu < 0 or args.episodes != 1 or args.start_episode != sample['id'] or args.timeout <= 0
+        if self.sample and not native_arguments:
+            args = self.args
+            case = self.sample['id']
+            if (args.gpu < 0 or args.episodes != 1 or args.start_episode != case or args.timeout <= 0
                     or args.seed != 42 or args.batch_seed != 42 or args.attempts != 3 or args.franka_layout):
-                parser.error('This Franka sample runs its registered case. Pass native plan options after --.')
-            output = (args.output or root / 'outputs' / task / 'franka' / split).expanduser().resolve()
-            destination = output / f"episode_{sample['id']:03d}"
-            command += ['--case', str(sample['id']), '--plan', str(folder / sample['plan']),
+                self.parser.error('This Franka sample runs its registered case. Pass native plan options after --.')
+            destination = self.output_root() / f'episode_{case:03d}'
+            command += ['--case', str(case), '--plan', str(self.folder / self.sample['plan']),
                         '--gpu', str(args.gpu), '--out', str(destination),
-                        '--franka-config', str(hardware)]
+                        '--franka-config', str(self.hardware)]
             if args.franka_preflight:
                 command.append('--preflight')
-        if args.dry_run:
-            if not native_arguments and not sample:
-                command.append('--help')
-            print(json.dumps({
-                'task': task, 'robot': 'franka', 'split': split,
-                'mode': 'native-entry', 'entry': entry_name,
-                'requires_native_arguments': not native_arguments and sample is None,
-                'commands': [command], 'verified_splits': config['verified_splits'],
-            }, indent=2))
-            return 0
-        if not native_arguments and not sample:
-            parser.error('Pass the selected Franka entry options after --')
-        if destination is not None and destination.exists():
-            parser.error('Refusing to overwrite existing episode: ' + str(destination))
+        return command, destination
+
+    def pilot_command(self):
+        args = self.args
+        if self.entry is None:
+            self.parser.error(f'{self.task.name} Franka {self.split} has no registered native entry; see --check')
+        if (args.gpu < 0 or args.episodes != 1 or not 0 <= args.start_episode < 75 or args.timeout <= 0
+                or args.seed != 42 or args.batch_seed != 42 or args.attempts != 3 or args.native_arguments):
+            self.parser.error('Franka pilots run one explicit layout; seed generation, retries and native overrides are unavailable')
+        if args.franka_layout is None or not args.franka_layout.is_file():
+            self.parser.error('--franka-layout must point to an existing layout JSON')
+        destination = self.output_root() / f'episode_{args.start_episode:03d}'
+        command = [sys.executable, str(self.entry), '--gpu', str(args.gpu),
+                   '--layout', str(args.franka_layout.resolve()), '--out', str(destination),
+                   '--franka-config', str(self.hardware)]
+        if args.franka_preflight:
+            command.append('--preflight')
+        return command, destination
+
+    def run_worker(self, command):
         env = os.environ.copy()
+        root = self.task.root
         imports = [str(root / 'src/core/common/franka'), str(root / 'src')]
         if env.get('PYTHONPATH'):
             imports.append(env['PYTHONPATH'])
         env['PYTHONPATH'] = os.pathsep.join(imports)
         process = subprocess.Popen(command, env=env, start_new_session=True)
         try:
-            result = process.wait(timeout=args.timeout)
+            return process.wait(timeout=self.args.timeout)
         except subprocess.TimeoutExpired:
-            stop_worker(process)
+            self.stop_worker(process)
             return 124
         except BaseException:
-            stop_worker(process)
+            self.stop_worker(process)
             raise
-        if result or destination is None or args.franka_preflight:
-            return result
+
+    def validate_result(self, destination):
         report = destination / 'result.json'
+        worker = 'Franka pilot' if self.pilot else 'Franka worker'
         try:
             outcome = json.loads(report.read_text())
-        except (OSError, ValueError) as exc:
-            print(f'Franka worker did not write a readable result: {exc}', file=sys.stderr)
+        except (OSError, ValueError) as error:
+            print(f'{worker} did not write a readable result: {error}', file=sys.stderr)
             return 1
-        required = ('robot_task_success', 'independent_task_success', 'writers_closed')
-        if not isinstance(outcome, dict) or not all(outcome.get(key) is True for key in required):
+        fields = ('accepted',) if self.pilot else (
+            'robot_task_success', 'independent_task_success', 'writers_closed',
+        )
+        if not isinstance(outcome, dict) or not all(outcome.get(field) is True for field in fields):
             print(f'Franka episode failed acceptance: {report}', file=sys.stderr)
             return 1
         return 0
-    if entry is None:
-        parser.error(f'{task} Franka {split} has no registered native entry; see --check')
-    if (args.gpu < 0 or args.episodes != 1 or not 0 <= args.start_episode < 75 or args.timeout <= 0
-            or args.seed != 42 or args.batch_seed != 42 or args.attempts != 3 or args.native_arguments):
-        parser.error('Franka pilots run one explicit layout; seed generation, retries and native overrides are unavailable')
-    if args.franka_layout is None or not args.franka_layout.is_file():
-        parser.error('--franka-layout must point to an existing layout JSON')
-    output = (args.output or root / 'outputs' / task / 'franka' / split).expanduser().resolve()
-    destination = output / f'episode_{args.start_episode:03d}'
-    command = [sys.executable, str(entry), '--gpu', str(args.gpu),
-               '--layout', str(args.franka_layout.resolve()), '--out', str(destination),
-               '--franka-config', str(hardware)]
-    if args.franka_preflight:
-        command.append('--preflight')
-    if args.dry_run:
-        print(json.dumps({'task': task, 'robot': 'franka', 'split': split,
-                          'commands': [command], 'verified_splits': config['verified_splits']}, indent=2))
+
+    def run(self):
+        args = self.args
+        if args.check:
+            return self.report()
+        arguments = args.native_arguments
+        native_arguments = arguments[1:] if arguments[:1] == ['--'] else arguments
+        if self.pilot:
+            command, destination = self.pilot_command()
+        else:
+            command, destination = self.native_command(native_arguments)
+
+        if args.dry_run:
+            report = {
+                'task': self.task.name, 'robot': 'franka', 'split': self.split,
+                'commands': [command], 'verified_splits': self.task.config['verified_splits'],
+            }
+            if not self.pilot:
+                requires_native_arguments = not native_arguments and self.sample is None
+                if requires_native_arguments:
+                    command.append('--help')
+                report.update(mode='native-entry', entry=self.entry_name,
+                              requires_native_arguments=requires_native_arguments)
+            print(json.dumps(report, indent=2))
+            return 0
+
+        if self.pilot:
+            issues, _ = self.readiness()
+            if issues:
+                self.parser.error('Franka runtime is incomplete: ' + '; '.join(issues))
+        elif not native_arguments and not self.sample:
+            self.parser.error('Pass the selected Franka entry options after --')
+        if destination is not None and destination.exists():
+            self.parser.error('Refusing to overwrite existing episode: ' + str(destination))
+        result = self.run_worker(command)
+        if result or destination is None or args.franka_preflight:
+            return result
+        return self.validate_result(destination)
+
+
+def run_franka(args, parser, resolve_task, stop_worker):
+    root = repository_root()
+    configs = registrations(root)
+    if args.list:
+        for name, config in sorted(configs.items()):
+            task = FrankaTask(root, name, config)
+            print(task.name, task.support_label())
         return 0
-    if issues:
-        parser.error('Franka runtime is incomplete: ' + '; '.join(issues))
-    if destination.exists():
-        parser.error('Refusing to overwrite existing episode: ' + str(destination))
-    env = os.environ.copy()
-    imports = [str(root / 'src/core/common/franka'), str(root / 'src')]
-    if env.get('PYTHONPATH'):
-        imports.append(env['PYTHONPATH'])
-    env['PYTHONPATH'] = os.pathsep.join(imports)
-    process = subprocess.Popen(command, env=env, start_new_session=True)
+    if not args.task:
+        parser.error('--task is required; use --list')
     try:
-        result = process.wait(timeout=args.timeout)
-    except subprocess.TimeoutExpired:
-        stop_worker(process)
-        return 124
-    except BaseException:
-        stop_worker(process)
-        raise
-    if result or args.franka_preflight:
-        return result
-    report = destination / 'result.json'
-    try:
-        outcome = json.loads(report.read_text())
-    except (OSError, ValueError) as error:
-        print(f'Franka pilot did not write a readable acceptance report: {error}', file=sys.stderr)
-        return 1
-    return 0 if isinstance(outcome, dict) and outcome.get('accepted') is True else 1
+        name = resolve_task(args.task, configs)
+    except ValueError as error:
+        parser.error(str(error))
+    return FrankaTask(root, name, configs[name]).collection(args, parser, stop_worker).run()

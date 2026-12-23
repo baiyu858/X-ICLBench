@@ -1,0 +1,456 @@
+{
+  "task": "ICL012_insert_tubes",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "rows": [
+    {
+      "case_id": 0,
+      "split": "hard",
+      "source_episode": "hard/episode000",
+      "assets": {}
+    },
+    {
+      "case_id": 1,
+      "split": "hard",
+      "source_episode": "hard/episode001",
+      "assets": {}
+    },
+    {
+      "case_id": 2,
+      "split": "hard",
+      "source_episode": "hard/episode002",
+      "assets": {}
+    },
+    {
+      "case_id": 3,
+      "split": "hard",
+      "source_episode": "hard/episode003",
+      "assets": {}
+    },
+    {
+      "case_id": 4,
+      "split": "hard",
+      "source_episode": "hard/episode004",
+      "assets": {}
+    },
+    {
+      "case_id": 5,
+      "split": "hard",
+      "source_episode": "hard/episode005",
+      "assets": {}
+    },
+    {
+      "case_id": 6,
+      "split": "hard",
+      "source_episode": "hard/episode006",
+      "assets": {}
+    },
+    {
+      "case_id": 7,
+      "split": "hard",
+      "source_episode": "hard/episode007",
+      "assets": {}
+    },
+    {
+      "case_id": 8,
+      "split": "hard",
+      "source_episode": "hard/episode008",
+      "assets": {}
+    },
+    {
+      "case_id": 9,
+      "split": "hard",
+      "source_episode": "hard/episode009",
+      "assets": {}
+    },
+    {
+      "case_id": 10,
+      "split": "hard",
+      "source_episode": "hard/episode010",
+      "assets": {}
+    },
+    {
+      "case_id": 11,
+      "split": "hard",
+      "source_episode": "hard/episode011",
+      "assets": {}
+    },
+    {
+      "case_id": 12,
+      "split": "hard",
+      "source_episode": "hard/episode012",
+      "assets": {}
+    },
+    {
+      "case_id": 13,
+      "split": "hard",
+      "source_episode": "hard/episode013",
+      "assets": {}
+    },
+    {
+      "case_id": 14,
+      "split": "hard",
+      "source_episode": "hard/episode014",
+      "assets": {}
+    },
+    {
+      "case_id": 15,
+      "split": "hard",
+      "source_episode": "hard/episode015",
+      "assets": {}
+    },
+    {
+      "case_id": 16,
+      "split": "hard",
+      "source_episode": "hard/episode016",
+      "assets": {}
+    },
+    {
+      "case_id": 17,
+      "split": "hard",
+      "source_episode": "hard/episode017",
+      "assets": {}
+    },
+    {
+      "case_id": 18,
+      "split": "hard",
+      "source_episode": "hard/episode018",
+      "assets": {}
+    },
+    {
+      "case_id": 19,
+      "split": "hard",
+      "source_episode": "hard/episode019",
+      "assets": {}
+    },
+    {
+      "case_id": 20,
+      "split": "hard",
+      "source_episode": "hard/episode020",
+      "assets": {}
+    },
+    {
+      "case_id": 21,
+      "split": "hard",
+      "source_episode": "hard/episode021",
+      "assets": {}
+    },
+    {
+      "case_id": 22,
+      "split": "hard",
+      "source_episode": "hard/episode022",
+      "assets": {}
+    },
+    {
+      "case_id": 23,
+      "split": "hard",
+      "source_episode": "hard/episode023",
+      "assets": {}
+    },
+    {
+      "case_id": 24,
+      "split": "hard",
+      "source_episode": "hard/episode024",
+      "assets": {}
+    },
+    {
+      "case_id": 25,
+      "split": "hard",
+      "source_episode": "hard/episode025",
+      "assets": {}
+    },
+    {
+      "case_id": 26,
+      "split": "hard",
+      "source_episode": "hard/episode026",
+      "assets": {}
+    },
+    {
+      "case_id": 27,
+      "split": "hard",
+      "source_episode": "hard/episode027",
+      "assets": {}
+    },
+    {
+      "case_id": 28,
+      "split": "hard",
+      "source_episode": "hard/episode028",
+      "assets": {}
+    },
+    {
+      "case_id": 29,
+      "split": "hard",
+      "source_episode": "hard/episode029",
+      "assets": {}
+    },
+    {
+      "case_id": 30,
+      "split": "hard",
+      "source_episode": "hard/episode030",
+      "assets": {}
+    },
+    {
+      "case_id": 31,
+      "split": "hard",
+      "source_episode": "hard/episode031",
+      "assets": {}
+    },
+    {
+      "case_id": 32,
+      "split": "hard",
+      "source_episode": "hard/episode032",
+      "assets": {}
+    },
+    {
+      "case_id": 33,
+      "split": "hard",
+      "source_episode": "hard/episode033",
+      "assets": {}
+    },
+    {
+      "case_id": 34,
+      "split": "hard",
+      "source_episode": "hard/episode034",
+      "assets": {}
+    },
+    {
+      "case_id": 35,
+      "split": "hard",
+      "source_episode": "hard/episode035",
+      "assets": {}
+    },
+    {
+      "case_id": 36,
+      "split": "hard",
+      "source_episode": "hard/episode036",
+      "assets": {}
+    },
+    {
+      "case_id": 37,
+      "split": "hard",
+      "source_episode": "hard/episode037",
+      "assets": {}
+    },
+    {
+      "case_id": 38,
+      "split": "hard",
+      "source_episode": "hard/episode038",
+      "assets": {}
+    },
+    {
+      "case_id": 39,
+      "split": "hard",
+      "source_episode": "hard/episode039",
+      "assets": {}
+    },
+    {
+      "case_id": 40,
+      "split": "hard",
+      "source_episode": "hard/episode040",
+      "assets": {}
+    },
+    {
+      "case_id": 41,
+      "split": "hard",
+      "source_episode": "hard/episode041",
+      "assets": {}
+    },
+    {
+      "case_id": 42,
+      "split": "hard",
+      "source_episode": "hard/episode042",
+      "assets": {}
+    },
+    {
+      "case_id": 43,
+      "split": "hard",
+      "source_episode": "hard/episode043",
+      "assets": {}
+    },
+    {
+      "case_id": 44,
+      "split": "hard",
+      "source_episode": "hard/episode044",
+      "assets": {}
+    },
+    {
+      "case_id": 45,
+      "split": "hard",
+      "source_episode": "hard/episode045",
+      "assets": {}
+    },
+    {
+      "case_id": 46,
+      "split": "hard",
+      "source_episode": "hard/episode046",
+      "assets": {}
+    },
+    {
+      "case_id": 47,
+      "split": "hard",
+      "source_episode": "hard/episode047",
+      "assets": {}
+    },
+    {
+      "case_id": 48,
+      "split": "hard",
+      "source_episode": "hard/episode048",
+      "assets": {}
+    },
+    {
+      "case_id": 49,
+      "split": "hard",
+      "source_episode": "hard/episode049",
+      "assets": {}
+    },
+    {
+      "case_id": 50,
+      "split": "hard",
+      "source_episode": "hard/episode050",
+      "assets": {}
+    },
+    {
+      "case_id": 51,
+      "split": "hard",
+      "source_episode": "hard/episode051",
+      "assets": {}
+    },
+    {
+      "case_id": 52,
+      "split": "hard",
+      "source_episode": "hard/episode052",
+      "assets": {}
+    },
+    {
+      "case_id": 53,
+      "split": "hard",
+      "source_episode": "hard/episode053",
+      "assets": {}
+    },
+    {
+      "case_id": 54,
+      "split": "hard",
+      "source_episode": "hard/episode054",
+      "assets": {}
+    },
+    {
+      "case_id": 55,
+      "split": "hard",
+      "source_episode": "hard/episode055",
+      "assets": {}
+    },
+    {
+      "case_id": 56,
+      "split": "hard",
+      "source_episode": "hard/episode056",
+      "assets": {}
+    },
+    {
+      "case_id": 57,
+      "split": "hard",
+      "source_episode": "hard/episode057",
+      "assets": {}
+    },
+    {
+      "case_id": 58,
+      "split": "hard",
+      "source_episode": "hard/episode058",
+      "assets": {}
+    },
+    {
+      "case_id": 59,
+      "split": "hard",
+      "source_episode": "hard/episode059",
+      "assets": {}
+    },
+    {
+      "case_id": 60,
+      "split": "hard",
+      "source_episode": "hard/episode060",
+      "assets": {}
+    },
+    {
+      "case_id": 61,
+      "split": "hard",
+      "source_episode": "hard/episode061",
+      "assets": {}
+    },
+    {
+      "case_id": 62,
+      "split": "hard",
+      "source_episode": "hard/episode062",
+      "assets": {}
+    },
+    {
+      "case_id": 63,
+      "split": "hard",
+      "source_episode": "hard/episode063",
+      "assets": {}
+    },
+    {
+      "case_id": 64,
+      "split": "hard",
+      "source_episode": "hard/episode064",
+      "assets": {}
+    },
+    {
+      "case_id": 65,
+      "split": "hard",
+      "source_episode": "hard/episode065",
+      "assets": {}
+    },
+    {
+      "case_id": 66,
+      "split": "hard",
+      "source_episode": "hard/episode066",
+      "assets": {}
+    },
+    {
+      "case_id": 67,
+      "split": "hard",
+      "source_episode": "hard/episode067",
+      "assets": {}
+    },
+    {
+      "case_id": 68,
+      "split": "hard",
+      "source_episode": "hard/episode068",
+      "assets": {}
+    },
+    {
+      "case_id": 69,
+      "split": "hard",
+      "source_episode": "hard/episode069",
+      "assets": {}
+    },
+    {
+      "case_id": 70,
+      "split": "hard",
+      "source_episode": "hard/episode070",
+      "assets": {}
+    },
+    {
+      "case_id": 71,
+      "split": "hard",
+      "source_episode": "hard/episode071",
+      "assets": {}
+    },
+    {
+      "case_id": 72,
+      "split": "hard",
+      "source_episode": "hard/episode072",
+      "assets": {}
+    },
+    {
+      "case_id": 73,
+      "split": "hard",
+      "source_episode": "hard/episode073",
+      "assets": {}
+    },
+    {
+      "case_id": 74,
+      "split": "hard",
+      "source_episode": "hard/episode074",
+      "assets": {}
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "seed": 840,
+  "config": {
+    "positions": {
+      "enabled": false
+    },
+    "layout": {
+      "enabled": false
+    },
+    "object_colors": {
+      "enabled": false
+    },
+    "tablecloth": {
+      "enabled": true,
+      "patterns": [
+        "khaki"
+      ]
+    },
+    "fixed_clean_table_color_rgb": [
+      0.352332,
+      0.250585,
+      0.149786
+    ]
+  },
+  "tablecloth": {
+    "color": [
+      0.352332,
+      0.250585,
+      0.149786
+    ],
+    "pattern": "fixed_clean_table_color",
+    "texture_seed": 1136803795
+  },
+  "clean_table_color_policy": "sharedruntime_clean_fixed_v1",
+  "clean_table_color_rgb": [
+    0.352332,
+    0.250585,
+    0.149786
+  ],
+  "source": "shared_runtime/official_environment.py:CLEAN_TABLE_COLOR_RGB",
+  "scope": "RoboDojo native official scene; native Table visual material only",
+  "overlay": null
+}

@@ -1,0 +1,33 @@
+{
+  "source_bundle": "/nas/ouziyi/datasets/sim_franka/ICL018_open_close_laptop/_eval_recovery_38084/shared_assets.tar.gz",
+  "source_manifest_files": [
+    "/nas/ouziyi/datasets/sim_franka/ICL018_open_close_laptop/clean/session_000/source_correspondence.json",
+    "/nas/ouziyi/datasets/sim_franka/ICL018_open_close_laptop/hard/session_000/source_correspondence.json"
+  ],
+  "roots": {
+    "assets/variants/closed_lid_antislip/objects/Articulation/laptop/00000/object.usd": "71b2046e0db3112fd8d7a550e2096d978439b2387febd2d67437f10082026850"
+  },
+  "runtime_shader_dependencies": [],
+  "files": {
+    "assets/variants/closed_lid_antislip/objects/Articulation/laptop/00000/SubUSDs/textures/18c93ae8fc20d972508941b6b33d5501.png": {
+      "sha256": "9e8fa10f1fa253f26106be1b9b33242973c32b4c7b0cf61fbd7fb908df762c00",
+      "bytes": 464392
+    },
+    "assets/variants/closed_lid_antislip/objects/Articulation/laptop/00000/SubUSDs/textures/90f4fa946fc6a4c4878739260b1a0321.png": {
+      "sha256": "45ee318cdd71223223365d4f931d0c49a78d29b36ace4ae86df7036d30ca0ce2",
+      "bytes": 347123
+    },
+    "assets/variants/closed_lid_antislip/objects/Articulation/laptop/00000/description.json": {
+      "sha256": "546264a94eaf21ef8312fd7d4d7b66e7327c153164af726aa160a6df526b403a",
+      "bytes": 7227
+    },
+    "assets/variants/closed_lid_antislip/objects/Articulation/laptop/00000/metadata.json": {
+      "sha256": "851999726d0a31bfc1ebdd1acfa0bd3d396f9d511d5df2cd11f508c66418e04f",
+      "bytes": 4490
+    },
+    "assets/variants/closed_lid_antislip/objects/Articulation/laptop/00000/object.usd": {
+      "sha256": "71b2046e0db3112fd8d7a550e2096d978439b2387febd2d67437f10082026850",
+      "bytes": 929875
+    }
+  }
+}

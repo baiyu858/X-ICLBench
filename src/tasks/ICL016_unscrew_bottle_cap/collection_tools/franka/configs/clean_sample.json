@@ -1,0 +1,179 @@
+{
+  "task": "ICL016_unscrew_bottle_cap",
+  "native_task": "put_bottles_into_dustbin",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "rows": [
+    {
+      "case_id": 0,
+      "split": "clean",
+      "source_name": "session_000",
+      "source_episode": "/nas/ouziyi/datasets/sim/ICL016_unscrew_bottle_cap/clean/session_000",
+      "scene_metadata": {
+        "seed": 16000
+      },
+      "layout": {
+        "Rigid": {
+          "icl016_body": [
+            {
+              "category": "icl016_body",
+              "category_idx": 0,
+              "group": null,
+              "xlim": [
+                0.013522336286350823,
+                0.013522336286350823
+              ],
+              "ylim": [
+                -0.062408272952670214,
+                -0.062408272952670214
+              ],
+              "zlim": null,
+              "qpos": [
+                0.22205470405104413,
+                -0.6713357642855051,
+                0.22205470405104408,
+                0.6713357642855052
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.005,
+              "check_mode": "bbox",
+              "need_check_stable": false,
+              "label": "body",
+              "default_pos": [
+                0.013522336286350823,
+                -0.062408272952670214,
+                0.8
+              ],
+              "default_ori": [
+                0.22205470405104413,
+                -0.6713357642855051,
+                0.22205470405104408,
+                0.6713357642855052
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "rigid",
+                "mass": 0.048,
+                "size": [
+                  0.07000000672586561,
+                  0.07000000672586561,
+                  0.20537650654481054
+                ],
+                "static_friction": 0.9,
+                "dynamic_friction": 0.65,
+                "restitution": 0.0
+              },
+              "visual": {}
+            }
+          ],
+          "icl016_cap": [
+            {
+              "category": "icl016_cap",
+              "category_idx": 0,
+              "group": null,
+              "xlim": [
+                -0.06996541441171132,
+                -0.06996541441171132
+              ],
+              "ylim": [
+                -0.0003937949384337225,
+                -0.0003937949384337225
+              ],
+              "zlim": null,
+              "qpos": [
+                0.22205470405104413,
+                -0.6713357642855051,
+                0.22205470405104408,
+                0.6713357642855052
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.005,
+              "check_mode": "bbox",
+              "need_check_stable": false,
+              "label": "cap",
+              "default_pos": [
+                -0.06996541441171132,
+                -0.0003937949384337225,
+                0.8
+              ],
+              "default_ori": [
+                0.22205470405104413,
+                -0.6713357642855051,
+                0.22205470405104408,
+                0.6713357642855052
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "rigid",
+                "mass": 0.006,
+                "size": [
+                  0.035238515093372766,
+                  0.03524992069141567,
+                  0.014944529926747094
+                ],
+                "static_friction": 0.9,
+                "dynamic_friction": 0.65,
+                "restitution": 0.0
+              },
+              "visual": {}
+            }
+          ]
+        },
+        "ProhibitedArea": [],
+        "Background": {
+          "intensity": 1000,
+          "category_name": "brown_photostudio_02_4k.hdr"
+        },
+        "Table": {
+          "default": "material_0122",
+          "scale": [
+            1.4,
+            1.1,
+            0.05
+          ],
+          "default_pos": [
+            0.0,
+            -0.05,
+            0.74
+          ],
+          "default_ori": [
+            1.0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "assets": {
+        "body": "assets/Object/RoboDojo/Rigid/icl016_body/00000/object.usd",
+        "cap": "assets/Object/RoboDojo/Rigid/icl016_cap/00000/object.usd"
+      },
+      "asset_sha256": {
+        "body": "0cf5337929a7d2dfe0f8c53a29883e9cf78bc72d9cc3553faf11b44b18a4c311",
+        "cap": "2cd71433faabb7dca0f9f7a8cbf68dac43e67403e68bac0e9eb9d001e1ffc3c0"
+      },
+      "holding_arm": "right",
+      "source_files_sha256": {
+        "layout.json": "5621993bcec7ad54c6e8137c1e562cc7812de64041289bb20785ec3c567e7f8b",
+        "episode.json": "3eea53dc1454109c68ea7f284fe4d2b56dec8879c2aa95f0bc10c2cacf36a865",
+        "seed.json": "cc9fb5d367f0f04927f7bcf4b839fafc8a1655699d9cb374d6ae87af6a1a373c"
+      },
+      "hard_scene": null,
+      "duration_limit_s": 38.366666,
+      "source_duration_s": 34.366666
+    }
+  ]
+}

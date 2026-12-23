@@ -1,0 +1,60 @@
+{
+  "source": "Recovered Franka task snapshot; selected launch and asset-resolution updates from L20 archive cross-checked against NAS episode code hashes",
+  "entry": "native/run_franka.py",
+  "verified_splits": [],
+  "source_selection": "local_fallback",
+  "source_variants": [
+    {
+      "scope": "task",
+      "artifact": "AutoDL archive icl057_franka_x5_20261117/code_bounded_repair_v1",
+      "directory": "native",
+      "entry": "native/run_franka.py",
+      "selection": "local_fallback",
+      "source_file_count": 27,
+      "imported_content_sha256": "7f8c98a488dea8d4a56cae11e71b9f23cae3dffd9a5e7491953db543dead0468",
+      "note": "The inspected NAS evidence has hashes that match some local files. No complete matching NAS worker was recovered; this is a local fallback.",
+      "nas_hash_evidence": "sim_franka/ICL057_play_Xylophone/clean/episode000/code_hashes.json",
+      "matched_source_files": [
+        "asset_override.py",
+        "bounded_layout_repair.py",
+        "icl061_clutter.py",
+        "icl061_control.py",
+        "icl061_demo_posealign_v1.py",
+        "icl061_equation_support.py",
+        "icl061_exclusion.py",
+        "icl061_gpu.py",
+        "icl061_grasp.py",
+        "icl061_head_clutter.py",
+        "icl061_motion.py",
+        "icl061_planning.py",
+        "icl061_posealign_v1.py",
+        "icl061_reporting.py",
+        "t15_interaction.py",
+        "validate_render_motion.py"
+      ]
+    },
+    {
+      "scope": "franka_runtime_fixes",
+      "artifact": "L20 /data1/byj/ljx/Franka_all_tasks_code_backup_20261215T184512+0800/sources/ljx-f/tasks/ICL057_play_Xylophone_38084/code",
+      "directory": "native",
+      "selection": "adapted_from_nas_matched_l20_files",
+      "source_file_count": 2,
+      "files": {
+        "asset_override.py": {
+          "l20_source_sha256": "bd429dfd23f394be607b341d4d9c9722013ea9051fffb6d1751fb99ca0f5b0e6"
+        },
+        "icl061_launch.py": {
+          "l20_source_sha256": "957f1ef3c920c4f657f877e3352e6708f6b59d75ce6c6aac7456ad6d0e9478e1"
+        }
+      },
+      "note": "The L20 source bytes match the cited NAS Hard episode. Repository files adapt those fixes to the local worker. The task strategy and tabletop still use the existing fallback. No fresh simulator validation.",
+      "nas_hash_evidence": "sim_franka/ICL057_play_Xylophone/hard/episode000/code_hashes.json"
+    }
+  ],
+  "sample_cases": {
+    "hard": {
+      "id": 0,
+      "plan": "configs/hard_sample.json"
+    }
+  }
+}

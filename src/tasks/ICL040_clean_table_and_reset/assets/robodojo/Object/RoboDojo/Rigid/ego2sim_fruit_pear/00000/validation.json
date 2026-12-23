@@ -1,0 +1,77 @@
+{
+  "usd_parses": true,
+  "default_prim": "/Fruit",
+  "relative_dependencies_exist": true,
+  "material_bindings_valid": true,
+  "units": "m",
+  "up_axis": "Z",
+  "bounds_m": {
+    "visual": [
+      [
+        -0.032660625874996185,
+        -0.03231890872120857,
+        -0.05000000074505806
+      ],
+      [
+        0.032660625874996185,
+        0.03231890872120857,
+        0.05000000074505806
+      ]
+    ],
+    "collision": [
+      [
+        -0.03350312262773514,
+        -0.03322596475481987,
+        -0.05090320110321045
+      ],
+      [
+        0.03350263833999634,
+        0.03322345018386841,
+        0.050396986305713654
+      ]
+    ]
+  },
+  "dimensions_confirmed": true,
+  "gpu_rtx_preview": "not_run_no_available_NVIDIA_driver",
+  "visual_extents_m": [
+    0.06532125174999237,
+    0.06463781744241714,
+    0.10000000149011612
+  ],
+  "origin_verified": "visual_AABB_center",
+  "closed_convex_collision_parts": [
+    {
+      "prim": "/Fruit/Collision/hull_0",
+      "closed": true,
+      "vertices": 111
+    },
+    {
+      "prim": "/Fruit/Collision/hull_1",
+      "closed": true,
+      "vertices": 47
+    },
+    {
+      "prim": "/Fruit/Collision/hull_2",
+      "closed": true,
+      "vertices": 88
+    },
+    {
+      "prim": "/Fruit/Collision/hull_3",
+      "closed": true,
+      "vertices": 84
+    },
+    {
+      "prim": "/Fruit/Collision/hull_4",
+      "closed": true,
+      "vertices": 70
+    },
+    {
+      "prim": "/Fruit/Collision/hull_5",
+      "closed": true,
+      "vertices": 95
+    }
+  ],
+  "static_physics_test": "not_run_no_available_NVIDIA_driver",
+  "physical_calibration": "pending",
+  "overall_status": "cpu_validated_gpu_pending"
+}

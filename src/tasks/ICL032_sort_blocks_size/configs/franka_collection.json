@@ -1,0 +1,39 @@
+{
+  "source": "AutoDL archive icl032_clean065_recollect_20261116/code",
+  "entry": "native/run_icl032.py",
+  "verified_splits": [],
+  "source_selection": "local_fallback",
+  "source_variants": [
+    {
+      "scope": "hard",
+      "entry": "native/run_x5_clean.py",
+      "directory": "native",
+      "artifact": "/nas/ouziyi/datasets/sim_franka/ICL032_sort_blocks_size/hard/episode000/layout.json",
+      "selection": "integrated_frozen_sample"
+    },
+    {
+      "scope": "task",
+      "artifact": "AutoDL archive icl032_clean065_recollect_20261116/code",
+      "directory": "native",
+      "entry": "native/run_icl032.py",
+      "selection": "local_fallback",
+      "source_file_count": 33,
+      "imported_content_sha256": "f07b01e5bda436996d73a40067e79df768b6145dd8db834c94d54081857b45a0",
+      "note": "The newest recovered Clean controller is a local snapshot; no matching NAS source archive was located for Clean or Hard."
+    },
+    {
+      "scope": "clean",
+      "artifact": "AutoDL archive icl032_clean065_recollect_20261116/code",
+      "directory": "native",
+      "entry": "native/run_x5_clean.py",
+      "selection": "local_fallback",
+      "note": "Ascending sort with exact X5 layout correspondence. The delivered source layout hash is checked before scene startup."
+    }
+  ],
+  "sample_cases": {
+    "hard": {
+      "id": 0,
+      "plan": "configs/hard_sample.json"
+    }
+  }
+}

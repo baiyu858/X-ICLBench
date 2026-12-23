@@ -1,0 +1,33 @@
+{
+  "asset": "ICL053 delivered cabinet",
+  "root_usd": "assets/shared/layers/a0424925f4855ac1af39c1d3.usdc",
+  "source_bundle": "/nas/ouziyi/datasets/sim_franka/ICL053_put_object_cabinet/shared_assets.tar.gz",
+  "source_reproduction": "/nas/ouziyi/datasets/sim_franka/ICL053_put_object_cabinet/task_reproduction.tar.gz",
+  "sample_scene_member": "inputs/franka/clean/ICL053_episode_001/effective_scene.json",
+  "files": {
+    "assets/shared/layers/a0424925f4855ac1af39c1d3.usdc": {
+      "sha256": "e1269427338846be1b383cc4947d0e793e9bfc4ef190cf591a2984a40c4f0b29",
+      "bytes": 1455
+    },
+    "assets/shared/layers/1d4f842504cf979590427905.usdc": {
+      "sha256": "e0e0da3f6143544f97cb93176aadc027be750ba90ccd8b4bc4a70fdf4420d290",
+      "bytes": 679
+    },
+    "assets/shared/layers/bc565d059936955d4c942dcb.usdc": {
+      "sha256": "c464be2b94f580d72de8ad602dd638c951037db4ac5a864c0059068308bbc864",
+      "bytes": 1615
+    },
+    "assets/shared/layers/3768b5465e98d3e6da05908d.usdc": {
+      "sha256": "a0932e9014f4af550290b4b999f6a5b1da34076e330e9f626bde8c0c1f4fe125",
+      "bytes": 3412
+    },
+    "assets/shared/layers/482081b83b8dc9d15f1103c8.usdc": {
+      "sha256": "cef9abe6ff475ebe59cb9eb2553a0415bdb78044f5ec8e237d4afa29e1c4e6b5",
+      "bytes": 48769
+    },
+    "assets/shared/objects/ee/ee98030d907e2995f81033cdb1e1ca37485e1a20c587cc696261a4aaf458f17e.jpg": {
+      "sha256": "ee98030d907e2995f81033cdb1e1ca37485e1a20c587cc696261a4aaf458f17e",
+      "bytes": 629
+    }
+  }
+}

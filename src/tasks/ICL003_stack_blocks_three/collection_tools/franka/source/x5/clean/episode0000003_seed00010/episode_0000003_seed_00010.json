@@ -1,0 +1,176 @@
+{
+  "task": "stack_blocks",
+  "seed": 10,
+  "success": true,
+  "observation_frames": 255,
+  "action_steps": 254,
+  "frequency_hz": 25,
+  "layout_id": 10,
+  "layout_source": "/nas/ouziyi/RoboDojo/policy_demonstrations/simate_beta_selected/selected_reachable_20261024_75x5_25x1/stack_blocks/random_layouts/stack_blocks_000010.json",
+  "layout_sha256": "f4dc8e605a62aa332962b43f14b36604f0b463178aea8e6e2c463c31ff6d20ee",
+  "camera_names": [
+    "cam_d435i_collect",
+    "cam_head",
+    "cam_left_wrist",
+    "cam_right_wrist"
+  ],
+  "checkpoint": "simate-beta-robodojo-eval",
+  "trajectory": "/nas/ouziyi/RoboDojo/policy_demonstrations/simate_beta_selected/selected_reachable_20261024_75x5_25x1/stack_blocks/episodes/episode0000003_seed00010/episode_0000003_seed_00010.hdf5",
+  "videos": [
+    "/nas/ouziyi/RoboDojo/policy_demonstrations/simate_beta_selected/selected_reachable_20261024_75x5_25x1/stack_blocks/episodes/episode0000003_seed00010/episode_0000003_cam_d435i_collect_success.mp4",
+    "/nas/ouziyi/RoboDojo/policy_demonstrations/simate_beta_selected/selected_reachable_20261024_75x5_25x1/stack_blocks/episodes/episode0000003_seed00010/episode_0000003_cam_left_wrist_success.mp4",
+    "/nas/ouziyi/RoboDojo/policy_demonstrations/simate_beta_selected/selected_reachable_20261024_75x5_25x1/stack_blocks/episodes/episode0000003_seed00010/episode_0000003_cam_right_wrist_success.mp4"
+  ],
+  "policy": "Simate_beta",
+  "control_mode": "pure_policy",
+  "privileged_state_controller": false,
+  "table_color_rgb": null,
+  "table_visual_override": {
+    "applied": false,
+    "reason": "official table appearance retained"
+  },
+  "layout_mode": "official_template_translation_ik_gated_v1",
+  "video_recovery": {
+    "source": "trajectory_jpeg_observations",
+    "frames": 255,
+    "frequency_hz": 25,
+    "reason": "NAS symlink failure interrupted original bundle"
+  },
+  "video_camera_names": [
+    "cam_d435i_collect",
+    "cam_left_wrist",
+    "cam_right_wrist"
+  ],
+  "episode_directory": "/nas/ouziyi/RoboDojo/policy_demonstrations/simate_beta_selected/selected_reachable_20261024_75x5_25x1/stack_blocks/episodes/episode0000003_seed00010",
+  "layout_generation": {
+    "collision_check_scope": "native planner configured collision scene; not arbitrary model trajectories",
+    "collision_path_verified": true,
+    "endpoint_ik_verified": true,
+    "full_collision_check": false,
+    "generator": "official_template_translation_ik_gated_v1",
+    "ik_checks": [
+      {
+        "arm_index": 0,
+        "label": "block_0",
+        "root_position": [
+          -0.2980197356499367,
+          -0.032301272720785035,
+          0.7824999394501048
+        ],
+        "tool_height_offsets_m": [
+          0.151,
+          0.211,
+          0.251
+        ],
+        "tool_rotation": [
+          [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "arm_index": 0,
+        "label": "block_1",
+        "root_position": [
+          -0.17750105530484245,
+          -0.006573417495636166,
+          0.7824999394501048
+        ],
+        "tool_height_offsets_m": [
+          0.151,
+          0.211,
+          0.251
+        ],
+        "tool_rotation": [
+          [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "arm_index": 1,
+        "label": "block_2",
+        "root_position": [
+          0.21926736607816077,
+          -0.20689731877539788,
+          0.7824999394501048
+        ],
+        "tool_height_offsets_m": [
+          0.151,
+          0.211,
+          0.251
+        ],
+        "tool_rotation": [
+          [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "layout_id": 10,
+    "mode": "official_template_translation_ik_gated_v1",
+    "moved_labels": [
+      "block_0",
+      "block_1",
+      "block_2"
+    ],
+    "native_planner_verified": true,
+    "random_seed": 20261024,
+    "reachability_scope": "root grasp/approach/task-height tool poses",
+    "reachability_verified": true,
+    "runtime_stability_check_required": true,
+    "sampling_bounds_m": [
+      [
+        -0.02,
+        0.02
+      ],
+      [
+        -0.02,
+        0.011313904416348823
+      ]
+    ],
+    "source": "/nas/ouziyi/RoboDojo/Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_44.json",
+    "source_sha256": "efce766d81361dac500ec33d1636ed8e632c2d2c4b7a57242b0ca22b6c5ffd05",
+    "task": "stack_blocks",
+    "translation_xy_m": [
+      0.010317794589783422,
+      0.0047404869207126575
+    ]
+  }
+}

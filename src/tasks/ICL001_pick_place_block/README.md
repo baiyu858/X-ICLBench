@@ -20,4 +20,9 @@ See [the source inventory](../../../docs/franka-sources.md) for the selection po
 - clean `sim_franka/ICL001_pick_place_block/clean/episode000/reproduction_code.tar.gz` → `native`.
 - hard `sim_franka/ICL001_pick_place_block/hard/episode000/reproduction_code.tar.gz` → `variants/hard`.
 
-These are source candidates. Check local dependencies, assets, and launch paths before running collection or policy evaluation.
+The registered Franka Clean sample uses frozen episode 000 and the shared robot,
+table, and cameras.
+
+```bash
+python scripts/collect.py --robot franka --task ICL001 --split clean --gpu 0
+```

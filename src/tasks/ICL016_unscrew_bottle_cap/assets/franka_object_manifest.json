@@ -1,0 +1,30 @@
+{
+  "source_bundle": "/nas/ouziyi/datasets/sim_franka/ICL016_unscrew_bottle_cap/_eval_recovery_38084/shared_assets.tar.gz",
+  "source_manifest_files": [
+    "/nas/ouziyi/datasets/sim_franka/ICL016_unscrew_bottle_cap/clean/session_000/source_correspondence.json",
+    "/nas/ouziyi/datasets/sim_franka/ICL016_unscrew_bottle_cap/hard/session_000/source_correspondence.json"
+  ],
+  "roots": {
+    "assets/Object/RoboDojo/Rigid/icl016_body/00000/object.usd": "0cf5337929a7d2dfe0f8c53a29883e9cf78bc72d9cc3553faf11b44b18a4c311",
+    "assets/Object/RoboDojo/Rigid/icl016_cap/00000/object.usd": "2cd71433faabb7dca0f9f7a8cbf68dac43e67403e68bac0e9eb9d001e1ffc3c0"
+  },
+  "runtime_shader_dependencies": [],
+  "files": {
+    "assets/Object/RoboDojo/Rigid/icl016_body/00000/metadata.json": {
+      "sha256": "c8e6ac43ebee71e96a1309be626017df8538bce1e85c0815425ce2a503bf054e",
+      "bytes": 1532
+    },
+    "assets/Object/RoboDojo/Rigid/icl016_body/00000/object.usd": {
+      "sha256": "0cf5337929a7d2dfe0f8c53a29883e9cf78bc72d9cc3553faf11b44b18a4c311",
+      "bytes": 2317174
+    },
+    "assets/Object/RoboDojo/Rigid/icl016_cap/00000/metadata.json": {
+      "sha256": "cdc573c7efabae807042fb49bf8d54f1af655d2f6df6a7ebb90bc23d8152d57e",
+      "bytes": 1540
+    },
+    "assets/Object/RoboDojo/Rigid/icl016_cap/00000/object.usd": {
+      "sha256": "2cd71433faabb7dca0f9f7a8cbf68dac43e67403e68bac0e9eb9d001e1ffc3c0",
+      "bytes": 161694
+    }
+  }
+}

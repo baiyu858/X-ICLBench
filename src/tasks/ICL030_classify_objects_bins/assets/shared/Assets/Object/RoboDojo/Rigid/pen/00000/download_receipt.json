@@ -1,0 +1,15 @@
+{
+  "path": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/pen/00000/object.usdz",
+  "output": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL030_classify_objects_bins/assets/shared/Assets/Object/RoboDojo/Rigid/pen/00000/object.usdz",
+  "bytes_read": 26609991,
+  "expected_size": 26609991,
+  "sha256": "6b557305841de9ea67ebccfb237cc0c69d55a6de806f0b12a3224f33f6ab6340",
+  "resumed_bytes": 0,
+  "transferred_bytes": 26609991,
+  "payload_elapsed_s": 2.541307218372822,
+  "payload_bytes_per_s": 10470985.486374276,
+  "payload_KiB_per_s": 10225.571764037379,
+  "read_requests": 16,
+  "read_chunk_size": 131072,
+  "peak_read_slots": 16
+}
