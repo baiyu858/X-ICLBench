@@ -18,8 +18,7 @@ from collection_pipeline import launcher as collection
 class CollectionContract(unittest.TestCase):
     def test_every_public_variant_has_a_real_episode_entry(self):
         for task, config in collection.task_configs().items():
-            expected = ['clean'] if task == 'ICL017_clamp_pick_place' else ['clean', 'hard']
-            self.assertEqual(config['splits'], expected, task)
+            self.assertEqual(config['splits'], ['clean', 'hard'], task)
             for split in config['splits']:
                 with self.subTest(task=task, split=split), contextlib.redirect_stdout(io.StringIO()) as output:
                     self.assertEqual(collection.main(['--task', task, '--split', split, '--dry-run']), 0)

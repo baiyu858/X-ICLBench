@@ -3,6 +3,6 @@
   "parameters": {
     "source": "configs/collection_policy.json",
     "clean_layout_index": "layouts/clean_session_index.json",
-    "hard_collection_enabled": false
+    "hard_collection_enabled": true
   }
 }

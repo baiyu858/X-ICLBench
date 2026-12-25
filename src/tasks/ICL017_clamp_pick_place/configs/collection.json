@@ -3,7 +3,8 @@
   "entry": "x5/task.py",
   "hard_entry": "x5/task.py",
   "splits": [
-    "clean"
+    "clean",
+    "hard"
   ],
   "legacy_name": "ICL017_clamp_pick_place",
   "schema_version": 1,

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parameters": {
     "split": "hard",
-    "enabled": false,
-    "reason": "Current source collection policy has hard_status disabled_pending_user_definition"
+    "enabled": true,
+    "entry": "x5/task.py"
   }
 }
