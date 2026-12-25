@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "policy": "task15_episode9to11_train50_eval25_shared",
+  "task_id": "ICL030",
+  "seed": 30301104,
+  "pool_size": 15,
+  "catalog_sha256": "95ce92e736210ca514635b82a957ea1effcfc9f7e561cf1deb5262f3ea69d4ce",
+  "pools": {
+    "train": [
+      "button_red",
+      "camera",
+      "coaster",
+      "earbud_case",
+      "eraser",
+      "green_pepper",
+      "key",
+      "mandarin",
+      "mango",
+      "onion",
+      "padlock",
+      "peach",
+      "pear",
+      "potato",
+      "remote_control"
+    ],
+    "eval": [
+      "alarm_clock",
+      "calculator",
+      "eraser",
+      "gamepad",
+      "key",
+      "mandarin",
+      "mouse",
+      "peach",
+      "perfume",
+      "rubiks_cube",
+      "scissors",
+      "screwdriver",
+      "shampoo",
+      "stapler",
+      "toy_car"
+    ]
+  },
+  "excluded_asset_ids": [
+    "ballpoint_pen",
+    "pen"
+  ],
+  "episode_ranges": {
+    "train": [
+      0,
+      49
+    ],
+    "eval": [
+      50,
+      74
+    ]
+  },
+  "pool_sha256": "8e40982581d2ce82e31a48c9b3e9b20f05c67fa7d324e82a8cb602bee0acc9db"
+}

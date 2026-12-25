@@ -1,0 +1,190 @@
+{
+  "Room": {
+    "default": "Simple_Room_nolight",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "default_ori": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "Table": {
+    "default": "material_0122",
+    "scale": [
+      1.4,
+      1.1,
+      0.05
+    ],
+    "default_pos": [
+      0.0,
+      -0.05,
+      0.74
+    ],
+    "default_ori": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "Ground": {
+    "geometry": "cube",
+    "thickness": 0.1,
+    "axis": "Z",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": {
+      "type": "mdl",
+      "default": "material_0564"
+    },
+    "physics_material": {
+      "static_friction": 1.0,
+      "dynamic_friction": 1.0,
+      "restitution": 0.0,
+      "friction_combine_mode": "multiply",
+      "restitution_combine_mode": "multiply",
+      "compliant_contact_stiffness": 0.0,
+      "compliant_contact_damping": 0.0
+    }
+  },
+  "Background": {
+    "intensity": 1000,
+    "category_name": "brown_photostudio_02_4k.hdr"
+  },
+  "Geometry": {
+    "camera_stand": [
+      {
+        "category": "camera_stand",
+        "category_idx": 0,
+        "label": "camera_stand",
+        "default_pos": [
+          0.0,
+          -0.47,
+          0.715
+        ],
+        "default_ori": [
+          0.707,
+          -0.707,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "relative_plane": "Ground",
+        "physics": {
+          "type": "geometry",
+          "collision": false
+        },
+        "visual": {
+          "visible": true
+        }
+      }
+    ]
+  },
+  "Articulation": {
+    "laptop": [
+      {
+        "category": "laptop",
+        "category_idx": 0,
+        "label": "laptop",
+        "default_pos": [
+          -0.14206563150571885,
+          0.06341070673900263,
+          0.765
+        ],
+        "default_ori": [
+          0.9999036004590883,
+          0.0,
+          0.0,
+          0.013884876267072289
+        ],
+        "qpos": [
+          0.9999036004590883,
+          0.0,
+          0.0,
+          0.013884876267072289
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "xlim": [
+          -0.14206563150571885,
+          -0.14206563150571885
+        ],
+        "ylim": [
+          0.06341070673900263,
+          0.06341070673900263
+        ],
+        "zlim": [
+          0.765,
+          0.765
+        ],
+        "relative_plane": "Ground",
+        "rotate_rand": false,
+        "need_check_stable": false,
+        "physics": {
+          "type": "articulation",
+          "friction": 0.65,
+          "collision": true,
+          "fixed_base": false
+        },
+        "visual": {
+          "visible": true
+        }
+      }
+    ]
+  },
+  "_icl018": {
+    "session": "session_036",
+    "preview_id": "09e6a2ac2ad3cd49e8d9",
+    "seed": 18036,
+    "center_px": [
+      459.6388244628906,
+      279.49615478515625
+    ],
+    "long_side_px": 406.25994873046875,
+    "lid_axis_deg": -1.5911407470703125,
+    "corners_px": [
+      [
+        253.04705810546875,
+        157.69314575195312
+      ],
+      [
+        659.150390625,
+        146.41250610351562
+      ],
+      [
+        666.2305908203125,
+        401.2991638183594
+      ],
+      [
+        260.12725830078125,
+        412.5798034667969
+      ]
+    ],
+    "status": "candidate",
+    "source": "rectangle_fit",
+    "layout_status": "pending_native_validation",
+    "projection": "overhead_width_approximation",
+    "initial_hinge_deg": -5.0,
+    "workflow": "open_then_close"
+  }
+}

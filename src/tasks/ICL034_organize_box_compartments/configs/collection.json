@@ -1,0 +1,10 @@
+{
+  "task": "ICL034_organize_box_compartments",
+  "entry": "collection_tools/collect.py",
+  "hard_entry": "collection_tools/collect.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "legacy_name": "ICL034_organize_box_compartments"
+}

@@ -1,0 +1,4427 @@
+[
+  {
+    "session_id": "session_000",
+    "preview_video_id": "220df7750bc60be491cd17a4",
+    "preview_record_id": "00f3c020b7ac126cfd73",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_000/head/chunk_000.mp4",
+    "video_bytes": 2914886,
+    "seed": 25000,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 200,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          965.9350121852153,
+          474.63038180341186
+        ],
+        "area_px_at_640": 1231
+      },
+      {
+        "center_px": [
+          374.47463768115944,
+          471.4891304347826
+        ],
+        "area_px_at_640": 552
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          919.0,
+          439.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.22537900816237602,
+          -0.10165852458744914
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          409.0,
+          479.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.18986192082654932,
+          -0.12471973461073947
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9491601343784994,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_001",
+    "preview_video_id": "94a939ec5b66bc060e4bab4a",
+    "preview_record_id": "cc3bfd59b5729c60c2b9",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_001/head/chunk_000.mp4",
+    "video_bytes": 2612891,
+    "seed": 25001,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 172,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          1003.4249363867684,
+          334.0458015267176
+        ],
+        "area_px_at_640": 786
+      },
+      {
+        "center_px": [
+          383.9672131147541,
+          323.9906323185012
+        ],
+        "area_px_at_640": 427
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          1009.0,
+          339.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.30517329782124103,
+          -0.01789202457507299
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          387.0,
+          343.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.21847552244428903,
+          -0.003996069057559231
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9523502897617514,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_002",
+    "preview_video_id": "e82bbe6253e75c408f11ed4e",
+    "preview_record_id": "ba7a08bc419d1412a874",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_002/head/chunk_000.mp4",
+    "video_bytes": 2320395,
+    "seed": 25002,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 157,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          1036.0676632572777,
+          530.9284028324154
+        ],
+        "area_px_at_640": 1271
+      },
+      {
+        "center_px": [
+          363.44347826086954,
+          503.6521739130435
+        ],
+        "area_px_at_640": 575
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          1059.0,
+          577.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.32190823348935593,
+          -0.20888534780744467
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          373.0,
+          541.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.21555628610653432,
+          -0.17576391861395602
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9473264166001596,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_003",
+    "preview_video_id": "986cb33ad02603fbc8a908de",
+    "preview_record_id": "91dc6b47d4f274de72c2",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_003/head/chunk_000.mp4",
+    "video_bytes": 2224671,
+    "seed": 25003,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 150,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          914.732502396932,
+          395.1217641418984
+        ],
+        "area_px_at_640": 1043
+      },
+      {
+        "center_px": [
+          383.93399339933995,
+          529.0693069306931
+        ],
+        "area_px_at_640": 606
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          915.0,
+          403.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.2247308451237991,
+          -0.07244825662495054
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          407.0,
+          555.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.1864814196878547,
+          -0.1876313949874176
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.939071986123157,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_004",
+    "preview_video_id": "b6e7d57cfdaaaf3e3f481e50",
+    "preview_record_id": "d612a6ae3c7e6039f42f",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_004/head/chunk_000.mp4",
+    "video_bytes": 2511063,
+    "seed": 25004,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 167,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          384.48445171849426,
+          545.9607201309329
+        ],
+        "area_px_at_640": 611
+      },
+      {
+        "center_px": [
+          948.7972350230415,
+          270.7327188940092
+        ],
+        "area_px_at_640": 434
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          935.0,
+          225.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.25429010533269086,
+          0.08492192080925447
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          407.0,
+          553.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.18687015219995287,
+          -0.18567102398853313
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9330376003379806,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_005",
+    "preview_video_id": "250eb97ca461afb5ee739d9e",
+    "preview_record_id": "f01310146db73948d4b0",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_005/head/chunk_000.mp4",
+    "video_bytes": 2261984,
+    "seed": 25005,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 149,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          1019.4779566130161,
+          571.1924422673198
+        ],
+        "area_px_at_640": 1429
+      },
+      {
+        "center_px": [
+          407.0761904761905,
+          314.747619047619
+        ],
+        "area_px_at_640": 420
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          1015.0,
+          555.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.2906574326294664,
+          -0.19273931923773802
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          423.0,
+          389.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.1838605281069118,
+          -0.04619040126490371
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9528301886792453,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_006",
+    "preview_video_id": "075affa64a84474d4acd92fb",
+    "preview_record_id": "9faa57261eb31f07e20b",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_006/head/chunk_000.mp4",
+    "video_bytes": 2696222,
+    "seed": 25006,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 176,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          781.7946428571429,
+          514.1696428571429
+        ],
+        "area_px_at_640": 1344
+      },
+      {
+        "center_px": [
+          377.4922737306843,
+          362.083885209713
+        ],
+        "area_px_at_640": 453
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          705.0,
+          533.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.05507933264612062,
+          -0.17489146806773853
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          407.0,
+          303.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.20383562028102825,
+          0.033427965126816526
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9552469135802469,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_007",
+    "preview_video_id": "7007c58ed2928d5854163031",
+    "preview_record_id": "344960f7cfa47becef96",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_007/head/chunk_000.mp4",
+    "video_bytes": 2129554,
+    "seed": 25007,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 137,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          744.1960784313726,
+          327.5742296918767
+        ],
+        "area_px_at_640": 714
+      },
+      {
+        "center_px": [
+          375.8642857142857,
+          488.0107142857143
+        ],
+        "area_px_at_640": 560
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          717.0,
+          299.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.06810741508510497,
+          0.019009308387232946
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          395.0,
+          397.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.20758453329246057,
+          -0.05306613028148292
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9539664804469273,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_008",
+    "preview_video_id": "cb082ddf60539a57fbfb3cfe",
+    "preview_record_id": "7facf0f5653dc536f7ee",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_008/head/chunk_000.mp4",
+    "video_bytes": 2260889,
+    "seed": 25008,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 151,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          759.4034833091437,
+          528.0043541364296
+        ],
+        "area_px_at_640": 1378
+      },
+      {
+        "center_px": [
+          542.3159463487332,
+          533.7704918032787
+        ],
+        "area_px_at_640": 671
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          723.0,
+          535.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.0688323529598808,
+          -0.1766910276824561
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          579.0,
+          557.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.04620883711483173,
+          -0.18922139743407385
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9277605779153767,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_009",
+    "preview_video_id": "25aba86d2b3c3278f0d09635",
+    "preview_record_id": "96391138e67918e9a39f",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_009/head/chunk_000.mp4",
+    "video_bytes": 2097192,
+    "seed": 25009,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 135,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          803.1799227799228,
+          549.9598455598456
+        ],
+        "area_px_at_640": 1295
+      },
+      {
+        "center_px": [
+          480.8888888888889,
+          366.24279835390945
+        ],
+        "area_px_at_640": 486
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          761.0,
+          525.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.09851865644164626,
+          -0.16875408411015894
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          541.0,
+          343.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.08370254357770433,
+          -0.004766260351679562
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9380530973451328,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_010",
+    "preview_video_id": "ce23661758405f11ea44f5d6",
+    "preview_record_id": "9b3e9a890d4bec62698e",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_010/head/chunk_000.mp4",
+    "video_bytes": 2457791,
+    "seed": 25010,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 163,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          811.0578806767587,
+          448.3152270703473
+        ],
+        "area_px_at_640": 1123
+      },
+      {
+        "center_px": [
+          517.9927404718693,
+          430.17422867513613
+        ],
+        "area_px_at_640": 551
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          685.0,
+          501.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.03960423991292805,
+          -0.1497693885340742
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          657.0,
+          337.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.017062070247663142,
+          0.00011528519342843385
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9260632497273719,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_011",
+    "preview_video_id": "ff029af790d7a00336402633",
+    "preview_record_id": "505c1a9da5accf82ac96",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_011/head/chunk_000.mp4",
+    "video_bytes": 2364846,
+    "seed": 25011,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 152,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          836.6358885017422,
+          497.102787456446
+        ],
+        "area_px_at_640": 1148
+      },
+      {
+        "center_px": [
+          280.0796963946869,
+          497.157495256167
+        ],
+        "area_px_at_640": 527
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          817.0,
+          443.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.1449461511213584,
+          -0.1039919551140786
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          199.0,
+          459.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.36978288179153,
+          -0.10635286171437976
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9550051599587204,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_012",
+    "preview_video_id": "36689dc37527b5d6213225c6",
+    "preview_record_id": "265c70c0e4a488e83e49",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_012/head/chunk_000.mp4",
+    "video_bytes": 1972071,
+    "seed": 25012,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 133,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          854.5244094488189,
+          486.74173228346456
+        ],
+        "area_px_at_640": 1270
+      },
+      {
+        "center_px": [
+          548.0571428571428,
+          553.1057142857143
+        ],
+        "area_px_at_640": 700
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          837.0,
+          489.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.15858980947381804,
+          -0.14105327923531077
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          595.0,
+          573.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.03280779401607923,
+          -0.2018808584275711
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9314334690379259,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_013",
+    "preview_video_id": "1e58b96cc77e05bd04329dfb",
+    "preview_record_id": "a6d6757e9a16376f5504",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_013/head/chunk_000.mp4",
+    "video_bytes": 2525386,
+    "seed": 25013,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 161,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          869.0211161387632,
+          502.9577677224736
+        ],
+        "area_px_at_640": 1326
+      },
+      {
+        "center_px": [
+          346.4107142857143,
+          498.1714285714286
+        ],
+        "area_px_at_640": 560
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          857.0,
+          483.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.17438397677452358,
+          -0.1361299308934364
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          243.0,
+          317.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.348548821842017,
+          0.021464736309180693
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9560392658984208,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_014",
+    "preview_video_id": "f3243f0673cca0d034894460",
+    "preview_record_id": "158b95d3f73e71cb7209",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_014/head/chunk_000.mp4",
+    "video_bytes": 2460887,
+    "seed": 25014,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 169,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          939.4743912678422,
+          472.8077246011755
+        ],
+        "area_px_at_640": 1191
+      },
+      {
+        "center_px": [
+          482.0642978003384,
+          475.0896785109983
+        ],
+        "area_px_at_640": 591
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          1081.0,
+          513.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.34454549027083764,
+          -0.16090504049092175
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          745.0,
+          511.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.08942932103195987,
+          -0.1523782938165929
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9476142131979696,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_015",
+    "preview_video_id": "d3e552738fcde7e9386f8ae8",
+    "preview_record_id": "0aea9dc798f7b5d61e0e",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_015/head/chunk_000.mp4",
+    "video_bytes": 2124222,
+    "seed": 25015,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 138,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          1052.330357142857,
+          411.04910714285717
+        ],
+        "area_px_at_640": 896
+      },
+      {
+        "center_px": [
+          679.3005464480874,
+          402.6448087431694
+        ],
+        "area_px_at_640": 549
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          1071.0,
+          337.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.35574566206541025,
+          -0.016608274089930868
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          707.0,
+          409.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.059545713292478486,
+          -0.06533077810142167
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9258726899383983,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_016",
+    "preview_video_id": "b6bc0e062f35970e60aa6741",
+    "preview_record_id": "dac714f196ca0d537a43",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_016/head/chunk_000.mp4",
+    "video_bytes": 2659503,
+    "seed": 25016,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 179,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          915.0,
+          413.3185053380783
+        ],
+        "area_px_at_640": 1124
+      },
+      {
+        "center_px": [
+          482.23674911660777,
+          449.25441696113074
+        ],
+        "area_px_at_640": 566
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          1083.0,
+          277.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.372266491117978,
+          0.03621385008591021
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          679.0,
+          305.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.036542387310418686,
+          0.029558522508367067
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9552026063938098,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_017",
+    "preview_video_id": "a10817a4e0374cff4abe1906",
+    "preview_record_id": "4e958bd7d8f066859bd8",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_017/head/chunk_000.mp4",
+    "video_bytes": 2253038,
+    "seed": 25017,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 147,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          744.7646598905395,
+          479.5762314308053
+        ],
+        "area_px_at_640": 1279
+      },
+      {
+        "center_px": [
+          361.6036363636364,
+          478.2290909090909
+        ],
+        "area_px_at_640": 550
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          647.0,
+          471.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.01027045813373197,
+          -0.12599955883082062
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          297.0,
+          473.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.28500716224363093,
+          -0.11875285991077622
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9561558901682905,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_018",
+    "preview_video_id": "0034d4a12c03475e422c082f",
+    "preview_record_id": "cee19be7808a0f53fa2d",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_018/head/chunk_000.mp4",
+    "video_bytes": 2541388,
+    "seed": 25018,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 163,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          802.7086882453152,
+          442.8466780238501
+        ],
+        "area_px_at_640": 1174
+      },
+      {
+        "center_px": [
+          346.11812627291243,
+          424.6313645621181
+        ],
+        "area_px_at_640": 491
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          643.0,
+          347.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.0064497073759223035,
+          -0.022964557639873717
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          239.0,
+          401.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.3423462217167931,
+          -0.05612279612377989
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.944692618591789,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_019",
+    "preview_video_id": "262d146ee8b68911be9aedc2",
+    "preview_record_id": "4f7f9a9d389d8dd6276f",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_019/head/chunk_000.mp4",
+    "video_bytes": 3015471,
+    "seed": 25019,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 203,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          883.4587869362364,
+          496.04354587869364
+        ],
+        "area_px_at_640": 1286
+      },
+      {
+        "center_px": [
+          417.15532286212914,
+          488.4712041884817
+        ],
+        "area_px_at_640": 573
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          661.0,
+          223.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.021397583100694086,
+          0.08926408718411709
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          293.0,
+          249.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.31092358904161055,
+          0.08644214636888714
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9312671305081173,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_020",
+    "preview_video_id": "07ce4cc697edf5df6daeb78e",
+    "preview_record_id": "e662c58be1fe17998a4d",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_020/head/chunk_000.mp4",
+    "video_bytes": 1951516,
+    "seed": 25020,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 126,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          826.9616055846423,
+          466.41012216404886
+        ],
+        "area_px_at_640": 1146
+      },
+      {
+        "center_px": [
+          476.0035211267606,
+          458.01056338028167
+        ],
+        "area_px_at_640": 568
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          705.0,
+          549.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.054921925266771934,
+          -0.18686663304238116
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          585.0,
+          335.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.04552186360467021,
+          0.002422109931886544
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9417793283907545,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_021",
+    "preview_video_id": "14d89e69498d23f47d741446",
+    "preview_record_id": "d53e21a365fe0ffe2afc",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_021/head/chunk_000.mp4",
+    "video_bytes": 2324297,
+    "seed": 25021,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 146,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          879.7157446808511,
+          456.3063829787234
+        ],
+        "area_px_at_640": 1175
+      },
+      {
+        "center_px": [
+          480.3510638297872,
+          450.7163120567376
+        ],
+        "area_px_at_640": 564
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          719.0,
+          565.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.06536729456044418,
+          -0.19913754240639855
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          659.0,
+          269.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.018972616803125834,
+          0.06417053338278696
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9452437191324887,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_022",
+    "preview_video_id": "9728f808d09a9a25bd7aa8e6",
+    "preview_record_id": "57ad9c6ccf21c7d6ad8c",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_022/head/chunk_000.mp4",
+    "video_bytes": 2188616,
+    "seed": 25022,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 140,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          864.0788415124698,
+          455.5687851971038
+        ],
+        "area_px_at_640": 1243
+      },
+      {
+        "center_px": [
+          442.9719298245614,
+          464.58245614035087
+        ],
+        "area_px_at_640": 570
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          887.0,
+          451.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.1996372330564987,
+          -0.11131796990539304
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          767.0,
+          571.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.10585882289132822,
+          -0.20077010881720173
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9261435165757449,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_023",
+    "preview_video_id": "4a1b7b12ab9060df66847958",
+    "preview_record_id": "b8beb403a0e49244ddff",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_023/head/chunk_000.mp4",
+    "video_bytes": 2050638,
+    "seed": 25023,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 129,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          791.2873166522864,
+          422.91458153580675
+        ],
+        "area_px_at_640": 1159
+      },
+      {
+        "center_px": [
+          407.1864406779661,
+          436.11299435028246
+        ],
+        "area_px_at_640": 531
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          1007.0,
+          343.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.3034274978950071,
+          -0.021711371416501278
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          801.0,
+          409.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.13916196421466143,
+          -0.06587587538239066
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9447668171072426,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_024",
+    "preview_video_id": "374832e7d083d4b6db296583",
+    "preview_record_id": "84c7da2d0be285381f22",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_024/head/chunk_000.mp4",
+    "video_bytes": 2298769,
+    "seed": 25024,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 149,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          397.1710758377425,
+          429.6296296296296
+        ],
+        "area_px_at_640": 1134
+      },
+      {
+        "center_px": [
+          833.3879781420765,
+          428.4553734061931
+        ],
+        "area_px_at_640": 549
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          431.0,
+          381.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.16597233513132903,
+          -0.050831342874110994
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          861.0,
+          457.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.18697786990356974,
+          -0.10747538991330338
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9418604651162791,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_025",
+    "preview_video_id": "cc66845a1602cd08732410ab",
+    "preview_record_id": "71c8586377a4bd5a298a",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_025/head/chunk_000.mp4",
+    "video_bytes": 2255932,
+    "seed": 25025,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 147,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          445.51872509960157,
+          460.43824701195217
+        ],
+        "area_px_at_640": 1255
+      },
+      {
+        "center_px": [
+          865.4871794871794,
+          382.61538461538464
+        ],
+        "area_px_at_640": 507
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          455.0,
+          477.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.1416786314003976,
+          -0.13074240876903148
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          807.0,
+          341.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.1471462612461312,
+          -0.004863456800538433
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.945177892145894,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_026",
+    "preview_video_id": "f6818472dfd5cbfd02283899",
+    "preview_record_id": "f746b5381c491a60caee",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_026/head/chunk_000.mp4",
+    "video_bytes": 2413711,
+    "seed": 25026,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 154,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          372.57963446475196,
+          428.78503046127065
+        ],
+        "area_px_at_640": 1149
+      },
+      {
+        "center_px": [
+          824.1368421052632,
+          495.90526315789475
+        ],
+        "area_px_at_640": 570
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          417.0,
+          315.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.18216034456445385,
+          0.006674106423748022
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          803.0,
+          551.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.1352950919397019,
+          -0.1846168702611153
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9415090237008045,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_027",
+    "preview_video_id": "2c75df45cc4b35df3f85ac84",
+    "preview_record_id": "a98b5d9fea4bd8955b27",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_027/head/chunk_000.mp4",
+    "video_bytes": 1986675,
+    "seed": 25027,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 134,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          211.175,
+          493.6765625
+        ],
+        "area_px_at_640": 1280
+      },
+      {
+        "center_px": [
+          680.5618320610687,
+          520.0396946564886
+        ],
+        "area_px_at_640": 655
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          189.0,
+          483.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.353350689808693,
+          -0.13443513070120414
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          697.0,
+          521.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.04984815723969422,
+          -0.1600683699096345
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9458799593082401,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_028",
+    "preview_video_id": "f3f6680dfdeb6a707259295c",
+    "preview_record_id": "cb8ed4d071467c730733",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_028/head/chunk_000.mp4",
+    "video_bytes": 2026986,
+    "seed": 25028,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 131,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          391.3792557403009,
+          465.01821060965955
+        ],
+        "area_px_at_640": 1263
+      },
+      {
+        "center_px": [
+          760.8673835125448,
+          470.82437275985666
+        ],
+        "area_px_at_640": 558
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          415.0,
+          567.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.1682653382075561,
+          -0.20045392730473652
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          655.0,
+          385.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.015570291200852144,
+          -0.04358996297309644
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9404915912031048,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_029",
+    "preview_video_id": "881b415452c19915339e4e71",
+    "preview_record_id": "34580b43210fbe826db9",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_029/head/chunk_000.mp4",
+    "video_bytes": 2045907,
+    "seed": 25029,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 135,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          413.85132237312365,
+          491.4067190850608
+        ],
+        "area_px_at_640": 1399
+      },
+      {
+        "center_px": [
+          867.3843537414966,
+          475.6462585034014
+        ],
+        "area_px_at_640": 588
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          411.0,
+          477.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.17679200277127607,
+          -0.13016862036273744
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          957.0,
+          367.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.27372219609817106,
+          -0.028820096944784424
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9409020217729394,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_030",
+    "preview_video_id": "576b34e66765e6017a712a90",
+    "preview_record_id": "323c04cb6ed68a470df9",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_030/head/chunk_000.mp4",
+    "video_bytes": 1824329,
+    "seed": 25030,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 120,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          167.58340535868626,
+          466.19878997407085
+        ],
+        "area_px_at_640": 1157
+      },
+      {
+        "center_px": [
+          923.3117117117117,
+          444.01441441441443
+        ],
+        "area_px_at_640": 555
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          151.0,
+          443.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.3887178708334894,
+          -0.10186603447945732
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          935.0,
+          445.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.24891830981332122,
+          -0.09733909793867108
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9364508393285371,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_031",
+    "preview_video_id": "5bdfe3bbb7b937ad69758704",
+    "preview_record_id": "33b3eff1b43a2254a486",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_031/head/chunk_000.mp4",
+    "video_bytes": 1842319,
+    "seed": 25031,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 123,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          251.4125874125874,
+          478.04506604506605
+        ],
+        "area_px_at_640": 1287
+      },
+      {
+        "center_px": [
+          784.1073825503356,
+          494.63422818791946
+        ],
+        "area_px_at_640": 596
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          209.0,
+          381.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.34927051398325426,
+          -0.0495330606413467
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          857.0,
+          515.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.18061698869136297,
+          -0.15568311360696757
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9426738410596026,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_032",
+    "preview_video_id": "80a75337879d009165e147d1",
+    "preview_record_id": "c9fba7f00e1d7f8398ff",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_032/head/chunk_000.mp4",
+    "video_bytes": 2272378,
+    "seed": 25032,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 156,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          336.2375601926164,
+          450.4991974317817
+        ],
+        "area_px_at_640": 1246
+      },
+      {
+        "center_px": [
+          829.9688581314879,
+          468.65397923875435
+        ],
+        "area_px_at_640": 578
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          195.0,
+          251.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.3776998399251915,
+          0.06678169483705743
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          905.0,
+          539.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.21824834062136236,
+          -0.1750954356008875
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9455974209147693,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_033",
+    "preview_video_id": "12e14ebcbe4451e03b5aacc4",
+    "preview_record_id": "d18682f1979d5d311d43",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_033/head/chunk_000.mp4",
+    "video_bytes": 2103105,
+    "seed": 25033,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 139,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          236.79369842460616,
+          516.1695423855964
+        ],
+        "area_px_at_640": 1333
+      },
+      {
+        "center_px": [
+          931.4732510288065,
+          361.0617283950617
+        ],
+        "area_px_at_640": 486
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          165.0,
+          549.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.3642002780797725,
+          -0.18676025348874437
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          919.0,
+          309.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.24579285132192824,
+          0.024345704790366855
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9379144062688366,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_034",
+    "preview_video_id": "f9346f4b94b7c18fc7b69e7e",
+    "preview_record_id": "f17f85047f53daffa3e6",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_034/head/chunk_000.mp4",
+    "video_bytes": 1869719,
+    "seed": 25034,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 124,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          419.5089163237311,
+          519.8518518518518
+        ],
+        "area_px_at_640": 1458
+      },
+      {
+        "center_px": [
+          902.8859649122807,
+          329.39473684210526
+        ],
+        "area_px_at_640": 456
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          421.0,
+          551.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.16449015411867565,
+          -0.1884969923464691
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          957.0,
+          321.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.2777479069960503,
+          0.012778516332498487
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9591174561972745,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_035",
+    "preview_video_id": "cb1990a2285095f92b9893a0",
+    "preview_record_id": "6e0b4c196f28fc88f39e",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_035/head/chunk_000.mp4",
+    "video_bytes": 1997931,
+    "seed": 25035,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 127,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          318.9177958446251,
+          398.68834688346885
+        ],
+        "area_px_at_640": 1107
+      },
+      {
+        "center_px": [
+          890.25,
+          361.2943548387097
+        ],
+        "area_px_at_640": 496
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          409.0,
+          387.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.18401444247498489,
+          -0.056223414270306964
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          931.0,
+          353.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.2526701146304519,
+          -0.01641962711368848
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.966927374301676,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_036",
+    "preview_video_id": "7f39f8eff063b24474a8ff6d",
+    "preview_record_id": "195794babf64b45e8daf",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_036/head/chunk_000.mp4",
+    "video_bytes": 1961685,
+    "seed": 25036,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 126,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          386.4630177514793,
+          477.1730769230769
+        ],
+        "area_px_at_640": 1352
+      },
+      {
+        "center_px": [
+          829.319391634981,
+          458.0228136882129
+        ],
+        "area_px_at_640": 526
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          549.0,
+          277.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.07289544693516443,
+          0.04048509695438499
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          711.0,
+          537.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.061149357207172225,
+          -0.1726225759252056
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9550339986839219,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_037",
+    "preview_video_id": "4d83cfd1f7fc8da28a101f2f",
+    "preview_record_id": "166e56fb7ae0c9131240",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_037/head/chunk_000.mp4",
+    "video_bytes": 1997233,
+    "seed": 25037,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 129,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          273.6841359773371,
+          495.4773371104816
+        ],
+        "area_px_at_640": 1412
+      },
+      {
+        "center_px": [
+          1022.3920145190563,
+          465.45553539019966
+        ],
+        "area_px_at_640": 551
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          167.0,
+          457.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.374323176791784,
+          -0.11348798131108981
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          1063.0,
+          447.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.35432908984573597,
+          -0.099962161665694
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9503572771718691,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_038",
+    "preview_video_id": "01119376d1443ec0d50110f2",
+    "preview_record_id": "c267304c020a61776d51",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_038/head/chunk_000.mp4",
+    "video_bytes": 1768424,
+    "seed": 25038,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 119,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          362.0618846694796,
+          516.3825597749649
+        ],
+        "area_px_at_640": 1422
+      },
+      {
+        "center_px": [
+          855.6252390057361,
+          394.82982791587
+        ],
+        "area_px_at_640": 523
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          471.0,
+          563.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.12525130668739073,
+          -0.19747054028837374
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          857.0,
+          379.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.18785212272432597,
+          -0.03916866952634174
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9247033441208199,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_039",
+    "preview_video_id": "27de76cd0a32b778697a51c7",
+    "preview_record_id": "96dac08fdeb1c8b57ad8",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_039/head/chunk_000.mp4",
+    "video_bytes": 1661454,
+    "seed": 25039,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 107,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          343.98172874209416,
+          508.68025298664793
+        ],
+        "area_px_at_640": 1423
+      },
+      {
+        "center_px": [
+          855.8680555555555,
+          492.2951388888889
+        ],
+        "area_px_at_640": 576
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          351.0,
+          361.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.23372568843266414,
+          -0.03318633194365599
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          845.0,
+          509.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.17117883621358485,
+          -0.15034757362271817
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9433920213951416,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_040",
+    "preview_video_id": "047d39d724fb426cf4e4f6ea",
+    "preview_record_id": "853cf9110737f7d4c467",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_040/head/chunk_000.mp4",
+    "video_bytes": 1700059,
+    "seed": 25040,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 107,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          355.12579617834393,
+          463.34554140127386
+        ],
+        "area_px_at_640": 1256
+      },
+      {
+        "center_px": [
+          792.6413043478261,
+          435.80434782608694
+        ],
+        "area_px_at_640": 552
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          407.0,
+          339.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.1889618765101861,
+          -0.014793556260386634
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          627.0,
+          373.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.008769144641971406,
+          -0.03285079829906289
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9431438127090301,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_041",
+    "preview_video_id": "60eeb4e0c18d944b0f995f15",
+    "preview_record_id": "7929a4a968a777cd4e95",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_041/head/chunk_000.mp4",
+    "video_bytes": 1955391,
+    "seed": 25041,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 127,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          399.59283154121863,
+          490.5878136200717
+        ],
+        "area_px_at_640": 1395
+      },
+      {
+        "center_px": [
+          849.6083188908145,
+          469.4107452339688
+        ],
+        "area_px_at_640": 577
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          687.0,
+          537.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.04085077308140268,
+          -0.17832888990006865
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          671.0,
+          341.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.029203204758813325,
+          -0.003970297826275077
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9191544998910438,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_042",
+    "preview_video_id": "3a777c475bede57583df40a8",
+    "preview_record_id": "2c22892d5a7ee0bd98f4",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_042/head/chunk_000.mp4",
+    "video_bytes": 1700433,
+    "seed": 25042,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 115,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          321.6953179594689,
+          499.42138364779873
+        ],
+        "area_px_at_640": 1431
+      },
+      {
+        "center_px": [
+          711.8753541076487,
+          547.9405099150142
+        ],
+        "area_px_at_640": 706
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          297.0,
+          477.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.26806462053105473,
+          -0.12933662640028826
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          649.0,
+          547.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.010859900669443994,
+          -0.18094783339621615
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9343270684813134,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_043",
+    "preview_video_id": "1036a97aba8c9976c24b2890",
+    "preview_record_id": "fe1511c3b0ed4577a5a3",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_043/head/chunk_000.mp4",
+    "video_bytes": 1749011,
+    "seed": 25043,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 117,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          407.9459815546772,
+          534.7483530961791
+        ],
+        "area_px_at_640": 1518
+      },
+      {
+        "center_px": [
+          849.8222222222222,
+          513.0730158730158
+        ],
+        "area_px_at_640": 630
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          493.0,
+          555.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.10858534036343657,
+          -0.19111436702113752
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          709.0,
+          423.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.061150523016426137,
+          -0.07715093463582864
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.928959374321095,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_044",
+    "preview_video_id": "51bbf3c38f613d6e6e2bedad",
+    "preview_record_id": "3f434b62393e177dd4c9",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_044/head/chunk_000.mp4",
+    "video_bytes": 1721680,
+    "seed": 25044,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 112,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          231.61627014581734,
+          480.5510360706063
+        ],
+        "area_px_at_640": 1303
+      },
+      {
+        "center_px": [
+          911.4873524451939,
+          477.93254637436763
+        ],
+        "area_px_at_640": 593
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          199.0,
+          393.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.3561744008668894,
+          -0.05995748868981926
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          1081.0,
+          525.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.36091123996154145,
+          -0.164342923827459
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9453065859197578,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_045",
+    "preview_video_id": "8b117346e212d2f2e550316b",
+    "preview_record_id": "4ff6bbaeadc0fe10fb0a",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_045/head/chunk_000.mp4",
+    "video_bytes": 2099734,
+    "seed": 25045,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 132,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          365.7004048582996,
+          464.58137651821863
+        ],
+        "area_px_at_640": 1235
+      },
+      {
+        "center_px": [
+          902.4306784660766,
+          455.62831858407077
+        ],
+        "area_px_at_640": 678
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          397.0,
+          499.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.18649944317312625,
+          -0.14786153027219648
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          793.0,
+          285.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.1370904923858085,
+          0.04781669519962374
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9387709497206704,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_046",
+    "preview_video_id": "8fb6b2db1073f8751ffec205",
+    "preview_record_id": "4572be835bda748b93b9",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_046/head/chunk_000.mp4",
+    "video_bytes": 1925732,
+    "seed": 25046,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 122,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          344.9582504970179,
+          518.6520874751491
+        ],
+        "area_px_at_640": 1509
+      },
+      {
+        "center_px": [
+          846.7395683453237,
+          496.19856115107916
+        ],
+        "area_px_at_640": 695
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          333.0,
+          331.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.2510970650319216,
+          -0.007115235728028032
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          815.0,
+          511.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.1465115762260355,
+          -0.15234055274389455
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9581105169340464,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_047",
+    "preview_video_id": "b35e5292864905ea643bf0f3",
+    "preview_record_id": "457a3559b7a53d5b162d",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_047/head/chunk_000.mp4",
+    "video_bytes": 2126811,
+    "seed": 25047,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 137,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          450.88125466766246,
+          492.30171769977596
+        ],
+        "area_px_at_640": 1339
+      },
+      {
+        "center_px": [
+          822.9165487977369,
+          488.990099009901
+        ],
+        "area_px_at_640": 707
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          185.0,
+          521.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.3521450881573408,
+          -0.1648465200998652
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          1047.0,
+          255.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.3626646770708668,
+          0.07440875437492338
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9555258637144494,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_048",
+    "preview_video_id": "a5e54439dd203c9d448d2a84",
+    "preview_record_id": "5adfbf6169a7c062e35e",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_048/head/chunk_000.mp4",
+    "video_bytes": 1879152,
+    "seed": 25048,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 121,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          381.31742243436753,
+          457.60540970564836
+        ],
+        "area_px_at_640": 1257
+      },
+      {
+        "center_px": [
+          927.0558823529411,
+          436.9970588235294
+        ],
+        "area_px_at_640": 680
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          133.0,
+          381.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.41202993015277417,
+          -0.049954255671142846
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          1107.0,
+          361.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.40161264339607516,
+          -0.024488750412548936
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9564203730272597,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_049",
+    "preview_video_id": "30093eab86334c9c8cd0e9d9",
+    "preview_record_id": "206bfbcad88e46cde6c8",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_049/head/chunk_000.mp4",
+    "video_bytes": 1925202,
+    "seed": 25049,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 124,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          350.1212121212121,
+          453.11802232854865
+        ],
+        "area_px_at_640": 1254
+      },
+      {
+        "center_px": [
+          903.5975975975975,
+          417.4594594594595
+        ],
+        "area_px_at_640": 666
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          153.0,
+          317.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.4043649109065742,
+          0.006079976116063676
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          1129.0,
+          587.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.39278037913486247,
+          -0.2136573668422242
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.937868237814676,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_050",
+    "preview_video_id": "09b158642f3a8b58b6b767c3",
+    "preview_record_id": "a9da9fbfd7b26c091d7a",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_050/head/chunk_000.mp4",
+    "video_bytes": 2052566,
+    "seed": 25050,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 135,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          374.2044198895028,
+          506.9806629834254
+        ],
+        "area_px_at_640": 1448
+      },
+      {
+        "center_px": [
+          832.9033189033189,
+          479.75468975468976
+        ],
+        "area_px_at_640": 693
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          127.0,
+          333.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.42445554808087527,
+          -0.0075212640448995005
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          717.0,
+          457.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.06733638739826128,
+          -0.10690403688315711
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.940248471701834,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_051",
+    "preview_video_id": "0d6bd9b6a269391dc49791ac",
+    "preview_record_id": "6692e6f2e7dfe7c2a38b",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_051/head/chunk_000.mp4",
+    "video_bytes": 2026663,
+    "seed": 25051,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 137,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          415.92109256449163,
+          479.31562974203337
+        ],
+        "area_px_at_640": 1318
+      },
+      {
+        "center_px": [
+          805.5695067264573,
+          468.4484304932735
+        ],
+        "area_px_at_640": 669
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          475.0,
+          229.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.13803349738263948,
+          0.08524846443014235
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          631.0,
+          363.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.005109204932091922,
+          -0.023857990801850283
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9391323116770991,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_052",
+    "preview_video_id": "9bd310943d7da5faecc409df",
+    "preview_record_id": "07925533dabc3489ca8b",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_052/head/chunk_000.mp4",
+    "video_bytes": 2194506,
+    "seed": 25052,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 149,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          400.71026722925455,
+          503.48382559774967
+        ],
+        "area_px_at_640": 1422
+      },
+      {
+        "center_px": [
+          778.7539118065434,
+          495.1066856330014
+        ],
+        "area_px_at_640": 703
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          441.0,
+          629.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.14502437560455747,
+          -0.2466923417604643
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          657.0,
+          447.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.017179534393020206,
+          -0.09799294451462627
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9529097265062718,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_053",
+    "preview_video_id": "3220048d901cea3ce90f72cb",
+    "preview_record_id": "4291c10ab458e80e285a",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_053/head/chunk_000.mp4",
+    "video_bytes": 1846609,
+    "seed": 25053,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 119,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          399.22214435879465,
+          491.44919411352487
+        ],
+        "area_px_at_640": 1427
+      },
+      {
+        "center_px": [
+          804.6714285714286,
+          472.0657142857143
+        ],
+        "area_px_at_640": 700
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          803.0,
+          379.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.13607302114317002,
+          -0.0512008187763419
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          1063.0,
+          403.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.359427925472689,
+          -0.06161447476778679
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9345987208582628,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_054",
+    "preview_video_id": "2ab4cba3df738924d3076185",
+    "preview_record_id": "b1f491c95ec86ab34bef",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_054/head/chunk_000.mp4",
+    "video_bytes": 1757277,
+    "seed": 25054,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 117,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          317.9465240641711,
+          529.0668449197861
+        ],
+        "area_px_at_640": 1496
+      },
+      {
+        "center_px": [
+          734.0280898876405,
+          476.91011235955057
+        ],
+        "area_px_at_640": 712
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          149.0,
+          481.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.38491478647310756,
+          -0.13310742735755604
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          671.0,
+          471.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.028707552338276883,
+          -0.11865061741288284
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9294564348521183,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_055",
+    "preview_video_id": "a335ed984000b657d46de0b8",
+    "preview_record_id": "7c0747d51bf2de33517c",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_055/head/chunk_000.mp4",
+    "video_bytes": 1910459,
+    "seed": 25055,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 125,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          356.53801169590645,
+          487.90058479532166
+        ],
+        "area_px_at_640": 1368
+      },
+      {
+        "center_px": [
+          859.6585365853658,
+          452.0762195121951
+        ],
+        "area_px_at_640": 656
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          367.0,
+          371.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.21957985795597257,
+          -0.04163798157539056
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          625.0,
+          273.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.01126584583549953,
+          0.060544238380041235
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9557384341637011,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_056",
+    "preview_video_id": "f81a3d5e181aa6478854aa84",
+    "preview_record_id": "bafb120e9d83d019f1bf",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_056/head/chunk_000.mp4",
+    "video_bytes": 2231816,
+    "seed": 25056,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 147,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          386.2367115520907,
+          502.07370659107016
+        ],
+        "area_px_at_640": 1411
+      },
+      {
+        "center_px": [
+          855.3363095238095,
+          470.8095238095238
+        ],
+        "area_px_at_640": 672
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          241.0,
+          413.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.3193310262222941,
+          -0.07766094648274229
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          1039.0,
+          293.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.35183675268530956,
+          0.0388068469933546
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9523522316043426,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_057",
+    "preview_video_id": "62f72a36d1634779de279816",
+    "preview_record_id": "9cb6d3b45cecb56ab7ea",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_057/head/chunk_000.mp4",
+    "video_bytes": 1938461,
+    "seed": 25057,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 128,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          884.4362139917696,
+          511.7256515775034
+        ],
+        "area_px_at_640": 729
+      },
+      {
+        "center_px": [
+          486.39166666666665,
+          212.03333333333333
+        ],
+        "area_px_at_640": 240
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          357.0,
+          191.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.2431651950188571,
+          0.12240208900783896
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          1055.0,
+          523.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.34058701479919795,
+          -0.16214416186607614
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9504716981132075,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_058",
+    "preview_video_id": "c5ef840982502cff9834bbed",
+    "preview_record_id": "8b3c8c581fc4cd6a0096",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_058/head/chunk_000.mp4",
+    "video_bytes": 1799199,
+    "seed": 25058,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 115,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          385.82082324455206,
+          466.13397901533494
+        ],
+        "area_px_at_640": 1239
+      },
+      {
+        "center_px": [
+          830.2,
+          453.530303030303
+        ],
+        "area_px_at_640": 660
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          661.0,
+          189.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.021478291093678714,
+          0.12165856012711909
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          735.0,
+          561.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.0801941499815061,
+          -0.19248850791013739
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9393815277493345,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_059",
+    "preview_video_id": "694c71a493dd18c2ac405660",
+    "preview_record_id": "3f36e8de73f7b85e35d1",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_059/head/chunk_000.mp4",
+    "video_bytes": 1798092,
+    "seed": 25059,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 125,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          285.1169757489301,
+          522.2025677603424
+        ],
+        "area_px_at_640": 1402
+      },
+      {
+        "center_px": [
+          815.1537242472266,
+          404.11410459587955
+        ],
+        "area_px_at_640": 631
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          417.0,
+          529.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.1688372469267805,
+          -0.17165603407047825
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          859.0,
+          347.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.1915826187942847,
+          -0.010618922207941164
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9400088222320248,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_060",
+    "preview_video_id": "5d10a0655a32790b3b95041c",
+    "preview_record_id": "4f67bd0cf06a7cdf90d4",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_060/head/chunk_000.mp4",
+    "video_bytes": 1747016,
+    "seed": 25060,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 112,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          949.024811218986,
+          391.1650485436893
+        ],
+        "area_px_at_640": 927
+      },
+      {
+        "center_px": [
+          286.08169440242057,
+          484.92284417549166
+        ],
+        "area_px_at_640": 661
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          941.0,
+          373.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.24762215842335247,
+          -0.04690183273999284
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          305.0,
+          467.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.27864647495138534,
+          -0.11375183182062644
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9634227444025715,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_061",
+    "preview_video_id": "76f8d7ba5e4fa232a6d03ce6",
+    "preview_record_id": "a112732a478f9aaf0156",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_061/head/chunk_000.mp4",
+    "video_bytes": 1873523,
+    "seed": 25061,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 125,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          949.1772925764192,
+          463.3467248908297
+        ],
+        "area_px_at_640": 1145
+      },
+      {
+        "center_px": [
+          233.4033485540335,
+          530.1704718417047
+        ],
+        "area_px_at_640": 657
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          911.0,
+          505.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.21508421807454353,
+          -0.15445672791282938
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          295.0,
+          339.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.30030433350558194,
+          0.000754796949198901
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9460233531614893,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_062",
+    "preview_video_id": "a0bf1ba012cec49eefb4fd00",
+    "preview_record_id": "bf1810300be1a8c3ad7b",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_062/head/chunk_000.mp4",
+    "video_bytes": 1905762,
+    "seed": 25062,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 128,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          877.2985938792391,
+          435.73366418527706
+        ],
+        "area_px_at_640": 1209
+      },
+      {
+        "center_px": [
+          375.8290366350068,
+          537.57394843962
+        ],
+        "area_px_at_640": 737
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          965.0,
+          445.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.26113142135550577,
+          -0.10535476458468662
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          331.0,
+          285.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.27301131193866546,
+          0.05138510747234512
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9345567101481318,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_063",
+    "preview_video_id": "1491fab6a1a12d2b33a54b94",
+    "preview_record_id": "7cdb01a1560a5759f1ee",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_063/head/chunk_000.mp4",
+    "video_bytes": 1860826,
+    "seed": 25063,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 124,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          894.5787106446777,
+          484.86506746626685
+        ],
+        "area_px_at_640": 1334
+      },
+      {
+        "center_px": [
+          366.210970464135,
+          518.7060478199719
+        ],
+        "area_px_at_640": 711
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          795.0,
+          267.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.13399609913837748,
+          0.04734725050702772
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          575.0,
+          565.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.0492363779070909,
+          -0.19568996032692046
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9302724737180863,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_064",
+    "preview_video_id": "01440fafec3d9272ced7a12b",
+    "preview_record_id": "db43355e0566d839f2e4",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_064/head/chunk_000.mp4",
+    "video_bytes": 1878402,
+    "seed": 25064,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 122,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          1030.0576744186046,
+          443.45302325581395
+        ],
+        "area_px_at_640": 1075
+      },
+      {
+        "center_px": [
+          263.52996845425866,
+          492.90536277602524
+        ],
+        "area_px_at_640": 634
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          907.0,
+          483.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.21313170831891137,
+          -0.1370296712914204
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          237.0,
+          313.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.354654032125626,
+          0.025176400656023917
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9392523364485982,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_065",
+    "preview_video_id": "a358fa7a0c9d863a6c7276c1",
+    "preview_record_id": "a49cfe2b531969403e77",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_065/head/chunk_000.mp4",
+    "video_bytes": 2112607,
+    "seed": 25065,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 135,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          733.7829716193656,
+          423.0550918196995
+        ],
+        "area_px_at_640": 1198
+      },
+      {
+        "center_px": [
+          297.74507531865584,
+          539.6129779837776
+        ],
+        "area_px_at_640": 863
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          663.0,
+          341.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          0.023007633995111475,
+          -0.01741019787576673
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          201.0,
+          525.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          -0.3602878574482903,
+          -0.16216965926558038
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9313826499072738,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_066",
+    "preview_video_id": "375f8065d4c0898ed56c0c31",
+    "preview_record_id": "0dedc7913d62b27292be",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_066/head/chunk_000.mp4",
+    "video_bytes": 1947236,
+    "seed": 25066,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 131,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          270.075208913649,
+          534.5807799442897
+        ],
+        "area_px_at_640": 1436
+      },
+      {
+        "center_px": [
+          876.5565476190476,
+          445.82440476190476
+        ],
+        "area_px_at_640": 672
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          295.0,
+          559.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.26172213683874257,
+          -0.1944470491551006
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          865.0,
+          463.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.1899552713361739,
+          -0.11255656629622314
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9261960952585282,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_067",
+    "preview_video_id": "d09ecaedb4023d78d9e1c3cd",
+    "preview_record_id": "53d31b1fe88c3dc12892",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_067/head/chunk_000.mp4",
+    "video_bytes": 1938054,
+    "seed": 25067,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 129,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          241.59466666666665,
+          386.0035555555556
+        ],
+        "area_px_at_640": 1125
+      },
+      {
+        "center_px": [
+          888.8011695906433,
+          466.3859649122807
+        ],
+        "area_px_at_640": 684
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          219.0,
+          307.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.3498325331505031,
+          0.014923659993044524
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          877.0,
+          477.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.19895463572640568,
+          -0.12437295316161452
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9499266708569034,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_068",
+    "preview_video_id": "bd559c3c1b3b591e28a1595e",
+    "preview_record_id": "2a42194e4be8cdb1962e",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_068/head/chunk_000.mp4",
+    "video_bytes": 2040277,
+    "seed": 25068,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 137,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          286.10322580645163,
+          500.27240143369175
+        ],
+        "area_px_at_640": 1395
+      },
+      {
+        "center_px": [
+          939.716694772344,
+          345.52445193929174
+        ],
+        "area_px_at_640": 593
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          427.0,
+          515.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.16179838248707462,
+          -0.16103294723098674
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          979.0,
+          257.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.3028922248774283,
+          0.07324576238394843
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9492878722485973,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_069",
+    "preview_video_id": "60d8716be245d4e8c4073c9e",
+    "preview_record_id": "0c1723366b5b7d57e1bb",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_069/head/chunk_000.mp4",
+    "video_bytes": 1926021,
+    "seed": 25069,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 129,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          357.2148579752367,
+          476.05098324836126
+        ],
+        "area_px_at_640": 1373
+      },
+      {
+        "center_px": [
+          887.9583333333334,
+          442.24107142857144
+        ],
+        "area_px_at_640": 672
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          207.0,
+          357.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.35395959050698866,
+          -0.02904447205549717
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          1041.0,
+          505.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.3304138293146872,
+          -0.1482042334459738
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9469251860556208,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_070",
+    "preview_video_id": "3044f72c011fd28c2d221bf1",
+    "preview_record_id": "21b3d43d9611de2109b4",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_070/head/chunk_000.mp4",
+    "video_bytes": 2138644,
+    "seed": 25070,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 151,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          393.3738019169329,
+          548.926517571885
+        ],
+        "area_px_at_640": 1565
+      },
+      {
+        "center_px": [
+          794.0948148148149,
+          467.277037037037
+        ],
+        "area_px_at_640": 675
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          409.0,
+          571.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.172741158405123,
+          -0.20322988752273974
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          651.0,
+          359.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.012047682967423026,
+          -0.020004361057266183
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9536977491961415,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_071",
+    "preview_video_id": "94400e6bf790ac13445db978",
+    "preview_record_id": "7cda77be8fa00a843d51",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_071/head/chunk_000.mp4",
+    "video_bytes": 2176359,
+    "seed": 25071,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 147,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          300.9383229383229,
+          499.07969507969506
+        ],
+        "area_px_at_640": 1443
+      },
+      {
+        "center_px": [
+          924.7204783258595,
+          438.9357249626308
+        ],
+        "area_px_at_640": 669
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          303.0,
+          269.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.282868932505996,
+          0.048967457081112005
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          1075.0,
+          351.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.3758410412799285,
+          -0.01535827040554301
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9648058252427184,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_072",
+    "preview_video_id": "705557048a9361544e7542d3",
+    "preview_record_id": "f4699e0f7480a628601d",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_072/head/chunk_000.mp4",
+    "video_bytes": 1797048,
+    "seed": 25072,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 119,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          302.8177842565598,
+          462.01020408163265
+        ],
+        "area_px_at_640": 1372
+      },
+      {
+        "center_px": [
+          905.6927621861153,
+          439.4298375184638
+        ],
+        "area_px_at_640": 677
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          373.0,
+          531.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.2032745503468361,
+          -0.17290260892516165
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          853.0,
+          255.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.19158058530766015,
+          0.07624211485370833
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9457161543492478,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_073",
+    "preview_video_id": "1c092844ace8ee067038b7ea",
+    "preview_record_id": "fef50451fd15d3ba2896",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_073/head/chunk_000.mp4",
+    "video_bytes": 1994590,
+    "seed": 25073,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 135,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          429.6970588235294,
+          468.8529411764706
+        ],
+        "area_px_at_640": 1360
+      },
+      {
+        "center_px": [
+          773.7246376811594,
+          470.64927536231886
+        ],
+        "area_px_at_640": 690
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          385.0,
+          347.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.20654348506319176,
+          -0.02076848051010935
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          793.0,
+          527.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.12834281505697603,
+          -0.1650421907805211
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9186920017675652,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  },
+  {
+    "session_id": "session_074",
+    "preview_video_id": "14232fbd522f86aed8bbf4a5",
+    "preview_record_id": "3ed82303e49aa587ffb0",
+    "video": "${XICLBENCH_DATA_ROOT}/ICL025_pour_to_target_level/clean/session_074/head/chunk_000.mp4",
+    "video_bytes": 2295816,
+    "seed": 25074,
+    "initial_frame_idx": 0,
+    "terminal_frame_idx": 151,
+    "amount_rule_annotation": null,
+    "terminal_red_regions": [
+      {
+        "center_px": [
+          375.38115330520395,
+          478.38115330520395
+        ],
+        "area_px_at_640": 1422
+      },
+      {
+        "center_px": [
+          818.9531013615733,
+          430.7594553706505
+        ],
+        "area_px_at_640": 661
+      }
+    ],
+    "objects": {
+      "bottle": {
+        "rim_center_px": [
+          281.0,
+          499.0
+        ],
+        "estimated_rim_height_m": 0.105,
+        "table_xy_m": [
+          -0.27851050638931274,
+          -0.14794012499465134
+        ]
+      },
+      "cup": {
+        "rim_center_px": [
+          957.0,
+          253.0
+        ],
+        "estimated_rim_height_m": 0.065,
+        "table_xy_m": [
+          0.28403236050235053,
+          0.07751376612056499
+        ]
+      }
+    },
+    "plane_inlier_fraction": 0.9374731413837559,
+    "amount_rule": "target_level",
+    "amount_rule_evidence": "Initial and terminal RGB reviewed: target fills and a separate visible red pool remains in the source; target cup has a dark level marking. Original episode metadata lacks an explicit amount_rule.",
+    "human_container_appearance": {
+      "bottle": "wide-mouth pink source vessel holding red liquid",
+      "cup": "small transparent cup with a dark target level band"
+    },
+    "layout_review": "initial rim centers manually reviewed on human/layout_review_0–2.jpg"
+  }
+]

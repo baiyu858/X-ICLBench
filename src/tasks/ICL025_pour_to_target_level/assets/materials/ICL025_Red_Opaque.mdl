@@ -1,0 +1,12 @@
+mdl 1.4;
+
+using ::OmniPBR import OmniPBR;
+
+export material ICL025_Red_Opaque(*) = OmniPBR(
+    diffuse_color_constant: color(0.86f, 0.006f, 0.010f),
+    diffuse_tint: color(1.0f),
+    reflection_roughness_constant: 0.23f,
+    metallic_constant: 0.0f,
+    specular_level: 0.32f,
+    enable_ORM_texture: false,
+    enable_emission: false);

@@ -1,0 +1,42 @@
+{
+  "package_structure_version": 1,
+  "task": "ICL028_pack_objects_into_box",
+  "task_id": "ICL028",
+  "task_name": "Pack objects into a box",
+  "purpose": "Pick five colored objects and place them into the shallow box with strict geometric success checks.",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "runner": {
+    "clean": [
+      "native/tools/launch.py",
+      "--gpu",
+      "{gpu}",
+      "--seed",
+      "{seed}",
+      "--mode",
+      "expert",
+      "--output",
+      "{output}"
+    ],
+    "hard": [
+      "native/hard/automation/hard_collector.py",
+      "--gpu",
+      "{gpu}",
+      "--seed",
+      "{seed}",
+      "--output",
+      "{output}"
+    ]
+  },
+  "required_files": [
+    "collection_tools/collect.py",
+    "configs/collection.json",
+    "native/tools/launch.py",
+    "task_manifest.json",
+    "native/hard/automation/hard_collector.py"
+  ],
+  "entry_note": "The package combines the final clean source with the final mixed-clutter hard source under neutral paths.",
+  "source_origin": "local simulation implementation for ICL028_pack_objects_into_box"
+}

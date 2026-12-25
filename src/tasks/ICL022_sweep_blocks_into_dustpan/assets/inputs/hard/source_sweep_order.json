@@ -1,0 +1,134 @@
+{
+  "000": {
+    "source_id": "a3a3c1fd5338d0834848",
+    "observed_first_contained_cube": "cube_yellow",
+    "sheet": "reports/hard_batch/frames/sheet_0_2.jpg",
+    "clip_fraction": 0.56
+  },
+  "002": {
+    "source_id": "afde2736a37e45242217",
+    "observed_first_contained_cube": "cube_red",
+    "sheet": "reports/hard_batch/frames/sheet_0_2.jpg",
+    "clip_fraction": 0.56
+  },
+  "004": {
+    "source_id": "83e292f42d9ff572e2c1",
+    "observed_first_contained_cube": "cube_red",
+    "sheet": "reports/hard_batch/frames/sheet_0_2.jpg",
+    "clip_fraction": 0.56
+  },
+  "006": {
+    "source_id": "240ac585f73d2d495f23",
+    "observed_first_contained_cube": "cube_yellow",
+    "sheet": "reports/hard_batch/frames/sheet_0_2.jpg",
+    "clip_fraction": 0.56
+  },
+  "008": {
+    "source_id": "9a327ef99bbb18c640d8",
+    "observed_first_contained_cube": "cube_teal",
+    "sheet": "reports/hard_batch/frames/sheet_0_2.jpg",
+    "clip_fraction": 0.56
+  },
+  "013": {
+    "source_id": "7dca430dbc1e47757d23",
+    "observed_first_contained_cube": "cube_yellow",
+    "sheet": "reports/hard_batch/frames/sheet_0_2.jpg",
+    "clip_fraction": 0.56
+  },
+  "017": {
+    "source_id": "ed17d8ced850a8b472ba",
+    "observed_first_contained_cube": "cube_red",
+    "sheet": "reports/hard_batch/frames/sheet_0_2.jpg",
+    "clip_fraction": 0.56
+  },
+  "040": {
+    "source_id": "159a78e3f7c8a25327ea",
+    "observed_first_contained_cube": "cube_red",
+    "sheet": "reports/hard_batch/frames/sheet_25_2.jpg",
+    "clip_fraction": 0.56
+  },
+  "041": {
+    "source_id": "d518501d9389b19b62ae",
+    "observed_first_contained_cube": "cube_red",
+    "sheet": "reports/hard_batch/frames/sheet_25_2.jpg",
+    "clip_fraction": 0.56
+  },
+  "043": {
+    "source_id": "499ab67aea2da2e976d0",
+    "observed_first_contained_cube": "cube_red",
+    "sheet": "reports/hard_batch/frames/sheet_25_2.jpg",
+    "clip_fraction": 0.56
+  },
+  "044": {
+    "source_id": "f7b54595a16ce47d244b",
+    "observed_first_contained_cube": "cube_red",
+    "sheet": "reports/hard_batch/frames/sheet_25_2.jpg",
+    "clip_fraction": 0.56
+  },
+  "045": {
+    "source_id": "7e88d5ef7236427df311",
+    "observed_first_contained_cube": "cube_red",
+    "sheet": "reports/hard_batch/frames/sheet_25_2.jpg",
+    "clip_fraction": 0.56
+  },
+  "051": {
+    "source_id": "1ccbef1aa13d45f33a1b",
+    "observed_first_contained_cube": "cube_red",
+    "sheet": "reports/hard_batch/frames/sheet_50_2.jpg",
+    "clip_fraction": 0.56
+  },
+  "052": {
+    "source_id": "760ca4cd4cbb87118e8d",
+    "observed_first_contained_cube": "cube_red",
+    "sheet": "reports/hard_batch/frames/sheet_50_2.jpg",
+    "clip_fraction": 0.56
+  },
+  "055": {
+    "source_id": "ba294d62c50af49e4f44",
+    "observed_first_contained_cube": "cube_red",
+    "sheet": "reports/hard_batch/frames/sheet_50_2.jpg",
+    "clip_fraction": 0.56
+  },
+  "056": {
+    "source_id": "dea543cbb52f5fbfe8e8",
+    "observed_first_contained_cube": "cube_red",
+    "sheet": "reports/hard_batch/frames/sheet_50_2.jpg",
+    "clip_fraction": 0.56
+  },
+  "057": {
+    "source_id": "fba8cdd65eea9eefcdd2",
+    "observed_first_contained_cube": "cube_teal",
+    "sheet": "reports/hard_batch/frames/sheet_50_2.jpg",
+    "clip_fraction": 0.56
+  },
+  "062": {
+    "source_id": "da364022ce0642a81fb1",
+    "observed_first_contained_cube": "cube_yellow",
+    "sheet": "reports/hard_batch/frames/sheet_50_2.jpg",
+    "clip_fraction": 0.56
+  },
+  "063": {
+    "source_id": "4511d260756d61cc4365",
+    "observed_first_contained_cube": "cube_red",
+    "sheet": "reports/hard_batch/frames/sheet_50_2.jpg",
+    "clip_fraction": 0.56
+  },
+  "064": {
+    "source_id": "e7ba75fbb7249578f807",
+    "observed_first_contained_cube": "cube_teal",
+    "sheet": "reports/hard_batch/frames/sheet_50_2.jpg",
+    "clip_fraction": 0.56
+  },
+  "073": {
+    "source_id": "9e7a440cefc0de0f8118",
+    "observed_first_contained_cube": "cube_teal",
+    "sheet": "reports/hard_batch/frames/sheet_50_2.jpg",
+    "clip_fraction": 0.56
+  },
+  "074": {
+    "source_id": "cfc4ebfafe0cd21a7447",
+    "observed_first_contained_cube": "cube_yellow",
+    "sheet": "reports/hard_batch/frames/sheet_50_2.jpg",
+    "clip_fraction": 0.56
+  }
+}

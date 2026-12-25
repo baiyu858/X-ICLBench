@@ -1,0 +1,39 @@
+{
+  "package_structure_version": 1,
+  "task": "ICL024_wipe_marked_region",
+  "task_id": "ICL024",
+  "task_name": "Wipe a marked region",
+  "purpose": "Wipe the marked cloth region with measured contact and complete coverage checks.",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "runner": {
+    "clean": [
+      "native/tools/run_episode.py",
+      "--gpu",
+      "{gpu}",
+      "--session",
+      "{episode}",
+      "--output",
+      "{output}"
+    ],
+    "hard": [
+      "native/tools/run_episode.py",
+      "--gpu",
+      "{gpu}",
+      "--session",
+      "{episode}",
+      "--output",
+      "{output}"
+    ]
+  },
+  "required_files": [
+    "collection_tools/collect.py",
+    "configs/collection.json",
+    "native/tools/run_episode.py",
+    "task_manifest.json"
+  ],
+  "entry_note": "Hard layout selection is controlled by the task profile and the selected slot.",
+  "source_origin": "local simulation implementation for ICL024_wipe_marked_region"
+}

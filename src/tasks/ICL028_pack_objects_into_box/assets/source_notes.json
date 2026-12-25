@@ -1,0 +1,14 @@
+{
+  "inspected_candidates": "reports/asset_candidates_geometry.json",
+  "external_search": {
+    "query": "wooden building blocks blue concave bridge half cylinder 3d model CC0",
+    "references": [
+      "https://polyhaven.com/models",
+      "https://3dwarehouse.sketchup.com/model/592b48560b29b049e0ee9bcb419a922d/Wooden-Blocks"
+    ],
+    "decision": "no verified geometry matching human blue block was located; reconstruct explicit simple geometry from user reference; no web asset downloaded"
+  },
+  "source_library": "RoboTwin-OD 2.0-2025-10-13 local distribution",
+  "publication": "none; task-local use only",
+  "color_space": "human approximate sRGB converted to linear USD diffuse; all colors fixed across Clean"
+}

@@ -1,0 +1,37 @@
+{
+  "package_structure_version": 1,
+  "task": "ICL018_open_close_laptop",
+  "task_id": "ICL018",
+  "task_name": "Open and close a laptop",
+  "purpose": "Open the laptop, close it with controlled contact, and verify hinge and return states.",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "runner": {
+    "clean": [
+      "native/tools/collect_clean.py",
+      "--gpus",
+      "{gpu}",
+      "--sessions",
+      "{episode}"
+    ],
+    "hard": [
+      "native/tools/collect_hard.py",
+      "--gpus",
+      "{gpu}",
+      "--sessions",
+      "{episode}",
+      "--once"
+    ]
+  },
+  "required_files": [
+    "collection_tools/collect.py",
+    "configs/collection.json",
+    "native/tools/collect_clean.py",
+    "native/tools/collect_hard.py",
+    "task_manifest.json"
+  ],
+  "entry_note": "Clean and hard collectors consume the task-local layout and session metadata.",
+  "source_origin": "local simulation implementation for ICL018_open_close_laptop"
+}
