@@ -229,7 +229,7 @@
     ],
     "source": {
       "method": "dimensioned thin-wall reconstruction from human shallow cardboard tray; inspected RoboTwin wooden_box used as geometric reference, not copied mesh",
-      "reference": "${ROBODOJO_EXTERNAL_ASSETS}/robotwin_od/2.0-2025-10-13/raw/objects/042_wooden_box/visual/base0.glb",
+      "reference": "external source path omitted",
       "reference_sha256": "8467f1844fd9443ef97f4e1d49667dab65ec1aa38bfcf64a21f4cf12c4081777"
     },
     "sha256": "298f706d2a4493bd9651077a9762a48bbb3b2caba46c54966bb739c58c3bc8ae",

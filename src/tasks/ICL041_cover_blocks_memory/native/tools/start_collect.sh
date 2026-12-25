@@ -16,12 +16,12 @@ if [[ -f "$task_reports/supervisor.pid" ]] && kill -0 "$(cat "$task_reports/supe
     printf '%s\n' 'A clean supervisor is already active.'
     exit 1
 fi
-export PYTHONPATH="${XICLBENCH_SHARED_ROOT}:$PWD/tools"
+export PYTHONPATH="/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo:$PWD/tools"
 export PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
 mkdir -p cache/supervisor_tmp
 export TMPDIR="$PWD/cache/supervisor_tmp"
 cd "$PWD"
-setsid ${ROBODOJO_PYTHON} -B -u tools/supervisor.py "$@" </dev/null >>"$task_reports/supervisor.log" 2>&1 &
+setsid /data0/ouziyi/miniconda3/envs/RoboDojo/bin/python -B -u tools/supervisor.py "$@" </dev/null >>"$task_reports/supervisor.log" 2>&1 &
 pid=$!
 printf '%s\n' "$pid" >"$task_reports/supervisor.pid"
 printf 'Clean collector PID %s\n' "$pid"

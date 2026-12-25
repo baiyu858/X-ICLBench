@@ -1222,7 +1222,7 @@
     },
     {
       "id": "button_green",
-      "label_zh": "\u7eff\u8272\u6309\u94ae",
+      "label_zh": "绿色按钮",
       "kind": "usd",
       "path": "models/button_green/object.usda",
       "size_m": [
@@ -2970,7 +2970,7 @@
     },
     {
       "id": "button_yellow",
-      "label_zh": "\u9ec4\u8272\u6309\u94ae",
+      "label_zh": "黄色按钮",
       "kind": "usd",
       "path": "models/button_yellow/object.usda",
       "size_m": [

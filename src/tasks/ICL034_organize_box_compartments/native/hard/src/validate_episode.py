@@ -4,7 +4,7 @@ import json
 import cv2
 import numpy as np
 import pyarrow.parquet as pq
-from recording import CAMERAS
+from core.common.episode_recorder import CAMERAS
 
 def validate_modalities(directory,require_dynamic=True):
     cv2.setNumThreads(1)

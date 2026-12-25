@@ -10,10 +10,10 @@ class DeviceMemory(Structure):
 @lru_cache(maxsize=1)
 def nvml():
     handle = CDLL('libnvidia-ml.so.1')
-    handle.nvmlDeviceGetCount_final.argtypes = [POINTER(c_uint)]
-    handle.nvmlDeviceGetHandleByIndex_final.argtypes = [c_uint, POINTER(c_void_p)]
+    handle.nvmlDeviceGetCount_v2.argtypes = [POINTER(c_uint)]
+    handle.nvmlDeviceGetHandleByIndex_v2.argtypes = [c_uint, POINTER(c_void_p)]
     handle.nvmlDeviceGetMemoryInfo.argtypes = [c_void_p, POINTER(DeviceMemory)]
-    status = handle.nvmlInit_final()
+    status = handle.nvmlInit_v2()
     if status:
         raise OSError(f'NVML initialization returned {status}')
     return handle
@@ -22,13 +22,13 @@ def nvml():
 def gpu_memory_mib(physical_index=None):
     device_lib = nvml()
     count = c_uint()
-    if device_lib.nvmlDeviceGetCount_final(byref(count)):
+    if device_lib.nvmlDeviceGetCount_v2(byref(count)):
         raise OSError('NVML could not enumerate NVIDIA GPUs')
     indices = range(count.value) if physical_index is None else (physical_index,)
     free = {}
     for index in indices:
         device, memory = c_void_p(), DeviceMemory()
-        if device_lib.nvmlDeviceGetHandleByIndex_final(index, byref(device)):
+        if device_lib.nvmlDeviceGetHandleByIndex_v2(index, byref(device)):
             continue
         if device_lib.nvmlDeviceGetMemoryInfo(device, byref(memory)):
             continue

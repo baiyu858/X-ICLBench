@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "evaluator": "x5/success.py",
+    "result_contract": "success and failure_reasons",
+    "success_thresholds_source": "x5/success.py"
+  }
+}

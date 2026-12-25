@@ -13,7 +13,7 @@ from export_clean import write_json
 from layout_candidates import measure
 from shared_runtime.hard_lighting import build_hard_lighting_schedule
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 REFERENCE = ROOT / "reference/hard"
 BATCH_SEED = 18075
 

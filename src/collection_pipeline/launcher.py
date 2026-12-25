@@ -10,11 +10,23 @@ import sys
 from .dependency_check import check_runtime
 from .franka import run_franka
 from .resource_paths import configure, repository_root
+from core.common.task_config import CONFIG_NAMES, TaskConfig
 
 
 def task_configs():
     base = repository_root() / 'src/tasks'
-    return {p.parent.parent.name: json.loads(p.read_text()) for p in base.glob('*/configs/collection.json')}
+    configs = {}
+    for path in base.glob('*/configs/collection.json'):
+        task_dir = path.parent.parent
+        # New-format packages are validated through the shared loader. Older
+        # public task packages remain readable during the repository migration.
+        if all((path.parent / name).is_file() for name in CONFIG_NAMES):
+            TaskConfig.load(task_dir)
+        config = json.loads(path.read_text())
+        if config.get('parameters', {}).get('collection_enabled') is False:
+            continue
+        configs[task_dir.name] = config
+    return configs
 
 
 def resolve_task(name, configs):

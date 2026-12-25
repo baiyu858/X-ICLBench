@@ -21,7 +21,7 @@ from shared_runtime.curobo_planning import quaternion
 from shared_runtime.distractor_assets import DEFAULT_CATALOG, load_distractor_catalog
 from shared_runtime.hard_quality import QualityLimits, assess_rendered_layout
 from shared_runtime.native_curobo import NativeCuroboBackend
-from shared_runtime.table_appearance import STYLES
+from shared_runtime.table_appearance import sample_table_appearance
 
 BATCH = ROOT / 'hard_collection'
 CATALOG = DEFAULT_CATALOG.parent / 'unified/catalog.json'
@@ -245,9 +245,27 @@ def apply_profile(env, args, scene, human):
     approved = {a['id']: a for a in catalog['assets']}
 
     def sampler(seed, **kwargs):
-        if args.replay:
-            plan = deepcopy(original)
+        if args.replay or args.recapture_from:
+            source_dir = args.replay or args.recapture_from
+            plan = json.loads((source_dir / 'hard_scene.json').read_text())
+            original_layer = source_dir / plan['overrides_file']
+            original_catalog = source_dir / plan['catalog']['snapshot_file']
+            if (plan['source_preview_video_id'] != human['preview_video_id']
+                    or hashlib.sha256(original_layer.read_bytes()).hexdigest() != plan['overrides_sha256']
+                    or hashlib.sha256(original_catalog.read_bytes()).hexdigest() != plan['catalog']['sha256']):
+                raise ValueError('Saved Hard scene or catalog failed its source checksum')
             plan['status'] = 'planned'
+            if args.recapture_from:
+                # Keep the reviewed layout, objects, seeds, clutter placements,
+                # and original shared Hard lighting assignment. Correct only
+                # the table appearance.
+                plan['table'] = sample_table_appearance(seed, {'styles': [style]})
+                if plan['table']['kind'] == 'pattern':
+                    plan['table']['texture_file'] = 'tablecloth.png'
+                for key in ('applied_table', 'overrides_file', 'overrides_sha256'):
+                    plan.pop(key, None)
+                plan.pop('plan_sha256', None)
+                plan['plan_sha256'] = digest(plan)
             return plan
         kwargs.pop('config')
         plan = sample_hard_scene(seed, config=replace(config, distractor_count=(0, 0)), **kwargs)
@@ -278,11 +296,6 @@ def apply_profile(env, args, scene, human):
         plan['previous_clutter_plan_sha256'] = None if previous_stage is None else previous_stage['plan_sha256']
         plan['config'] = asdict(config)
         plan['catalog'] = {k: catalog[k] for k in ('path', 'sha256', 'schema_version')}
-        plan['table'] = {**plan['table'], 'style': f'{style}_solid', 'kind': 'solid',
-                         'base_color_rgb': list(STYLES[style][1]), 'texture_file': None,
-                         'roughness': .78}
-        for key in ('pattern_scale_version', 'palette_version', 'pattern_palette_rgb'):
-            plan['table'].pop(key, None)
         plan['source_preview_video_id'] = human['preview_video_id']
         plan['source_tabletop_family'] = human['tabletop_family']
         plan['source_lighting_reference'] = batch['human_light_evidence'][human['session_id']]
@@ -351,7 +364,7 @@ class PhysXClutterGuard:
         self.cups = cup_corners
         self.obstacles = np.asarray([bounds for _, bounds in obstacles])
         self.ids = [name for name, _ in obstacles]
-        self.report = {'status': 'pending', 'method': 'measured_physx_link_and_vessel_AABB_final',
+        self.report = {'status': 'pending', 'method': 'measured_physx_link_and_vessel_AABB_v1',
                        'checked_physics_steps': 0, 'links_checked': sum(len(row[2]) for row in self.robots),
                        'continuous_collision_certified': False}
 
@@ -511,11 +524,31 @@ def audit_hard(directory, episode, source):
     config = plan['config']
     split = 'train' if int(source['session_id'].split('_')[-1]) < 50 else 'eval'
     ids = {item['asset']['id'] for item in plan['distractors']}
+    expected_style = STYLES_BY_HUMAN_FAMILY[source['tabletop_family']]
+    expected_kind = 'pattern' if expected_style in ('red_white_diamond', 'sage_white_woven',
+                                                     'yellow_white_woven') else 'solid'
+    schedule = json.loads((BATCH / 'batch_plan.json').read_text())['schedule']
+    index = int(source['session_id'].split('_')[-1])
+    lighting = {**schedule['assignments'][index],
+                **{key: schedule[key] for key in ('batch_seed', 'policy_version', 'schedule_sha256')}}
+    allowed_styles = {expected_style}
+    if expected_kind == 'solid':
+        allowed_styles.add(expected_style + '_solid')
+        rgb = sample_table_appearance(source['seed'], {'styles': [expected_style]})['base_color_rgb']
+        if list(rgb) != plan['table']['base_color_rgb']:
+            raise ValueError(f'{directory}: unexpected solid table color')
     if (plan['status'] != 'applied' or plan['seed'] != source['seed']
             or plan['source_preview_video_id'] != source['preview_video_id']
             or plan['source_tabletop_family'] != source['tabletop_family']
             or plan['plan_sha256'] != episode['hard_plan_sha256']
-            or plan['table']['kind'] != 'solid' or plan['table']['texture_file'] is not None
+            or plan['table']['style'] not in allowed_styles or plan['table']['kind'] != expected_kind
+            or (expected_kind == 'pattern' and plan['table']['texture_file'] != 'tablecloth.png')
+            or (expected_kind == 'solid' and plan['table']['texture_file'] is not None)
+            or plan['lighting_generalization'] != lighting
+            or plan['lighting'][0]['color_name'] != lighting['color_name']
+            or plan['lighting'][0]['actual_color_rgb'] !=
+               (lighting['color_rgb'] or [1.0, 1.0, 1.0])
+            or plan['applied_table']['verified_geometry_count'] < 1
             or plan['placement']['tabletop_z'] != OFFICIAL_TABLETOP_HEIGHT_M
             or config['clutter_split'] != split or not 9 <= len(ids) <= 11
             or not ids <= set(config['distractor_asset_ids'])

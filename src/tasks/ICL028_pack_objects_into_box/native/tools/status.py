@@ -2,7 +2,7 @@
 from pathlib import Path
 import json,os,subprocess
 
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path(__file__).resolve().parents[1]
 
 def read(path):
     try:return json.loads(path.read_text())

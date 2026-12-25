@@ -6,7 +6,7 @@ import time
 
 from collection_config import CLEAN
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def main(argv):
@@ -17,7 +17,7 @@ def main(argv):
     remaining = []
     for job in jobs:
         session = int(job[job.index("--session")+1])
-        if (CLEAN/f"session_{session:03d}"/"acceptance.json").is_file():
+        if "--flexible-cloth" not in job and (CLEAN/f"session_{session:03d}"/"acceptance.json").is_file():
             continue
         if "--replay" in job:
             plan = Path(job[job.index("--replay")+1]).resolve()

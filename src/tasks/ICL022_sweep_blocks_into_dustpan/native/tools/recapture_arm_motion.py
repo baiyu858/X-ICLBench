@@ -128,7 +128,7 @@ def usable(path,row):
     if not result.is_file():
         return False
     data=read(result)
-    return (data.get('success') and data.get('arm_motion_protocol')=='compact_motion_final'
+    return (data.get('success') and data.get('arm_motion_protocol')=='compact_motion_v1'
             and data.get('source_id')==row['source_id']
             and (path/'object_state_30hz.jsonl').is_file()
             and not review_physics(path) and not audit(path)['requires_recollection'])
@@ -161,7 +161,7 @@ def collect_locked(suite,row,gpu,slot,variant,folder):
     for ready in sorted(folder.glob('*/capture_*/acceptance.json'),reverse=True):
         record = read(ready)
         if (record.get('source_id')==row['source_id'] and record.get('video_decoded')
-                and record.get('arm_motion_audit',{}).get('protocol')=='compact_motion_final'):
+                and record.get('arm_motion_audit',{}).get('protocol')=='compact_motion_v1'):
             return publish_capture(suite,target,ready.parent)
     reference=folder/'reference'
     reference.mkdir(exist_ok=True)
@@ -229,7 +229,7 @@ def collect_locked(suite,row,gpu,slot,variant,folder):
                 raise transient
             raise RuntimeError(f'Both independent replays failed: {failures[-1]}')
         evidence.update(exit_code=0,gpu=gpu,slot=slot,physics_result=str((physical/'result.json').relative_to(ROOT)),
-                        arm_motion_audit=dict(protocol='compact_motion_final',flags=[]))
+                        arm_motion_audit=dict(protocol='compact_motion_v1',flags=[]))
         if suite=='hard':
             evidence.update(verify_scene(capture,row),archive=target.name)
         write(capture/'acceptance.json',evidence)
@@ -295,7 +295,7 @@ def main():
             name = row['episode']
             index = int(name[-3:])
             accepted = archived_acceptance(suite,index,cached_hard)
-            if accepted.get('arm_motion_audit',{}).get('protocol')=='compact_motion_final':
+            if accepted.get('arm_motion_audit',{}).get('protocol')=='compact_motion_v1':
                 done[f'{suite}_{index:03}'] = accepted
                 continue
             jobs_on_disk = (REPORT/suite/name).glob('*_[0-9][0-9]/failure.json')
@@ -386,7 +386,7 @@ def main():
                 suite,i,variant=queue.pop(next_job)
                 key=f'{suite}_{i:03}'
                 accepted=archived_acceptance(suite,i,cached_hard)
-                if accepted.get('arm_motion_audit',{}).get('protocol')=='compact_motion_final':
+                if accepted.get('arm_motion_audit',{}).get('protocol')=='compact_motion_v1':
                     done[key]=accepted
                     continue
                 future=pool.submit(collect,suite,tables[suite][i],gpu,slot,variant)

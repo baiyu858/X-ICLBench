@@ -5,7 +5,7 @@ from env.environment.task_env import TaskEnv
 from env.reward_manager.reward_manager import RewardManager
 from packing import TARGETS
 
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path(__file__).resolve().parents[1]
 
 class icl028_pack_objects_into_box(TaskEnv):
     def __init__(self,config,app,**kwargs):

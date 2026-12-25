@@ -264,7 +264,7 @@ class Episode:
         if self.result.get('scene_reset',{}).get('mode')=='pose_only':
             self.result['capture_start_protocol'] = 'reused_scene_published_physx_probe'
         else:
-            self.result['capture_start_protocol'] = 'fresh_scene_published_physx_final'
+            self.result['capture_start_protocol'] = 'fresh_scene_published_physx_v1'
 
     def open_recording(self):
         self.control_log = (self.args.output_dir/'control_250hz.jsonl').open('w')
@@ -282,6 +282,11 @@ class Episode:
         self.video_index = (self.args.output_dir/'video_frames.jsonl').open('w')
         self.trajectory = (self.args.output_dir/'object_state_30hz.jsonl').open('w')
         self.modalities = T32Modalities(self)
+        # The shared tiled recorder writes its camera metadata back through
+        # the episode-writer interface. T32Modalities owns the parquet writer
+        # and receives camera_videos from the recorder after construction.
+        self.modalities.result = self.result
+        self.modalities.camera_videos = {}
         self.recorder = RGBVideoRecorder(self.native_env, self.args.output_dir/'video.mp4',
             camera_name='cam_head', fps=30, every_steps=1, all_cameras=True,
             include_third_person=True, episode_writer=self.modalities)
@@ -1677,7 +1682,7 @@ def main(arguments=None,session=None):
                   restore_replay_state=args.restore_replay_state,
                   diagnostic_layout=str(args.diagnostic_layout) if args.diagnostic_layout else None)
     if args.compact_motion:
-        result['arm_motion_protocol'] = 'compact_motion_final'
+        result['arm_motion_protocol'] = 'compact_motion_v1'
     if args.hard:
         result['suite'] = 'hard'
     atomic_json(result_path, result)

@@ -7,7 +7,7 @@ import time
 
 from shared_runtime.gpu_identity import resolve_gpu_selection
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def selection_for(gpu):

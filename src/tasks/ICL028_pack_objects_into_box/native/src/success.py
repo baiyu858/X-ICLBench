@@ -6,7 +6,7 @@ from scipy.spatial import ConvexHull
 from geometry import world_vertices
 from packing import TARGETS,rot,projected
 
-VERSION='icl028_pack_full_geometry_final'
+VERSION='icl028_pack_full_geometry_v1'
 
 def box_corners(position,quaternion,extents):
     signs=np.array([[x,y,z] for x in (-1,1) for y in (-1,1) for z in (-1,1)])

@@ -15,6 +15,18 @@ def check_episode(row, slot, pool):
     proof = read(directory/'replay.json')
     plan = read(directory/'hard_scene.json')
     appearance = plan['applied_table']
+    table = plan['table']
+    style = table.get('palette_source', table['style'])
+    patterned = style in ('red_white_diamond', 'sage_white_woven', 'yellow_white_woven')
+    tablecloth = directory/'table_texture.png'
+    if (style not in ('red_white_diamond', 'sage_white_woven', 'yellow_white_woven',
+                      'beige', 'purple', 'blue')
+            or row['table_palette'] != style
+            or table['kind'] != ('pattern' if patterned else 'solid')
+            or bool(table.get('texture_file')) != patterned
+            or tablecloth.is_file() != patterned
+            or (patterned and sha256(tablecloth) != appearance.get('texture_sha256'))):
+        raise ValueError(f'{directory}: tabletop does not match the six shared Hard appearances')
     quality = read(directory/'hard_layout_quality.json')
     names = set(quality['visible_pixels_per_object'])
     if (row['count'] != slot['count'] or not quality['assessment']['passed']
@@ -22,8 +34,7 @@ def check_episode(row, slot, pool):
             or names != {item['asset']['id'] for item in plan['distractors']}
             or len(names) != row['count'] or names - set(pool[row['split']])):
         raise ValueError(f'{directory}: invalid split, visibility or clutter membership')
-    if (appearance['kind'] != 'solid' or appearance['texture_file'] is not None
-            or appearance['physics_modified'] or not appearance['verified_geometry_count']
+    if (appearance['physics_modified'] or not appearance['verified_geometry_count']
             or plan['lighting_generalization'] != slot['lighting']):
         raise ValueError(f'{directory}: table or light profile differs')
     if any(not item.get('success') or not item.get('replayed_start_confirmed')

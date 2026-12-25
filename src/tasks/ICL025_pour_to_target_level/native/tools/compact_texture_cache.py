@@ -18,7 +18,7 @@ def stable_digest(path):
 
 if __name__ == '__main__':
     os.nice(15)
-    cache = Path(__file__).resolve().parents[2] / 'cache'
+    cache = Path(__file__).resolve().parents[1] / 'cache'
     entries = {}
     for slot in cache.glob('batch_gpu*'):
         folder = slot / 'xdg' / 'ov' / 'texturecache'

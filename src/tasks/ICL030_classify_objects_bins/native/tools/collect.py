@@ -1,7 +1,7 @@
 """Resumable multi-GPU collection. Acceptance always requires real task success."""
 from pathlib import Path
 import argparse,concurrent.futures,datetime,json,os,subprocess,sys,time,hashlib,shutil,fcntl
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'src'));sys.path.insert(0,str(ROOT/'runtime'))
 
 def dump(path,value):

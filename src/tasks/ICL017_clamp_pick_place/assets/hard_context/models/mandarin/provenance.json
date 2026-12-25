@@ -1,5 +1,5 @@
 {
-  "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/mandarin/object.usda",
+  "source": "external source path omitted",
   "source_sha256": "57fb98cfb67f1735d73e55d23d37077e40cd1d0cfa5c6e6c62471323a509e1c4",
   "import_method": "visual_mesh_default_pose",
   "color_override": null,

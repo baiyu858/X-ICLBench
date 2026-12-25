@@ -159,6 +159,7 @@ def replay(env, config, source: Path, output: Path, liquid, *, visibility_probe=
             'recapture_source': str(source.relative_to(ROOT)),
             'recaptured_command_sha256': hashlib.sha256((source / 'trajectory.jsonl').read_bytes()).hexdigest(),
             'recapture_physics_checks': checks, 'amount_checks': reevaluated,
+            **({'hard_runtime_validation': hard_guard.report} if hard_guard is not None else {}),
             'gripper_drive': drive, 'initial_fluid': start, 'final_fluid': fluid,
             'after_pour': dual[-1]['measured'], 'target_level_m': TARGET_LEVEL,
             'dual_pour_samples': dual, 'phase_report': phase_report, 'steps_completed': final_step,

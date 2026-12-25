@@ -6,5 +6,76 @@
     "clean",
     "hard"
   ],
-  "legacy_name": "ICL016_unscrew_bottle_cap"
+  "legacy_name": "ICL016_unscrew_bottle_cap",
+  "schema_version": 1,
+  "parameters": {
+    "task_id": "ICL016",
+    "splits": [
+      "clean",
+      "hard"
+    ],
+    "runner": {},
+    "native_parameters": {
+      "modules.json": {
+        "modules": {},
+        "task": "ICL016_unscrew_bottle_cap"
+      },
+      "franka_collection.json": {
+        "source": "L20 Franka_all_tasks_code_backup_20261215T184512+0800/sources/ljx-f/fs_mirror/official/ICL016_unscrew_bottle_cap/code",
+        "entry": "native/run_franka.py",
+        "verified_splits": [],
+        "source_selection": "l20_delivered_controller",
+        "source_files": {
+          "native/asset_override.py": "662ebf55b24741bf921c8211f0952d51c81e3bd548cae7dc680fadbf37a0e4ad",
+          "native/bottle_motion.py": "c29d0ba5a01c899787643978455efa53542516be67bab48aabe6f11cd29e08de",
+          "native/franka_bottle_adapter.py": "f95e8c8f56b3e69f7855b2864d42bef10458da248454a759b78f53964d4b2e58",
+          "native/icl061_launch.py": "3ec3dd81ee174553421addb6620c44fc4a7aa286102cd6e1e53d8abe33a6f53c",
+          "native/icl061_planning.py": "49fc3371b0863fbe56077055bf39b8a840225f93f210041c9d17fcc55e2c1570",
+          "native/icl061_scene.py": "688f7d8464fbd31c8892caef0d3cbc7efc9d6635dca0a107d9addc14f463f6a1",
+          "native/resident_capture.py": "d3e447fdafa8e026ee2b419628101933d9a1c122715ff8f64fe9a956368d7603",
+          "native/robot_visual_integrity.py": "ae20a766e65dae2675dad1c88b4ebaa4d9a1e6d51fe7cf420c38b3a8eb80b2a0",
+          "native/run_franka.py": "8460d3a4afbb5f4f7fd995455a20c8b0174542f3286170f2cf988e5fba7a4e17",
+          "native/source_scene.py": "9e1795f3c938d6efb110c17315991061bffc184d7a8769ca6e9dc8b0190f732a",
+          "native/task_strategy.py": "f84a4bf67ce99549832b0deecdf64c28fc6321ccf4d70cc7b96243f94082291b",
+          "native/thread_constraint.py": "cbf72d2b8b4fd1692e2924161fa25e000c99df6eac2b9cb1848070e9f856e9e0"
+        },
+        "nas_hash_evidence": {
+          "files": [
+            "task_strategy.py"
+          ],
+          "manifests": [
+            "sim_franka/ICL016_unscrew_bottle_cap/clean/session_000/controller_source_hashes.json",
+            "sim_franka/ICL016_unscrew_bottle_cap/hard/session_000/controller_source_hashes.json"
+          ]
+        },
+        "note": "Clean case 0 uses the delivered physical strategy and the shared Franka configuration.",
+        "source_variants": [
+          {
+            "scope": "clean",
+            "entry": "native/run_franka.py",
+            "selection": "l20_delivered_controller",
+            "artifact": "L20 Franka_all_tasks_code_backup_20261215T184512+0800/sources/ljx-f/fs_mirror/official/ICL016_unscrew_bottle_cap/code",
+            "historical_runner_sha256": "811364ebcd8b9e425db795e4100c74d579e53d91c9d8ec43b1cea5efcf3de855"
+          },
+          {
+            "scope": "hard",
+            "entry": "native/run_franka.py",
+            "selection": "l20_delivered_controller",
+            "artifact": "L20 Franka_all_tasks_code_backup_20261215T184512+0800/sources/ljx-f/fs_mirror/official/ICL016_unscrew_bottle_cap/code",
+            "historical_runner_sha256": "811364ebcd8b9e425db795e4100c74d579e53d91c9d8ec43b1cea5efcf3de855"
+          }
+        ],
+        "sample_cases": {
+          "clean": {
+            "id": 0,
+            "plan": "configs/clean_sample.json"
+          },
+          "hard": {
+            "id": 0,
+            "plan": "configs/hard_sample.json"
+          }
+        }
+      }
+    }
+  }
 }

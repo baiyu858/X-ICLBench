@@ -127,8 +127,8 @@ def main():
         if not -OPEN_DEG - 2 < angle < -OPEN_DEG + 5:
             raise RuntimeError(f"Open lid does not remain stable, observed {angle:.2f} degrees")
         if args.mode == "smoke":
-            from recording import EpisodeRecorder
-            recorder = EpisodeRecorder(env, config, out, dt)
+            from core.common.episode_recorder import EpisodeRecorder
+            recorder = EpisodeRecorder(env, config, out, dt, bounded_video_encoder=True)
             try:
                 for step in range(round(.5 / dt)):
                     env.sim_step(render=False)

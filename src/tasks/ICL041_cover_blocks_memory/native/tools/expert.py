@@ -35,16 +35,23 @@ class CupPlanner(NativeCuroboBackend):
         proxies = self.env.result["native_collision_proxies"][str(index)]
         for number, item in enumerate(getattr(self.env, "hard_distractors", ())):
             low, high = np.asarray(item["actual_bounds_world_m"])
-            size = np.asarray(item["size_m"]) + .012
-            world_center = np.asarray(item["position_xyz_m"]) + [0,0,item["size_m"][2]/2]
-            axes = Rotation.from_euler("z",item["yaw_deg"],degrees=True).as_matrix()
-            center = base[:3, :3].T @ (world_center - base[:3, 3])
             key = f"hard_clutter_{number:02d}"
+            proxy = {"object": key, "prim_path": item["prim_path"],
+                     "world_low_m": low.tolist(), "world_high_m": high.tolist(), "carried": False}
+            if getattr(self.env, "hard_clutter_axis_aligned", False):
+                # Reproduce the original Hard planner's measured world boxes.
+                size = high - low + .010
+                world_center = (low + high) / 2
+                axes = np.eye(3)
+            else:
+                size = np.asarray(item["size_m"]) + .012
+                world_center = np.asarray(item["position_xyz_m"]) + [0, 0, item["size_m"][2]/2]
+                axes = Rotation.from_euler("z", item["yaw_deg"], degrees=True).as_matrix()
+                proxy.update(center=world_center.tolist(), axes=axes.tolist(), size=size.tolist())
+            center = base[:3, :3].T @ (world_center - base[:3, 3])
             model.setdefault("cuboid", {})[key] = {
                 "dims": size.tolist(), "pose": center.tolist()+quaternion(base[:3, :3].T @ axes)}
-            proxies[key] = {"object": key, "prim_path": item["prim_path"],
-                            "world_low_m": low.tolist(), "world_high_m": high.tolist(), "carried": False,
-                            "center": world_center.tolist(), "axes": axes.tolist(), "size":size.tolist()}
+            proxies[key] = proxy
         return model
 
     def planning_bounds(self, name, low, high):
@@ -154,9 +161,8 @@ class CupExpert:
     def plan(self, arm, target, r, phase, carried=None, offset=None, cup_rotation=None, block=None,
              start_joints=None):
         p = np.array(target) - r @ TCP
-        joints = arm.robot.get_joint_positions()[arm.arm].copy()
-        path = self.ep.curobo_backend.plan_pose(arm.index, joints if start_joints is None else start_joints,
-                                               p, r, phase, carried)
+        joints = arm.robot.get_joint_positions()[arm.arm].copy() if start_joints is None else start_joints
+        path = self.ep.curobo_backend.plan_pose(arm.index, joints, p, r, phase, carried)
         self.check_path(arm, path, target, carried, offset, cup_rotation, block, phase)
         return path
 

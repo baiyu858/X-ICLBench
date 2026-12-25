@@ -4,9 +4,9 @@ import hashlib,json,math
 import numpy as np
 from scipy.spatial.transform import Rotation
 
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path(__file__).resolve().parents[1]
 TABLE_Z=.765
-VERSION='icl028_clean_spatial'
+VERSION='icl028_clean_v2_spatial'
 
 def sample(seed,profile='clean'):
     if profile!='clean':raise ValueError('Hard is disabled pending explicit user definition')

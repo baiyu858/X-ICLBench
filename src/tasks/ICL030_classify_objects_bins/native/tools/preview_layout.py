@@ -1,7 +1,7 @@
 """Save clean sampler coverage and a schematic; this is not a PhysX proof."""
 from pathlib import Path
 import json,sys
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'src'))
 from layout import sample
 from layout_diversity import evaluate
@@ -16,7 +16,7 @@ def main():
     manifests=[sample(seed,'clean')[1] for seed in range(20000,20075)]
     report=evaluate(manifests)
     report['scope']='Sampler preview only; accepted episode coverage audited separately'
-    (ROOT/'reports/clean_final_sampler_diversity.json').write_text(json.dumps(report,indent=2)+'\n')
+    (ROOT/'reports/clean_v4_sampler_diversity.json').write_text(json.dumps(report,indent=2)+'\n')
     fig,axes=plt.subplots(2,3,figsize=(12,7),sharex=True,sharey=True)
     colors={'basket0':'#e3e3df','basket1':'#304ce8','basket2':'#ef3c32',
             'figurine':'#d6ad6d','pen':'#333333','watch':'#8e64ab'}
@@ -31,8 +31,8 @@ def main():
         counts=m['initial_sorted_counts']
         ax.set(xlim=(-.49,.49),ylim=(-.43,.19),title=f"Seed {m['seed']} | in bins D/P/W: {counts['doll']}/{counts['pen']}/{counts['watch']}",aspect='equal')
         ax.set_xlabel('x (m)');ax.set_ylabel('y (m)')
-    fig.suptitle('ICL030 Clean final — random initial bin inventory and layout (schematic)')
-    fig.tight_layout();fig.savefig(ROOT/'reports/clean_final_layout_preview.png',dpi=160);plt.close(fig)
+    fig.suptitle('ICL030 Clean v4 — random initial bin inventory and layout (schematic)')
+    fig.tight_layout();fig.savefig(ROOT/'reports/clean_v4_layout_preview.png',dpi=160);plt.close(fig)
     print(json.dumps(report,indent=2))
 
 if __name__=='__main__':main()

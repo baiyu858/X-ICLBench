@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "split": "clean",
+    "entry": "collection_tools/collect.py",
+    "runner": [],
+    "layout_sources": [
+      "assets/human/hard/catalog.json",
+      "assets/human/hard/terminal_evidence.json",
+      "assets/layouts/human_hard_layouts.json",
+      "assets/layouts/human_layouts.json"
+    ]
+  }
+}

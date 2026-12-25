@@ -1,7 +1,7 @@
 """Quantify visible initial-layout coverage without changing task acceptance."""
 import math
 
-VERSION='clean_reachable_inventory'
+VERSION='clean_v4_reachable_inventory'
 TARGETS=['cat0_0','cat0_1','cat0_2','cat1_0','cat1_1','cat2_0','cat2_1']
 
 def evaluate(manifests, minimum_episodes=75):

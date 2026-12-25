@@ -7808,7 +7808,7 @@
     ],
     "source": {
       "method": "RoboTwin wooden cube GLB converted to Z-up USD, resized and painted to human reference",
-      "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/086_woodenblock/visual/base0.glb",
+      "source": "external source path omitted",
       "source_sha256": "32df275334333911566565bb0d24074c640b71260f7df7ef23a5a77261009c09",
       "license": "inherited RoboTwin-OD source distribution; see assets/source_notes.json; not published externally"
     },

@@ -1,0 +1,154 @@
+{
+  "task_id": "ICL017",
+  "asset_count": 7,
+  "registry_status": "not_registered_pending_physics",
+  "assets": [
+    {
+      "category": "icl017_food_tongs_v6",
+      "kind": "Articulation",
+      "model_index": 0,
+      "usd": "assets/x5/Object/RoboDojo/Articulation/icl017_food_tongs_v6/00000/object.usd",
+      "metadata": "assets/x5/Object/RoboDojo/Articulation/icl017_food_tongs_v6/00000/metadata.json",
+      "sha256": "99bdd4a1068fa49ceee5bf7641296384cf0d7e547729098f3d7c052f4c434c86",
+      "extents_m": [
+        0.24632006840901355,
+        0.12341256183331953,
+        0.010999999940395355
+      ],
+      "source": {
+        "dataset": "task_generated",
+        "description": "Same fixed v5 tong geometry, mass, appearance and contact material, with explicit passive spring SI2.4Nm/rad and damping0.045Nms/rad",
+        "license": "project_generated"
+      }
+    },
+    {
+      "category": "icl017_green_food",
+      "kind": "Rigid",
+      "model_index": 0,
+      "usd": "assets/x5/Object/RoboDojo/Rigid/icl017_green_food/00000/object.usd",
+      "metadata": "assets/x5/Object/RoboDojo/Rigid/icl017_green_food/00000/metadata.json",
+      "sha256": "572ba455b295747fc87c2485cda3ddc4ef401c3efccbd9b8540b0b4ab8a2ed15",
+      "extents_m": [
+        0.12999999523162842,
+        0.07021789997816086,
+        0.04187718406319618
+      ],
+      "source": {
+        "dataset": "RoboTwin-OD",
+        "version": "2.0-2025-10-13",
+        "model_id": "069_vagetable/base2",
+        "description": "Green elongated vegetable candidate; reference identity unconfirmed",
+        "visual": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/069_vagetable/visual/base2.glb",
+        "collision": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/069_vagetable/collision/base2.glb",
+        "visual_sha256": "f585ff26c708dc50dea272980fb9d336b01f0f03ae1c847f8898c477fbd7493b",
+        "collision_sha256": "7276130b9985e867b03eaa057ce21e6cf596a93e33d583b7da8b037d02165c34",
+        "uniform_scale": 0.0684902275949249,
+        "source_center": [
+          -0.00019052624702453613,
+          0.512612521648407,
+          0.0005295127630233765
+        ],
+        "license": "pending_source_license_review"
+      }
+    },
+    {
+      "category": "icl017_bowl",
+      "kind": "Rigid",
+      "model_index": 0,
+      "usd": "assets/x5/Object/RoboDojo/Rigid/icl017_bowl/00000/object.usd",
+      "metadata": "assets/x5/Object/RoboDojo/Rigid/icl017_bowl/00000/metadata.json",
+      "sha256": "c4c97409d07b66e3692a571b9c25532313f911cd740f8e754879e0e6d48ac985",
+      "extents_m": [
+        0.11000000312924385,
+        0.10999999940395355,
+        0.06000000238418579
+      ],
+      "source": {
+        "dataset": "RoboDojo",
+        "model_id": "Rigid/bowl/00001",
+        "uri": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/bowl/00001/object.usdz",
+        "sha256": "86bfd510726f18e6db20d421ee6cdbeabd8c7aaa84c1c579d55d7c3dc671a727",
+        "description": "Pale green bowl using referenced official geometry and native collision; cavity physics pending",
+        "license": "inherited_from_official_asset"
+      }
+    },
+    {
+      "category": "icl017_green_block",
+      "kind": "Rigid",
+      "model_index": 0,
+      "usd": "assets/x5/Object/RoboDojo/Rigid/icl017_green_block/00000/object.usd",
+      "metadata": "assets/x5/Object/RoboDojo/Rigid/icl017_green_block/00000/metadata.json",
+      "sha256": "05f9b90d2171ac23a6b13aef62cd4697ed44e3f0d6c6764c20e5ad9724b03e58",
+      "extents_m": [
+        0.05999999865889549,
+        0.029999999329447746,
+        0.017999999225139618
+      ],
+      "source": {
+        "dataset": "task_generated",
+        "description": "Reference green rectangular block",
+        "license": "project_generated"
+      }
+    },
+    {
+      "category": "icl017_blue_curve",
+      "kind": "Rigid",
+      "model_index": 0,
+      "usd": "assets/x5/Object/RoboDojo/Rigid/icl017_blue_curve/00000/object.usd",
+      "metadata": "assets/x5/Object/RoboDojo/Rigid/icl017_blue_curve/00000/metadata.json",
+      "sha256": "845467fe449fd08664ab08beac9bff3ed4f0ddb804978a3f04589bfa11c94b16",
+      "extents_m": [
+        0.027208111222384177,
+        0.05582465535355858,
+        0.017999999225139618
+      ],
+      "source": {
+        "dataset": "task_generated",
+        "description": "Reference blue curved block approximation",
+        "license": "project_generated"
+      }
+    },
+    {
+      "category": "icl017_orange_tube",
+      "kind": "Rigid",
+      "model_index": 0,
+      "usd": "assets/x5/Object/RoboDojo/Rigid/icl017_orange_tube/00000/object.usd",
+      "metadata": "assets/x5/Object/RoboDojo/Rigid/icl017_orange_tube/00000/metadata.json",
+      "sha256": "5ee34ce5e968ee4fc782a3f0167cdc02ad3a6a7c525b021e8d56bac52415a2e2",
+      "extents_m": [
+        0.10000000149011612,
+        0.02350000010803342,
+        0.02350000010803342
+      ],
+      "source": {
+        "dataset": "task_generated",
+        "description": "Orange hollow tube approximation; translucency not calibrated",
+        "license": "project_generated"
+      }
+    },
+    {
+      "category": "icl017_yellow_food_v2",
+      "kind": "Rigid",
+      "model_index": 0,
+      "usd": "assets/x5/Object/RoboDojo/Rigid/icl017_yellow_food_v2/00000/object.usd",
+      "metadata": "assets/x5/Object/RoboDojo/Rigid/icl017_yellow_food_v2/00000/metadata.json",
+      "sha256": "e29379d0c98730053fc84d19979d18b001020c3b9d16d778d5f86712ab3982e8",
+      "extents_m": [
+        0.0860000029206276,
+        0.05999999865889549,
+        0.05000000074505806
+      ],
+      "source": {
+        "dataset": "task_generated",
+        "description": "Yellow oval food placeholder, baked ellipsoid collision mesh; identity pending",
+        "license": "project_generated"
+      }
+    }
+  ],
+  "revision": "v6_explicit_passive_spring_SI_units",
+  "retained_superseded_assets": [
+    "icl017_yellow_food/00000",
+    "icl017_food_tongs_v4/00000",
+    "icl017_food_tongs_v5/00000"
+  ]
+}

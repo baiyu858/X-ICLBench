@@ -1,7 +1,7 @@
 """Read only our process identities; summarize current task runs and datasets."""
 from pathlib import Path
 import json,datetime
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path(__file__).resolve().parents[1]
 
 def read(path):
     try:return json.loads(path.read_text())

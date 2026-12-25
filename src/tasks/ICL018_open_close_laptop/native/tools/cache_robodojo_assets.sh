@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.."
-source=${ROBODOJO_ASSET_ROOT}
+source=/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets
 cache="$PWD/runtime/robodojo_assets"
 mkdir -p "$cache"/{Background,Robots,Material,Room}
 for file in Background/brown_photostudio_02_4k.hdr; do

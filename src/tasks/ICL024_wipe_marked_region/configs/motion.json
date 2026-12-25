@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "motion_profile_sources": [],
+    "runtime_entry_owns_unserialized_defaults": true
+  }
+}

@@ -18,7 +18,7 @@ if __name__ == '__main__':
     parser.add_argument('--failed-attempts', choices=('clean', 'hard'))
     args = parser.parse_args()
     os.nice(12)
-    root = Path(__file__).resolve().parents[2]
+    root = Path(__file__).resolve().parents[1]
     archive = root / 'prior_collection'
     patterns = ['*/attempts/*/trajectory.jsonl', '*/attempts/*/curobo_scene_snapshots.jsonl']
     if args.include_older_trajectories:

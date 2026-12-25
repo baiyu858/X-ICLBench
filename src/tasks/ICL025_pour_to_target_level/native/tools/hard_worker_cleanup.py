@@ -5,7 +5,7 @@ from pathlib import Path
 import signal
 import time
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 COLLECTION = ROOT / 'hard_collection'
 
 

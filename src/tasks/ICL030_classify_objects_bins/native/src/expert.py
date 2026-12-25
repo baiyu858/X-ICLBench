@@ -4,7 +4,7 @@ from types import SimpleNamespace
 import copy,itertools,json,traceback,hashlib
 import numpy as np
 from scipy.spatial.transform import Rotation
-from recording import EpisodeRecorder,TCP
+from core.common.episode_recorder import EpisodeRecorder,TCP
 from success import box_corners,evaluate,TARGETS
 from geometry import world_vertices
 
@@ -25,7 +25,7 @@ def run(env,cfg,objects,state,manifest,out,dt,*,max_objects=7,replay_source=None
             'planner_backend':'official RobotManager cuRobo through shared_runtime.NativeCuroboBackend',
             'physics_attachments_used':False,'object_teleport_used':False,'completed_objects':[]}
     manager=env.robot_manager;manager.set_origin_endpose();manager.set_robot_init_state();env.reward_manager.init_state()
-    ep=SimpleNamespace(native_env=env,manager=manager,repo=Path(__file__).resolve().parents[2]/'runtime/RoboDojo',physics_dt=dt,
+    ep=SimpleNamespace(native_env=env,manager=manager,repo=Path(__file__).resolve().parents[1]/'runtime/RoboDojo',physics_dt=dt,
                        result=result,args=SimpleNamespace(output_dir=out),configs=OmegaConf.to_container(cfg.robot.robots,resolve=True),
                        pending_controls={},arms=[],stage=env.scene_manager.stage,step_count=0)
     ep.robots=[NativeJointView(k) for k in manager.robot_key]
@@ -193,7 +193,7 @@ def run(env,cfg,objects,state,manifest,out,dt,*,max_objects=7,replay_source=None
         hold(arm,.044,.5)
 
     def execute(arm,path,grip,phase,target=None,orientation=None):
-        motion=json.loads((Path(__file__).resolve().parents[2]/'configs/motion_profile.json').read_text()) if manifest['profile']=='hard' else {}
+        motion=json.loads((Path(__file__).resolve().parents[1]/'configs/motion_profile.json').read_text()) if manifest['profile']=='hard' else {}
         seconds=motion.get('home_seconds',1.8) if phase in ('park_between_objects','return_home') else motion.get('move_seconds',1.8)
         result['motion_profile']=motion or {'move_seconds':1.8,'home_seconds':1.8}
         event(phase,active,arm=arm.index)

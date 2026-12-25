@@ -20,7 +20,7 @@ HARD = os.environ.get("ICL041_HARD") == "1"
 FAST = HARD or os.environ.get("ICL041_FAST_CLEAN") == "1"
 REPORTS = ROOT / ("reports/hard" if HARD else "reports/fast_clean" if FAST else "reports")
 ATTEMPTS = REPORTS / "attempts"
-BASELINE_CLEAN = ROOT / "datasets/clean_final"
+BASELINE_CLEAN = ROOT / "datasets/clean_v1"
 ACCELERATED_CLEAN = ROOT / "datasets/clean"
 CLEAN = ROOT / "datasets/hard" if HARD else ACCELERATED_CLEAN if FAST else BASELINE_CLEAN
 STATE = REPORTS / "collection_status.json"
@@ -110,7 +110,7 @@ def accept(directory, rows):
                 raise ValueError("Fast collection must use the saved baseline layout")
             result = read(directory / "result.json")
             paths = [event for event in result["events"] if event["event"] == "retimed_path"]
-            if (result.get("speed_profile") != "fast_clean" or
+            if (result.get("speed_profile") != "fast_clean_v1" or
                     result["motion_duration_s"] > 47 or len(paths) != 48 or
                     sum(event["phase"] == "park" for event in paths) != 6 or
                     row["video_frames_per_camera"] > .80 * baseline["video_frames_per_camera"]):

@@ -9,7 +9,7 @@ import numpy as np
 from laptop_replay import physical_result, read_trace
 from register_clean import digest
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def sample(path, frames):

@@ -1,6 +1,6 @@
 {
-  "source_bundle": "/nas/ouziyi/datasets/sim_franka/ICL030_classify_objects_bins/shared_assets.tar.gz",
-  "source_reproduction": "/nas/ouziyi/datasets/sim_franka/ICL030_classify_objects_bins/task_reproduction.tar.gz",
+  "source_bundle": "external source path omitted",
+  "source_reproduction": "external source path omitted",
   "scene_records": 299,
   "roots": [
     "assets/shared/wrappers/Object/RoboDojo/Geometry/basket/00002/object.usd",

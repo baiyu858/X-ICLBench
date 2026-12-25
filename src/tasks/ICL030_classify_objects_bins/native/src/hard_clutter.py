@@ -3,7 +3,7 @@ import hashlib
 import json
 import numpy as np
 
-VERSION = 'icl030_clutter_half_source_final'
+VERSION = 'icl030_clutter_half_source_v1'
 
 
 def object_box(item):

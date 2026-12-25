@@ -1,30 +1,517 @@
 {
   "reference_width_px": 300,
   "groups": [
-    {"range":[0,10],"anchors":{"potato":[68,69],"green_long_pepper":[160,34],"starfruit":[211,45],"xylophone":[265,53],"button_green":[249,100],"onion":[100,87]}},
-    {"range":[11,24],"anchors":{"green_long_pepper":[48,53],"strawberry":[39,80],"button_green":[93,65],"xylophone":[158,44],"mango":[194,25],"button_yellow":[245,24],"mandarin":[75,126],"green_pepper":[243,51],"peach":[286,55],"starfruit":[229,115]}},
-    {"range":[25,37],"anchors":{"button_yellow":[71,47],"mandarin":[61,120],"strawberry":[51,85],"xylophone":[209,39],"button_green":[241,63],"peach":[186,19],"green_pepper":[15,114],"mango":[94,54],"starfruit":[276,118],"green_long_pepper":[229,93]}},
-    {"range":[38,51],"anchors":{"mango":[93,26],"peach":[58,44],"green_long_pepper":[111,56],"button_green":[178,34],"starfruit":[222,48],"pumpkin":[245,70],"button_yellow":[75,125],"strawberry":[164,124],"xylophone":[265,121],"mandarin":[37,96]}},
-    {"range":[52,62],"anchors":{"xylophone":[150,12],"starfruit":[131,47],"pumpkin":[102,65],"mango":[76,104],"peach":[13,101],"strawberry":[45,117],"button_green":[276,57],"green_pepper":[274,94],"button_yellow":[251,130],"green_long_pepper":[234,89]}},
-    {"range":[63,74],"anchors":{"xylophone":[265,30],"pumpkin":[81,36],"peach":[95,60],"green_long_pepper":[132,43],"mandarin":[194,21],"button_yellow":[197,70],"button_green":[42,117],"mango":[45,80],"strawberry":[119,100],"starfruit":[290,121]}}
+    {
+      "range": [
+        0,
+        10
+      ],
+      "anchors": {
+        "potato": [
+          68,
+          69
+        ],
+        "green_long_pepper": [
+          160,
+          34
+        ],
+        "starfruit": [
+          211,
+          45
+        ],
+        "xylophone": [
+          265,
+          53
+        ],
+        "button_green": [
+          249,
+          100
+        ],
+        "onion": [
+          100,
+          87
+        ]
+      }
+    },
+    {
+      "range": [
+        11,
+        24
+      ],
+      "anchors": {
+        "green_long_pepper": [
+          48,
+          53
+        ],
+        "strawberry": [
+          39,
+          80
+        ],
+        "button_green": [
+          93,
+          65
+        ],
+        "xylophone": [
+          158,
+          44
+        ],
+        "mango": [
+          194,
+          25
+        ],
+        "button_yellow": [
+          245,
+          24
+        ],
+        "mandarin": [
+          75,
+          126
+        ],
+        "green_pepper": [
+          243,
+          51
+        ],
+        "peach": [
+          286,
+          55
+        ],
+        "starfruit": [
+          229,
+          115
+        ]
+      }
+    },
+    {
+      "range": [
+        25,
+        37
+      ],
+      "anchors": {
+        "button_yellow": [
+          71,
+          47
+        ],
+        "mandarin": [
+          61,
+          120
+        ],
+        "strawberry": [
+          51,
+          85
+        ],
+        "xylophone": [
+          209,
+          39
+        ],
+        "button_green": [
+          241,
+          63
+        ],
+        "peach": [
+          186,
+          19
+        ],
+        "green_pepper": [
+          15,
+          114
+        ],
+        "mango": [
+          94,
+          54
+        ],
+        "starfruit": [
+          276,
+          118
+        ],
+        "green_long_pepper": [
+          229,
+          93
+        ]
+      }
+    },
+    {
+      "range": [
+        38,
+        51
+      ],
+      "anchors": {
+        "mango": [
+          93,
+          26
+        ],
+        "peach": [
+          58,
+          44
+        ],
+        "green_long_pepper": [
+          111,
+          56
+        ],
+        "button_green": [
+          178,
+          34
+        ],
+        "starfruit": [
+          222,
+          48
+        ],
+        "pumpkin": [
+          245,
+          70
+        ],
+        "button_yellow": [
+          75,
+          125
+        ],
+        "strawberry": [
+          164,
+          124
+        ],
+        "xylophone": [
+          265,
+          121
+        ],
+        "mandarin": [
+          37,
+          96
+        ]
+      }
+    },
+    {
+      "range": [
+        52,
+        62
+      ],
+      "anchors": {
+        "xylophone": [
+          150,
+          12
+        ],
+        "starfruit": [
+          131,
+          47
+        ],
+        "pumpkin": [
+          102,
+          65
+        ],
+        "mango": [
+          76,
+          104
+        ],
+        "peach": [
+          13,
+          101
+        ],
+        "strawberry": [
+          45,
+          117
+        ],
+        "button_green": [
+          276,
+          57
+        ],
+        "green_pepper": [
+          274,
+          94
+        ],
+        "button_yellow": [
+          251,
+          130
+        ],
+        "green_long_pepper": [
+          234,
+          89
+        ]
+      }
+    },
+    {
+      "range": [
+        63,
+        74
+      ],
+      "anchors": {
+        "xylophone": [
+          265,
+          30
+        ],
+        "pumpkin": [
+          81,
+          36
+        ],
+        "peach": [
+          95,
+          60
+        ],
+        "green_long_pepper": [
+          132,
+          43
+        ],
+        "mandarin": [
+          194,
+          21
+        ],
+        "button_yellow": [
+          197,
+          70
+        ],
+        "button_green": [
+          42,
+          117
+        ],
+        "mango": [
+          45,
+          80
+        ],
+        "strawberry": [
+          119,
+          100
+        ],
+        "starfruit": [
+          290,
+          121
+        ]
+      }
+    }
   ],
   "episode_overrides": {
-    "015":{"pumpkin":[74,126]},"016":{"pumpkin":[66,88]},"017":{"pumpkin":[64,88]},"018":{"pumpkin":[64,88]},
-    "019":{"pumpkin":[63,87],"starfruit":[152,99]},"020":{"pumpkin":[62,85],"starfruit":[151,95]},
-    "021":{"pumpkin":[62,85],"starfruit":[151,95]},"022":{"pumpkin":[62,85],"starfruit":[151,95]},
-    "023":{"pumpkin":[62,85],"starfruit":[151,95]},"024":{"pumpkin":[62,85],"starfruit":[151,95]},
-    "028":{"green_long_pepper":[242,85],"mango":[146,76]},
-    "029":{"green_long_pepper":[154,130],"mango":[143,52]},
-    "030":{"green_long_pepper":[163,130],"mango":[143,54]},
-    "031":{"green_long_pepper":[153,127],"mango":[146,54]},
-    "032":{"green_long_pepper":[159,126],"mango":[146,55]},
-    "033":{"green_long_pepper":[160,126],"mango":[145,55]},
-    "034":{"green_long_pepper":[160,126],"mango":[144,55]},
-    "035":{"green_long_pepper":[157,125],"mango":[144,55]},
-    "036":{"green_long_pepper":[158,125],"mango":[144,55]},
-    "037":{"green_long_pepper":[157,125],"mango":[142,55]},
-    "066":{"strawberry":[211,75]},"067":{"strawberry":[211,75]},"068":{"strawberry":[211,75]},
-    "069":{"strawberry":[274,84]},"070":{"strawberry":[274,84]},"071":{"strawberry":[274,84]},
-    "072":{"strawberry":[274,84]},"073":{"strawberry":[274,84]},"074":{"strawberry":[274,84]}
+    "015": {
+      "pumpkin": [
+        74,
+        126
+      ]
+    },
+    "016": {
+      "pumpkin": [
+        66,
+        88
+      ]
+    },
+    "017": {
+      "pumpkin": [
+        64,
+        88
+      ]
+    },
+    "018": {
+      "pumpkin": [
+        64,
+        88
+      ]
+    },
+    "019": {
+      "pumpkin": [
+        63,
+        87
+      ],
+      "starfruit": [
+        152,
+        99
+      ]
+    },
+    "020": {
+      "pumpkin": [
+        62,
+        85
+      ],
+      "starfruit": [
+        151,
+        95
+      ]
+    },
+    "021": {
+      "pumpkin": [
+        62,
+        85
+      ],
+      "starfruit": [
+        151,
+        95
+      ]
+    },
+    "022": {
+      "pumpkin": [
+        62,
+        85
+      ],
+      "starfruit": [
+        151,
+        95
+      ]
+    },
+    "023": {
+      "pumpkin": [
+        62,
+        85
+      ],
+      "starfruit": [
+        151,
+        95
+      ]
+    },
+    "024": {
+      "pumpkin": [
+        62,
+        85
+      ],
+      "starfruit": [
+        151,
+        95
+      ]
+    },
+    "028": {
+      "green_long_pepper": [
+        242,
+        85
+      ],
+      "mango": [
+        146,
+        76
+      ]
+    },
+    "029": {
+      "green_long_pepper": [
+        154,
+        130
+      ],
+      "mango": [
+        143,
+        52
+      ]
+    },
+    "030": {
+      "green_long_pepper": [
+        163,
+        130
+      ],
+      "mango": [
+        143,
+        54
+      ]
+    },
+    "031": {
+      "green_long_pepper": [
+        153,
+        127
+      ],
+      "mango": [
+        146,
+        54
+      ]
+    },
+    "032": {
+      "green_long_pepper": [
+        159,
+        126
+      ],
+      "mango": [
+        146,
+        55
+      ]
+    },
+    "033": {
+      "green_long_pepper": [
+        160,
+        126
+      ],
+      "mango": [
+        145,
+        55
+      ]
+    },
+    "034": {
+      "green_long_pepper": [
+        160,
+        126
+      ],
+      "mango": [
+        144,
+        55
+      ]
+    },
+    "035": {
+      "green_long_pepper": [
+        157,
+        125
+      ],
+      "mango": [
+        144,
+        55
+      ]
+    },
+    "036": {
+      "green_long_pepper": [
+        158,
+        125
+      ],
+      "mango": [
+        144,
+        55
+      ]
+    },
+    "037": {
+      "green_long_pepper": [
+        157,
+        125
+      ],
+      "mango": [
+        142,
+        55
+      ]
+    },
+    "066": {
+      "strawberry": [
+        211,
+        75
+      ]
+    },
+    "067": {
+      "strawberry": [
+        211,
+        75
+      ]
+    },
+    "068": {
+      "strawberry": [
+        211,
+        75
+      ]
+    },
+    "069": {
+      "strawberry": [
+        274,
+        84
+      ]
+    },
+    "070": {
+      "strawberry": [
+        274,
+        84
+      ]
+    },
+    "071": {
+      "strawberry": [
+        274,
+        84
+      ]
+    },
+    "072": {
+      "strawberry": [
+        274,
+        84
+      ]
+    },
+    "073": {
+      "strawberry": [
+        274,
+        84
+      ]
+    },
+    "074": {
+      "strawberry": [
+        274,
+        84
+      ]
+    }
   }
 }

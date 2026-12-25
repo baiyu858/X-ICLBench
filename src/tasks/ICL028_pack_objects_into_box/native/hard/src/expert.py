@@ -4,7 +4,7 @@ from types import SimpleNamespace
 import copy,itertools,json,traceback,hashlib,xml.etree.ElementTree as ET
 import numpy as np
 from scipy.spatial.transform import Rotation
-from recording import EpisodeRecorder,TCP
+from core.common.episode_recorder import EpisodeRecorder,TCP
 from success import box_corners,evaluate,TARGETS
 from geometry import world_vertices
 from release_poses import release_bases,release_attitudes

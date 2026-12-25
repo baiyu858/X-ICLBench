@@ -1,8 +1,8 @@
 {
-  "source_bundle": "/nas/ouziyi/datasets/sim_franka/ICL018_open_close_laptop/_eval_recovery_38084/shared_assets.tar.gz",
+  "source_bundle": "external source path omitted",
   "source_manifest_files": [
-    "/nas/ouziyi/datasets/sim_franka/ICL018_open_close_laptop/clean/session_000/source_correspondence.json",
-    "/nas/ouziyi/datasets/sim_franka/ICL018_open_close_laptop/hard/session_000/source_correspondence.json"
+    "external source path omitted",
+    "external source path omitted"
   ],
   "roots": {
     "assets/variants/closed_lid_antislip/objects/Articulation/laptop/00000/object.usd": "71b2046e0db3112fd8d7a550e2096d978439b2387febd2d67437f10082026850"

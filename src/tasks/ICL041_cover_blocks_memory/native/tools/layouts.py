@@ -40,7 +40,7 @@ def layout_for(slot, attempt=0):
             break
     else:
         raise ValueError(f"Could not generate a separated layout for slot {slot}")
-    return {"schema": "icl041_clean", "slot": slot, "seed": seed, "family": name,
+    return {"schema": "icl041_clean_v1", "slot": slot, "seed": seed, "family": name,
             "color_order_left_to_right": list(colors), "blocks_xy": dict(zip(colors, points)),
             "cups_xy": {f"cup{i}": p for i, p in enumerate(cups)}}
 

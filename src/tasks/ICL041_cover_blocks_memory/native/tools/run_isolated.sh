@@ -33,8 +33,8 @@ export PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 SETUPTOOLS_SCM_PRETEND_VERSI
 export OMNI_KIT_ACCEPT_EULA=YES PRIVACY_CONSENT=Y ACCEPT_EULA=Y
 export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=2
 export ROBODOJO_SIM_THREADS=4
-shared=${XICLBENCH_SHARED_ROOT}
+shared=/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo
 export PYTHONPATH="$root/tools:$root/runtime/RoboDojo:$shared"
 exec setsid --wait flock --no-fork --nonblock "$worker/worker.lock" bwrap --die-with-parent --ro-bind / / --bind "$root" "$root" --bind "$worker/tmp" /tmp \
-  --dev-bind /dev /dev --proc /proc --chdir "$root" \
-  ${ROBODOJO_PYTHON} -B -u "$@" --gpu "$gpu"
+  --dev-bind /dev /dev --tmpfs /dev/shm --proc /proc --chdir "$root" \
+  /data0/ouziyi/miniconda3/envs/RoboDojo/bin/python -B -u "$@" --gpu "$gpu"

@@ -11,7 +11,7 @@ from scipy.optimize import linear_sum_assignment
 
 from export_clean import write_json
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 REFERENCE_TOOLS = ROOT.parent / "ICL007_dump_bin_bigbin" / "tools"
 sys.path.insert(0, str(REFERENCE_TOOLS))
 from extract_human_layouts import table_geometry, table_point

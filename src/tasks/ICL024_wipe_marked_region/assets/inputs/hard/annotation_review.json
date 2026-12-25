@@ -1,11 +1,33 @@
 {
   "removed_mark_indices": {
-    "session_009": [3],
-    "session_014": [2],
-    "session_016": [0, 1],
-    "session_020": [0, 1, 2, 3, 4, 5, 8, 10],
-    "session_046": [0],
-    "session_053": [1, 2, 3]
+    "session_009": [
+      3
+    ],
+    "session_014": [
+      2
+    ],
+    "session_016": [
+      0,
+      1
+    ],
+    "session_020": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      10
+    ],
+    "session_046": [
+      0
+    ],
+    "session_053": [
+      1,
+      2,
+      3
+    ]
   },
   "reason": "The highlighted pixels are edges or reflections on the fixed peripheral fruit, switches, and xylophone. Compare the initial source contact sheets."
 }

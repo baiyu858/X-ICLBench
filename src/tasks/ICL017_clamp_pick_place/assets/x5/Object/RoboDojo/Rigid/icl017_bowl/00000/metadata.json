@@ -1,0 +1,70 @@
+{
+  "uuid": "e57dc14e-8c53-5bf3-9055-b5df547cd198",
+  "physics": {
+    "mass": 0.32,
+    "friction": 0.8
+  },
+  "geometry": {
+    "aligned_bbox": {
+      "vertices": [
+        [
+          -0.05506164953112602,
+          -0.054961394518613815,
+          -0.030071718618273735
+        ],
+        [
+          -0.05506164953112602,
+          -0.054961394518613815,
+          0.029928283765912056
+        ],
+        [
+          -0.05506164953112602,
+          0.05503860488533974,
+          -0.030071718618273735
+        ],
+        [
+          -0.05506164953112602,
+          0.05503860488533974,
+          0.029928283765912056
+        ],
+        [
+          0.05493835359811783,
+          -0.054961394518613815,
+          -0.030071718618273735
+        ],
+        [
+          0.05493835359811783,
+          -0.054961394518613815,
+          0.029928283765912056
+        ],
+        [
+          0.05493835359811783,
+          0.05503860488533974,
+          -0.030071718618273735
+        ],
+        [
+          0.05493835359811783,
+          0.05503860488533974,
+          0.029928283765912056
+        ]
+      ],
+      "extents": [
+        0.11000000312924385,
+        0.10999999940395355,
+        0.06000000238418579
+      ]
+    },
+    "radius": 0.07778174682614077
+  },
+  "provenance": {
+    "dataset": "RoboDojo",
+    "model_id": "Rigid/bowl/00001",
+    "uri": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/bowl/00001/object.usdz",
+    "sha256": "86bfd510726f18e6db20d421ee6cdbeabd8c7aaa84c1c579d55d7c3dc671a727",
+    "description": "Pale green bowl using referenced official geometry and native collision; cavity physics pending",
+    "license": "inherited_from_official_asset"
+  },
+  "calibration_status": "engineering_dimensions_pending_real_measurements",
+  "validation_status": "authored_pending_physics",
+  "usd_sha256": "c4c97409d07b66e3692a571b9c25532313f911cd740f8e754879e0e6d48ac985"
+}

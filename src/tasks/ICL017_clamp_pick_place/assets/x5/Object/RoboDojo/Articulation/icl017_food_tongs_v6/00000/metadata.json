@@ -1,0 +1,141 @@
+{
+  "uuid": "652d96fc-83bf-509e-9081-fd792928004e",
+  "physics": {
+    "mass": 0.064,
+    "friction": 0.8
+  },
+  "geometry": {
+    "aligned_bbox": {
+      "vertices": [
+        [
+          -0.014999999612569809,
+          -0.061706280916659764,
+          -0.005499999970197678
+        ],
+        [
+          -0.014999999612569809,
+          -0.061706280916659764,
+          0.005499999970197678
+        ],
+        [
+          -0.014999999612569809,
+          0.061706280916659764,
+          -0.005499999970197678
+        ],
+        [
+          -0.014999999612569809,
+          0.061706280916659764,
+          0.005499999970197678
+        ],
+        [
+          0.23132006879644373,
+          -0.061706280916659764,
+          -0.005499999970197678
+        ],
+        [
+          0.23132006879644373,
+          -0.061706280916659764,
+          0.005499999970197678
+        ],
+        [
+          0.23132006879644373,
+          0.061706280916659764,
+          -0.005499999970197678
+        ],
+        [
+          0.23132006879644373,
+          0.061706280916659764,
+          0.005499999970197678
+        ]
+      ],
+      "extents": [
+        0.24632006840901355,
+        0.12341256183331953,
+        0.010999999940395355
+      ]
+    },
+    "radius": 0.13775361748361095
+  },
+  "provenance": {
+    "dataset": "task_generated",
+    "description": "Same fixed v5 tong geometry, mass, appearance and contact material, with explicit passive spring SI2.4Nm/rad and damping0.045Nms/rad",
+    "license": "project_generated"
+  },
+  "calibration_status": "engineering_dimensions_pending_real_measurements",
+  "validation_status": "authored_pending_physics",
+  "usd_sha256": "99bdd4a1068fa49ceee5bf7641296384cf0d7e547729098f3d7c052f4c434c86",
+  "tool_model": {
+    "joint_names": [
+      "joint_left",
+      "joint_right"
+    ],
+    "actuation": "external_finger_contact_only",
+    "rest_angle_deg": 12.0,
+    "tip_center_x_m": 0.219,
+    "handle_grasp_x_m": 0.115,
+    "hinge_separation_m": 0.012,
+    "spring_parameters_status": "pending_PhysX_calibration",
+    "forbidden_shortcuts": [
+      "fixed_joint_to_robot",
+      "runtime_tool_motor_commands",
+      "target_teleport",
+      "target_attachment"
+    ],
+    "passive_calibration": {
+      "revision": 6,
+      "spring_stiffness_nm_per_rad": 2.4,
+      "spring_damping_nms_per_rad": 0.045,
+      "usd_stiffness_nm_per_deg": 0.041887902047863905,
+      "usd_damping_nms_per_deg": 0.0007853981633974483,
+      "unchanged_rest_angle_deg": 12.0,
+      "unchanged_max_torque_Nm": 0.35,
+      "real_measurement_calibrated": false,
+      "reason": "Explicit engineering SI spring model; prior USD2.4/.045 meant137.51/2.578 in SI, not2.4/.045. Not evidence of a physically successful trial.",
+      "unit_source": "https://openusd.org/dev/api/class_usd_physics_drive_a_p_i.html",
+      "local_conversion_reference": "/data0/ouziyi/workspace/RoboDojo/third_party/IsaacLab/source/isaaclab/isaaclab/sim/schemas/schemas.py:668"
+    },
+    "contact_patch_calibration": {
+      "revision": 3,
+      "torsional_patch_radius_m": 0.004,
+      "minimum_torsional_patch_radius_m": 0.003,
+      "shape_paths": [
+        "/Object/hub/bridge",
+        "/Object/left/handle",
+        "/Object/left/tip",
+        "/Object/right/handle",
+        "/Object/right/tip"
+      ],
+      "reason": "Finite pad/handle contact area resists rotation about the pinch normal; zero-radius point contacts cannot represent this moment",
+      "dimensions_basis": "6x9 mm handle cross section and approximately 10 mm fingertip contact width",
+      "status": "engineering contact model, not measured against real tongs"
+    },
+    "closed_stop_revision": {
+      "left_lower_deg": 0.3,
+      "right_upper_deg": -0.3,
+      "minimum_closed_tip_gap_m": 0.00012599322409237446,
+      "reason": "Keep finite 32x14 mm jaw tips from interpenetrating at the closed mechanical stop",
+      "mass_geometry_rest_angles_and_max_torque_unchanged": true
+    },
+    "visual_revision": {
+      "version": 5,
+      "physics_source_category": "icl017_food_tongs_v5",
+      "physics_source_sha256": "b6c62c0e26f13cbcb69331a47b30275fe30be4c66c1b4e718cecc1abfe7a93fe",
+      "same_authored_physics_signature": false,
+      "new_meshes_noncolliding": true,
+      "human_reference": "docs/human_reference_20261102/first_frames/session_010.jpg",
+      "dimensions_basis": "engineering approximation; not a measured human mesh",
+      "physics_difference": "Four passive spring/damper coefficients have explicit SI-to-USD unit conversion; all visual geometry retained"
+    },
+    "passive_calibration_history": [
+      {
+        "revision": 2,
+        "spring_stiffness": 2.4,
+        "spring_damping": 0.045,
+        "unchanged_rest_angle_deg": 12.0,
+        "unchanged_max_torque_Nm": 0.35,
+        "reason": "Support the real X5 grip near the measured-geometry mass center while opening jaws; calibration remains an engineering estimate",
+        "real_measurement_calibrated": false
+      }
+    ]
+  }
+}

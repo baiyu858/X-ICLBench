@@ -1,0 +1,722 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "split": "hard",
+    "entry": "collection_tools/collect.py",
+    "runner": [],
+    "layout_sources": [],
+    "native_parameters": {
+      "collection_policy.json": {
+        "profiles": [
+          "hard"
+        ],
+        "gpus": [
+          5,
+          3,
+          1,
+          2
+        ],
+        "target": 75,
+        "max_attempts": 2000,
+        "layout_version": "hard_final_half_source",
+        "hard_status": "recollect_half_clutter_source_side",
+        "runtime_recovery": {
+          "date": "2026-10-29",
+          "previous_gpus": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "reason": "Repeated GPU4 SDK startup crashes; GPU5 has little remaining VRAM. Use less loaded GPUs3/7; isolate caches per GPU and detect fatal SDK logs early."
+        },
+        "clutter_distribution": {
+          "policy_version": "icl030_clutter_half_source_final",
+          "minimum_front": "ceil(total_count/2)",
+          "minimum_back": 1,
+          "minimum_front_visible": 2,
+          "visible_front_center_y_min": -0.23,
+          "visible_front_center_abs_x_max": 0.4,
+          "minimum_front_fraction": 0.5,
+          "note": "Both sides remain populated; no minimum-three restriction on other side."
+        }
+      },
+      "hard_batch_plan.json": {
+        "policy_version": "hard75_rgb_half_final",
+        "batch_seed": 30301104,
+        "total_episodes": 75,
+        "generalized_episodes": 38,
+        "native_episodes": 37,
+        "color_counts": {
+          "red": 13,
+          "green": 13,
+          "blue": 12
+        },
+        "assignments": [
+          {
+            "episode_index": 0,
+            "enabled": true,
+            "color_name": "green",
+            "color_rgb": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 1,
+            "enabled": true,
+            "color_name": "red",
+            "color_rgb": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 2,
+            "enabled": true,
+            "color_name": "red",
+            "color_rgb": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 3,
+            "enabled": true,
+            "color_name": "red",
+            "color_rgb": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 4,
+            "enabled": true,
+            "color_name": "blue",
+            "color_rgb": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "episode_index": 5,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 6,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 7,
+            "enabled": true,
+            "color_name": "green",
+            "color_rgb": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 8,
+            "enabled": true,
+            "color_name": "green",
+            "color_rgb": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 9,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 10,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 11,
+            "enabled": true,
+            "color_name": "green",
+            "color_rgb": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 12,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 13,
+            "enabled": true,
+            "color_name": "red",
+            "color_rgb": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 14,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 15,
+            "enabled": true,
+            "color_name": "blue",
+            "color_rgb": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "episode_index": 16,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 17,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 18,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 19,
+            "enabled": true,
+            "color_name": "blue",
+            "color_rgb": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "episode_index": 20,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 21,
+            "enabled": true,
+            "color_name": "blue",
+            "color_rgb": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "episode_index": 22,
+            "enabled": true,
+            "color_name": "red",
+            "color_rgb": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 23,
+            "enabled": true,
+            "color_name": "blue",
+            "color_rgb": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "episode_index": 24,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 25,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 26,
+            "enabled": true,
+            "color_name": "red",
+            "color_rgb": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 27,
+            "enabled": true,
+            "color_name": "red",
+            "color_rgb": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 28,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 29,
+            "enabled": true,
+            "color_name": "green",
+            "color_rgb": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 30,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 31,
+            "enabled": true,
+            "color_name": "blue",
+            "color_rgb": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "episode_index": 32,
+            "enabled": true,
+            "color_name": "blue",
+            "color_rgb": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "episode_index": 33,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 34,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 35,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 36,
+            "enabled": true,
+            "color_name": "green",
+            "color_rgb": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 37,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 38,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 39,
+            "enabled": true,
+            "color_name": "red",
+            "color_rgb": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 40,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 41,
+            "enabled": true,
+            "color_name": "red",
+            "color_rgb": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 42,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 43,
+            "enabled": true,
+            "color_name": "green",
+            "color_rgb": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 44,
+            "enabled": true,
+            "color_name": "red",
+            "color_rgb": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 45,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 46,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 47,
+            "enabled": true,
+            "color_name": "blue",
+            "color_rgb": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "episode_index": 48,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 49,
+            "enabled": true,
+            "color_name": "blue",
+            "color_rgb": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "episode_index": 50,
+            "enabled": true,
+            "color_name": "blue",
+            "color_rgb": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "episode_index": 51,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 52,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 53,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 54,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 55,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 56,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 57,
+            "enabled": true,
+            "color_name": "green",
+            "color_rgb": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 58,
+            "enabled": true,
+            "color_name": "green",
+            "color_rgb": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 59,
+            "enabled": true,
+            "color_name": "green",
+            "color_rgb": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 60,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 61,
+            "enabled": true,
+            "color_name": "red",
+            "color_rgb": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 62,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 63,
+            "enabled": true,
+            "color_name": "green",
+            "color_rgb": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 64,
+            "enabled": true,
+            "color_name": "blue",
+            "color_rgb": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "episode_index": 65,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 66,
+            "enabled": true,
+            "color_name": "red",
+            "color_rgb": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 67,
+            "enabled": true,
+            "color_name": "red",
+            "color_rgb": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 68,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 69,
+            "enabled": true,
+            "color_name": "blue",
+            "color_rgb": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "episode_index": 70,
+            "enabled": true,
+            "color_name": "green",
+            "color_rgb": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 71,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 72,
+            "enabled": true,
+            "color_name": "green",
+            "color_rgb": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "episode_index": 73,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          },
+          {
+            "episode_index": 74,
+            "enabled": false,
+            "color_name": "native",
+            "color_rgb": null
+          }
+        ],
+        "schedule_sha256": "66e180a53ca858ba70e2955f1853a5814488282338f94bb45419c45cff530327"
+      },
+      "hard_clutter_pool.json": {
+        "schema_version": 1,
+        "policy": "task15_episode9to11_train50_eval25_shared",
+        "task_id": "ICL030",
+        "seed": 30301104,
+        "pool_size": 15,
+        "catalog_sha256": "95ce92e736210ca514635b82a957ea1effcfc9f7e561cf1deb5262f3ea69d4ce",
+        "pools": {
+          "train": [
+            "button_red",
+            "camera",
+            "coaster",
+            "earbud_case",
+            "eraser",
+            "green_pepper",
+            "key",
+            "mandarin",
+            "mango",
+            "onion",
+            "padlock",
+            "peach",
+            "pear",
+            "potato",
+            "remote_control"
+          ],
+          "eval": [
+            "alarm_clock",
+            "calculator",
+            "eraser",
+            "gamepad",
+            "key",
+            "mandarin",
+            "mouse",
+            "peach",
+            "perfume",
+            "rubiks_cube",
+            "scissors",
+            "screwdriver",
+            "shampoo",
+            "stapler",
+            "toy_car"
+          ]
+        },
+        "excluded_asset_ids": [
+          "ballpoint_pen",
+          "pen"
+        ],
+        "episode_ranges": {
+          "train": [
+            0,
+            49
+          ],
+          "eval": [
+            50,
+            74
+          ]
+        },
+        "pool_sha256": "8e40982581d2ce82e31a48c9b3e9b20f05c67fa7d324e82a8cb602bee0acc9db"
+      }
+    }
+  }
+}

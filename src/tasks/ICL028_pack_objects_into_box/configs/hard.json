@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "split": "hard",
+    "entry": "collection_tools/collect.py",
+    "runner": [],
+    "layout_sources": [],
+    "native_parameters": {
+      "collection_policy.json": {
+        "profiles": [
+          "clean"
+        ],
+        "target": 75,
+        "max_physical_gpus": 4,
+        "gpus": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "max_workers_per_gpu": 1,
+        "worker_budget_mib": 12000,
+        "gpu_reserve_mib": 4000,
+        "host_reserve_gib": 12,
+        "worker_host_budget_gib": 16,
+        "disk_reserve_gib": 60,
+        "max_attempts": 500,
+        "timeout_s": 2400,
+        "layout_version": "icl028_clean_spatial",
+        "stable_gate": {
+          "mode": "success_rate",
+          "window": 10,
+          "minimum_completed": 5,
+          "minimum_success_rate": 0.6,
+          "independent_replays": 0
+        },
+        "hard_status": "disabled_pending_user_definition",
+        "note": "Four-card pool selected from fresh resources; Kit PCI-ordered ordinals observed in foundation table, CUDA remains isolated by UUID; one slot per card until throughput qualification",
+        "graphics_gpu_overrides": {
+          "0": 0,
+          "1": 1,
+          "3": 3,
+          "5": 5
+        },
+        "layout_diversity": {
+          "mode": "box_relative_position",
+          "minimum_rms_relative_xy_m": 0.04,
+          "rule": "reject if RMS of five labeled target centers relative to box is below40mm after removing global box translation/yaw; yaw cannot substitute"
+        },
+        "historical_adoption": "Explicitly registered initial-layout generators may coexist only with identical physical/sensor/recording/success contracts; every old success is re-filtered by box-relative position",
+        "allowed_layout_versions": [
+          "icl028_clean_final",
+          "icl028_clean_spatial"
+        ]
+      }
+    }
+  }
+}

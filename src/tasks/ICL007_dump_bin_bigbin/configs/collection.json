@@ -6,5 +6,20 @@
     "clean",
     "hard"
   ],
-  "legacy_name": "ICL007_dump_bin_bigbin"
+  "legacy_name": "ICL007_dump_bin_bigbin",
+  "schema_version": 1,
+  "parameters": {
+    "task_id": "ICL007",
+    "splits": [
+      "clean",
+      "hard"
+    ],
+    "runner": {},
+    "native_parameters": {
+      "modules.json": {
+        "modules": {},
+        "task": "ICL007_dump_bin_bigbin"
+      }
+    }
+  }
 }

@@ -1,5 +1,4 @@
 """Publish the audited ICL025 dataset using the shared NAS episode layout."""
-from xiclbench.paths import expand_path
 from argparse import ArgumentParser
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
@@ -11,26 +10,36 @@ import os
 from pathlib import Path
 import re
 import shutil
+
 from pyarrow.parquet import ParquetFile
-ROOT = Path(__file__).resolve().parents[2]
+
+ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / 'reports/nas_upload'
-TARGET = Path(expand_path('${XICLBENCH_DATA_ROOT}/sim/ICL025_pour_to_target_level'))
+TARGET = Path('/nas/ouziyi/datasets/sim/ICL025_pour_to_target_level')
 MOUNT = Path('/nas')
-SHARED_ASSETS = Path(expand_path('${XICLBENCH_SHARED_ROOT}/shared_runtime/assets/distractors'))
+SHARED_ASSETS = Path('/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors')
 HDR = 'brown_photostudio_02_4k.hdr'
 PROFILES = ('clean', 'hard')
-SESSIONS = tuple((f'session_{i:03d}' for i in range(75)))
-VIDEOS = {'cam_head': 'video.mp4', 'cam_left_wrist': 'video_left_wrist.mp4', 'cam_right_wrist': 'video_right_wrist.mp4', 'cam_left_front': 'video_left_front.mp4', 'cam_right_front': 'video_right_front.mp4'}
+SESSIONS = tuple(f'session_{i:03d}' for i in range(75))
+VIDEOS = {
+    'cam_head': 'video.mp4', 'cam_left_wrist': 'video_left_wrist.mp4',
+    'cam_right_wrist': 'video_right_wrist.mp4', 'cam_left_front': 'video_left_front.mp4',
+    'cam_right_front': 'video_right_front.mp4',
+}
 TRACKS = {'joint.parquet': 8, 'ee_pose.parquet': 7, 'ee_delta.parquet': 6}
-CORE = {*VIDEOS.values(), *TRACKS, 'depth.parquet', 'episode.json', 'source_layout.json', 'seed.json', 'trajectory.jsonl', 'video_frames.jsonl'}
+CORE = {*VIDEOS.values(), *TRACKS, 'depth.parquet', 'episode.json', 'source_layout.json',
+        'seed.json', 'trajectory.jsonl', 'video_frames.jsonl'}
 HARD = {'hard_scene.json', 'hard_scene_overrides.usda', 'distractor_catalog.json', 'hard_render_quality.json'}
-ASSET_REF = re.compile('@([^@\\r\\n]+)@')
+ASSET_REF = re.compile(r'@([^@\r\n]+)@')
+
 
 def read(path):
     return json.loads(path.read_text())
 
+
 def json_bytes(value):
     return (json.dumps(value, ensure_ascii=False, indent=2) + '\n').encode()
+
 
 def digest(source):
     if isinstance(source, bytes):
@@ -42,17 +51,29 @@ def digest(source):
         sha = hashlib.file_digest(stream, 'sha256').hexdigest()
     return {'bytes': size, 'sha256': sha}
 
+
 def verify_structure(directory, item, *, published):
     ep = read(directory / 'episode.json')
     layout = directory / 'source_layout.json'
     frames = item['frames']
     steps = item['steps']
-    if ep['status'] != 'validated' or ep['profile'] != item['profile'] or ep['seed'] != item['seed'] or (ep['human']['session_id'] != item['session']) or (ep['human']['preview_video_id'] != item['human_preview_id']) or (ep['steps_completed'] + 1 != steps) or (digest(layout)['sha256'] != ep['source_layout_sha256']) or (ep['source_layout_sha256'] != item['source_layout_sha256']) or (read(layout) != ep['layout']) or (read(directory / 'seed.json') != {'seed': item['seed'], 'profile': item['profile']}):
+    if (ep['status'] != 'validated' or ep['profile'] != item['profile']
+            or ep['seed'] != item['seed'] or ep['human']['session_id'] != item['session']
+            or ep['human']['preview_video_id'] != item['human_preview_id']
+            or ep['steps_completed'] + 1 != steps
+            or digest(layout)['sha256'] != ep['source_layout_sha256']
+            or ep['source_layout_sha256'] != item['source_layout_sha256']
+            or read(layout) != ep['layout']
+            or read(directory / 'seed.json') != {'seed': item['seed'], 'profile': item['profile']}):
         raise ValueError(f'Episode provenance mismatch at {directory}')
-    if ep['dataset_validation']['passed'] is not True or {name: meta['file'] for name, meta in ep['camera_videos'].items()} != VIDEOS or any((meta['frames'] != frames for meta in ep['camera_videos'].values())) or ({p.name for p in directory.glob('*.mp4')} != set(VIDEOS.values())):
+    if (ep['dataset_validation']['passed'] is not True
+            or {name: meta['file'] for name, meta in ep['camera_videos'].items()} != VIDEOS
+            or any(meta['frames'] != frames for meta in ep['camera_videos'].values())
+            or {p.name for p in directory.glob('*.mp4')} != set(VIDEOS.values())):
         raise ValueError(f'Incorrect five-camera inventory at {directory}')
     depth = ParquetFile(directory / 'depth.parquet')
-    fields = {'frame_idx', 'cam_name', 'depth_width', 'depth_height', 'depth_data', 'depth_dtype', 'depth_scale_m', 'aligned_depth_to_color'}
+    fields = {'frame_idx', 'cam_name', 'depth_width', 'depth_height', 'depth_data',
+              'depth_dtype', 'depth_scale_m', 'aligned_depth_to_color'}
     if depth.metadata.num_rows != 5 * frames or not fields <= set(depth.schema_arrow.names):
         raise ValueError(f'Depth schema or row count mismatch at {directory}')
     for filename, width in TRACKS.items():
@@ -64,16 +85,23 @@ def verify_structure(directory, item, *, published):
         raise ValueError(f'Published layout sidecar differs from the audited layout at {directory}')
     if item['profile'] == 'hard':
         plan = read(directory / 'hard_scene.json')
-        if plan['status'] != 'applied' or plan['seed'] != item['seed'] or plan['plan_sha256'] != ep['hard_plan_sha256'] or (plan['config']['clutter_split'] != item['dataset_split']) or (plan['table']['kind'] != 'solid') or (not 9 <= len(plan['distractors']) <= 11) or (digest(directory / plan['overrides_file'])['sha256'] != plan['overrides_sha256']) or (digest(directory / plan['catalog']['snapshot_file'])['sha256'] != plan['catalog']['sha256']):
+        if (plan['status'] != 'applied' or plan['seed'] != item['seed']
+                or plan['plan_sha256'] != ep['hard_plan_sha256']
+                or plan['config']['clutter_split'] != item['dataset_split']
+                or plan['table']['kind'] != 'solid' or not 9 <= len(plan['distractors']) <= 11
+                or digest(directory / plan['overrides_file'])['sha256'] != plan['overrides_sha256']
+                or digest(directory / plan['catalog']['snapshot_file'])['sha256'] != plan['catalog']['sha256']):
             raise ValueError(f'Hard scene does not match the audited configuration at {directory}')
         if published:
             portable = (directory / 'hard_scene_replay.usda').read_text()
             for name in ASSET_REF.findall(portable):
                 dataset = directory.parents[1]
                 asset = Path(os.path.normpath(directory / name))
-                if Path(name).is_absolute() or not asset.is_relative_to(dataset / 'assets') or (not (asset.is_file() or (TARGET / asset.relative_to(dataset)).is_file())):
+                if (Path(name).is_absolute() or not asset.is_relative_to(dataset / 'assets')
+                        or not (asset.is_file() or (TARGET / asset.relative_to(dataset)).is_file())):
                     raise ValueError(f'Unresolved portable Hard scene asset at {asset}')
         return plan
+
 
 def delivery_plan():
     sources = {}
@@ -87,13 +115,16 @@ def delivery_plan():
         prior = sources.setdefault(name, (source, expected))
         if prior != (source, expected):
             raise ValueError(f'Conflicting publication sources for {name}')
+
     for profile in PROFILES:
         collection = ROOT / f'{profile}_collection'
-        report = (ROOT / 'reports' if profile == 'clean' else collection) / 'recorded_payload_recheck.json'
+        report = ((ROOT / 'reports') if profile == 'clean' else collection) / 'recorded_payload_recheck.json'
         audit = read(report)
         rows = {row['session_id']: row for row in audit['episodes']}
         origin = collection / 'episodes'
-        if audit['passed'] is not True or audit['accepted'] != 75 or len(audit['episodes']) != 75 or (set(rows) != set(SESSIONS)) or ({p.name for p in origin.iterdir()} != set(SESSIONS)) or (len({row['preview_video_id'] for row in rows.values()}) != 75):
+        if (audit['passed'] is not True or audit['accepted'] != 75 or len(audit['episodes']) != 75
+                or set(rows) != set(SESSIONS) or {p.name for p in origin.iterdir()} != set(SESSIONS)
+                or len({row['preview_video_id'] for row in rows.values()}) != 75):
             raise ValueError(f'Incomplete local {profile} audit or inventory')
         add(f'validation/{profile}_payload_audit.json', report)
         add(f'validation/{profile}_delivery_audit.json', collection / 'delivery_audit.json')
@@ -103,7 +134,10 @@ def delivery_plan():
             row = rows[session]
             if row['verified'] is not True:
                 raise ValueError(f'Local episode did not pass the payload audit at {directory}')
-            item = {'path': base.as_posix(), 'profile': profile, 'session': session, 'episode_index': i, 'seed': row['seed'], 'human_preview_id': row['preview_video_id'], 'frames': row['frames_per_camera'], 'steps': row['rows_per_trajectory'], 'source_layout_sha256': row['source_layout_sha256']}
+            item = {'path': base.as_posix(), 'profile': profile, 'session': session, 'episode_index': i,
+                    'seed': row['seed'], 'human_preview_id': row['preview_video_id'],
+                    'frames': row['frames_per_camera'], 'steps': row['rows_per_trajectory'],
+                    'source_layout_sha256': row['source_layout_sha256']}
             if profile == 'hard':
                 item['dataset_split'] = 'train' if i < 50 else 'eval'
             plan = verify_structure(directory, item, published=False)
@@ -117,6 +151,7 @@ def delivery_plan():
             index.append(item)
     if len({item['human_preview_id'] for item in index}) != 150:
         raise ValueError('Clean and Hard video provenance must identify 150 unique references')
+
     path_map = {}
     for original, asset in assets.items():
         path = Path(original)
@@ -128,7 +163,7 @@ def delivery_plan():
             add(Path('assets/distractors') / dep.relative_to(SHARED_ASSETS), dep, checksum)
     hdr_dest = Path('assets/Background') / HDR
     add(hdr_dest, ROOT / 'cache/official_native_assets/Background' / HDR)
-    path_map[f"{expand_path('${ROBODOJO_ASSET_ROOT}/Background/')}{HDR}"] = hdr_dest.as_posix()
+    path_map[f'/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Background/{HDR}'] = hdr_dest.as_posix()
     for name, checksum in read(ROOT / 'assets/manifest.json').items():
         add(name, ROOT / name, checksum)
         if name.endswith('/object.usd'):
@@ -145,8 +180,9 @@ def delivery_plan():
         raw = sources[base / 'hard_scene_overrides.usda'][0].read_text()
         portable = ASSET_REF.sub(lambda match: '@' + os.path.relpath(path_map[match.group(1)], base) + '@', raw)
         add(base / 'hard_scene_replay.usda', portable.encode())
-    add('DATASET_INDEX.jsonl', ''.join((json.dumps(item, ensure_ascii=False) + '\n' for item in index)).encode())
-    return (dict(sorted(sources.items())), index)
+    add('DATASET_INDEX.jsonl', ''.join(json.dumps(item, ensure_ascii=False) + '\n' for item in index).encode())
+    return dict(sorted(sources.items())), index
+
 
 def stage_file(destination, source, expected):
     if destination.is_symlink():
@@ -164,17 +200,19 @@ def stage_file(destination, source, expected):
             stream.write(source)
         else:
             with source.open('rb') as incoming:
-                shutil.copyfileobj(incoming, stream, 2 ** 20)
+                shutil.copyfileobj(incoming, stream, 2**20)
         stream.flush()
         os.fsync(stream.fileno())
     if digest(partial) != expected:
         raise ValueError(f'NAS readback checksum mismatch at {destination}')
     partial.rename(destination)
 
+
 def save_report(path, data):
     tmp = path.with_suffix('.tmp')
     tmp.write_bytes(data)
     tmp.replace(path)
+
 
 def run(prepare_only, workers):
     sources, index = delivery_plan()
@@ -186,17 +224,22 @@ def run(prepare_only, workers):
             raise ValueError(f'Empty file at {source}')
         if checksum is not None and result['sha256'] != checksum:
             raise ValueError(f'Local asset checksum mismatch at {source}')
-        return (name.as_posix(), result)
+        return name.as_posix(), result
+
     with ThreadPoolExecutor(max_workers=workers) as pool:
         manifest = dict(pool.map(hash_source, sources.items()))
-    counts = dict(Counter((item['profile'] for item in index)))
+    counts = dict(Counter(item['profile'] for item in index))
     manifest_bytes = json_bytes({'task_id': 'ICL025', 'profiles': counts, 'files': manifest})
     save_report(REPORT / 'SHA256_MANIFEST.json', manifest_bytes)
     save_report(REPORT / 'DATASET_INDEX.jsonl', sources[Path('DATASET_INDEX.jsonl')][0])
-    print(f"Local preflight passed: {counts}, {len(manifest)} files, {sum((row['bytes'] for row in manifest.values())):,} bytes", flush=True)
+    print(f'Local preflight passed: {counts}, {len(manifest)} files, '
+          f'{sum(row["bytes"] for row in manifest.values()):,} bytes', flush=True)
     if prepare_only:
         return
-    if not any((line.split()[1:3] == [str(MOUNT), 'cifs'] for line in Path('/proc/mounts').read_text().splitlines())):
+
+    # Refuse an unmounted local /nas fallback.
+    if not any(line.split()[1:3] == [str(MOUNT), 'cifs']
+               for line in Path('/proc/mounts').read_text().splitlines()):
         raise OSError('Expected the CIFS dataset mount at /nas')
     if not TARGET.parent.is_dir():
         raise OSError(f'Cannot access dataset directory {TARGET.parent}')
@@ -213,9 +256,10 @@ def run(prepare_only, workers):
         name, (source, _) = entry
         committed = name.parts[0] in published
         destination = (TARGET if committed else stage) / name
-        if committed and (not destination.is_file()):
+        if committed and not destination.is_file():
             raise ValueError(f'Existing published entry has unexpected contents at {destination}')
         stage_file(destination, source, manifest[name.as_posix()])
+
     with ThreadPoolExecutor(max_workers=workers) as pool:
         for i, _ in enumerate(pool.map(copy, sources.items()), start=1):
             if i % 250 == 0 or i == len(sources):
@@ -231,12 +275,18 @@ def run(prepare_only, workers):
     for part in paths:
         (stage / part).rename(TARGET / part)
     stage_file(TARGET / 'SHA256_MANIFEST.json', manifest_bytes, digest(manifest_bytes))
-    verification = {'passed': True, 'path': str(TARGET), 'profiles': counts, 'files_readback_verified': len(manifest), 'checksum': 'SHA-256', 'mp4_files': sum((name.endswith('.mp4') for name in manifest)), 'parquet_files': sum((name.endswith('.parquet') for name in manifest)), 'verified_at': datetime.now(timezone.utc).isoformat()}
+    verification = {
+        'passed': True, 'path': str(TARGET), 'profiles': counts,
+        'files_readback_verified': len(manifest), 'checksum': 'SHA-256',
+        'mp4_files': sum(name.endswith('.mp4') for name in manifest),
+        'parquet_files': sum(name.endswith('.parquet') for name in manifest),
+        'verified_at': datetime.now(timezone.utc).isoformat(),
+    }
     verification_path = TARGET / 'UPLOAD_VERIFICATION.json'
     data = json_bytes(verification)
     if verification_path.exists():
         previous = read(verification_path)
-        if any((previous.get(k) != v for k, v in verification.items() if k != 'verified_at')):
+        if any(previous.get(k) != v for k, v in verification.items() if k != 'verified_at'):
             raise ValueError('The existing NAS verification report describes a different release')
         data = verification_path.read_bytes()
     stage_file(verification_path, data, digest(data))
@@ -244,6 +294,8 @@ def run(prepare_only, workers):
     if not any(stage.iterdir()):
         stage.rmdir()
     print(data.decode(), end='', flush=True)
+
+
 if __name__ == '__main__':
     parser = ArgumentParser(description=__doc__)
     parser.add_argument('--prepare-only', action='store_true')

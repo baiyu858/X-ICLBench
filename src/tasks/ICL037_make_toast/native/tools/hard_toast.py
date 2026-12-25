@@ -1,4 +1,4 @@
-"""ICL037 solid-table Hard scenes built on the shared RoboDojo runtime."""
+"""ICL037 Hard scenes built on the shared RoboDojo runtime."""
 from dataclasses import replace
 import hashlib
 import json
@@ -14,7 +14,7 @@ from shared_runtime.hard_camera_layout import HeadCamera, ReferenceWorkspace, _o
 from shared_runtime.hard_quality import QualityLimits, assess_rendered_layout, require_asset_quality
 from shared_runtime.hard_workspace import link_points
 
-POLICY = 'icl037_solid_native_table_surround'
+POLICY = 'icl037_solid_native_table_surround_v2'
 CATALOG = Path(hard_scene.__file__).parent / 'assets/distractors/unified/catalog.json'
 BATCH_SEED = 370437
 TRAIN = ('notebook', 'phone', 'key', 'starfruit', 'mandarin', 'pink_cup', 'mango',
@@ -222,9 +222,7 @@ def sampler(camera, chains, objects, count):
             table_bounds_xy=table_bounds_xy, tabletop_z=tabletop_z, protected_regions=protected_regions,
             light_paths=light_paths, config=replace(config, distractor_count=(0, 0)))
         table = plan['table']
-        table.update(palette_source=table['style'], kind='solid', texture_file=None, roughness=.78)
-        for key in ('pattern_scale_version', 'pattern_palette_rgb', 'palette_version'):
-            table.pop(key, None)
+        table['palette_source'] = table['style']
         plan.update(config=vars(config), distractors=best[1], placement_policy=POLICY,
                     catalog={key: catalog[key] for key in ('path', 'sha256', 'schema_version')},
                     head_camera=camera.record(), clearance_point_count=len(workspace.points),
@@ -253,9 +251,22 @@ def applied(episode, scene, source, slot, seed, preflight=None):
         fields = ('applied_table', 'catalog', 'distractors', 'lighting', 'overrides_file', 'overrides_sha256')
         def resample(_seed, **_parameters):
             plan = {k: v for k, v in stored.items() if k not in fields}
+            style = plan['table'].get('palette_source', plan['table']['style'])
+            allowed_styles = ('red_white_diamond', 'sage_white_woven', 'yellow_white_woven',
+                              'beige', 'purple', 'blue')
+            if style not in allowed_styles:
+                raise ValueError(f'Unsupported Hard tabletop style: {style}')
+            from shared_runtime.table_appearance import sample_table_appearance
+            appearance = sample_table_appearance(seed, {'styles': [style]})
+            appearance['palette_source'] = style
+            for key in ('texture_seed', 'base_color_rgb'):
+                appearance[key] = plan['table'][key]
+            plan['table'] = appearance
             plan['distractors'] = [{k: v for k, v in item.items() if k not in ('prim_path', 'actual_bounds_world_m')}
                                    for item in stored['distractors']]
             plan['catalog'] = {k: v for k, v in stored['catalog'].items() if k != 'snapshot_file'}
+            plan.pop('plan_sha256', None)
+            plan['plan_sha256'] = digest(plan)
             return plan
     else:
         resample = sampler(camera, source_chains(episode, source), objects, slot_count(slot, BATCH_SEED))
@@ -266,8 +277,10 @@ def applied(episode, scene, source, slot, seed, preflight=None):
     if not (np.array_equal(low, new_low) and np.array_equal(high, new_high)):
         raise ValueError('Native table geometry changed')
     if previous_plan.is_file():
-        if plan['overrides_sha256'] != stored['overrides_sha256']:
-            raise ValueError('Replayed Hard USD overrides differ')
+        if (plan['table']['style'] != stored['table'].get('palette_source', stored['table']['style'])
+                or plan['lighting_generalization'] != stored['lighting_generalization']
+                or plan['catalog']['sha256'] != stored['catalog']['sha256']):
+            raise ValueError('Replayed Hard scene changed its palette, lighting or clutter catalog')
     if previous_plan.is_file() and preflight is None:
         workspace = ReferenceWorkspace(source_chains(episode, source), plan['placement']['table_bounds_xy'],
                                        float(high[2]), max(item['size_m'][2] for item in plan['distractors']))

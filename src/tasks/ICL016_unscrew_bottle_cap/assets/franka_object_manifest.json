@@ -1,8 +1,8 @@
 {
-  "source_bundle": "/nas/ouziyi/datasets/sim_franka/ICL016_unscrew_bottle_cap/_eval_recovery_38084/shared_assets.tar.gz",
+  "source_bundle": "external source path omitted",
   "source_manifest_files": [
-    "/nas/ouziyi/datasets/sim_franka/ICL016_unscrew_bottle_cap/clean/session_000/source_correspondence.json",
-    "/nas/ouziyi/datasets/sim_franka/ICL016_unscrew_bottle_cap/hard/session_000/source_correspondence.json"
+    "external source path omitted",
+    "external source path omitted"
   ],
   "roots": {
     "assets/Object/RoboDojo/Rigid/icl016_body/00000/object.usd": "0cf5337929a7d2dfe0f8c53a29883e9cf78bc72d9cc3553faf11b44b18a4c311",

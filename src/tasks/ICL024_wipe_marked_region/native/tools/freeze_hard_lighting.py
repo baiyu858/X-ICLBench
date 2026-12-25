@@ -6,7 +6,7 @@ import numpy as np
 
 from shared_runtime.hard_lighting import build_hard_lighting_schedule
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT/"inputs/hard"
 TABLE_GROUPS = [("sage_woven",0,13),("yellow_woven",14,24),("warm_solid",25,39),
                 ("blue_solid",40,51),("purple_solid",52,62),("red_diamond",63,74)]

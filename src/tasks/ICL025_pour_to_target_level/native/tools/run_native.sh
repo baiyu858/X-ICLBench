@@ -52,9 +52,9 @@ export OMNI_KIT_DATA_PATH="$cache/omni-data" ISAACSIM_CACHE_DIR="$cache/isaac"
 export CARB_APP_CACHE_PATH="$cache/carb" ROBODOJO_KIT_PORTABLE_ROOT="$cache/kit"
 export SETUPTOOLS_SCM_PRETEND_VERSION=0.0.0 PYTHONUNBUFFERED=1 PYTHONPYCACHEPREFIX="$cache/pycache"
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
-export PYTHONPATH="${XICLBENCH_SHARED_ROOT}:${ROBODOJO_SOURCE_ROOT}:${XICLBENCH_WORKSPACE}/ICL007_dump_bin_bigbin/tools"
+export PYTHONPATH="/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo:/data0/ouziyi/workspace/RoboDojo:/data0/huangyulin/workspace/ICL007_dump_bin_bigbin/tools"
 # Reuse byte-identical official assets under the original resolver paths.
-official=${ROBODOJO_ASSET_ROOT}
+official=/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets
 asset_cache="$task_root/cache/official_native_assets"
 asset_mounts=()
 for relative in Material/material_0122 Room/Simple_Room_nolight Robots/x5 Background Material/material_0564; do
@@ -64,7 +64,7 @@ for relative in Material/material_0122 Room/Simple_Room_nolight Robots/x5 Backgr
 done
 for module in env utils; do
     if [[ -f "$asset_cache/native_${module}_sources.ready" ]]; then
-        asset_mounts+=(--ro-bind "$asset_cache/native_${module}_sources" "${ROBODOJO_ROOT}/$module")
+        asset_mounts+=(--ro-bind "$asset_cache/native_${module}_sources" "/nas/ouziyi/RoboDojo/$module")
     fi
 done
 entry=(tools/collect_episode.py "$@")
@@ -73,7 +73,7 @@ if [[ "$2" == --bundle ]]; then
 fi
 bwrap --die-with-parent --ro-bind / / --bind "$task_root" "$task_root" "${asset_mounts[@]}" \
   --bind "$cache/tmp" /tmp --bind "$cache/tmp" /var/tmp --dev-bind /dev /dev --proc /proc \
-  --chdir "$task_root" -- ${ROBODOJO_PYTHON} -B "${entry[@]}"
+  --chdir "$task_root" -- /data0/ouziyi/miniconda3/envs/RoboDojo/bin/python -B "${entry[@]}"
 if [[ "$2" == --bundle ]]; then
     test -s "${3%.json}.status.json"
     exit

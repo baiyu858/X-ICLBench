@@ -3,8 +3,7 @@ import json
 from pathlib import Path
 import numpy as np
 from scipy.spatial.transform import Rotation
-from shared_runtime.synchronized_parquet import SynchronizedParquet
-from video_writer import encoder_for
+from core.common.synchronized_parquet import SynchronizedParquet
 
 TCP=np.array([.151,0.,-.000244])
 CAMERAS={'cam_head':'video.mp4','cam_left_wrist':'video_left_wrist.mp4','cam_right_wrist':'video_right_wrist.mp4',
@@ -15,8 +14,8 @@ def arr(v):
     return np.asarray(v)
 
 class EpisodeRecorder:
-    def __init__(self,env,cfg,out,dt,arms=None):
-        from shared_runtime.tiled_video_capture import RGBVideoRecorder
+    def __init__(self,env,cfg,out,dt,arms=None,*,bounded_video_encoder=False):
+        from core.common.tiled_video_capture import RGBVideoRecorder
         self.env=env;self.out=Path(out);self.dt=dt;self.frames=0;self.time=0.;self.depths={};self.next_capture=1/30
         self.arms=arms;self.closed=False;self.summary={};self.step=0
         self.writer=SynchronizedParquet(out,{n:(640,480) for n in CAMERAS},
@@ -27,13 +26,22 @@ class EpisodeRecorder:
                                       episode_writer=self,all_cameras=True,include_third_person=True)
         self.camera_paths={name:camera.prim_path for name,camera in zip(env.camera_manager.camera_names[0],env.camera_manager.cameras[0])}
         self.camera_paths.update({n:'/World/'+n for n in ('cam_left_front','cam_right_front')})
-        from shared_runtime.native_x5 import robot_root
+        from core.common.native_x5 import robot_root
         self.arm_roots=[robot_root(key,env.scene_manager.stage) for key in env.robot_manager.robot_key]
         # warmup() captures frame zero itself; commit its modalities in the
         # callback just like later frames, with the post-warmup origin t=0.
-        self.recorder._imageio, encoder = encoder_for(Path(__file__).resolve().parents[2])
-        self.writer.metadata["video_encoder"] = encoder
+        if bounded_video_encoder:
+            from core.common.video_writer import encoder_for
+            task_root=Path(__import__('os').environ.get('XICLBENCH_TASK_ROOT',self.out.parents[2]))
+            self.recorder._imageio,encoder=encoder_for(task_root/'native')
+            self.writer.metadata['video_encoder']=encoder
         self.recorder.warmup(render_frames=10)
+        if (self.out/'clutter_distribution_check.json').exists():
+            # Preserve the existing initial frame without advancing simulation.
+            import cv2
+            frame=self.recorder._previous_frame
+            if frame is None or not cv2.imwrite(str(self.out/'hard_initial_preview.jpg'),cv2.cvtColor(frame,cv2.COLOR_RGB2BGR)):
+                raise RuntimeError('Cannot save Hard initial preview')
 
     def record_depth(self,name,depth):
         self.depths[name]=np.asarray(depth).copy()

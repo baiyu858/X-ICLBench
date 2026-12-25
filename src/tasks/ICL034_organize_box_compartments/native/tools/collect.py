@@ -11,9 +11,9 @@ import subprocess
 import sys
 import time
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 ATTEMPTS = ROOT / "reports/attempts"
-OUTPUT = ROOT / "datasets/clean_final"
+OUTPUT = ROOT / "datasets/clean_v1"
 STATE = ROOT / "reports/collection.json"
 MIN_GPU_MIB = 14_000
 HOST_HEADROOM_GIB = 24

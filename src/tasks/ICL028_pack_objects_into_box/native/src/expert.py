@@ -4,7 +4,7 @@ from types import SimpleNamespace
 import copy,itertools,json,traceback,hashlib
 import numpy as np
 from scipy.spatial.transform import Rotation
-from recording import EpisodeRecorder,TCP
+from core.common.episode_recorder import EpisodeRecorder,TCP
 from success import box_corners,evaluate,TARGETS
 from geometry import world_vertices
 from release_poses import release_bases,release_attitudes
@@ -26,13 +26,13 @@ def run(env,cfg,objects,state,manifest,out,dt,*,max_objects=5,replay_source=None
             'planner_backend':'official RobotManager cuRobo through shared_runtime.NativeCuroboBackend',
             'physics_attachments_used':False,'object_teleport_used':False,'completed_objects':[]}
     manager=env.robot_manager;manager.set_origin_endpose();manager.set_robot_init_state();env.reward_manager.init_state()
-    ep=SimpleNamespace(native_env=env,manager=manager,repo=Path(__file__).resolve().parents[2]/'runtime/RoboDojo',physics_dt=dt,
+    ep=SimpleNamespace(native_env=env,manager=manager,repo=Path(__file__).resolve().parents[1]/'runtime/RoboDojo',physics_dt=dt,
                        result=result,args=SimpleNamespace(output_dir=out),configs=OmegaConf.to_container(cfg.robot.robots,resolve=True),
                        pending_controls={},arms=[],stage=env.scene_manager.stage,step_count=0)
     ep.robots=[NativeJointView(k) for k in manager.robot_key]
     ep.arms=[NativeX5Arm(ep,i) for i in range(2)]
     models={o['label']:o for o in manifest['objects']}
-    grasp_specs={o['label']:o for o in json.loads((Path(__file__).resolve().parents[2]/'configs/task_spec.json').read_text())['objects']}
+    grasp_specs={o['label']:o for o in json.loads((Path(__file__).resolve().parents[1]/'configs/task_spec.json').read_text())['objects']}
     ep.native_objects={name:obj for name,obj in objects.items() if name!='pack_box'}
     homes=[a.robot.get_joint_positions()[a.arm].copy() for a in ep.arms]
     # The upstream X5 cuRobo sphere model omits link7/link8. Measure the

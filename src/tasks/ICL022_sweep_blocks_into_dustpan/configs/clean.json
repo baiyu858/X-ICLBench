@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "split": "clean",
+    "entry": "collection_tools/collect.py",
+    "runner": [],
+    "layout_sources": [
+      "assets/layouts/clean_action_roles.json",
+      "assets/layouts/hard/human_pan_hints.json",
+      "assets/layouts/human_pan_hints.json"
+    ]
+  }
+}

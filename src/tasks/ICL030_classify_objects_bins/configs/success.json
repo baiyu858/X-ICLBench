@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "result_file": "result.json",
+    "success_field": "success",
+    "failure_reasons_field": "failure_reasons",
+    "eligibility_field": "expert_data_eligible",
+    "success_parameters_in_native_task_logic": true,
+    "native_parameters": {
+      "task_spec.json": {
+        "task_id": "ICL030",
+        "runtime_task_name": "icl030_classify_objects_bins",
+        "semantic_task_id": "classify_objects_bins",
+        "mapping": {
+          "doll": "basket0",
+          "pen": "basket1",
+          "watch": "basket2"
+        },
+        "bins": [
+          {
+            "label": "basket0",
+            "color": "white"
+          },
+          {
+            "label": "basket1",
+            "color": "blue"
+          },
+          {
+            "label": "basket2",
+            "color": "red"
+          }
+        ],
+        "object_counts": {
+          "doll": 3,
+          "pen": 2,
+          "watch": 2
+        },
+        "initially_sorted": "sampled_per_episode",
+        "instruction": "Put all dolls into the white basket, all pens into the blue basket, and all watches into the red basket, then open both grippers and return both arms to their initial configurations.",
+        "requires_container_support": false,
+        "mapping_authority": "user 2026-10-28: choose mapping freely; rings are watches, long items are pens; containers need no support",
+        "clean_target": 75,
+        "hard_target": 75,
+        "camera_profile": "shared_runtime.camera_profile",
+        "success_hold_s": 2.0,
+        "max_final_linear_speed_mps": 0.015,
+        "max_final_angular_speed_radps": 0.2,
+        "max_final_drift_m": 0.003,
+        "max_bin_translation_m": 0.01,
+        "initial_inventory_policy": {
+          "doll_in_bin": [
+            0,
+            1,
+            2
+          ],
+          "pen_in_bin": [
+            0,
+            1
+          ],
+          "watch_in_bin": [
+            0,
+            1
+          ],
+          "minimum_unsorted_per_category": 1,
+          "minimum_unsorted_objects": 3
+        }
+      }
+    }
+  }
+}

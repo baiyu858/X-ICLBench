@@ -12,7 +12,7 @@ from shared_runtime.five_camera_dataset import validate_dataset
 from shared_runtime import multi_camera_capture
 from video_spool import encode_camera, spool_path
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def validate_decoded_cameras(directory,result,expected_frames,fps=30,include_third_person=False):

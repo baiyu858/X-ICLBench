@@ -9,7 +9,7 @@ import pyarrow.parquet as pq
 from validate_clean import check, load
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT/'datasets/clean'
 CAMERA_NAMES = {'cam_head','cam_left_wrist','cam_right_wrist','cam_left_front','cam_right_front'}
 

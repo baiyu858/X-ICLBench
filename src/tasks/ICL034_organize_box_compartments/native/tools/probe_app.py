@@ -4,7 +4,7 @@ import sys
 from shared_runtime.gpu_identity import resolve_gpu_selection
 from shared_runtime.official_launch import launch_official_app
 
-root = Path(__file__).resolve().parents[2]
+root = Path(__file__).resolve().parents[1]
 repo = root / "runtime/RoboDojo"
 gpu = int(sys.argv[1])
 selection = resolve_gpu_selection(gpu)

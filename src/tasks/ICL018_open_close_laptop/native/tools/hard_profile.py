@@ -49,7 +49,7 @@ def check_motion_clearance(episode, trace, plan):
 
 def observed_clutter(reference):
     observations = [dict(item) for item in reference["clutter_observations"]]
-    evidence = Path(__file__).resolve().parents[2] / "reference/hard/depth_observations.json"
+    evidence = Path(__file__).resolve().parents[1] / "reference/hard/depth_observations.json"
     if not evidence.is_file():
         return observations
     paired = next((row for row in json.loads(evidence.read_text())
@@ -126,7 +126,7 @@ def align_clutter(plan, reference, bounds, camera):
         for item in items]
 
 
-def apply_profile(episode, reference, replay_source, retry):
+def apply_profile(episode, reference, replay_source, retry, *, revise_saved=False):
     env, stage = episode.native_env, episode.stage
     table_path = env.scene_manager._tables[0].prim_path
     low, high = world_bounds(stage,table_path)
@@ -135,6 +135,11 @@ def apply_profile(episode, reference, replay_source, retry):
         raise ValueError(f"Unexpected native tabletop height {top}")
     saved_path = replay_source / "hard_scene.json" if replay_source else None
     saved = json.loads(saved_path.read_text()) if saved_path and saved_path.is_file() else None
+    if revise_saved:
+        if not saved or saved["human_preview_id"] != reference["preview_id"]:
+            raise ValueError("Hard appearance source must match the paired human layout")
+        from hard_policy import revise_scene
+        revise_scene(saved)
     if saved:
         config = hard_scene.HardSceneConfig(**saved["config"])
         placement = saved["placement"]

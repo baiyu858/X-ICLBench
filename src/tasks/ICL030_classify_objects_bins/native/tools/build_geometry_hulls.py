@@ -9,7 +9,7 @@ import numpy as np
 from scipy.spatial import ConvexHull
 from pxr import Usd,UsdGeom
 
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path(__file__).resolve().parents[1]
 
 def main():
     manifest=json.loads((ROOT/'assets/asset_manifest.json').read_text());records={}
