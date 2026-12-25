@@ -1,0 +1,9 @@
+{
+  "profile": "icl030_analytic_container_pen_hull_final",
+  "solver_position_iteration_count": 32,
+  "solver_velocity_iteration_count": 8,
+  "container_collision_mode": "analytic_walls_final",
+  "pen_collision_approximation": "convexHull",
+  "scope": "task containers and task rigid bodies only",
+  "reason": "Use one convex hull of the existing native pen collision mesh instead of overlapping convex decomposition pieces; preserve native pen points, visual mesh and overall support geometry."
+}

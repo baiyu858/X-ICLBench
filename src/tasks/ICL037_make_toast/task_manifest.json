@@ -1,0 +1,45 @@
+{
+  "package_structure_version": 1,
+  "task": "ICL037_make_toast",
+  "task_id": "ICL037",
+  "task_name": "Make toast",
+  "purpose": "Place bread in the toaster, actuate the lever, and verify the finished toast state.",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "runner": {
+    "clean": [
+      "native/tools/episode.py",
+      "--gpu",
+      "{gpu}",
+      "--seed",
+      "{seed}",
+      "--output",
+      "{output}",
+      "--capture"
+    ],
+    "hard": [
+      "native/tools/episode.py",
+      "--gpu",
+      "{gpu}",
+      "--seed",
+      "{seed}",
+      "--hard-slot",
+      "{episode}",
+      "--hard-seed",
+      "{batch_seed}",
+      "--output",
+      "{output}",
+      "--capture"
+    ]
+  },
+  "required_files": [
+    "collection_tools/collect.py",
+    "configs/collection.json",
+    "native/tools/episode.py",
+    "task_manifest.json"
+  ],
+  "entry_note": "The episode entry is shared by clean and hard collection with slot-specific hard inputs.",
+  "source_origin": "local simulation implementation for ICL037_make_toast"
+}

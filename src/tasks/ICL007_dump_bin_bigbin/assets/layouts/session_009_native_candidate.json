@@ -1,0 +1,223 @@
+{
+  "session_id": "session_009",
+  "seed": 70009,
+  "profile": "clean",
+  "human_layouts_sha256": "1027834141a32ba213ae178af2f49929300c36a3e128680726eec181ba07f191",
+  "status": "candidate_requires_physx_and_reachability",
+  "variant": {
+    "material": "red_liquid",
+    "target_opening_diameter_m": null,
+    "completion_ratio": null
+  },
+  "native_layout": {
+    "Rigid": {
+      "icl007_ivory_bowl": [
+        {
+          "category": "icl007_ivory_bowl",
+          "category_idx": 0,
+          "group": null,
+          "xlim": [
+            -0.19771851362823778,
+            -0.19771851362823778
+          ],
+          "ylim": [
+            -0.1678241248625403,
+            -0.1678241248625403
+          ],
+          "zlim": null,
+          "qpos": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotate_deg": 0,
+          "rotate_rand": false,
+          "relative_plane": "Table",
+          "place_tag": null,
+          "margin": 0.005,
+          "check_mode": "bbox",
+          "need_check_stable": true,
+          "label": "bottle",
+          "default_pos": [
+            -0.19771851362823778,
+            -0.1678241248625403,
+            0.795
+          ],
+          "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "physics": {
+            "mass": 0.22,
+            "friction": 0.18,
+            "type": "rigid",
+            "size": [
+              0.16,
+              0.16,
+              0.06
+            ]
+          },
+          "visual": {}
+        }
+      ],
+      "icl007_green_bowl": [
+        {
+          "category": "icl007_green_bowl",
+          "category_idx": 0,
+          "group": null,
+          "xlim": [
+            0.27808447626439703,
+            0.27808447626439703
+          ],
+          "ylim": [
+            0.17850170603935867,
+            0.17850170603935867
+          ],
+          "zlim": null,
+          "qpos": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotate_deg": 0,
+          "rotate_rand": false,
+          "relative_plane": "Table",
+          "place_tag": null,
+          "margin": 0.005,
+          "check_mode": "bbox",
+          "need_check_stable": true,
+          "label": "cup",
+          "default_pos": [
+            0.27808447626439703,
+            0.17850170603935867,
+            0.795
+          ],
+          "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "physics": {
+            "mass": 0.22,
+            "friction": 0.18,
+            "type": "rigid",
+            "size": [
+              0.16,
+              0.16,
+              0.06
+            ]
+          },
+          "visual": {}
+        }
+      ]
+    },
+    "Fluid": {
+      "icl007_liquid": [
+        {
+          "category": "icl007_liquid",
+          "category_idx": 0,
+          "group": null,
+          "xlim": [
+            0.0,
+            0.0
+          ],
+          "ylim": [
+            0.0,
+            0.0
+          ],
+          "zlim": [
+            0.0,
+            0.0
+          ],
+          "qpos": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotate_deg": 0,
+          "rotate_rand": false,
+          "relative_plane": "bottle",
+          "place_tag": null,
+          "margin": 0.005,
+          "check_mode": "enforce",
+          "need_check_stable": true,
+          "label": "wine",
+          "default_pos": [
+            -0.19771851362823778,
+            -0.1678241248625403,
+            0.795
+          ],
+          "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "physics": {
+            "type": "fluid",
+            "particle_system": {
+              "particle_contact_offset": 0.0025,
+              "contact_offset": 0.0025,
+              "rest_offset": 0.002,
+              "fluid_rest_offset": 0.0015,
+              "solid_rest_offset": 0.0015,
+              "max_velocity": 2,
+              "smoothing": false,
+              "anisotropy": false,
+              "isosurface": true
+            },
+            "particle_material": {
+              "adhesion": null,
+              "adhesion_offset_scale": null,
+              "cohesion": 0.005,
+              "particle_adhesion_scale": null,
+              "particle_friction_scale": null,
+              "drag": null,
+              "lift": null,
+              "friction": 0.1,
+              "damping": 0.99,
+              "gravity_scale": 1.0,
+              "viscosity": 0.0091,
+              "vorticity_confinement": null,
+              "surface_tension": 0.0074,
+              "density": null,
+              "cfl_coefficient": null
+            },
+            "interaction_with_object": true
+          },
+          "visual": {
+            "visible": true,
+            "visual_mdl_path": "${ROBODOJO_ASSET_ROOT}/Material/Fluid/Linen_Red.mdl",
+            "scale": [
+              1.0,
+              1.0,
+              0.35
+            ]
+          }
+        }
+      ]
+    },
+    "ProhibitedArea": []
+  }
+}

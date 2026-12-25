@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "policy": "task15_episode9to11_train50_eval25_shared",
+  "task_id": "ICL022",
+  "seed": 22022,
+  "pool_size": 15,
+  "catalog_sha256": "72d0ca7523fb403c8d31fa99ffe7abb2694a1f786d4b05cf797bf207d2113ad7",
+  "pools": {
+    "train": [
+      "button_green",
+      "button_yellow",
+      "carrot",
+      "coaster",
+      "green_long_pepper",
+      "green_pepper",
+      "lemon",
+      "mandarin",
+      "mango",
+      "peach",
+      "potato",
+      "pumpkin",
+      "starfruit",
+      "strawberry",
+      "xylophone"
+    ],
+    "eval": [
+      "button_green",
+      "button_yellow",
+      "gamepad",
+      "green_long_pepper",
+      "mandarin",
+      "mango",
+      "mouse",
+      "peach",
+      "pumpkin",
+      "scissors",
+      "stapler",
+      "starfruit",
+      "strawberry",
+      "toy_car",
+      "xylophone"
+    ]
+  },
+  "excluded_asset_ids": [],
+  "episode_ranges": {
+    "train": [
+      0,
+      49
+    ],
+    "eval": [
+      50,
+      74
+    ]
+  },
+  "pool_sha256": "d9c1fa397334a4aa7a9f156e6207e4aa2af105663a31540041f96386b2b8ff54"
+}

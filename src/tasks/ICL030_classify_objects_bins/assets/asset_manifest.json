@@ -1,0 +1,320 @@
+{
+  "task_id": "ICL030",
+  "source": "official RoboDojo classify_objects family",
+  "geometry_policy": "retain official visual/collision meshes; rigid approximation for doll/watch",
+  "assets": [
+    {
+      "kind": "Geometry",
+      "category": "basket",
+      "index": 2,
+      "usd": "assets/Object/RoboDojo/Geometry/basket/00002/object.usd",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Geometry/basket/00002/object.usdz",
+      "source_sha256": "437f8357aba77943b451b57e0848d91a8d77cd6a00af367111cde21beac6548e",
+      "rotation_xyz_deg": [
+        0,
+        0,
+        0
+      ],
+      "uniform_scale": 1.0,
+      "extents_m": [
+        0.25200000405311584,
+        0.1679999977350235,
+        0.07700000330805779
+      ],
+      "low_m": [
+        -0.12600000202655792,
+        -0.08399999886751175,
+        -0.03850000165402889
+      ],
+      "high_m": [
+        0.12600000202655792,
+        0.08399999886751175,
+        0.03850000165402889
+      ],
+      "colliders": [
+        {
+          "path": "/Object/Model/collision/model",
+          "approximation": "sdf"
+        }
+      ],
+      "license": "inherited_official_asset; not republished",
+      "status": "authored_pending_PhysX",
+      "usd_sha256": "41ccb5136c625d6d0e782cdd62336060fb6ce383e1c02f66f6f699e2b6e01830"
+    },
+    {
+      "kind": "Geometry",
+      "category": "basket",
+      "index": 3,
+      "usd": "assets/Object/RoboDojo/Geometry/basket/00003/object.usd",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Geometry/basket/00003/object.usdz",
+      "source_sha256": "90720dd68441a1ec4c43c2833e7bca2b4000753d3bd28885a2e958c1e83ef9fa",
+      "rotation_xyz_deg": [
+        0,
+        0,
+        0
+      ],
+      "uniform_scale": 1.0,
+      "extents_m": [
+        0.25200000405311584,
+        0.1679999977350235,
+        0.07700000330805779
+      ],
+      "low_m": [
+        -0.12600000202655792,
+        -0.08399999886751175,
+        -0.03850000165402889
+      ],
+      "high_m": [
+        0.12600000202655792,
+        0.08399999886751175,
+        0.03850000165402889
+      ],
+      "colliders": [
+        {
+          "path": "/Object/Model/collision/model",
+          "approximation": "sdf"
+        }
+      ],
+      "license": "inherited_official_asset; not republished",
+      "status": "authored_pending_PhysX",
+      "usd_sha256": "cfeacaa469c50b8b8a4f219321bc850d3a8cc3ef5fbe04745c234bfdc9b5b40e"
+    },
+    {
+      "kind": "Geometry",
+      "category": "basket",
+      "index": 4,
+      "usd": "assets/Object/RoboDojo/Geometry/basket/00004/object.usd",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Geometry/basket/00004/object.usdz",
+      "source_sha256": "8903f95dad09cee4387b6a51bb375aaa230f29afaed5c9b10534527540fc6ba3",
+      "rotation_xyz_deg": [
+        0,
+        0,
+        0
+      ],
+      "uniform_scale": 1.0,
+      "extents_m": [
+        0.25200000405311584,
+        0.1679999977350235,
+        0.07700000330805779
+      ],
+      "low_m": [
+        -0.12600000202655792,
+        -0.08399999886751175,
+        -0.03850000165402889
+      ],
+      "high_m": [
+        0.12600000202655792,
+        0.08399999886751175,
+        0.03850000165402889
+      ],
+      "colliders": [
+        {
+          "path": "/Object/Model/collision/model",
+          "approximation": "sdf"
+        }
+      ],
+      "license": "inherited_official_asset; not republished",
+      "status": "authored_pending_PhysX",
+      "usd_sha256": "8e82d54b9055a9cccf24f8575e22ab7468cb498d71f86cce7455673f8ae8633e"
+    },
+    {
+      "kind": "Rigid",
+      "category": "figurine",
+      "index": 0,
+      "usd": "assets/Object/RoboDojo/Rigid/figurine/00000/object.usd",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/figurine/00000/object.usdz",
+      "source_sha256": "f95df3387a6c71b6842bcb5ce7b8d17b090db1fca62b41bfe1686309846965f3",
+      "rotation_xyz_deg": [
+        90,
+        0,
+        90
+      ],
+      "uniform_scale": 0.8,
+      "extents_m": [
+        0.09600000226497654,
+        0.054045999855488545,
+        0.046333134864764446
+      ],
+      "low_m": [
+        -0.04800000113248827,
+        -0.027022999927744273,
+        -0.023166567432382223
+      ],
+      "high_m": [
+        0.04800000113248827,
+        0.027022999927744273,
+        0.023166567432382223
+      ],
+      "colliders": [
+        {
+          "path": "/Object/Model/collision/model",
+          "approximation": "convexDecomposition"
+        }
+      ],
+      "license": "inherited_official_asset; not republished",
+      "status": "authored_pending_PhysX",
+      "usd_sha256": "826310806aa0f7e6aa2a441a8d4e8a1e68296e5beb33b413cb3563d6d2688f98"
+    },
+    {
+      "kind": "Rigid",
+      "category": "pen",
+      "index": 0,
+      "usd": "assets/Object/RoboDojo/Rigid/pen/00000/object.usd",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/pen/00000/object.usdz",
+      "source_sha256": "6b557305841de9ea67ebccfb237cc0c69d55a6de806f0b12a3224f33f6ab6340",
+      "rotation_xyz_deg": [
+        0,
+        0,
+        0
+      ],
+      "uniform_scale": 1.0,
+      "extents_m": [
+        0.15809999406337738,
+        0.016200000420212746,
+        0.019700000062584877
+      ],
+      "low_m": [
+        -0.07904999703168869,
+        -0.008100000210106373,
+        -0.009850000031292439
+      ],
+      "high_m": [
+        0.07904999703168869,
+        0.008100000210106373,
+        0.009850000031292439
+      ],
+      "colliders": [
+        {
+          "path": "/Object/Model/collision/model",
+          "approximation": "convexDecomposition"
+        }
+      ],
+      "license": "inherited_official_asset; not republished",
+      "status": "authored_pending_PhysX",
+      "usd_sha256": "b15b53b7f1a841c56356993ec0cf485bee6cddd2d21a9f82dca98e2de10452f8"
+    },
+    {
+      "kind": "Rigid",
+      "category": "watch",
+      "index": 1,
+      "usd": "assets/Object/RoboDojo/Rigid/watch/00001/object.usd",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/watch/00001/object.usdz",
+      "source_sha256": "f3cc7b021c6770469985bdcd66d83d5485adf71fd6cca340e6a87548172309c8",
+      "rotation_xyz_deg": [
+        0,
+        90,
+        0
+      ],
+      "uniform_scale": 1.0,
+      "extents_m": [
+        0.056551819667220116,
+        0.056296456605196,
+        0.03436758555471897
+      ],
+      "low_m": [
+        -0.02827590983361006,
+        -0.028148228302598,
+        -0.017183792777359486
+      ],
+      "high_m": [
+        0.028275909833610058,
+        0.028148228302598,
+        0.017183792777359486
+      ],
+      "colliders": [
+        {
+          "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/second_hand/Circle_001",
+          "approximation": "convexDecomposition"
+        },
+        {
+          "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/hour_hand/Circle_004",
+          "approximation": "convexDecomposition"
+        },
+        {
+          "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/bracelet_002/Cube_014",
+          "approximation": "convexDecomposition"
+        },
+        {
+          "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/minute_hand/Circle_003",
+          "approximation": "convexDecomposition"
+        },
+        {
+          "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/bracelet_clasp_003/BezierCircle_004",
+          "approximation": "convexDecomposition"
+        },
+        {
+          "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/adjustment_knob/Cylinder_004",
+          "approximation": "convexDecomposition"
+        },
+        {
+          "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/casing/Circle_006",
+          "approximation": "convexDecomposition"
+        },
+        {
+          "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/clock_face/Circle",
+          "approximation": "convexDecomposition"
+        },
+        {
+          "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/bracelet_clasp_001/BezierCircle_003",
+          "approximation": "convexDecomposition"
+        },
+        {
+          "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/bracelet_clasp_004/Cylinder_003",
+          "approximation": "convexDecomposition"
+        },
+        {
+          "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/bracelet_clasp_002/BezierCircle_005",
+          "approximation": "convexDecomposition"
+        },
+        {
+          "path": "/Object/Model/Wristwatch_TISSOT_1853___PR100/bracelet_001/Cube_012",
+          "approximation": "convexDecomposition"
+        }
+      ],
+      "license": "inherited_official_asset; not republished",
+      "status": "authored_pending_PhysX",
+      "usd_sha256": "7e42f668dfd0eec8de221393554a0080e36eaff3dc2496556d906169f4aac18e"
+    },
+    {
+      "kind": "Rigid",
+      "category": "small_cube",
+      "index": 0,
+      "usd": "assets/Object/RoboDojo/Rigid/small_cube/00000/object.usd",
+      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/small_cube/00000/object.usdz",
+      "source_sha256": "980fed00f62b29bd1aebdb4e33be8e98fc1ad9dd89d6240c43b9e4324ecb965b",
+      "rotation_xyz_deg": [
+        0,
+        0,
+        0
+      ],
+      "uniform_scale": 1.0,
+      "extents_m": [
+        0.01924999989569187,
+        0.01924999989569187,
+        0.01924999989569187
+      ],
+      "low_m": [
+        -0.009624999947845936,
+        -0.009624999947845936,
+        -0.009624999947845936
+      ],
+      "high_m": [
+        0.009624999947845936,
+        0.009624999947845936,
+        0.009624999947845936
+      ],
+      "colliders": [
+        {
+          "path": "/Object/Model/visual/model",
+          "approximation": "convexDecomposition"
+        },
+        {
+          "path": "/Object/Model/collision/model",
+          "approximation": "convexDecomposition"
+        }
+      ],
+      "license": "inherited_official_asset; not republished",
+      "status": "authored_pending_PhysX"
+    }
+  ]
+}

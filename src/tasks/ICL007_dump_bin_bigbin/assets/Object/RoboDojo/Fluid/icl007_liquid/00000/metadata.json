@@ -1,0 +1,149 @@
+{
+  "uuid": "12d695f8-d81d-4bba-84c2-3116ac7f6dd1",
+  "geometry": {
+    "faces": 1280,
+    "vertices": 642,
+    "aligned_bbox": {
+      "vertices": [
+        [
+          -0.03,
+          -0.03,
+          -0.035
+        ],
+        [
+          -0.03,
+          -0.03,
+          0.035
+        ],
+        [
+          -0.03,
+          0.03,
+          -0.035
+        ],
+        [
+          -0.03,
+          0.03,
+          0.035
+        ],
+        [
+          0.03,
+          -0.03,
+          -0.035
+        ],
+        [
+          0.03,
+          -0.03,
+          0.035
+        ],
+        [
+          0.03,
+          0.03,
+          -0.035
+        ],
+        [
+          0.03,
+          0.03,
+          0.035
+        ]
+      ],
+      "extents": [
+        0.06,
+        0.06,
+        0.07
+      ]
+    },
+    "oriented_bbox": {
+      "vertices": [
+        [
+          -0.0372,
+          0.0199,
+          -0.035
+        ],
+        [
+          -0.0372,
+          0.0199,
+          0.035
+        ],
+        [
+          0.0199,
+          0.0372,
+          -0.035
+        ],
+        [
+          0.0199,
+          0.0372,
+          0.035
+        ],
+        [
+          -0.0199,
+          -0.0372,
+          -0.035
+        ],
+        [
+          -0.0199,
+          -0.0372,
+          0.035
+        ],
+        [
+          0.0372,
+          -0.0199,
+          -0.035
+        ],
+        [
+          0.0372,
+          -0.0199,
+          0.035
+        ]
+      ],
+      "extents": [
+        0.0745,
+        0.0745,
+        0.07
+      ]
+    },
+    "radius": 0.0461
+  },
+  "visual": {
+    "visible": true,
+    "visual_mdl_path": "$Robodojo_ASSETS/Material/Fluid/Linen_Blue.mdl",
+    "scale": [
+      0.9,
+      0.9,
+      1
+    ]
+  },
+  "physics": {
+    "type": "fluid",
+    "particle_system": {
+      "particle_contact_offset": 0.0025,
+      "contact_offset": 0.0025,
+      "rest_offset": 0.002,
+      "fluid_rest_offset": 0.0015,
+      "solid_rest_offset": 0.0015,
+      "max_velocity": 2,
+      "smoothing": false,
+      "anisotropy": false,
+      "isosurface": true
+    },
+    "particle_material": {
+      "adhesion": null,
+      "adhesion_offset_scale": null,
+      "cohesion": 0.005,
+      "particle_adhesion_scale": null,
+      "particle_friction_scale": null,
+      "drag": null,
+      "lift": null,
+      "friction": 0.1,
+      "damping": 0.99,
+      "gravity_scale": 1.0,
+      "viscosity": 0.0091,
+      "vorticity_confinement": null,
+      "surface_tension": 0.0074,
+      "density": null,
+      "cfl_coefficient": null
+    },
+    "interaction_with_object": true
+  },
+  "icl007_source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Fluid/wuliangye/00000/object.usdz",
+  "icl007_usd_sha256": "8c92c9732d26b05b0b202a41aa00fa78e01a5c392f71e268fd9e5174045f0195"
+}

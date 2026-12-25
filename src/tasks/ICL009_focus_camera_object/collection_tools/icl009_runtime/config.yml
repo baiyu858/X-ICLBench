@@ -1,0 +1,40 @@
+Rigid:
+  -
+    common:
+      xlim: [-0.20, 0.20]
+      ylim: [-0.30, 0.44]
+      rotate_rand: false
+      relative_plane: "Table"
+      margin: 0.01
+      check_mode: "none"
+      place_tag: "up"
+    category:
+      -
+        name: "icl009_camera_00002_colored"
+        index: [0]
+    select_mode:
+      nums: 1
+      mode: "unique"
+      label: ["toy_camera"]
+
+  -
+    common:
+      xlim: [-0.20, 0.20]
+      ylim: [-0.30, 0.44]
+      rotate_rand: false
+      relative_plane: "Table"
+      margin: 0.01
+      check_mode: "none"
+      place_tag: "up"
+    category:
+      -
+        name: "icl009_toy"
+        index: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+    select_mode:
+      nums: 1
+      mode: "unique"
+      label: ["target"]
+
+ProhibitedArea:
+  -
+    [-0.60, -0.55, 0.60, -0.35]

@@ -1,0 +1,35 @@
+{
+  "package_structure_version": 1,
+  "task": "ICL007_dump_bin_bigbin",
+  "task_id": "ICL007",
+  "task_name": "Dump blocks into a large bin",
+  "purpose": "Dump and settle blocks into the target bin with native contact checks.",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "runner": {
+    "clean": [
+      "native/tools/collect_clean.py",
+      "--gpus",
+      "{gpu}",
+      "--profile",
+      "clean"
+    ],
+    "hard": [
+      "native/tools/collect_clean.py",
+      "--gpus",
+      "{gpu}",
+      "--profile",
+      "hard"
+    ]
+  },
+  "required_files": [
+    "collection_tools/collect.py",
+    "configs/collection.json",
+    "native/tools/collect_clean.py",
+    "task_manifest.json"
+  ],
+  "entry_note": "The native collector uses the verified layout catalogs and writes accepted episodes under the selected output root.",
+  "source_origin": "local simulation implementation for ICL007_dump_bin_bigbin"
+}

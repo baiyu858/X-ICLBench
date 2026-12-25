@@ -1,0 +1,1213 @@
+{
+  "method": "shared_schedule_maximizing_within_tabletop_family_rgb_affinity",
+  "score": 15.254243442228622,
+  "batch_seed": 24574,
+  "schedule_sha256": "4d562b39f9757ccfba7d558dd5ba1475cb218daa19700e337da976c9f8bb346c",
+  "shared_color_counts": {
+    "red": 13,
+    "green": 13,
+    "blue": 12
+  },
+  "episodes": [
+    {
+      "session": "session_000",
+      "source_id": "be31eccd04a4c5b599c0",
+      "tabletop_family": "sage_woven",
+      "measured_table_rgb_srgb": [
+        0.7294117647058823,
+        0.7215686274509804,
+        0.7607843137254902
+      ],
+      "relative_chromatic_shift": [
+        -0.5397268697303271,
+        0.17674013622339718,
+        0.3625253912036265
+      ],
+      "shared_light": "blue"
+    },
+    {
+      "session": "session_001",
+      "source_id": "e60198b56700e504d228",
+      "tabletop_family": "sage_woven",
+      "measured_table_rgb_srgb": [
+        0.7294117647058823,
+        0.7215686274509804,
+        0.7568627450980392
+      ],
+      "relative_chromatic_shift": [
+        -0.5084058384670389,
+        0.20806116748668543,
+        0.29988332867705
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_002",
+      "source_id": "bbd8ed1e81ed925b5196",
+      "tabletop_family": "sage_woven",
+      "measured_table_rgb_srgb": [
+        0.7333333333333333,
+        0.7215686274509804,
+        0.7607843137254902
+      ],
+      "relative_chromatic_shift": [
+        -0.4747336195317157,
+        0.1442435111240925,
+        0.3300287661043218
+      ],
+      "shared_light": "red"
+    },
+    {
+      "session": "session_003",
+      "source_id": "6a2a8ec27e72f4b46666",
+      "tabletop_family": "sage_woven",
+      "measured_table_rgb_srgb": [
+        0.7333333333333333,
+        0.7254901960784313,
+        0.7647058823529411
+      ],
+      "relative_chromatic_shift": [
+        -0.5387425102575212,
+        0.17878130165899989,
+        0.3594998662952189
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_004",
+      "source_id": "ef2521557228f594b42a",
+      "tabletop_family": "sage_woven",
+      "measured_table_rgb_srgb": [
+        0.7333333333333333,
+        0.7254901960784313,
+        0.7607843137254902
+      ],
+      "relative_chromatic_shift": [
+        -0.5075825132852874,
+        0.20994129863123373,
+        0.29717987235075016
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_005",
+      "source_id": "b32cc9f6b04f98d93a9f",
+      "tabletop_family": "sage_woven",
+      "measured_table_rgb_srgb": [
+        0.7333333333333333,
+        0.7254901960784313,
+        0.7647058823529411
+      ],
+      "relative_chromatic_shift": [
+        -0.5387425102575212,
+        0.17878130165899989,
+        0.3594998662952189
+      ],
+      "shared_light": "green"
+    },
+    {
+      "session": "session_006",
+      "source_id": "128e130dbda68a972aca",
+      "tabletop_family": "sage_woven",
+      "measured_table_rgb_srgb": [
+        0.7333333333333333,
+        0.7254901960784313,
+        0.7647058823529411
+      ],
+      "relative_chromatic_shift": [
+        -0.5387425102575212,
+        0.17878130165899989,
+        0.3594998662952189
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_007",
+      "source_id": "273ce14064794d1d5948",
+      "tabletop_family": "sage_woven",
+      "measured_table_rgb_srgb": [
+        0.7764705882352941,
+        0.7137254901960784,
+        0.7372549019607844
+      ],
+      "relative_chromatic_shift": [
+        0.4747336195317157,
+        -0.1442435111240925,
+        -0.3309514507109277
+      ],
+      "shared_light": "green"
+    },
+    {
+      "session": "session_008",
+      "source_id": "3eaedffb84c411958286",
+      "tabletop_family": "sage_woven",
+      "measured_table_rgb_srgb": [
+        0.7803921568627451,
+        0.7137254901960784,
+        0.7411764705882353
+      ],
+      "relative_chromatic_shift": [
+        0.5036459578966933,
+        -0.2069274278492446,
+        -0.29717987235075016
+      ],
+      "shared_light": "red"
+    },
+    {
+      "session": "session_009",
+      "source_id": "b320f56c28b5bed320a8",
+      "tabletop_family": "sage_woven",
+      "measured_table_rgb_srgb": [
+        0.7803921568627451,
+        0.7137254901960784,
+        0.7372549019607844
+      ],
+      "relative_chromatic_shift": [
+        0.5357977895918026,
+        -0.1747755961541354,
+        -0.3614835357409706
+      ],
+      "shared_light": "red"
+    },
+    {
+      "session": "session_010",
+      "source_id": "a82c55f300de05febf97",
+      "tabletop_family": "sage_woven",
+      "measured_table_rgb_srgb": [
+        0.7843137254901961,
+        0.7137254901960784,
+        0.7411764705882353
+      ],
+      "relative_chromatic_shift": [
+        0.56440404060632,
+        -0.2373064692040587,
+        -0.3275589137055643
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_011",
+      "source_id": "ccfdee5a41424205e56c",
+      "tabletop_family": "sage_woven",
+      "measured_table_rgb_srgb": [
+        0.7803921568627451,
+        0.7137254901960784,
+        0.7372549019607844
+      ],
+      "relative_chromatic_shift": [
+        0.5357977895918026,
+        -0.1747755961541354,
+        -0.3614835357409706
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_012",
+      "source_id": "9f7e5a57b2e0ceecf502",
+      "tabletop_family": "sage_woven",
+      "measured_table_rgb_srgb": [
+        0.7843137254901961,
+        0.7137254901960784,
+        0.7372549019607844
+      ],
+      "relative_chromatic_shift": [
+        0.5965558723014303,
+        -0.20515463750894847,
+        -0.3918625770957837
+      ],
+      "shared_light": "blue"
+    },
+    {
+      "session": "session_013",
+      "source_id": "c77464c552a4b0f91c5d",
+      "tabletop_family": "sage_woven",
+      "measured_table_rgb_srgb": [
+        0.7803921568627451,
+        0.7098039215686275,
+        0.7333333333333333
+      ],
+      "relative_chromatic_shift": [
+        0.6015129519332111,
+        -0.20923599401217463,
+        -0.39273830022433887
+      ],
+      "shared_light": "red"
+    },
+    {
+      "session": "session_014",
+      "source_id": "af79846613e13d12aa2f",
+      "tabletop_family": "yellow_woven",
+      "measured_table_rgb_srgb": [
+        0.796078431372549,
+        0.6588235294117647,
+        0.5568627450980392
+      ],
+      "relative_chromatic_shift": [
+        -0.10239513229061087,
+        0.0,
+        0.1154445409006908
+      ],
+      "shared_light": "blue"
+    },
+    {
+      "session": "session_015",
+      "source_id": "c63da0114775b4dc9d0d",
+      "tabletop_family": "yellow_woven",
+      "measured_table_rgb_srgb": [
+        0.792156862745098,
+        0.6549019607843137,
+        0.5490196078431373
+      ],
+      "relative_chromatic_shift": [
+        -0.040102776549429245,
+        0.043530803997159466,
+        0.00962138116234922
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_016",
+      "source_id": "21caa26a618c294f3ab3",
+      "tabletop_family": "yellow_woven",
+      "measured_table_rgb_srgb": [
+        0.8,
+        0.6588235294117647,
+        0.5529411764705883
+      ],
+      "relative_chromatic_shift": [
+        0.0,
+        0.013049408610080445,
+        0.0
+      ],
+      "shared_light": "blue"
+    },
+    {
+      "session": "session_017",
+      "source_id": "129330d8fe5a3860777f",
+      "tabletop_family": "yellow_woven",
+      "measured_table_rgb_srgb": [
+        0.796078431372549,
+        0.6588235294117647,
+        0.5529411764705883
+      ],
+      "relative_chromatic_shift": [
+        -0.05956381578702011,
+        0.042831316503590754,
+        0.029781907893510307
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_018",
+      "source_id": "a74a77f1289cab95fa9c",
+      "tabletop_family": "yellow_woven",
+      "measured_table_rgb_srgb": [
+        0.8,
+        0.6588235294117647,
+        0.5529411764705883
+      ],
+      "relative_chromatic_shift": [
+        0.0,
+        0.013049408610080445,
+        0.0
+      ],
+      "shared_light": "red"
+    },
+    {
+      "session": "session_019",
+      "source_id": "9204de50536c3b53c277",
+      "tabletop_family": "yellow_woven",
+      "measured_table_rgb_srgb": [
+        0.8,
+        0.6627450980392157,
+        0.5607843137254902
+      ],
+      "relative_chromatic_shift": [
+        -0.12133015394880854,
+        -0.0003764631602817562,
+        0.13475602571917278
+      ],
+      "shared_light": "blue"
+    },
+    {
+      "session": "session_020",
+      "source_id": "1e5e5efc97091fe5f6a7",
+      "tabletop_family": "yellow_woven",
+      "measured_table_rgb_srgb": [
+        0.8,
+        0.6588235294117647,
+        0.5529411764705883
+      ],
+      "relative_chromatic_shift": [
+        0.0,
+        0.013049408610080445,
+        0.0
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_021",
+      "source_id": "e28764aa821f66bb38af",
+      "tabletop_family": "yellow_woven",
+      "measured_table_rgb_srgb": [
+        0.8588235294117647,
+        0.6509803921568628,
+        0.5254901960784314
+      ],
+      "relative_chromatic_shift": [
+        1.2412106267790375,
+        -0.2535204558654272,
+        -0.9746407623035297
+      ],
+      "shared_light": "red"
+    },
+    {
+      "session": "session_022",
+      "source_id": "251d6248840dc73e3969",
+      "tabletop_family": "yellow_woven",
+      "measured_table_rgb_srgb": [
+        0.8588235294117647,
+        0.6509803921568628,
+        0.5294117647058824
+      ],
+      "relative_chromatic_shift": [
+        1.1961501510971095,
+        -0.2985809315473552,
+        -0.8845198109396748
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_023",
+      "source_id": "31832c60c0f377afc100",
+      "tabletop_family": "yellow_woven",
+      "measured_table_rgb_srgb": [
+        0.8588235294117647,
+        0.6509803921568628,
+        0.5254901960784314
+      ],
+      "relative_chromatic_shift": [
+        1.2412106267790375,
+        -0.2535204558654272,
+        -0.9746407623035297
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_024",
+      "source_id": "bc5a863acb1c80bb9191",
+      "tabletop_family": "yellow_woven",
+      "measured_table_rgb_srgb": [
+        0.8588235294117647,
+        0.6509803921568628,
+        0.5254901960784314
+      ],
+      "relative_chromatic_shift": [
+        1.2412106267790375,
+        -0.2535204558654272,
+        -0.9746407623035297
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_025",
+      "source_id": "54fd0561579a5cb3ad32",
+      "tabletop_family": "warm_solid",
+      "measured_table_rgb_srgb": [
+        0.9803921568627451,
+        0.6980392156862745,
+        0.396078431372549
+      ],
+      "relative_chromatic_shift": [
+        0.1610047116166817,
+        0.0,
+        -0.01812795098353243
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_026",
+      "source_id": "e2c88bc31d9baa3540f1",
+      "tabletop_family": "warm_solid",
+      "measured_table_rgb_srgb": [
+        0.9803921568627451,
+        0.6980392156862745,
+        0.396078431372549
+      ],
+      "relative_chromatic_shift": [
+        0.1610047116166817,
+        0.0,
+        -0.01812795098353243
+      ],
+      "shared_light": "green"
+    },
+    {
+      "session": "session_027",
+      "source_id": "27f51d4e3c60908025d1",
+      "tabletop_family": "warm_solid",
+      "measured_table_rgb_srgb": [
+        0.9803921568627451,
+        0.6980392156862745,
+        0.396078431372549
+      ],
+      "relative_chromatic_shift": [
+        0.1610047116166817,
+        0.0,
+        -0.01812795098353243
+      ],
+      "shared_light": "green"
+    },
+    {
+      "session": "session_028",
+      "source_id": "0e9bc2708ff5436c2ca2",
+      "tabletop_family": "warm_solid",
+      "measured_table_rgb_srgb": [
+        0.9803921568627451,
+        0.6980392156862745,
+        0.396078431372549
+      ],
+      "relative_chromatic_shift": [
+        0.1610047116166817,
+        0.0,
+        -0.01812795098353243
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_029",
+      "source_id": "95e87ef68343e7bfa4e8",
+      "tabletop_family": "warm_solid",
+      "measured_table_rgb_srgb": [
+        0.9803921568627451,
+        0.7098039215686275,
+        0.4
+      ],
+      "relative_chromatic_shift": [
+        0.0,
+        0.14287676063314925,
+        0.0
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_030",
+      "source_id": "c8479d5c105ad78ffad5",
+      "tabletop_family": "warm_solid",
+      "measured_table_rgb_srgb": [
+        0.9803921568627451,
+        0.7176470588235294,
+        0.403921568627451
+      ],
+      "relative_chromatic_shift": [
+        -0.12572906982399878,
+        0.21694990127451827,
+        0.05165592918263078
+      ],
+      "shared_light": "green"
+    },
+    {
+      "session": "session_031",
+      "source_id": "e47abc83363c6050cf17",
+      "tabletop_family": "warm_solid",
+      "measured_table_rgb_srgb": [
+        0.9803921568627451,
+        0.7098039215686275,
+        0.4
+      ],
+      "relative_chromatic_shift": [
+        0.0,
+        0.14287676063314925,
+        0.0
+      ],
+      "shared_light": "red"
+    },
+    {
+      "session": "session_032",
+      "source_id": "f2d5ad90b0fd967100a0",
+      "tabletop_family": "warm_solid",
+      "measured_table_rgb_srgb": [
+        0.9803921568627451,
+        0.7098039215686275,
+        0.4
+      ],
+      "relative_chromatic_shift": [
+        0.0,
+        0.14287676063314925,
+        0.0
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_033",
+      "source_id": "3a079f6c4e5d59484bea",
+      "tabletop_family": "warm_solid",
+      "measured_table_rgb_srgb": [
+        0.9803921568627451,
+        0.7098039215686275,
+        0.396078431372549
+      ],
+      "relative_chromatic_shift": [
+        0.05971088753340504,
+        0.2025876481665543,
+        -0.11942177506680908
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_034",
+      "source_id": "8c61b7e28a851e616243",
+      "tabletop_family": "warm_solid",
+      "measured_table_rgb_srgb": [
+        0.9803921568627451,
+        0.7098039215686275,
+        0.4
+      ],
+      "relative_chromatic_shift": [
+        0.0,
+        0.14287676063314925,
+        0.0
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_035",
+      "source_id": "f03ebc418a7888c1dd7e",
+      "tabletop_family": "warm_solid",
+      "measured_table_rgb_srgb": [
+        0.9803921568627451,
+        0.7098039215686275,
+        0.4
+      ],
+      "relative_chromatic_shift": [
+        0.0,
+        0.14287676063314925,
+        0.0
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_036",
+      "source_id": "de9a00e85ced89a2765d",
+      "tabletop_family": "warm_solid",
+      "measured_table_rgb_srgb": [
+        0.9803921568627451,
+        0.7058823529411765,
+        0.41568627450980394
+      ],
+      "relative_chromatic_shift": [
+        -0.1995521239526096,
+        -0.1574059156033753,
+        0.4998348001891382
+      ],
+      "shared_light": "green"
+    },
+    {
+      "session": "session_037",
+      "source_id": "c5a01cbbfbfdd9f0fe8b",
+      "tabletop_family": "warm_solid",
+      "measured_table_rgb_srgb": [
+        0.9803921568627451,
+        0.7058823529411765,
+        0.41568627450980394
+      ],
+      "relative_chromatic_shift": [
+        -0.1995521239526096,
+        -0.1574059156033753,
+        0.4998348001891382
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_038",
+      "source_id": "9c86fa6db6c66e6a4a59",
+      "tabletop_family": "warm_solid",
+      "measured_table_rgb_srgb": [
+        0.9803921568627451,
+        0.7098039215686275,
+        0.4196078431372549
+      ],
+      "relative_chromatic_shift": [
+        -0.29003649198566794,
+        -0.1471597313525187,
+        0.5800729839713339
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_039",
+      "source_id": "d02493f733a8fedb2b92",
+      "tabletop_family": "warm_solid",
+      "measured_table_rgb_srgb": [
+        0.9803921568627451,
+        0.7058823529411765,
+        0.41568627450980394
+      ],
+      "relative_chromatic_shift": [
+        -0.1995521239526096,
+        -0.1574059156033753,
+        0.4998348001891382
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_040",
+      "source_id": "f08ae0c5dc45e514e123",
+      "tabletop_family": "blue_solid",
+      "measured_table_rgb_srgb": [
+        0.4588235294117647,
+        0.6745098039215687,
+        0.8313725490196079
+      ],
+      "relative_chromatic_shift": [
+        -0.10315987476253023,
+        0.0515799373812641,
+        0.0515799373812641
+      ],
+      "shared_light": "green"
+    },
+    {
+      "session": "session_041",
+      "source_id": "a77a5594e2a04f1ca975",
+      "tabletop_family": "blue_solid",
+      "measured_table_rgb_srgb": [
+        0.45098039215686275,
+        0.6705882352941176,
+        0.8274509803921568
+      ],
+      "relative_chromatic_shift": [
+        -0.2481571557460003,
+        0.11405331319256967,
+        0.1341038425534286
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_042",
+      "source_id": "2981c843129acb10a5d7",
+      "tabletop_family": "blue_solid",
+      "measured_table_rgb_srgb": [
+        0.4627450980392157,
+        0.6745098039215687,
+        0.8313725490196079
+      ],
+      "relative_chromatic_shift": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shared_light": "blue"
+    },
+    {
+      "session": "session_043",
+      "source_id": "79a611025100667acca8",
+      "tabletop_family": "blue_solid",
+      "measured_table_rgb_srgb": [
+        0.4627450980392157,
+        0.6745098039215687,
+        0.8313725490196079
+      ],
+      "relative_chromatic_shift": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_044",
+      "source_id": "d37dbe49f8b2575991a2",
+      "tabletop_family": "blue_solid",
+      "measured_table_rgb_srgb": [
+        0.4627450980392157,
+        0.6745098039215687,
+        0.8313725490196079
+      ],
+      "relative_chromatic_shift": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shared_light": "blue"
+    },
+    {
+      "session": "session_045",
+      "source_id": "4aa9045bd448d2475083",
+      "tabletop_family": "blue_solid",
+      "measured_table_rgb_srgb": [
+        0.4627450980392157,
+        0.6705882352941176,
+        0.8235294117647058
+      ],
+      "relative_chromatic_shift": [
+        0.09278584403234631,
+        -0.01323088889116919,
+        -0.07955495514117915
+      ],
+      "shared_light": "red"
+    },
+    {
+      "session": "session_046",
+      "source_id": "22fbb4dbf47a28bdb050",
+      "tabletop_family": "blue_solid",
+      "measured_table_rgb_srgb": [
+        0.4666666666666667,
+        0.6705882352941176,
+        0.8274509803921568
+      ],
+      "relative_chromatic_shift": [
+        0.1662836290816276,
+        -0.09316707922124477,
+        -0.07311654986038484
+      ],
+      "shared_light": "green"
+    },
+    {
+      "session": "session_047",
+      "source_id": "6d3735d5d939800db001",
+      "tabletop_family": "blue_solid",
+      "measured_table_rgb_srgb": [
+        0.4627450980392157,
+        0.6745098039215687,
+        0.8313725490196079
+      ],
+      "relative_chromatic_shift": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_048",
+      "source_id": "63777d8e7f41132abc12",
+      "tabletop_family": "blue_solid",
+      "measured_table_rgb_srgb": [
+        0.47058823529411764,
+        0.6705882352941176,
+        0.8313725490196079
+      ],
+      "relative_chromatic_shift": [
+        0.2390615572336703,
+        -0.17253914507859341,
+        -0.06652241215507791
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_049",
+      "source_id": "b309cd8696b771c77e06",
+      "tabletop_family": "blue_solid",
+      "measured_table_rgb_srgb": [
+        0.40784313725490196,
+        0.6901960784313725,
+        0.8352941176470589
+      ],
+      "relative_chromatic_shift": [
+        -1.5,
+        1.0155567923410709,
+        0.6831272071176892
+      ],
+      "shared_light": "green"
+    },
+    {
+      "session": "session_050",
+      "source_id": "307a4947dad6406fcf05",
+      "tabletop_family": "blue_solid",
+      "measured_table_rgb_srgb": [
+        0.403921568627451,
+        0.6784313725490196,
+        0.8549019607843137
+      ],
+      "relative_chromatic_shift": [
+        -1.5,
+        0.7250974756824498,
+        1.1271278471870059
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_051",
+      "source_id": "1c87962712ab55767e7e",
+      "tabletop_family": "blue_solid",
+      "measured_table_rgb_srgb": [
+        0.40784313725490196,
+        0.6784313725490196,
+        0.8588235294117647
+      ],
+      "relative_chromatic_shift": [
+        -1.5,
+        0.6388030639300329,
+        1.1240455632057123
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_052",
+      "source_id": "944872c4defbd470f08b",
+      "tabletop_family": "purple_solid",
+      "measured_table_rgb_srgb": [
+        0.5686274509803921,
+        0.5411764705882353,
+        0.7843137254901961
+      ],
+      "relative_chromatic_shift": [
+        -0.33982242725533185,
+        0.03251450626359231,
+        0.30730792099174004
+      ],
+      "shared_light": "blue"
+    },
+    {
+      "session": "session_053",
+      "source_id": "2e78b007287f2f038ae5",
+      "tabletop_family": "purple_solid",
+      "measured_table_rgb_srgb": [
+        0.5686274509803921,
+        0.5411764705882353,
+        0.7843137254901961
+      ],
+      "relative_chromatic_shift": [
+        -0.33982242725533185,
+        0.03251450626359231,
+        0.30730792099174004
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_054",
+      "source_id": "df47e5c8ec17e3cd6df2",
+      "tabletop_family": "purple_solid",
+      "measured_table_rgb_srgb": [
+        0.5686274509803921,
+        0.5450980392156862,
+        0.7843137254901961
+      ],
+      "relative_chromatic_shift": [
+        -0.38358150588252526,
+        0.1200326635179822,
+        0.2635488423645466
+      ],
+      "shared_light": "blue"
+    },
+    {
+      "session": "session_055",
+      "source_id": "2a993a125ef87b445c29",
+      "tabletop_family": "purple_solid",
+      "measured_table_rgb_srgb": [
+        0.5725490196078431,
+        0.5450980392156862,
+        0.788235294117647
+      ],
+      "relative_chromatic_shift": [
+        -0.3305014024614038,
+        0.04815132534343029,
+        0.28235007711797755
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_056",
+      "source_id": "4e144324d198763cd1bd",
+      "tabletop_family": "purple_solid",
+      "measured_table_rgb_srgb": [
+        0.6274509803921569,
+        0.5333333333333333,
+        0.7686274509803922
+      ],
+      "relative_chromatic_shift": [
+        1.0643087992002864,
+        -0.6186064897245198,
+        -0.44570230947576756
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_057",
+      "source_id": "45a7c74c5d9d99635be3",
+      "tabletop_family": "purple_solid",
+      "measured_table_rgb_srgb": [
+        0.6313725490196078,
+        0.5333333333333333,
+        0.7686274509803922
+      ],
+      "relative_chromatic_shift": [
+        1.139830614359514,
+        -0.6563673973041291,
+        -0.4834632170553768
+      ],
+      "shared_light": "red"
+    },
+    {
+      "session": "session_058",
+      "source_id": "33f26be055b87d3ec8e0",
+      "tabletop_family": "purple_solid",
+      "measured_table_rgb_srgb": [
+        0.6352941176470588,
+        0.5333333333333333,
+        0.7686274509803922
+      ],
+      "relative_chromatic_shift": [
+        1.2148847991827976,
+        -0.6938944897157739,
+        -0.5209903094670216
+      ],
+      "shared_light": "red"
+    },
+    {
+      "session": "session_059",
+      "source_id": "0d59989cb0b0aef2bd21",
+      "tabletop_family": "purple_solid",
+      "measured_table_rgb_srgb": [
+        0.5803921568627451,
+        0.5411764705882353,
+        0.7725490196078432
+      ],
+      "relative_chromatic_shift": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_060",
+      "source_id": "9a2163e5cb0ca4213319",
+      "tabletop_family": "purple_solid",
+      "measured_table_rgb_srgb": [
+        0.5803921568627451,
+        0.5411764705882353,
+        0.7725490196078432
+      ],
+      "relative_chromatic_shift": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_061",
+      "source_id": "31fb758c8098d60076f5",
+      "tabletop_family": "purple_solid",
+      "measured_table_rgb_srgb": [
+        0.5843137254901961,
+        0.5372549019607843,
+        0.7725490196078432
+      ],
+      "relative_chromatic_shift": [
+        0.12570196176829154,
+        -0.12896697478486904,
+        0.0032650130165815224
+      ],
+      "shared_light": "red"
+    },
+    {
+      "session": "session_062",
+      "source_id": "b3a4a4a77d93304dcc0f",
+      "tabletop_family": "purple_solid",
+      "measured_table_rgb_srgb": [
+        0.5843137254901961,
+        0.5411764705882353,
+        0.7725490196078432
+      ],
+      "relative_chromatic_shift": [
+        0.0816246325011407,
+        -0.04081231625056934,
+        -0.04081231625056934
+      ],
+      "shared_light": "blue"
+    },
+    {
+      "session": "session_063",
+      "source_id": "faf917b461620373886f",
+      "tabletop_family": "red_diamond",
+      "measured_table_rgb_srgb": [
+        0.7647058823529411,
+        0.5372549019607843,
+        0.6196078431372549
+      ],
+      "relative_chromatic_shift": [
+        0.0004198152225485454,
+        0.2963593875608936,
+        -0.1826078297950557
+      ],
+      "shared_light": "green"
+    },
+    {
+      "session": "session_064",
+      "source_id": "6c722a4ac1a169d615bb",
+      "tabletop_family": "red_diamond",
+      "measured_table_rgb_srgb": [
+        0.7568627450980392,
+        0.5058823529411764,
+        0.5882352941176471
+      ],
+      "relative_chromatic_shift": [
+        0.5550229732797703,
+        -0.05556748724718634,
+        -0.3852841130441946
+      ],
+      "shared_light": "blue"
+    },
+    {
+      "session": "session_065",
+      "source_id": "a4391f9778a4aa24790f",
+      "tabletop_family": "red_diamond",
+      "measured_table_rgb_srgb": [
+        0.7607843137254902,
+        0.5764705882352941,
+        0.6549019607843137
+      ],
+      "relative_chromatic_shift": [
+        -0.8246301201788865,
+        0.8457287330872774,
+        0.09307276007999955
+      ],
+      "shared_light": "green"
+    },
+    {
+      "session": "session_066",
+      "source_id": "ab979a6785e9f0aae1fe",
+      "tabletop_family": "red_diamond",
+      "measured_table_rgb_srgb": [
+        0.7568627450980392,
+        0.5372549019607843,
+        0.6235294117647059
+      ],
+      "relative_chromatic_shift": [
+        -0.1627796302985853,
+        0.32060302674632696,
+        -0.04365202345935424
+      ],
+      "shared_light": "green"
+    },
+    {
+      "session": "session_067",
+      "source_id": "29b9ee890bdced2c8c09",
+      "tabletop_family": "red_diamond",
+      "measured_table_rgb_srgb": [
+        0.7568627450980392,
+        0.4745098039215686,
+        0.5450980392156862
+      ],
+      "relative_chromatic_shift": [
+        1.4046182443736803,
+        -0.37000601187929555,
+        -0.9204408595059943
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_068",
+      "source_id": "f59ebe006f63af8b9a2c",
+      "tabletop_family": "red_diamond",
+      "measured_table_rgb_srgb": [
+        0.7568627450980392,
+        0.5019607843137255,
+        0.5686274509803921
+      ],
+      "relative_chromatic_shift": [
+        0.8076514103569602,
+        0.05556748724718634,
+        -0.7490475246157581
+      ],
+      "shared_light": "red"
+    },
+    {
+      "session": "session_069",
+      "source_id": "3d2e714cfd2e53c69df0",
+      "tabletop_family": "red_diamond",
+      "measured_table_rgb_srgb": [
+        0.7607843137254902,
+        0.5803921568627451,
+        0.6549019607843137
+      ],
+      "relative_chromatic_shift": [
+        -0.8657191322114859,
+        0.9279067571524762,
+        0.05198374804740018
+      ],
+      "shared_light": "green"
+    },
+    {
+      "session": "session_070",
+      "source_id": "b4b2fb8c83e0113a5f54",
+      "tabletop_family": "red_diamond",
+      "measured_table_rgb_srgb": [
+        0.7607843137254902,
+        0.5568627450980392,
+        0.6313725490196078
+      ],
+      "relative_chromatic_shift": [
+        -0.3931454134530236,
+        0.6480220002226765,
+        -0.14070521378126852
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_071",
+      "source_id": "c6d1f2751ed3d7c6700a",
+      "tabletop_family": "red_diamond",
+      "measured_table_rgb_srgb": [
+        0.7529411764705882,
+        0.5215686274509804,
+        0.6313725490196078
+      ],
+      "relative_chromatic_shift": [
+        -0.1219190176444537,
+        -0.08284510113166928,
+        0.3189354917645114
+      ],
+      "shared_light": "blue"
+    },
+    {
+      "session": "session_072",
+      "source_id": "139d93159d246a793ee7",
+      "tabletop_family": "red_diamond",
+      "measured_table_rgb_srgb": [
+        0.7529411764705882,
+        0.5176470588235295,
+        0.6235294117647059
+      ],
+      "relative_chromatic_shift": [
+        -0.0004198152225485454,
+        -0.09856781935308984,
+        0.21315900756402784
+      ],
+      "shared_light": "red"
+    },
+    {
+      "session": "session_073",
+      "source_id": "a48480a6be9a9766fb45",
+      "tabletop_family": "red_diamond",
+      "measured_table_rgb_srgb": [
+        0.7490196078431373,
+        0.49411764705882355,
+        0.6
+      ],
+      "relative_chromatic_shift": [
+        0.45135235750706065,
+        -0.3976696766915018,
+        0.0604886921728286
+      ],
+      "shared_light": "native"
+    },
+    {
+      "session": "session_074",
+      "source_id": "7d7ba16edd6ccf1e8a5f",
+      "tabletop_family": "red_diamond",
+      "measured_table_rgb_srgb": [
+        0.7529411764705882,
+        0.5058823529411764,
+        0.6078431372549019
+      ],
+      "relative_chromatic_shift": [
+        0.2933292970543228,
+        -0.2228099475252886,
+        0.04365202345935424
+      ],
+      "shared_light": "native"
+    }
+  ]
+}

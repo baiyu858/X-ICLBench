@@ -1,0 +1,41 @@
+{
+  "source": "${XICLBENCH_SHARED_ROOT}/task_packages/ICL060_put_bottles_into_dustbin/assets/usd/bottle_left.usda",
+  "cap_axis": "+Z",
+  "capped_center_local_z_m": 0.104,
+  "parts": {
+    "body": {
+      "path": "assets/Object/RoboDojo/Rigid/icl016_body/00000/object.usd",
+      "sha256": "0cf5337929a7d2dfe0f8c53a29883e9cf78bc72d9cc3553faf11b44b18a4c311",
+      "visible_bounds_m": [
+        [
+          -0.035000003362932804,
+          -0.035000003362932804,
+          -0.11000000414090157
+        ],
+        [
+          0.035000003362932804,
+          0.035000003362932804,
+          0.09537650240390896
+        ]
+      ],
+      "mass_kg": 0.048
+    },
+    "cap": {
+      "path": "assets/Object/RoboDojo/Rigid/icl016_cap/00000/object.usd",
+      "sha256": "2cd71433faabb7dca0f9f7a8cbf68dac43e67403e68bac0e9eb9d001e1ffc3c0",
+      "visible_bounds_m": [
+        [
+          -0.01760349646305442,
+          -0.017640314751783015,
+          -0.008944525785845522
+        ],
+        [
+          0.017635018630318345,
+          0.017609605939632657,
+          0.006000004140901571
+        ]
+      ],
+      "mass_kg": 0.006
+    }
+  }
+}

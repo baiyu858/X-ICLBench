@@ -1,0 +1,5653 @@
+{
+  "root": "${XICLBENCH_DATA_ROOT}",
+  "scanned_at": 1795702928.2210608,
+  "tasks": [
+    {
+      "key": "ICL022",
+      "id": "ICL022",
+      "name": "sweep_blocks_into_dustpan",
+      "title": "sweep blocks into dustpan",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "sessions": 150,
+      "videos": 150,
+      "suites": {
+        "clean": 75,
+        "hard": 75
+      },
+      "sources": {
+        "real": 150
+      },
+      "groups": {
+        "real": {
+          "clean": 75,
+          "hard": 75
+        }
+      }
+    }
+  ],
+  "sessions": [
+    {
+      "id": "d44d78d0e917d315a644",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_000",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_000",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_000/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793008409.3018725,
+      "frames": 163,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "a17835c6836f9815a1b2056a",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 10.807445526123047,
+          "bytes": 2366411,
+          "version": "01b9e1c98c98269aa9e14774",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_000/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_000/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "03a920fd65b118744b71",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_001",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_001",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_001/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793008574.8602269,
+      "frames": 139,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "b0512160209e44a238e0398c",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.206396341323853,
+          "bytes": 2028449,
+          "version": "d9e5b3cdc3ac155772b479d5",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_001/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_001/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "c671559b3b6e0a6768fc",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_002",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_002",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_002/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793008591.3560054,
+      "frames": 125,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "df163e3efd5979bcf48083da",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 8.27239990234375,
+          "bytes": 1717554,
+          "version": "65e8b31b961eedeee0f413c6",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_002/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_002/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "45c5c2113c1a72a520d5",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_003",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_003",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_003/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793008605.2330465,
+      "frames": 156,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "8c2545d7250dfbb19865cf96",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 10.340362548828125,
+          "bytes": 2194225,
+          "version": "358e2f31362214b3f1b6e0f0",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_003/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_003/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "1322fc88f38fe5748b48",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_004",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_004",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_004/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793008627.8634884,
+      "frames": 170,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "3247cc521b5a2e7265d2c227",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 11.274266004562378,
+          "bytes": 2370404,
+          "version": "23748e791b1646c4d6ce0496",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_004/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_004/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "fc2de94cad4d6c0d87b9",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_005",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_005",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_005/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793008646.2639258,
+      "frames": 119,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "f0d1cd0c05f123d1c0033299",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 7.872204303741455,
+          "bytes": 1708003,
+          "version": "14e6be1e7ae4b0d942f622f5",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_005/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_005/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "5731bfdd8198653bc80c",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_006",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_006",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_006/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793008682.8566422,
+      "frames": 126,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "8eae41aff04f200199b8dc5c",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 8.339073181152344,
+          "bytes": 1863761,
+          "version": "2ac57623f71f8542fcb31f4e",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_006/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_006/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "d426092953a52057dd37",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_007",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_007",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_007/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793008696.5474882,
+      "frames": 149,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "81849db170c976719697979b",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.873483419418335,
+          "bytes": 2184387,
+          "version": "709b1a2b7356606d5653654e",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_007/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_007/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "1a57442f7333bcd2aa81",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_008",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_008",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_008/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793003903.018793,
+      "frames": 140,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "097ef6369899a68d70e53718",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.273524522781372,
+          "bytes": 2049515,
+          "version": "5e204d05371690b946a3ea69",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_008/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_008/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "c8b30c48da6dd004951b",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_009",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_009",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_009/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793003918.4987295,
+      "frames": 110,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "a7368267707f425511bda8cf",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 7.272091865539551,
+          "bytes": 1688754,
+          "version": "af446f4862fd1255f71be21e",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_009/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_009/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "3412b312ee72ca8c0eaf",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_010",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_010",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_010/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793003933.6381497,
+      "frames": 168,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "60646a8c6e898084657b3c69",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 11.141527652740479,
+          "bytes": 2551717,
+          "version": "30fc44a382b5af00836d4cd0",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_010/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_010/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "a2dfb21d0dd22c6b08ae",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_011",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_011",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_011/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793003952.742945,
+      "frames": 119,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "a5776dd3fd941ffa577005d6",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 7.872546195983887,
+          "bytes": 1872118,
+          "version": "9d2b186e4efebacf57918bdd",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_011/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_011/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "ccb60b823b4390b0f381",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_012",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_012",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_012/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793008783.052893,
+      "frames": 154,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "8e55ca585b2e69a05c2cdf8f",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 10.206965208053589,
+          "bytes": 2323628,
+          "version": "4122cc4a45ff2e01e66e34fd",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_012/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_012/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "965368a8528c96bd7b42",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_013",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_013",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_013/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793003988.0034063,
+      "frames": 107,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "22ace02ac1c7d87fc441b262",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 7.072017192840576,
+          "bytes": 1637572,
+          "version": "af99ccfd6137da3f1d4fb752",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_013/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_013/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "daaaf411e9e4df1c63df",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_014",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_014",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_014/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004000.732231,
+      "frames": 131,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "dace22ccb5f6491d0c615d09",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 8.67308521270752,
+          "bytes": 2001738,
+          "version": "f5dfe2f5472b65ce951621ed",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_014/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_014/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "0e6ab051b0c8bcaa5050",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_015",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_015",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_015/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004029.7551546,
+      "frames": 130,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "9f32ec32b663aee028723d84",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 8.606372117996216,
+          "bytes": 1954689,
+          "version": "bee8f4203d00c33be5fc9ad5",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_015/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_015/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "5bac65d302105f6b674e",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_016",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_016",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_016/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004170.148271,
+      "frames": 116,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "091396917eefd251129ca823",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 7.672621250152588,
+          "bytes": 1862646,
+          "version": "326c843212bba907bbcc73be",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_016/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_016/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "936b2f1251fab93db2ad",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_017",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_017",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_017/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004199.3957937,
+      "frames": 91,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "1aa060090d08298ac08d2eeb",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.003570556640625,
+          "bytes": 1397157,
+          "version": "5fcff33f701555cda0fbb113",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_017/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "641334986c05caf219ed",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_018",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_018",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_018/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793008861.0235627,
+      "frames": 147,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "4decdf2b2fce0e35623a66d0",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.740212440490723,
+          "bytes": 2159886,
+          "version": "73bd0df603aae2afb1cc5f2a",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_018/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_018/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "8a07bde3cf62c0514b0d",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_019",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_019",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_019/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004227.9818964,
+      "frames": 85,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "e90a79f1abc7d3a8a59faba5",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.603338003158569,
+          "bytes": 1362462,
+          "version": "75e2dc2410527c0dec5eccc9",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_019/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "828f0f84276ffd45fdfb",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_020",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_020",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_020/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004260.1555557,
+      "frames": 119,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "29f1c837be82775c7cc58c07",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 7.8712146282196045,
+          "bytes": 1866434,
+          "version": "6fb4187b3a1e7f9a6dd46a51",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_020/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_020/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "49deecdbaaf699527a90",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_021",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_021",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_021/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004291.553905,
+      "frames": 140,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "0cf9697ce7e4c7a9b5bcf4cb",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.271998882293701,
+          "bytes": 2110943,
+          "version": "a2c5514af514b2da6cd0fc3f",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_021/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_021/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "833653e0c78c9e9dbd5d",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_022",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_022",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_022/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004304.3478096,
+      "frames": 125,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "44c301114c3a96a64403b2f7",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 8.27170181274414,
+          "bytes": 2001126,
+          "version": "245a0762cf1e430ce4f2853d",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_022/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_022/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "50928df7eb0fbb18f1f2",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_023",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_023",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_023/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793008934.5947397,
+      "frames": 184,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "bd672d8d65c67d1d27475da6",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 12.208581686019897,
+          "bytes": 2668167,
+          "version": "1dabe674a999055a122d5a89",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_023/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_023/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "33672b3bd062b878b4ff",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_024",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_024",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_024/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004333.737646,
+      "frames": 143,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "b8ba462211b0832ce7747db2",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.472346782684326,
+          "bytes": 2390760,
+          "version": "73bab8a28becebf027f2b8e4",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_024/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_024/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "0a070df95512607d1bc3",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_025",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_025",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_025/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004349.6157122,
+      "frames": 175,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "006d9c20b45db6bb1b785cc3",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 11.607571601867676,
+          "bytes": 2769560,
+          "version": "5705335c3039f0c9bf54774b",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_025/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_025/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "836fb871ee788c05ea4e",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_026",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_026",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_026/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793008971.1851978,
+      "frames": 185,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "04abf1435ace2fa00eeccbb2",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 12.275331974029541,
+          "bytes": 2673175,
+          "version": "cdd0c067cd307f44456e51b3",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_026/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_026/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "9b9511023bc03592bdc2",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_027",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_027",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_027/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004402.2321522,
+      "frames": 122,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "b2045106677f2071b132e7ac",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 8.071600675582886,
+          "bytes": 1945957,
+          "version": "d8d9b10f9c2182b2e07ef104",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_027/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_027/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "6309637211ff307e8440",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_028",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_028",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_028/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004416.6236966,
+      "frames": 113,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "b828ff02edb431ac93cda995",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 7.470998764038086,
+          "bytes": 1820094,
+          "version": "38a9dc6aa14eab83d6bb8486",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_028/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_028/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "1de380bfe4cc11957ac1",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_029",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_029",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_029/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793009013.3054035,
+      "frames": 150,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "d61dcc89c389a1c19dc8ac0a",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.939988136291504,
+          "bytes": 2312492,
+          "version": "9ee570373b61975cd1b21aa0",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_029/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_029/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "cfa70bceee4cfb6ce80b",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_030",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_030",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_030/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004449.347668,
+      "frames": 108,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "bb29ebf67b638f00d4e8c101",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 7.137906074523926,
+          "bytes": 1661259,
+          "version": "551d177063f126f3fdca94cb",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_030/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_030/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "801e4391e839f4943c81",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_031",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_031",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_031/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793009049.5193398,
+      "frames": 157,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "57da343e5c10d5d1631587d1",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 10.40703272819519,
+          "bytes": 2352378,
+          "version": "02691d51735aab3034b81f22",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_031/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_031/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "01e0ea99621c502afc0c",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_032",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_032",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_032/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004496.8730998,
+      "frames": 89,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "9be3c6b878ecc4b7adf262db",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.870432615280151,
+          "bytes": 1399543,
+          "version": "8801571e792b204a4c05b3d0",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_032/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "c330b608ab508c0eee46",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_033",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_033",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_033/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004510.866075,
+      "frames": 105,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "cde771b21416265cc963a8f8",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 6.937871217727661,
+          "bytes": 1662279,
+          "version": "5af6db3c0446757164ac5891",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_033/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_033/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "577241f7ac6f97cdd28b",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_034",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_034",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_034/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793009085.9373777,
+      "frames": 148,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "ecd07e7f7426312f6616097e",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.806870698928833,
+          "bytes": 2318263,
+          "version": "18cf777d3786569d9836f1ae",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_034/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_034/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "aa687eec7b382e546ba3",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_035",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_035",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_035/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004541.1548975,
+      "frames": 133,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "6c620dad668b9d3bdabe0547",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 8.805781602859497,
+          "bytes": 2032368,
+          "version": "104087cc5bf049a00953d635",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_035/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_035/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "da3a6bb9d6738618a55a",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_036",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_036",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_036/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004562.3340573,
+      "frames": 112,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "45ce2230dd9fc95cf49f122c",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 7.404873371124268,
+          "bytes": 1682086,
+          "version": "7206b5d3535c20cc67f6cf27",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_036/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_036/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "3369f8ba87e738493e51",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_037",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_037",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_037/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793009117.8700924,
+      "frames": 149,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "86598d4f0716b998f5efb991",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.873624801635742,
+          "bytes": 2286447,
+          "version": "33d93c1ea0256c2e6eb67691",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_037/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_037/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "7281fbc55a6e73b33022",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_038",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_038",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_038/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004595.457333,
+      "frames": 160,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "b54d8b41e5d1ba0f41b458bb",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 10.60702657699585,
+          "bytes": 2467197,
+          "version": "112ff04cb8c62b5aa39fbbdd",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_038/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_038/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "0bef18cd1b0b19c63c2f",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_039",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_039",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_039/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004613.1917143,
+      "frames": 121,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "4258fe0f421b41d2b8c26126",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 8.005139112472534,
+          "bytes": 1949328,
+          "version": "e4095d2a898f1052435d5270",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_039/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_039/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "53d23de968b0dcd4900b",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_040",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_040",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_040/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004628.5961154,
+      "frames": 133,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "e15a2f54bbf3f3ebb8ad3ba7",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 8.805963039398193,
+          "bytes": 2071458,
+          "version": "0f93e953aff3ad282f0c726d",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_040/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_040/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "3717b47a5b6ef69b5bec",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_041",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_041",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_041/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004643.2807786,
+      "frames": 141,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "6de80e0fd8b3d6e4848dff7e",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.33931016921997,
+          "bytes": 2130671,
+          "version": "6dd85300e8ee55836ce5d9cd",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_041/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_041/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "82adb41767acbb17d716",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_042",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_042",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_042/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004662.0645664,
+      "frames": 135,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "45c65e8a5f1180094ceb363e",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 8.939215660095215,
+          "bytes": 2057667,
+          "version": "5409b4beeffb82649202c14b",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_042/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_042/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "6afacc26b612251d0196",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_043",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_043",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_043/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793009151.4679606,
+      "frames": 139,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "dda5693e40eae3ff955c23fc",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.206323862075806,
+          "bytes": 2048920,
+          "version": "59324eac2633f4ab3e16fc9b",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_043/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_043/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "6ef12a1c5b2dd044d69c",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_044",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_044",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_044/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004698.8556972,
+      "frames": 149,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "3dbe37d1f11db9ffd48add0d",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.87311840057373,
+          "bytes": 2280124,
+          "version": "49fc4140012f94c2eb845398",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_044/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_044/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "27476d64328643dbc7b3",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_045",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_045",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_045/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004719.3200724,
+      "frames": 179,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "e6bdf0e5978b520a10d4a0c0",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 11.874531269073486,
+          "bytes": 2679397,
+          "version": "7c8f69c81b7dd01bddfb3ec5",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_045/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_045/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "f0d3fc456f25df4c9d09",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_046",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_046",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_046/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004742.7040179,
+      "frames": 125,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "09630cf39eea536a500465b9",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 8.27218222618103,
+          "bytes": 1949133,
+          "version": "3cff0dff60ce728defb2e71b",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_046/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_046/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "c9ede2ddfcb244f62c85",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_047",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_047",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_047/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004776.8906255,
+      "frames": 152,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "c96ecc9400088773e3cf913a",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 10.07352590560913,
+          "bytes": 2289187,
+          "version": "221a83389f0322c8af711a20",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_047/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_047/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "3164f3426073739ba599",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_048",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_048",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_048/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004795.2410507,
+      "frames": 148,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "b83dfea94b6d27f1a1dbb65d",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.8064603805542,
+          "bytes": 2191097,
+          "version": "7027ec1625b546c77fd18057",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_048/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_048/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "a87199c5f3818712620f",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_049",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_049",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_049/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004816.962921,
+      "frames": 126,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "8e3c069b7a203d4242022778",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 8.339020729064941,
+          "bytes": 1937346,
+          "version": "be141cb338edc0054ef3a86c",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_049/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_049/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "fea966f376623774ddaf",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_050",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_050",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_050/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004830.3794713,
+      "frames": 149,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "48337db46afb5347a252e241",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.873137950897217,
+          "bytes": 2255710,
+          "version": "6e9f734ab02b63bfee41e2de",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_050/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_050/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "9c25077b824a02fe726a",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_051",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_051",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_051/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004848.524221,
+      "frames": 212,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "3cca212860d431be7fb838a9",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 3,
+          "duration": 14.076014280319214,
+          "bytes": 3018383,
+          "version": "295d2058adb68ea144a9b399",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_051/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_051/head/chunk_001.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_051/head/chunk_002.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "a6d8d07a6c0496ab30e4",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_052",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_052",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_052/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793009181.9535882,
+      "frames": 151,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "cf7725e04bb7eb300c6b937b",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 10.00713324546814,
+          "bytes": 2204033,
+          "version": "a08c175e749ed600104c878a",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_052/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_052/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "9b48cd8e344dd553798d",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_053",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_053",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_053/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004900.9592981,
+      "frames": 148,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "32f4841aad80d0aeab795d74",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.806408405303955,
+          "bytes": 2257503,
+          "version": "7d99e194ee8a47e8793c2445",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_053/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_053/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "ba0611a7e707105e1cf9",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_054",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_054",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_054/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004920.5092447,
+      "frames": 198,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "49a599f5053fc6087b61f126",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 13.142127275466919,
+          "bytes": 2964881,
+          "version": "339e72f091aeb83ba2c64c30",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_054/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_054/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "7745674c985adfb6ba4f",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_055",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_055",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_055/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004945.3008757,
+      "frames": 134,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "eb670244b56192d281982592",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 8.872669458389282,
+          "bytes": 2012338,
+          "version": "31f2adc09478e8c48d14a8ec",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_055/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_055/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "7fbb79c4e87d33bbc414",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_056",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_056",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_056/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004961.8111289,
+      "frames": 127,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "acde9412632be8e1eaf7ccbf",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 8.40565013885498,
+          "bytes": 1954637,
+          "version": "122abbf3b46b8520e4e65bf1",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_056/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_056/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "5b7549f94e35a9a2b6fd",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_057",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_057",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_057/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004977.9404974,
+      "frames": 149,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "fc8c57222be6414e6371aac2",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.873540163040161,
+          "bytes": 2203624,
+          "version": "0d6b6f46402467b27ed1abb0",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_057/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_057/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "d1799a5398846e440e43",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_058",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_058",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_058/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793004999.2561243,
+      "frames": 142,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "587fe969dae9f1ed8f943cda",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.406580686569214,
+          "bytes": 2117033,
+          "version": "3e9e314c198e595df77bcd4e",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_058/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_058/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "c356709ef35625fd8913",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_059",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_059",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_059/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793005018.4135773,
+      "frames": 140,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "24be1180ccd378bec8a8eb82",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.273049116134644,
+          "bytes": 2134341,
+          "version": "672de3f77c3afcba8a29fd33",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_059/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_059/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "c9a79c2da9c8f03fff3b",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_060",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_060",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_060/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793005037.7218475,
+      "frames": 116,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "d953d8acd88fc4bbd52d587f",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 7.671890020370483,
+          "bytes": 1789292,
+          "version": "b06d8f9e086b08476246b511",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_060/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_060/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "fabe823031e02a392854",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_061",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_061",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_061/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793005053.0023935,
+      "frames": 131,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "63f920bd7d06d571d0b02b99",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 8.67255449295044,
+          "bytes": 1999917,
+          "version": "ab6caa5659644a0cd885de82",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_061/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_061/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "0904a9d698f50045c0b0",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_062",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_062",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_062/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793005082.253842,
+      "frames": 190,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "11553bb12c1d3653a4bdfc24",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 12.60887598991394,
+          "bytes": 2829592,
+          "version": "4f63ecc1d68f096c914d5f93",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_062/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_062/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "e7567d261bafa61269b8",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_063",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_063",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_063/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793005096.7877793,
+      "frames": 140,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "e2098d0804e8fad9623e61e7",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.273180484771729,
+          "bytes": 2076451,
+          "version": "232d8ce1b24a0c339a35194f",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_063/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_063/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "4ce7edf7617ae1785d11",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_064",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_064",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_064/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793005125.935308,
+      "frames": 147,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "4610c0280640a65587f23b6d",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.740119457244873,
+          "bytes": 2249070,
+          "version": "891ff6e5fdbfe18af0d36751",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_064/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_064/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "2e010cd8799722734789",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_065",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_065",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_065/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793005145.142906,
+      "frames": 155,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "ec527aadd6e4632e0be22db1",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 10.273775100708008,
+          "bytes": 2344990,
+          "version": "293ff0469fa2aeb591164c43",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_065/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_065/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "2e109bd83f69166faed5",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_066",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_066",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_066/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793005165.764557,
+      "frames": 138,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "dd347fc384cfc04cf92830cc",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.139769077301025,
+          "bytes": 2077522,
+          "version": "e7824ff018c2dff123f5c47c",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_066/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_066/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "3d875cc6ea4530898548",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_067",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_067",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_067/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793005183.1909244,
+      "frames": 144,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "add9311da317319aa7eef949",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.539983749389648,
+          "bytes": 2167459,
+          "version": "92f0865242a542c8ae4e06c8",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_067/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_067/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "93c6edbafc6931b0006c",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_068",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_068",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_068/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793005223.8513834,
+      "frames": 137,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "b8c395f8bc850801e8fe395e",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.073037385940552,
+          "bytes": 2059924,
+          "version": "b5cae21548c46bae0286d40e",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_068/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_068/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "7eaea03900bbd0491a88",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_069",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_069",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_069/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793005239.0743742,
+      "frames": 125,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "3acd541dccb0a8de3a671dbb",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 8.272432327270508,
+          "bytes": 1910992,
+          "version": "9bf758118f9a5fa24772705a",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_069/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_069/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "ed0232c03a7e81c37c34",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_070",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_070",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_070/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793005254.431319,
+      "frames": 113,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "ed85085c7d0d635e72ffe21a",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 7.471932411193848,
+          "bytes": 1770271,
+          "version": "0fb002ac0fcc6c11a79017da",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_070/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_070/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "cb0912287aa629bf0332",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_071",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_071",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_071/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793005266.908318,
+      "frames": 113,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "2d445bedbbb0b1800aa8b6b5",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 7.4720683097839355,
+          "bytes": 1765107,
+          "version": "d55c5fdb247fbd2a4dd9d95d",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_071/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_071/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "a9b73a3ee2df33eb5f22",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_072",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_072",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_072/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793005282.0640671,
+      "frames": 137,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "c457cc52520f8779406f30e0",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.073142051696777,
+          "bytes": 2085116,
+          "version": "06cd5d3be6dcd54b08fcd3ae",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_072/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_072/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "dd0233d7826317edfc17",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_073",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_073",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_073/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793005297.1303368,
+      "frames": 148,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "d69543ff6d53a08766b5f73e",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 9.807142496109009,
+          "bytes": 2226312,
+          "version": "fc88904cf48026e0dac79eb0",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_073/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_073/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "e11cae1e7acf943b6b9b",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "clean",
+      "suite": "clean",
+      "session": "session_074",
+      "path": "ICL022_sweep_blocks_into_dustpan/clean/session_074",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/clean/session_074/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793005319.0725732,
+      "frames": 161,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "f89e52be6c0cb9e251dfc3cb",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 2,
+          "duration": 10.67417049407959,
+          "bytes": 2366354,
+          "version": "f0a83a0ba3e1f9180e91ee65",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/clean/session_074/head/chunk_000.mp4",
+            "ICL022_sweep_blocks_into_dustpan/clean/session_074/head/chunk_001.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "a3a3c1fd5338d0834848",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_000",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_000",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_000/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793189357.1996558,
+      "frames": 112,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "8a2b0a1cd89ef380d778bb76",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.405594348907471,
+          "bytes": 6198225,
+          "version": "9fa3b3d8cebe1557cf969acf",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_000/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "1304b4929f08bf74f598",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_001",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_001",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_001/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793189411.814798,
+      "frames": 113,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "bc651797f6b1ee0326231836",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.472101211547852,
+          "bytes": 6178887,
+          "version": "f46c7e9257ef273464b8447f",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_001/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "afde2736a37e45242217",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_002",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_002",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_002/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793189425.0418477,
+      "frames": 106,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "5c1532985e2fee8af885d92f",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.005205154418945,
+          "bytes": 5731761,
+          "version": "c7f33707407b99ca57b2a8a1",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_002/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "c0126c4bc07750b9026c",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_003",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_003",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_003/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793189437.6701806,
+      "frames": 126,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "da1a23036ac392e67a0dbca0",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.339383125305176,
+          "bytes": 6921663,
+          "version": "24027bfc31daa30856c0af9b",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_003/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "83e292f42d9ff572e2c1",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_004",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_004",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_004/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793189455.5296397,
+      "frames": 107,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "6f38f6e6f7379eb39dedca15",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.072012424468994,
+          "bytes": 6251959,
+          "version": "9b83254c0e51b3f04ae2ccd4",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_004/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "6881c9e532574ab21c76",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_005",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_005",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_005/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793189475.4406457,
+      "frames": 105,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "b5f9051e1f2d40ff55de4493",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.9385130405426025,
+          "bytes": 6085523,
+          "version": "34b8b38b21abcfb8520c44f2",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_005/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "240ac585f73d2d495f23",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_006",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_006",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_006/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793189489.9838843,
+      "frames": 100,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "bd581622b34593efe49bbc9d",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.604834079742432,
+          "bytes": 5947154,
+          "version": "c4fd1a3a7a356af731923eff",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_006/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "7ffc4b3115f6470458b5",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_007",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_007",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_007/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793189501.9083052,
+      "frames": 102,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "f13e81b850f1e4d48cdaa52e",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.738286733627319,
+          "bytes": 6039179,
+          "version": "ef554be9a618c9fa9e8fde15",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_007/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "9a327ef99bbb18c640d8",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_008",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_008",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_008/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793189513.4832897,
+      "frames": 118,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "1642951cac94903df6b37a95",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.805672645568848,
+          "bytes": 6362395,
+          "version": "895e33cdf500af2f068c63af",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_008/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "cff94a75aa4a150436b3",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_009",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_009",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_009/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793189533.3218293,
+      "frames": 88,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "73c87cb52f252b40f1b6f49a",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.804265260696411,
+          "bytes": 4894004,
+          "version": "04bee9aa07b15fe9a1b29bea",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_009/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "8741d0a0a6284a12405f",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_010",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_010",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_010/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793189544.0227258,
+      "frames": 86,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "fc40492d9c365b3cd57bff5c",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.670683145523071,
+          "bytes": 4789024,
+          "version": "b5d93f4830e295ba91d2f488",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_010/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "224446637b6aaf794708",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_011",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_011",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_011/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793257417.5542786,
+      "frames": 189,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "938c668b904b53b8d5ad03e9",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.272092819213867,
+          "bytes": 6062014,
+          "version": "cbd8710cb5fc70ae8180f1ff",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_011/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "ca5675b075b070ccb96f",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_012",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_012",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_012/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793257437.3823907,
+      "frames": 277,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "577f24e121f87fa2e6f0b416",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 9.207926750183105,
+          "bytes": 8878552,
+          "version": "c4e3eaa2939c4b9e8060c5d1",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_012/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "7dca430dbc1e47757d23",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_013",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_013",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_013/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793257456.4327438,
+      "frames": 239,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "eba7ede860ba66ec4eb0582d",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.940139055252075,
+          "bytes": 7670440,
+          "version": "cd7688913bc699871ff1fa4c",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_013/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "4ad8f620c93b0955ea7b",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_014",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_014",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_014/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793257477.01451,
+      "frames": 208,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "7828f89f8bcdf5a6e8cc40d9",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.905864715576172,
+          "bytes": 6540109,
+          "version": "65ce43c782b42a556b9d54cc",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_014/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "d1529705b5e3fd28e59a",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_015",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_015",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_015/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793257494.0083013,
+      "frames": 200,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "b276400bd4e43e5f91147810",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.629136800765991,
+          "bytes": 6691579,
+          "version": "f96c6a1134ab7f8fc31a1f43",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_015/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "34367ed0ee7c68661b86",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_016",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_016",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_016/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793257515.3942864,
+      "frames": 230,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "77900595b2b8d63b39793da2",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.630186080932617,
+          "bytes": 7894622,
+          "version": "a7cc77884266c799c80fc76f",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_016/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "ed17d8ced850a8b472ba",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_017",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_017",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_017/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793257538.0159092,
+      "frames": 200,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "5bb78d12e43a83a446249c83",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.631406307220459,
+          "bytes": 6671958,
+          "version": "caf5044989f3639303e19e29",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_017/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "d0bdc9f608ab4fd8406d",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_018",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_018",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_018/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793257554.9472117,
+      "frames": 307,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "4f0326c0048411ccb0466515",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 10.198402643203735,
+          "bytes": 10220761,
+          "version": "7a919f6880cbe07c00b18660",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_018/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "e4e831918f1dd209dc76",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_019",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_019",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_019/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793257573.7419825,
+      "frames": 250,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "4a0a191dcd336527fa8b76da",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.300467014312744,
+          "bytes": 8500278,
+          "version": "bcb6bf4afeb8ca57707c23e1",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_019/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "2069409cd91ec974713e",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_020",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_020",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_020/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793257611.507447,
+      "frames": 200,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "90497982974c5c1320a90748",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.634142637252808,
+          "bytes": 6797048,
+          "version": "f1f31388836f42a8dffe099f",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_020/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "df2e51cedfc4d67308bf",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_021",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_021",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_021/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793257625.2535934,
+      "frames": 230,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "8ca30d0c16b38252593f2ea0",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.6348936557769775,
+          "bytes": 7813903,
+          "version": "a963fbb0969e2b1c90226a44",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_021/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "5a180f5d056b026f1719",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_022",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_022",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_022/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793257643.2865508,
+      "frames": 253,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "489138919bdb69ffe4ee64f5",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.402226448059082,
+          "bytes": 8673336,
+          "version": "7444855a9550afdbaac0b2b2",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_022/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "e351998180e67090ac9e",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_023",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_023",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_023/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793257661.0172231,
+      "frames": 284,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "e47c3914ffa3e3195fda5457",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 9.43643069267273,
+          "bytes": 9187555,
+          "version": "609a9d7b819f9036d9ec1c7d",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_023/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "2e0cf3e652f1f46bb847",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_024",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_024",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_024/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793257698.1627884,
+      "frames": 202,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "96a3a812d592af15a641f7ad",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.702646732330322,
+          "bytes": 6515974,
+          "version": "712ae0f04913ccf9d053f1c9",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_024/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "2e7e39439aa71d21c55f",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_025",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_025",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_025/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793260648.0067277,
+      "frames": 198,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "0bef8d233dc6883696b5883c",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.571503400802612,
+          "bytes": 8065974,
+          "version": "1d385a195786951e2ccef7c5",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_025/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "4fec7692521f5f02a173",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_026",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_026",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_026/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793260661.3456054,
+      "frames": 159,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "3a6a502ba9be5b77605f0e37",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.270541667938232,
+          "bytes": 6495572,
+          "version": "59db185d8d1952124a7299af",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_026/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "c02870dd03a09772c36c",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_027",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_027",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_027/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793260677.795778,
+      "frames": 163,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "ce6e973af4cf0da8c4ac46a1",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.437222480773926,
+          "bytes": 6614589,
+          "version": "0594cdf4514652791705bccd",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_027/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "9e33779220ce62ef64bf",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_028",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_028",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_028/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793260696.7894256,
+      "frames": 162,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "f903322865ec3633c39b3583",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.37058687210083,
+          "bytes": 6594394,
+          "version": "a4d78df712d8d4c0b793b41e",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_028/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "129e5f9087ce37690a8d",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_029",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_029",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_029/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793260713.2707999,
+      "frames": 184,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "47ac9bc487588e667413b80a",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.104567050933838,
+          "bytes": 8477761,
+          "version": "8238a81bfe2e4beaa7ebe60b",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_029/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "9ce4e8487d1d1ca80336",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_030",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_030",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_030/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793260745.0397706,
+      "frames": 212,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "0a3f31c3116acf054e7ded79",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.038442373275757,
+          "bytes": 9791862,
+          "version": "f5f85f0a2f227314fd6efa3a",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_030/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "3d59dabc44380329c663",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_031",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_031",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_031/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793260762.328659,
+      "frames": 196,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "86ed61f84c59f3f17057c3dd",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.504745721817017,
+          "bytes": 9055658,
+          "version": "5ec7520fe8d0f09fccb727af",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_031/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "81a58a6ad8a2c7e52492",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_032",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_032",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_032/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793260779.5744326,
+      "frames": 168,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "97402fd938ff129db941a4fd",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.5707738399505615,
+          "bytes": 6970679,
+          "version": "1713e6f3fdec8c4e614dd5b7",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_032/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "c029a6f03619b67d720c",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_033",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_033",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_033/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793260798.1256502,
+      "frames": 186,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "c656c4e9ca607bd2aed26eb6",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.171143054962158,
+          "bytes": 7727218,
+          "version": "615aa8c970981663db403cd2",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_033/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "640f3867600f4ae50be0",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_034",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_034",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_034/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793260811.3217084,
+      "frames": 224,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "20d3f4857c0c6a2b0bf6a2e3",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.438735008239746,
+          "bytes": 9277326,
+          "version": "ef1c9c3564f454998d4e22f9",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_034/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "4cb1836c2e251bef5ebe",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_035",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_035",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_035/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793260828.6025164,
+      "frames": 236,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "5c2148655b95dee9ffc54071",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.8390161991119385,
+          "bytes": 9619277,
+          "version": "701a2f915ab8d5f53c768458",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_035/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "8b0204207a8545c3f4e0",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_036",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_036",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_036/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793260847.0820212,
+      "frames": 206,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "bfd423930fb1fabab3476715",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.8382720947265625,
+          "bytes": 8493747,
+          "version": "67035b5a30eafff35e248396",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_036/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "2325bdabfa021a5090ea",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_037",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_037",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_037/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793260862.8439085,
+      "frames": 213,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "56789fd47f5ba7962806c019",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.071874141693115,
+          "bytes": 8812702,
+          "version": "1df961fcf7b117b3d3782fa3",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_037/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "c5fb68e2c6367381c2e4",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_038",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_038",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_038/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793262878.5969012,
+      "frames": 188,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "9b08dfa2aa527bc3a47209bf",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.237700462341309,
+          "bytes": 4088964,
+          "version": "af7122e85aff478588383993",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_038/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "0955aca29edf9510e17b",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_039",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_039",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_039/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793262901.4860346,
+      "frames": 146,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "d71566deb3aead6233e09980",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 4.8367760181427,
+          "bytes": 3173816,
+          "version": "6f7e1fc3e870614db415ab99",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_039/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "159a78e3f7c8a25327ea",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_040",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_040",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_040/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793262914.851093,
+      "frames": 149,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "6b4aa097163cbc275ab5351b",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 4.936803102493286,
+          "bytes": 3359775,
+          "version": "2212e9800951f9ba58cc781e",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_040/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "d518501d9389b19b62ae",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_041",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_041",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_041/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793262927.91888,
+      "frames": 160,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "038ce0be38e16f4af71852bd",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.3036322593688965,
+          "bytes": 3527904,
+          "version": "e2c9d4d093d66461084a4d94",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_041/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "d882f679ea87fab80acf",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_042",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_042",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_042/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793262941.0281155,
+      "frames": 196,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "6069e7edafb9dfdef3e0ca18",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.5045130252838135,
+          "bytes": 4339364,
+          "version": "8869ea83ef7dadd580702843",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_042/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "499ab67aea2da2e976d0",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_043",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_043",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_043/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793262962.6941655,
+      "frames": 277,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "3a1f4399dcc37ee64728c4ad",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 9.206682443618774,
+          "bytes": 6193972,
+          "version": "a710d40b712b5e85786ae018",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_043/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "f7b54595a16ce47d244b",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_044",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_044",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_044/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793262979.421154,
+      "frames": 255,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "d10c9f2c75f43bf4d5315b3c",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.472687482833862,
+          "bytes": 5677112,
+          "version": "8871783faba3ec1590aa0df9",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_044/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "7e88d5ef7236427df311",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_045",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_045",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_045/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793262998.508098,
+      "frames": 259,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "5ad8d57868144b48c46e0091",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.60599660873413,
+          "bytes": 5671560,
+          "version": "65ad4b2dc5a7bed8575f935b",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_045/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "4f680d56eee535075387",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_046",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_046",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_046/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793263016.4980896,
+      "frames": 202,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "9fb68267a6429c43fd55c031",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.704736232757568,
+          "bytes": 4437945,
+          "version": "e6489cb0ca254413a2a1318b",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_046/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "3efed204be0d16edae04",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_047",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_047",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_047/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793263043.183857,
+      "frames": 216,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "a32883ff9d326da30c81a6c0",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.171755075454712,
+          "bytes": 4721821,
+          "version": "44f4c152a12d84fc13a32a80",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_047/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "8834330e78c89e67d45c",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_048",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_048",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_048/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793263059.4613633,
+      "frames": 168,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "bbdd34572516402d8cb4b97e",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.57063627243042,
+          "bytes": 3684003,
+          "version": "2b5ae68081b36191cd6908b9",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_048/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "13d22710b6a7fa622a4f",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_049",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_049",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_049/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793263078.5588756,
+      "frames": 174,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "421245ea6d4087c856ab90ce",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.770665168762207,
+          "bytes": 3840713,
+          "version": "73193e2318bd74f5451c91ab",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_049/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "0489b9f173a75ae193f6",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_050",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_050",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_050/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793263091.7465742,
+      "frames": 180,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "13da115240122fe705149bc9",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.970956563949585,
+          "bytes": 3953857,
+          "version": "c2eabe096a363da870244801",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_050/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "1ccbef1aa13d45f33a1b",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_051",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_051",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_051/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793263104.1124778,
+      "frames": 158,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "75386f16fb490d31e2a2cf00",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.237053871154785,
+          "bytes": 3487987,
+          "version": "a691021c336a212f5669f8f5",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_051/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "760ca4cd4cbb87118e8d",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_052",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_052",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_052/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793264988.7861843,
+      "frames": 169,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "66e49c1cf9721f7d7f2e8d02",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.6039345264434814,
+          "bytes": 4415809,
+          "version": "b8691ebd43b6ca297855be5f",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_052/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "2bb8dca501feb52e2cd5",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_053",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_053",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_053/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793265016.4915025,
+      "frames": 138,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "cd560287e17cd5320c764a14",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 4.569843053817749,
+          "bytes": 3618046,
+          "version": "4ddb04e9a9e2f315d825136c",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_053/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "1382ffe23dabbf0f47e3",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_054",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_054",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_054/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793265027.6157122,
+      "frames": 215,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "457af669b9e7c9052017830a",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.138466835021973,
+          "bytes": 5513547,
+          "version": "571622930c1b76eaf272885f",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_054/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "ba294d62c50af49e4f44",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_055",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_055",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_055/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793265043.8789506,
+      "frames": 199,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "c8b01eacb22a69c078e59d7c",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.604657888412476,
+          "bytes": 5141321,
+          "version": "10f39e270cdaa84bbced254c",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_055/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "dea543cbb52f5fbfe8e8",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_056",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_056",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_056/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793265057.934808,
+      "frames": 180,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "ec320f82d5094e930d75f3a4",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.970791816711426,
+          "bytes": 4953341,
+          "version": "71ab753554386b266c72286c",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_056/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "fba8cdd65eea9eefcdd2",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_057",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_057",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_057/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793265077.1365983,
+      "frames": 189,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "ba897787a15c29e87100b0e4",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.271087169647217,
+          "bytes": 5205524,
+          "version": "59b5c927ee0a8e1247ae7940",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_057/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "bbe1eeb2a9ea7ef48b18",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_058",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_058",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_058/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793265091.5133874,
+      "frames": 216,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "6b2e468969f953735b65476a",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.171741008758545,
+          "bytes": 6032860,
+          "version": "265643df0def578c7e493f8a",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_058/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "e55fb7d867cec92c8ee4",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_059",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_059",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_059/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793265108.3319516,
+      "frames": 192,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "e210db8aeeab93f8919becca",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.3711838722229,
+          "bytes": 5420389,
+          "version": "e22d40dcc117fbd39d18ea18",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_059/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "7cfac42995992b635858",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_060",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_060",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_060/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793265125.3811853,
+      "frames": 172,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "085e9d6d179a0bac2fa1f207",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.704062461853027,
+          "bytes": 5087646,
+          "version": "3a355595620a4a0ee13038f6",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_060/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "ee57452c9bdba20f6383",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_061",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_061",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_061/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793265145.1503723,
+      "frames": 146,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "508ca2f9da061ec45e6495ac",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 4.836764574050903,
+          "bytes": 4321475,
+          "version": "db270013715a8c3f6b0e2502",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_061/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "da364022ce0642a81fb1",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_062",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_062",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_062/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793265156.427001,
+      "frames": 139,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "186cf0ff089f21fcc597bf03",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 4.60324239730835,
+          "bytes": 4096558,
+          "version": "5c220b78b1a8573df0f09492",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_062/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "4511d260756d61cc4365",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_063",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_063",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_063/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793266697.9242885,
+      "frames": 210,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "31ed44586a85c48bb51d1714",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.971944332122803,
+          "bytes": 4703947,
+          "version": "b6728f6fdc830a94eb0f2518",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_063/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "e7ba75fbb7249578f807",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_064",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_064",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_064/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793266708.3856385,
+      "frames": 160,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "b659485a3809fd6b8c7413eb",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.303922653198242,
+          "bytes": 3599860,
+          "version": "0ee7b466627fc70f539bf29b",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_064/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "25f089dbc4f4d5a6b284",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_065",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_065",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_065/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793266724.9452832,
+      "frames": 155,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "079d497e2b9f236059b8ceb6",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.137213230133057,
+          "bytes": 3509851,
+          "version": "bc55b3ab8f9aab6bfbaaae06",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_065/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "00b424ec3d9e1d20da94",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_066",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_066",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_066/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793266735.840321,
+      "frames": 153,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "0f2a3be9f8f659b2ca96c7d6",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.070455551147461,
+          "bytes": 3416051,
+          "version": "dc3623fc853fee215906f732",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_066/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "35713285f48de374ef3b",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_067",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_067",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_067/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793266749.7166064,
+      "frames": 269,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "da1285908a608a6f0b9e07a4",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.93997311592102,
+          "bytes": 5979833,
+          "version": "a69725182730f820c1421a90",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_067/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "78f3a8ede0ea8efe3303",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_068",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_068",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_068/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793266770.9404213,
+      "frames": 193,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "970f87bee6a6c33663c3d29b",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.404874801635742,
+          "bytes": 4294977,
+          "version": "57d7681dcbbfcdadae7208c8",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_068/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "3e99fac397dd08b176b2",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_069",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_069",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_069/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793266791.113069,
+      "frames": 178,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "494ea66cbcd91041acb72a27",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.90432596206665,
+          "bytes": 3979586,
+          "version": "8cfec371898ad9ed5bb1e725",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_069/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "0260e5650fbfa8200222",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_070",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_070",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_070/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793266806.764963,
+      "frames": 167,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "cfcf654b848c09a2dd1bfc64",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.537439346313477,
+          "bytes": 3766740,
+          "version": "80d7c96659b854d9282b070a",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_070/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "7804e3223902220ab18f",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_071",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_071",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_071/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793266823.716931,
+      "frames": 291,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "ed9e9ca390b02a786d8edb9f",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 9.673834085464478,
+          "bytes": 6446725,
+          "version": "c1799b0f9ebec55b65a4bbf1",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_071/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "ea67c09c24c14d06e4d5",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_072",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_072",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_072/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793266842.960777,
+      "frames": 149,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "0f850a0914eb35e68e3b9360",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 4.936917781829834,
+          "bytes": 3407235,
+          "version": "b2d5ef6808977ec0a4f4399d",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_072/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "9e7a440cefc0de0f8118",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_073",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_073",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_073/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793266856.2610886,
+      "frames": 170,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "05a65d859fd5c2dc7d65ce99",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.637592554092407,
+          "bytes": 3917166,
+          "version": "41d623eb675100f69030c35c",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_073/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "cfc4ebfafe0cd21a7447",
+      "task_key": "ICL022",
+      "task_id": "ICL022",
+      "task": "sweep_blocks_into_dustpan",
+      "task_title": "sweep blocks into dustpan",
+      "source": "real",
+      "group": "hard",
+      "suite": "hard",
+      "session": "session_074",
+      "path": "ICL022_sweep_blocks_into_dustpan/hard/session_074",
+      "instruction": "Use the brush or small broom to sweep the scattered blocks into the dustpan.",
+      "instruction_source": "ICL022_sweep_blocks_into_dustpan/hard/session_074/meta.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1793266901.9003792,
+      "frames": 272,
+      "fps": 30.0,
+      "streams": [
+        {
+          "id": "56246c246d56eb3ebeeb9f4d",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 9.040066003799438,
+          "bytes": 6218370,
+          "version": "7337785a898fe6a26a46448f",
+          "files": [
+            "ICL022_sweep_blocks_into_dustpan/hard/session_074/head/chunk_000.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    }
+  ]
+}

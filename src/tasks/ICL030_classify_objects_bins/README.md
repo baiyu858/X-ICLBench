@@ -16,3 +16,15 @@ The original frozen inputs, source evidence and shared assets are restored from 
 The sample plans retain the 75 source bindings per split. Each accepted sample requires a fresh physical rollout, synchronized Parquet outputs and five decodable videos.
 
 Registered-entry validation passed for Clean case 000 (1362 frames) and Hard case 000 (1068 frames). Both recordings passed independent task checks, seven Parquet streams and full decoding of all five videos.
+Classify objects by category and place them into the matching bins with strict placement checks.
+
+This package contains the final task source, task-local assets, and a portable collection entry. It supports `clean` and `hard` through the repository launcher.
+
+```bash
+python scripts/collect.py --task ICL030_classify_objects_bins --split clean --gpu 0 --seed 42 --episodes 1 --output outputs/ICL030_classify_objects_bins/clean
+python scripts/collect.py --task ICL030_classify_objects_bins --split hard --gpu 0 --seed 42 --batch-seed 42 --episodes 1 --output outputs/ICL030_classify_objects_bins/hard
+```
+
+The package does not include collected demonstrations, reports, caches, machine-specific runtime copies, or historical collection records. The native task implementation is under `native/`.
+
+The packaged source includes the selected Clean and Hard contracts and the frozen task configuration.

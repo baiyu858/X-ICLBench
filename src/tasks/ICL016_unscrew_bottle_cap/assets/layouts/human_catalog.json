@@ -1,0 +1,3727 @@
+{
+  "tasks": [
+    {
+      "key": "ICL016",
+      "id": "ICL016",
+      "name": "unscrew_bottle_cap",
+      "title": "拧开瓶盖",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "sessions": 100,
+      "videos": 100,
+      "suites": {
+        "spatial": 100
+      },
+      "sources": {
+        "real": 100
+      },
+      "groups": {
+        "real": {
+          "clean": 100,
+          "hard": 0
+        }
+      }
+    }
+  ],
+  "sessions": [
+    {
+      "id": "e507473ffd8c0fb2889f",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_000",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_000",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_000/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788261751.1442935,
+      "frames": 142,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "53a589b6cc0cf5055e2ae5a6",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 9.40369963645935,
+          "bytes": 3479497,
+          "version": "b4e670c68883692a64810dd1",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_000/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "cb3676505b630243c2e9",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_001",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_001",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_001/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788261763.6794379,
+      "frames": 133,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "59fa81219accb20594b1ca2e",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.803672313690186,
+          "bytes": 3235662,
+          "version": "958dd598699ee8038055f17a",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_001/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "7bd53f48fa0f29fa0f2c",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_002",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_002",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_002/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788261781.0193596,
+      "frames": 135,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "e01853e7efbca45d0c982b44",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.937234163284302,
+          "bytes": 3268993,
+          "version": "3600b7b92a6472257736136d",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_002/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "45ceba4e9ecd6280ea18",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_003",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_003",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_003/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788261797.959788,
+      "frames": 155,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "bd6d7bed72fbd10f034e7f5a",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 10.271296262741089,
+          "bytes": 3730112,
+          "version": "11e48c17d5e76e86fbf67734",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_003/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "0ea9c3a116fbc25a96f3",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_004",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_004",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_004/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788261815.7687142,
+      "frames": 138,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "d3febf15e9a17411614c0cda",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 9.137676000595093,
+          "bytes": 3279969,
+          "version": "c332491841cd5d7d6e940154",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_004/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "9fe83345b0ec39121fbe",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_005",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_005",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_005/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788261834.6436045,
+      "frames": 147,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "6a78eeda15726357f69eab79",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 9.738173723220825,
+          "bytes": 3554343,
+          "version": "f285b2a3916375506ebaca00",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_005/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "8a16dfe3473d8c61ba94",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_006",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_006",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_006/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788261854.3866577,
+      "frames": 150,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "18d34fe03798d83373540c49",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 9.938481330871582,
+          "bytes": 3573851,
+          "version": "21f46141b34e37ccce853e24",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_006/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "31578fb8772b4bc3486f",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_007",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_007",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_007/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788261872.5302942,
+      "frames": 137,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "eae2e424e2439e7efb8870cc",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 9.071523904800415,
+          "bytes": 3270098,
+          "version": "245df9d5aeb4d3c88f1c177f",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_007/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "48f6f66e6db04e74237e",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_008",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_008",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_008/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788261894.340959,
+      "frames": 139,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "97d4296136cd54790b5d1cf7",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 9.20514702796936,
+          "bytes": 3320915,
+          "version": "3c1c37e05afe940a1a009d66",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_008/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "155ceb0d86247c56c965",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_009",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_009",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_009/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788261913.0176082,
+      "frames": 127,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "835bd69b485bae15f3a08eff",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.404755115509033,
+          "bytes": 3026839,
+          "version": "eb77c133cc4f62214210e034",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_009/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "9a253956ec8c7cc3c7c2",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_010",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_010",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_010/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788261928.8270047,
+      "frames": 121,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "738165079a396b3d1eb1d448",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.004705429077148,
+          "bytes": 2960628,
+          "version": "cebaf66a18692a0fa2d2c420",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_010/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "3273638678f53b9df137",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_011",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_011",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_011/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788261945.0362086,
+      "frames": 121,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "d58e96288521bff3b0f9da65",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.004849910736084,
+          "bytes": 3070600,
+          "version": "792379fc47d33a94a8ac9d55",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_011/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "e2855b11827359cbe562",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_012",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_012",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_012/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788261959.4446113,
+      "frames": 121,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "1ffbc78cdb27c142278c0a7b",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.004827737808228,
+          "bytes": 3035140,
+          "version": "4c29e187bb74a3966164a165",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_012/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "aaa7830661fb36f5e347",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_013",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_013",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_013/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788261974.8541806,
+      "frames": 124,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "02eb4bb9df129be27b178f78",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.205027341842651,
+          "bytes": 3110065,
+          "version": "fcdb9a0a64b58867df8d2239",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_013/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "e9ee028332d9b734df16",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_014",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_014",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_014/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788261990.3298483,
+      "frames": 107,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "5f834ca5a946a7b97bfd5a72",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.07099986076355,
+          "bytes": 2734553,
+          "version": "6395d381d5575a1ea48f34d8",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_014/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "86f908d2a686e0698cf5",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_015",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_015",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_015/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262004.9393435,
+      "frames": 113,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "d977a4aefd0f60fa22dbaa13",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.47131085395813,
+          "bytes": 2903969,
+          "version": "ab8df557ac5a7fbb967184e0",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_015/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "ec953b4e9e9833b2fd3c",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_016",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_016",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_016/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262019.2141345,
+      "frames": 119,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "9f29f83d32672ecb37202269",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.871672868728638,
+          "bytes": 3021062,
+          "version": "ad76bace52a48ef9bc3161b6",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_016/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "291e514a17736d9c11b4",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_017",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_017",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_017/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262035.0242643,
+      "frames": 106,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "b56605463d20fcc2e65d4348",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.004507064819336,
+          "bytes": 2673812,
+          "version": "440cfc140f42ae62c51a7b6b",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_017/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "552c5871a1841b1c90b6",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_018",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_018",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_018/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262049.0997834,
+      "frames": 112,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "837f589fe69c87eb2ce86dac",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.40478777885437,
+          "bytes": 2853507,
+          "version": "8b9dd734c63e540f84a9cf8a",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_018/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "dc77294ce391c139ba17",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_019",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_019",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_019/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262064.7765462,
+      "frames": 108,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "87681ac79e870412f561b166",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.13795280456543,
+          "bytes": 2692411,
+          "version": "25652123ce245fe350991c8f",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_019/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "9a55f0bc2dad121fab9b",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_020",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_020",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_020/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262078.2525232,
+      "frames": 99,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "e7db23229602473ca865cec6",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.537668704986572,
+          "bytes": 2471890,
+          "version": "439fd9d4855d9dccc4639b57",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_020/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "a39e7659aa6ae7932313",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_021",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_021",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_021/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262090.727796,
+      "frames": 104,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "c1a879b5eea50dde7d063d82",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.871364116668701,
+          "bytes": 2568588,
+          "version": "a959113721a9deb687bab0ec",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_021/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "0daab6df1f08970f1a1b",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_022",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_022",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_022/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262104.869741,
+      "frames": 114,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "aa5352df5f4254f4d033df57",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.538495302200317,
+          "bytes": 2814152,
+          "version": "d2210cf31c07c7eaf597eebb",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_022/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "03cacfb499b72556475f",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_023",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_023",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_023/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262119.947552,
+      "frames": 124,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "41d920173db5fbe9bdaa02cc",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.205511808395386,
+          "bytes": 3127563,
+          "version": "9239f3a86d01fb017a9cd71e",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_023/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "7418b89e4cafb8e2a3e4",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_024",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_024",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_024/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262136.4915643,
+      "frames": 112,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "da823832a68c398a79e6fbd1",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.405090570449829,
+          "bytes": 2887789,
+          "version": "4a9c3c2d3f1268d52eabac28",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_024/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "bc358f87e007f5d6ae1c",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_025",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_025",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_025/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262161.5089614,
+      "frames": 106,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "cec2218455bdd2f369927891",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.004835605621338,
+          "bytes": 2661864,
+          "version": "6237a93a1bceeb0196031d47",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_025/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "eedbea18570f86eff382",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_026",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_026",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_026/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262174.517592,
+      "frames": 122,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "fdbdcaee7cf6a623c597b0ab",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.072258472442627,
+          "bytes": 3006411,
+          "version": "9d43ba0ae180a04ff9338a56",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_026/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "bea0439ceec0d20c929e",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_027",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_027",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_027/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262189.7947557,
+      "frames": 115,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "4efe257212272378b8cb4e81",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.605230331420898,
+          "bytes": 2881192,
+          "version": "9d9b1517285942c7d7fec9cd",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_027/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "548a6ebe8fe83d4cf12a",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_028",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_028",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_028/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262206.206006,
+      "frames": 122,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "a5a48c4b3e5096823277bff1",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.072325229644775,
+          "bytes": 3024794,
+          "version": "c1a61617dd6627907939a882",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_028/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "6a34ce0605dbc72243aa",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_029",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_029",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_029/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262220.4831026,
+      "frames": 122,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "cce5767ea323ef3ce4e7cbe2",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.072425842285156,
+          "bytes": 3092862,
+          "version": "9551135b9bc98bb1ab604526",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_029/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "eb333373763ab812ab95",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_030",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_030",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_030/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262235.4275753,
+      "frames": 119,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "d85618a05e7097c5b4642218",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.872246503829956,
+          "bytes": 3006451,
+          "version": "786e4d5440b620d21eedd71b",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_030/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "2e57d6c87f83640c7ca3",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_031",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_031",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_031/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262253.840179,
+      "frames": 118,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "af7f7b41180cd15d840e4dee",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.805627107620239,
+          "bytes": 2951333,
+          "version": "1af4b59395f2c43e78304914",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_031/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "7f6f5b314574ef78d79c",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_032",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_032",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_032/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262268.5169942,
+      "frames": 108,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "fa7c7f67b3ab3a6dd331f348",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.1385498046875,
+          "bytes": 2616197,
+          "version": "9f70d60dd916c25f4c33e7e2",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_032/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "e5d0e1c752b6962cd443",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_033",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_033",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_033/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262399.0790067,
+      "frames": 117,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "01a54f2a27de90c4433d852a",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.739083290100098,
+          "bytes": 2837227,
+          "version": "730835dfc841a8fef656b772",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_033/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "f845d80c31dddb4c28c0",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_034",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_034",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_034/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262423.0966794,
+      "frames": 117,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "2c47b9a515f11e7dbf1621e7",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.739054918289185,
+          "bytes": 2897997,
+          "version": "e4889f5b57d70a3c4c74cf1c",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_034/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "718031e975db864f399a",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_035",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_035",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_035/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262437.9743094,
+      "frames": 106,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "78f69d0508e1533d107a8de3",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.005207538604736,
+          "bytes": 2585131,
+          "version": "7e3cca8e842d174ea82e0b1a",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_035/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "2f16e34467bacafe161a",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_036",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_036",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_036/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262460.5250134,
+      "frames": 123,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "7d9bfd027f21dfc3814e4d6e",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.139378309249878,
+          "bytes": 2992704,
+          "version": "3f43f305f33bf3c56f2855c9",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_036/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "57f93b391aa49fc9b435",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_037",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_037",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_037/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262474.5344553,
+      "frames": 118,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "50a3f22440694962ffb09fa5",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.805786609649658,
+          "bytes": 2898640,
+          "version": "d34dc863caf23ac4605d719e",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_037/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "f6ffde74b7eb9172aff4",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_038",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_038",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_038/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262490.0797822,
+      "frames": 116,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "58481850514a29d5b8919643",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.672513008117676,
+          "bytes": 2830054,
+          "version": "25e3c8f2679f0df89bd805cc",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_038/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "85deba115135b420259e",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_039",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_039",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_039/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262503.28962,
+      "frames": 105,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "8e9a43247077292f59e68a65",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.93844199180603,
+          "bytes": 2559514,
+          "version": "6489fa812dc1601357a1365b",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_039/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "995026bc9128d4ff37e3",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_040",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_040",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_040/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262517.1671011,
+      "frames": 112,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "acf61acd02d978fe792f24e1",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.405508041381836,
+          "bytes": 2699593,
+          "version": "f0c1779bbeb0ea1a6ae8446f",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_040/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "a08a175aa06296c62bb7",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_041",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_041",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_041/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262531.4442618,
+      "frames": 103,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "28026bcfa1949bef76e46b9e",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.805085182189941,
+          "bytes": 2492315,
+          "version": "1a51bb94e8887aa1cc93e950",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_041/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "e04737835bb4d10c528a",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_042",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_042",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_042/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262545.0543327,
+      "frames": 105,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "56f2df05b651358f794d0f90",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.938433647155762,
+          "bytes": 2491396,
+          "version": "edf05918b789b6a90830c5de",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_042/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "285c8748e12c8bb9052f",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_043",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_043",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_043/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262557.463209,
+      "frames": 105,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "9a3b1d4816793ecaf507e19a",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.938405275344849,
+          "bytes": 2522829,
+          "version": "891bca42665322eb258b47d0",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_043/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "92481f2dcaa398920f68",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_044",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_044",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_044/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262573.2083857,
+      "frames": 117,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "10afc5f64f6937646b5e846b",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.739158630371094,
+          "bytes": 2842734,
+          "version": "b0d8201c8033d0557b9a9b46",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_044/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "7fca636ac4d9ea5e12f3",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_045",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_045",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_045/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262589.8208685,
+      "frames": 102,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "c99cf2ec49ab63a2088129aa",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.738533020019531,
+          "bytes": 2513306,
+          "version": "02131fdc03c7f17f0c6b516d",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_045/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "2bfa4aef6aa28a69c348",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_046",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_046",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_046/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262605.8330042,
+      "frames": 102,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "55e85664061b6b5c70943c2e",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.738457679748535,
+          "bytes": 2460923,
+          "version": "4fd87234b39af8aaff6d4fc7",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_046/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "e40b276512350cc63d0f",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_047",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_047",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_047/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262618.9096317,
+      "frames": 97,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "1739836994d2ee799e35167c",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.404778957366943,
+          "bytes": 2369347,
+          "version": "2aea483e23a49aa4baa1971f",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_047/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "2bb6ade4294cf9f33125",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_048",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_048",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_048/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262632.2524745,
+      "frames": 101,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "90e1e786d9f892ed6a7dcbd1",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.671696186065674,
+          "bytes": 2463495,
+          "version": "6408407863c8bb2b97182678",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_048/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "f6db3f5d3417b0dde8e0",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_049",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_049",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_049/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262645.7962198,
+      "frames": 108,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "467b65022f9ba792d7a792d7",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.1388843059539795,
+          "bytes": 2643324,
+          "version": "9988f7a2e9df819682ccbe91",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_049/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "c7b290ee91fd1c492c11",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_050",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_050",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_050/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262660.2739882,
+      "frames": 104,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "8edd8ea9a12f395037149fb7",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.871891260147095,
+          "bytes": 2506352,
+          "version": "5cc00cd3de179dc8ab8027b6",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_050/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "0b8b438b7f38e4baaea8",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_051",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_051",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_051/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262674.152475,
+      "frames": 122,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "62f277ff54abce754b7a7b70",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.072783470153809,
+          "bytes": 2948252,
+          "version": "18a86240fca9b1bc1063fd79",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_051/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "b8da577ffaf6a8c5c65f",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_052",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_052",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_052/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262688.6289947,
+      "frames": 113,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "01625729cd162be80f0b034b",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.472345590591431,
+          "bytes": 2812807,
+          "version": "629f1ecb9d5a7886bc8a0395",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_052/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "374780c156a7a9ec2b7c",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_053",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_053",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_053/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262702.9065487,
+      "frames": 90,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "7ec1da921775972f3f0c5a8c",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 5.937923908233643,
+          "bytes": 2196046,
+          "version": "675408ddec3ea7b0400c6fa4",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_053/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "92bc2f11e7ff00802e17",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_054",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_054",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_054/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262714.7158146,
+      "frames": 114,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "a6d9b0e4819c5114341b605b",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.5389299392700195,
+          "bytes": 2725688,
+          "version": "3bcbfe0924d6c54403f05328",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_054/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "c19b7078a9fead82fd9c",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_055",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_055",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_055/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262729.7268212,
+      "frames": 98,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "e6f30a820b43d29629dfc0b1",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.47156286239624,
+          "bytes": 2384122,
+          "version": "514168e11af22b051d21efc1",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_055/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "e4ffe346f9222912a362",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_056",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_056",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_056/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262744.537645,
+      "frames": 107,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "0882098dd14f6080691ce3f0",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.069692373275757,
+          "bytes": 2547915,
+          "version": "6653576193366c247edf5be2",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_056/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "0308876c7f683eaf5bab",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_057",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_057",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_057/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262762.3466132,
+      "frames": 100,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "23a0dbe979ec281a9445981b",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.602938175201416,
+          "bytes": 2468001,
+          "version": "4181d306cd5da4203e319047",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_057/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "9b9babe7cbd1eee7c7fe",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_058",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_058",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_058/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262775.5515385,
+      "frames": 104,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "bb6535ad9ed0855df57f5f2f",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.869833946228027,
+          "bytes": 2537869,
+          "version": "cfe6082d9efd2f6e11d0e84c",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_058/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "1b59b3d7c885bfb80314",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_059",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_059",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_059/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262789.4255586,
+      "frames": 114,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "f2550801592147b0fc5011cc",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.536990165710449,
+          "bytes": 2766507,
+          "version": "b73968242b3ef0c1f48c9d90",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_059/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "40291e99b0e2bf307859",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_060",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_060",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_060/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262803.697826,
+      "frames": 106,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "589aba727aaef98ad219ea2e",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.003405570983887,
+          "bytes": 2547565,
+          "version": "17168fbf66f7e88d891247b6",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_060/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "094143be6b799500afa4",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_061",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_061",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_061/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262817.772184,
+      "frames": 93,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "a3786138cea8ff416d6d0d75",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.136383533477783,
+          "bytes": 2239617,
+          "version": "36c7c82050f96deacd141110",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_061/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "07922c3040880d27c3cc",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_062",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_062",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_062/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262830.2450373,
+      "frames": 97,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "3e086e1505ca9b613be1ef70",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.403263807296753,
+          "bytes": 2330794,
+          "version": "e0f34f187ed97d38fde4e611",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_062/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "aaf3a04e86ca95e2dcf0",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_063",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_063",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_063/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262842.6506684,
+      "frames": 105,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "be02d94fc9855097900df43d",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.937026023864746,
+          "bytes": 2519657,
+          "version": "ce96a076f53404afa5221b8c",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_063/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "bef7b6a24fdc6808c611",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_064",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_064",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_064/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262856.6587515,
+      "frames": 124,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "6c59bf10e225b1e55e06f1aa",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.204408645629883,
+          "bytes": 2967472,
+          "version": "93df3ca2ffc2e056aee4ae23",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_064/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "fc861c52cbce206501e6",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_065",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_065",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_065/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262872.6014056,
+      "frames": 112,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "dda6e90fe51cbebd8941ff78",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.404038190841675,
+          "bytes": 2664613,
+          "version": "35d6c179e3ef3faeafa4392c",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_065/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "2c8f6dfcdf14ffc95130",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_066",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_066",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_066/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262887.5414832,
+      "frames": 101,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "ce46a9eb21221454f2f3004a",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.670343637466431,
+          "bytes": 2416818,
+          "version": "4543546d801594807790d980",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_066/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "274484170c3a2156d026",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_067",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_067",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_067/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262900.8158972,
+      "frames": 119,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "250a1525651c174dff810a1a",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.8711998462677,
+          "bytes": 2879374,
+          "version": "566059184144b385ad13f39c",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_067/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "04a7cd37b21f1df66a0d",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_068",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_068",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_068/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262916.3577266,
+      "frames": 93,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "372b9242c0618fd5ca4c13b3",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.136807203292847,
+          "bytes": 2222973,
+          "version": "8cf1cc27ee595fa20bea0358",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_068/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "0665b3fe1f0c625dac8d",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_069",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_069",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_069/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262928.4318306,
+      "frames": 100,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "f0cd78c140d8f423a92a6dbd",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.60381293296814,
+          "bytes": 2429715,
+          "version": "f7386b9261cfc4fdf97b96e7",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_069/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "e981fcb44f94f57ed08b",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_070",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_070",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_070/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788262941.0388546,
+      "frames": 123,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "f176945596183a588ac1c8c6",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.138266801834106,
+          "bytes": 2821688,
+          "version": "216ac561e8486b240ec119ad",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_070/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "99f799d351a276bc3bd0",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_071",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_071",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_071/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263006.678265,
+      "frames": 108,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "f1b7f4a1408a56b6c0e98e11",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.137739896774292,
+          "bytes": 2514433,
+          "version": "f4e0371c2a5baa1539076726",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_071/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "9f1aab91c282bf9cf9ff",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_072",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_072",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_072/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263021.0873823,
+      "frames": 124,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "72a445d1f09937c76d59b2d8",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.20508098602295,
+          "bytes": 2939735,
+          "version": "3eefd835dcf57a9c9dd304fa",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_072/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "8739480e10f738d978e5",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_073",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_073",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_073/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263036.2297735,
+      "frames": 106,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "8c9230414139185b611d5e59",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.00439190864563,
+          "bytes": 2499467,
+          "version": "efb52f066ce41ca34d2261b1",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_073/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "b7c0130b98cfc167fa7d",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_074",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_074",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_074/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263050.7062862,
+      "frames": 116,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "dec31ff79f9a2e182ec9cfb6",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.671539783477783,
+          "bytes": 2773003,
+          "version": "3fdd96ff587df590c74e7529",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_074/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "b458624fa3f54d78d691",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_075",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_075",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_075/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263066.6494076,
+      "frames": 107,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "c28f3d558a4a002318c70118",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.071219444274902,
+          "bytes": 2546986,
+          "version": "4c6f7e076c69e752e848762a",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_075/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "1302ef79aa545426caab",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_076",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_076",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_076/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263081.3259668,
+      "frames": 113,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "54e3fc09178614d2efbca5c5",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.471559286117554,
+          "bytes": 2665839,
+          "version": "26e4bc73d33dd009ffd70b12",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_076/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "5bc3002fcf64c0735a0e",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_077",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_077",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_077/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263097.2696848,
+      "frames": 120,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "f6c414891ea9ddb68724c4f9",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.938557147979736,
+          "bytes": 2975438,
+          "version": "03dcaa06db1baf426efc36a6",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_077/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "ce503a360a2d2ca928a3",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_078",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_078",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_078/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263113.679855,
+      "frames": 113,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "d222e2e51a69cce8284a7ab1",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.471612453460693,
+          "bytes": 2750403,
+          "version": "484e88e2f9acc907384e8a6b",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_078/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "43f370bc2693253b22b6",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_079",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_079",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_079/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263127.5560684,
+      "frames": 101,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "aba6b5547338a622b7f7dd37",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.671013355255127,
+          "bytes": 2473012,
+          "version": "468254df5f1032a5f9fa18b6",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_079/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "52e50cc4b49863d82c25",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_080",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_080",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_080/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263140.8976452,
+      "frames": 115,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "57e09b1d21e61ee349a4482b",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.60503625869751,
+          "bytes": 2787563,
+          "version": "6a526403ebfd5a3bb640035d",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_080/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "d91b26a7bf687d945674",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_081",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_081",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_081/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263155.1742914,
+      "frames": 97,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "1651fd06641c73c2095a5d9a",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.404264450073242,
+          "bytes": 2377080,
+          "version": "f2211610fabf36ba68ac08e5",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_081/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "61458774262081baec88",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_082",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_082",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_082/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263167.783428,
+      "frames": 104,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "a55649290dc2a7123cbe92db",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.871185779571533,
+          "bytes": 2556923,
+          "version": "9fa37e0d4203a9ef66c2ac54",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_082/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "0d4295c544a6bd9270a4",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_083",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_083",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_083/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263180.4578624,
+      "frames": 92,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "42fdddf8ba22067f19003c4c",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.070745468139648,
+          "bytes": 2225573,
+          "version": "25f85ed2a0523d13853db45a",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_083/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "81f6c33865956ace7848",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_084",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_084",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_084/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263192.9996886,
+      "frames": 96,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "3110cd626fb179c891ca3ff9",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.337688684463501,
+          "bytes": 2341941,
+          "version": "c720a9d727a076a9256a9ae9",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_084/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "dee632c8d98edc2a8843",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_085",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_085",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_085/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263204.2738173,
+      "frames": 113,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "dc8868ef7b1b47b84e6b9be5",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.47177267074585,
+          "bytes": 2774099,
+          "version": "d9512bd39d576b3c0c2b3150",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_085/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "f7ae5af136457a2d26f4",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_086",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_086",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_086/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263217.7497067,
+      "frames": 114,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "475eccf813ec830618e84a5e",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.538557767868042,
+          "bytes": 2750793,
+          "version": "2c1e0ae513edd13de25f9b20",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_086/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "8f7998cb57f0b403c490",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_087",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_087",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_087/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263232.6926508,
+      "frames": 105,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "c42970db8261b8184e0e4622",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.938112258911133,
+          "bytes": 2572563,
+          "version": "54fdc170600b4f88920266a8",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_087/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "0568b6fede0d730b6ef7",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_088",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_088",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_088/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263247.6368124,
+      "frames": 99,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "cb1fa6eb1f01a70d50e5b31c",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.537855386734009,
+          "bytes": 2423632,
+          "version": "a425fe08b2a8e4400de16d67",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_088/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "13b5fb7453147eb67e0a",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_089",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_089",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_089/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263260.9124792,
+      "frames": 106,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "5fa3294e3de51cc46a84e0da",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.004741907119751,
+          "bytes": 2634086,
+          "version": "a0c318f2d61afe17d334b2b9",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_089/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "e13e7253993b0097cf18",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_090",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_090",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_090/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263275.5894845,
+      "frames": 101,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "7edceab6473dd9e1929713e5",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.671290874481201,
+          "bytes": 2457282,
+          "version": "3e2fa1e0912a002bf0902e07",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_090/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "f0f893cc59a3ef9c519f",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_091",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_091",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_091/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263289.1985219,
+      "frames": 103,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "bd5579fbb9409ecb8b7e451e",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.804678916931152,
+          "bytes": 2491838,
+          "version": "2b455bf4fe5e318c42c9a5cb",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_091/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "48bc1fda4d0f9a3b217d",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_092",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_092",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_092/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263302.0080838,
+      "frames": 105,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "2134ab66cc71dbaef86ae05b",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.938079595565796,
+          "bytes": 2554705,
+          "version": "3bb6a0edf05f15e5159689b4",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_092/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "f6ce4c80a8268f4aaa68",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_093",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_093",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_093/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263315.5505621,
+      "frames": 97,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "331ec4d1396627f2b0367674",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 6.404514312744141,
+          "bytes": 2361046,
+          "version": "3f7d47e0e98f4e601fde3216",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_093/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "01a6066d39138bde548b",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_094",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_094",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_094/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263329.6934361,
+      "frames": 114,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "afb26c93e51d9436590f8808",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.538610935211182,
+          "bytes": 2744849,
+          "version": "4820956b1f35f95f8c3bdc72",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_094/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "08ac8494ce5cabf9eb09",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_095",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_095",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_095/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263348.7733896,
+      "frames": 122,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "a034e8b09304ccab043573d4",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.072309494018555,
+          "bytes": 2917830,
+          "version": "5e73546eba2f870de201fc3c",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_095/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "4acd9bcfef32c00dd4e8",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_096",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_096",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_096/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263364.3177483,
+      "frames": 111,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "cd7f79ce16b5163f7d32435e",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.338451862335205,
+          "bytes": 2788964,
+          "version": "880ea24d9e12d6d75b69d35f",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_096/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "b36bca05c01ea57012f5",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_097",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_097",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_097/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263378.3941903,
+      "frames": 108,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "5250980da9a007b82703e59a",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.138316869735718,
+          "bytes": 2624848,
+          "version": "39a2c37d3670e2d24abef341",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_097/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "e17892881c70a7e482e5",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_098",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_098",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_098/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263392.2041624,
+      "frames": 121,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "29296af6a7bdfe9258686a89",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 8.005602836608887,
+          "bytes": 2897628,
+          "version": "20f88e939285c4ca5737959c",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_098/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "6ba8246fb6a0ac7e2c21",
+      "task_key": "ICL016",
+      "task_id": "ICL016",
+      "task": "unscrew_bottle_cap",
+      "task_title": "拧开瓶盖",
+      "source": "real",
+      "group": "clean",
+      "suite": "spatial",
+      "session": "session_099",
+      "path": "ICL016_unscrew_bottle_cap/clean/session_099",
+      "instruction": "Hold the bottle steady with one hand, unscrew the cap with the other, and place the cap on the table.",
+      "instruction_source": "ICL016_unscrew_bottle_cap/clean/session_099/raw/session.json",
+      "outcome": "success",
+      "seed": null,
+      "participant": "p00",
+      "created": 1788263408.0162897,
+      "frames": 115,
+      "fps": 15.0,
+      "streams": [
+        {
+          "id": "8b56763071923b0e90122b3f",
+          "camera": "head",
+          "role": "main",
+          "priority": 1,
+          "segments": 1,
+          "duration": 7.605397462844849,
+          "bytes": 2798470,
+          "version": "cc63b702769fad3c7a677ae4",
+          "files": [
+            "ICL016_unscrew_bottle_cap/clean/session_099/raw/head/color.mp4"
+          ],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    }
+  ]
+}

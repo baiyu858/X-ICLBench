@@ -1,0 +1,16 @@
+{
+  "variant": "closed_lid_supported",
+  "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Articulation/laptop/00000/object.usdz",
+  "source_sha256": "4314295cc9141473b1d5b2acb55b36112771c7b457d689cc4b2f5c40ceb4fb4e",
+  "asset": "assets/variants/closed_lid_supported/objects/Articulation/laptop/00000/object.usd",
+  "asset_sha256": "c554b64b6e8fb12b849fa6cf8c90c6c052373f81220e1ed6687546af3804c181",
+  "uniform_asset_scale": 1.7844197847543637,
+  "initial_joint_position_deg": 0.0,
+  "base": "/root/E_body_1",
+  "lid": "/root/E_displayer_5",
+  "hinge_pivot_local_m": [
+    -0.06901312215955155,
+    0.04644454217309056,
+    0.0037311120923600775
+  ]
+}

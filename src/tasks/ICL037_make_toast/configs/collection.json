@@ -1,0 +1,10 @@
+{
+  "task": "ICL037_make_toast",
+  "entry": "collection_tools/collect.py",
+  "hard_entry": "collection_tools/collect.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "legacy_name": "ICL037_make_toast"
+}

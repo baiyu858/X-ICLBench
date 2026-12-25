@@ -1,0 +1,179 @@
+{
+  "task_id": "ICL028",
+  "task_name": "icl028_pack_objects_into_box",
+  "instruction": "根据物品形状和盒中剩余空间，逐个将五个彩色木块平放装入浅盒，先放两个长块，再用小块填入剩余空间。",
+  "human_reference": "ICL028_spatial_session_015_head.mp4",
+  "asset_profile": "human015_shallow_box_five_blocks",
+  "dimension_status": "single-view ratio estimates, pending physical and visual verification; not real-world measurements",
+  "box": {
+    "inner_xy_m": [
+      0.104,
+      0.142
+    ],
+    "wall_m": 0.003,
+    "bottom_m": 0.003,
+    "inner_depth_m": 0.022,
+    "mass_kg": 0.12,
+    "color_srgb": [
+      0.38,
+      0.29,
+      0.19
+    ]
+  },
+  "objects": [
+    {
+      "label": "blue_arch",
+      "shape": "side_notched_extruded_arch",
+      "extents_m": [
+        0.032,
+        0.064,
+        0.032
+      ],
+      "color_srgb": [
+        0.015,
+        0.48,
+        0.77
+      ],
+      "mass_kg": 0.03,
+      "grasp_local_m": [
+        0.009,
+        0,
+        0
+      ],
+      "slot_xy_m": [
+        -0.023,
+        0.025
+      ],
+      "material_color_srgb": [
+        0.000422,
+        0.188769,
+        0.46973
+      ]
+    },
+    {
+      "label": "green_long",
+      "shape": "rounded_cuboid",
+      "extents_m": [
+        0.032,
+        0.064,
+        0.032
+      ],
+      "color_srgb": [
+        0.39,
+        0.66,
+        0.24
+      ],
+      "mass_kg": 0.035,
+      "grasp_local_m": [
+        0,
+        0,
+        0
+      ],
+      "slot_xy_m": [
+        0.023,
+        0.025
+      ],
+      "material_color_srgb": [
+        0.143813,
+        0.314354,
+        0.121201
+      ]
+    },
+    {
+      "label": "green_small",
+      "shape": "rounded_cube",
+      "extents_m": [
+        0.032,
+        0.032,
+        0.032
+      ],
+      "color_srgb": [
+        0.48,
+        0.74,
+        0.31
+      ],
+      "mass_kg": 0.02,
+      "grasp_local_m": [
+        0,
+        0,
+        0
+      ],
+      "slot_xy_m": [
+        -0.033,
+        -0.038
+      ],
+      "material_color_srgb": [
+        0.16446,
+        0.352156,
+        0.122253
+      ]
+    },
+    {
+      "label": "red_small",
+      "shape": "rounded_cube",
+      "extents_m": [
+        0.026,
+        0.026,
+        0.026
+      ],
+      "color_srgb": [
+        0.8,
+        0.15,
+        0.32
+      ],
+      "mass_kg": 0.012,
+      "grasp_local_m": [
+        0,
+        0,
+        0
+      ],
+      "slot_xy_m": [
+        0,
+        -0.038
+      ],
+      "material_color_srgb": [
+        0.419663,
+        0.045813,
+        0.116816
+      ]
+    },
+    {
+      "label": "cyan_small",
+      "shape": "rounded_cube",
+      "extents_m": [
+        0.03,
+        0.03,
+        0.03
+      ],
+      "color_srgb": [
+        0.03,
+        0.56,
+        0.6
+      ],
+      "mass_kg": 0.017,
+      "grasp_local_m": [
+        0,
+        0,
+        0
+      ],
+      "slot_xy_m": [
+        0.033,
+        -0.038
+      ],
+      "material_color_srgb": [
+        0.002151,
+        0.207667,
+        0.262863
+      ]
+    }
+  ],
+  "official_reward_semantics": "RoboDojo RewardManager center-in-box_bottom, box upright, released grippers and robot home, adapted to five ICL028 labels; original car/shoe/toothbrush/hammer reward is not applicable",
+  "clean_changes": [
+    "source_xy",
+    "source_yaw",
+    "box_xy",
+    "box_yaw"
+  ],
+  "hard_enabled": false,
+  "material_calibration": "First-pass linear-light radiometric ratio from fixed-lighting simulation to human015 surface medians; pending rendered verification"
+}

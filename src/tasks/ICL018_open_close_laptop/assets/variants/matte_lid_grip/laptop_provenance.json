@@ -1,0 +1,16 @@
+{
+  "variant": "matte_lid_grip",
+  "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Articulation/laptop/00000/object.usdz",
+  "source_sha256": "4314295cc9141473b1d5b2acb55b36112771c7b457d689cc4b2f5c40ceb4fb4e",
+  "asset": "assets/variants/matte_lid_grip/objects/Articulation/laptop/00000/object.usd",
+  "asset_sha256": "2e67e0b317f6a59c8dcb0ded38d8678213a7a9aefb07671cb75fee314e05398b",
+  "uniform_asset_scale": 1.7844197847543637,
+  "initial_joint_position_deg": -9.0,
+  "base": "/root/E_body_1",
+  "lid": "/root/E_displayer_5",
+  "hinge_pivot_local_m": [
+    -0.06901312215955155,
+    0.04644454217309056,
+    0.0037311120923600775
+  ]
+}
