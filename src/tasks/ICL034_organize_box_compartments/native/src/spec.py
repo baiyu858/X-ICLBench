@@ -6,7 +6,7 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 TASK = "icl034_organize_box_compartments"
 INSTRUCTION = "Sort the tape roll, glue stick and stamp into their matching toolbox compartments, then close the lid."
 TABLE_Z = 0.765

@@ -6,5 +6,122 @@
     "clean",
     "hard"
   ],
-  "legacy_name": "ICL018_open_close_laptop"
+  "legacy_name": "ICL018_open_close_laptop",
+  "schema_version": 1,
+  "parameters": {
+    "task_id": "ICL018",
+    "splits": [
+      "clean",
+      "hard"
+    ],
+    "runner": {},
+    "native_parameters": {
+      "modules.json": {
+        "modules": {},
+        "task": "ICL018_open_close_laptop"
+      },
+      "franka_collection.json": {
+        "source": "L20 Franka_all_tasks_code_backup_20261215T184512+0800/sources/ljx-f/fs_mirror/official/ICL018_open_close_laptop/code",
+        "entry": "native/run_franka.py",
+        "verified_splits": [],
+        "source_selection": "l20_delivered_controller",
+        "source_files": {
+          "native/asset_override.py": "3c1c2f906da5ec147b4ae8895af1eea8028855dc5674c7f32c43f9ed23cd3992",
+          "native/franka_adapter.py": "863d82e428da1c10acc364f23659a06562fd121815d6301113332a7338128ddb",
+          "native/franka_retime.py": "bbabb778cbbf16ef3f1e9fae1dfac093dcb9c5daed7a524a7f598ae821193214",
+          "native/icl061_modalities.py": "a53f3d5e2446f8b1c0cc0c82893b2951172504ef80bdf529ea2c85efcbc5babb",
+          "native/icl061_planning.py": "49fc3371b0863fbe56077055bf39b8a840225f93f210041c9d17fcc55e2c1570",
+          "native/icl061_scene.py": "688f7d8464fbd31c8892caef0d3cbc7efc9d6635dca0a107d9addc14f463f6a1",
+          "native/icl061_synchronization.py": "535e964705fadd72c4d7a33309f51f6b7e69334b7747dbd51868aa02bc56b955",
+          "native/laptop_expert.py": "880b8557cf9675d5da74ab3db625bfb4aa074860b70b7e297380a0fbaa4eff1c",
+          "native/laptop_replay.py": "d6e8976d42bf0d2ec50f1ef5cb9472ef817e8d02eef8db0fa8ac3c156ab24432",
+          "native/laptop_task.py": "f418e06904d885789c6c95ecbc010b7786bbf047e7b51f02d2a7e981963d468b",
+          "native/motion.py": "3dddcdb1931172bf5b719cea5a0b0e4bc044f75f364bf8994c8279340b4348db",
+          "native/resident_capture.py": "d3e447fdafa8e026ee2b419628101933d9a1c122715ff8f64fe9a956368d7603",
+          "native/robot_visual_integrity.py": "ae20a766e65dae2675dad1c88b4ebaa4d9a1e6d51fe7cf420c38b3a8eb80b2a0",
+          "native/run_franka.py": "dd902d04d5308a30078d34a0a7ce4a9cec9e05cbcab588ea9a94e8e983ac435c",
+          "native/scene_probe_options.py": "779694f12d123347e57f551a2bdbd8e585b27114db7837ff3cf2d4881bf4ac7c",
+          "native/source_scene.py": "83b0654e724f511b306728873d335226f9495ca51fab3b2a8f72b1844c1cfc89",
+          "native/task_strategy.py": "ac8d1296405a1dcf186d98116b8461044358737f5085de2765a0b25005d70947",
+          "native/validate_storage_v2.py": "5f445533251fff4aba833309ed99c9272e7b71421098754365137ce708ecfbd4"
+        },
+        "nas_hash_evidence": {
+          "files": [
+            "task_strategy.py"
+          ],
+          "manifests": [
+            "sim_franka/ICL018_open_close_laptop/clean/session_000/controller_source_hashes.json",
+            "sim_franka/ICL018_open_close_laptop/hard/session_000/controller_source_hashes.json"
+          ]
+        },
+        "note": "Clean case 0 uses the delivered physical strategy and the shared Franka configuration.",
+        "source_variants": [
+          {
+            "scope": "clean",
+            "entry": "native/run_franka.py",
+            "selection": "l20_delivered_controller",
+            "artifact": "L20 Franka_all_tasks_code_backup_20261215T184512+0800/sources/ljx-f/fs_mirror/official/ICL018_open_close_laptop/code",
+            "historical_runner_sha256": "117052ecedb65e7380497096be34fd08d39d1251cc78c2ba85b19e1a4ed6b87b",
+            "controller_recovery": {
+              "source": "/data1/byj/ljx/Franka_all_tasks_code_backup_20261215T184512+0800/sources/ljx-f/fs_mirror/official/ICL018_open_close_laptop/code",
+              "source_sha256": {
+                "laptop_expert.py": "c44086ba9ad1f70c0363c59e108b8dc322abba50a18f6fcdad74c2890b6ef268",
+                "laptop_task.py": "c4a31e86a4d9087a2f3130a365b7a8313c684541b21634c6852e3a50da6c3d6d",
+                "scene_probe_options.py": "205b43ded006d602e6e15c40f2913512748ddb330f56bccfbcd01e2012c7f7b5"
+              },
+              "strategy_options_source": "<resolve-from-environment>",
+              "strategy_options_sha256": "bd1cb3416c4d6809f13518b3b3141728645fb6a491f0d6485c882a1c966d3b3c",
+              "integrated_sha256": {
+                "laptop_expert.py": "c44086ba9ad1f70c0363c59e108b8dc322abba50a18f6fcdad74c2890b6ef268",
+                "laptop_task.py": "5e9dc768f66b59a6b09a12d573f27e46c6d7841fb57a11174243885d57f13c14",
+                "scene_probe_options.py": "7ded71dfad1a9125e2617bfaf8cd573f16323da60a3de8ab25575e5949e54cb7"
+              },
+              "adaptations": [
+                "Runtime repository comes from the collector context",
+                "Clean pre-pinch opening remains 18mm per finger",
+                "Hard005 uses its archived grasp options"
+              ]
+            }
+          },
+          {
+            "scope": "hard",
+            "entry": "native/run_franka.py",
+            "selection": "l20_delivered_controller",
+            "artifact": "L20 Franka_all_tasks_code_backup_20261215T184512+0800/sources/ljx-f/fs_mirror/official/ICL018_open_close_laptop/code",
+            "historical_runner_sha256": "117052ecedb65e7380497096be34fd08d39d1251cc78c2ba85b19e1a4ed6b87b",
+            "controller_recovery": {
+              "source": "/data1/byj/ljx/Franka_all_tasks_code_backup_20261215T184512+0800/sources/ljx-f/fs_mirror/official/ICL018_open_close_laptop/code",
+              "source_sha256": {
+                "laptop_expert.py": "c44086ba9ad1f70c0363c59e108b8dc322abba50a18f6fcdad74c2890b6ef268",
+                "laptop_task.py": "c4a31e86a4d9087a2f3130a365b7a8313c684541b21634c6852e3a50da6c3d6d",
+                "scene_probe_options.py": "205b43ded006d602e6e15c40f2913512748ddb330f56bccfbcd01e2012c7f7b5"
+              },
+              "strategy_options_source": "<resolve-from-environment>",
+              "strategy_options_sha256": "bd1cb3416c4d6809f13518b3b3141728645fb6a491f0d6485c882a1c966d3b3c",
+              "integrated_sha256": {
+                "laptop_expert.py": "c44086ba9ad1f70c0363c59e108b8dc322abba50a18f6fcdad74c2890b6ef268",
+                "laptop_task.py": "5e9dc768f66b59a6b09a12d573f27e46c6d7841fb57a11174243885d57f13c14",
+                "scene_probe_options.py": "7ded71dfad1a9125e2617bfaf8cd573f16323da60a3de8ab25575e5949e54cb7"
+              },
+              "adaptations": [
+                "Runtime repository comes from the collector context",
+                "Clean pre-pinch opening remains 18mm per finger",
+                "Hard005 uses its archived grasp options"
+              ]
+            }
+          }
+        ],
+        "sample_cases": {
+          "clean": {
+            "id": 0,
+            "plan": "configs/clean_sample.json"
+          },
+          "hard": {
+            "id": 5,
+            "plan": "configs/hard_sample.json"
+          }
+        }
+      }
+    }
+  }
 }

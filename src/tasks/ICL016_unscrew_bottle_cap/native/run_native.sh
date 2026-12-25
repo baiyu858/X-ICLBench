@@ -20,10 +20,10 @@ export TORCH_EXTENSIONS_DIR="$cache/torch"
 export ROBODOJO_KIT_PORTABLE_ROOT="$cache/kit"
 export SETUPTOOLS_SCM_PRETEND_VERSION=0.0.0
 export PYTHONUNBUFFERED=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
-repo=${ROBODOJO_SOURCE_ROOT}
-shared=${XICLBENCH_SHARED_ROOT}
+repo=/data0/ouziyi/workspace/RoboDojo
+shared=/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo
 export PYTHONPATH="$root:$shared:$repo"
 export PYTHONDONTWRITEBYTECODE=1
 exec bwrap --die-with-parent --ro-bind / / --bind "$root" "$root" --bind "$cache/tmp" /tmp \
     --bind "$cache/tmp" /var/tmp --dev-bind /dev /dev --tmpfs /dev/shm --proc /proc --chdir "$root" \
-    -- ${ROBODOJO_PYTHON} -B "$@"
+    -- /data0/ouziyi/miniconda3/envs/RoboDojo/bin/python -B "$@"

@@ -10,7 +10,7 @@ import traceback
 
 from layouts import digest, layout_for, native_layout
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 REPO = ROOT / "runtime/RoboDojo"
 
 def write_json(path, value):
@@ -101,21 +101,32 @@ def collect(env, cfg, source, visual_layout, visuals, output, args):
             result["hard_attempt"] = args.attempt
             result["hard_scene"] = {"plan_sha256":plan["plan_sha256"],"seed":plan["seed"]}
             ep.hard_distractors = plan["distractors"]
-            baseline_result = ROOT / "datasets/clean" / f"episode_{source['slot']:03d}" / "result.json"
-            picks = [event for event in json.loads(baseline_result.read_text())["events"]
-                     if event["event"] == "grasp_selected"]
-            ep.hard_grasp_hints = {(index<3,event["cup"]):event for index,event in enumerate(picks)}
+            baseline_result = (args.hard_replay.parent / "result.json" if args.hard_replay else None)
+            if baseline_result is None or not baseline_result.is_file():
+                baseline_result = ROOT / "datasets/clean" / f"episode_{source['slot']:03d}" / "result.json"
+            baseline = json.loads(baseline_result.read_text())
+            picks = [event for event in baseline["events"] if event["event"] == "grasp_selected"]
+            ep.hard_grasp_hints = {(index < 3, event["cup"]): event for index, event in enumerate(picks)}
+            clutter_proxies = [proxy for arm in baseline.get("native_collision_proxies", {}).values()
+                               for key, proxy in arm.items() if key.startswith("hard_clutter_")]
+            ep.hard_clutter_axis_aligned = bool(clutter_proxies) and all(
+                "axes" not in proxy for proxy in clutter_proxies)
+            result["hard_clutter_proxy_policy"] = (
+                "measured_axis_aligned" if ep.hard_clutter_axis_aligned else "oriented")
             if not args.no_video:
                 hard_evidence=HeadEvidence(ep,plan,output)
         if not args.no_video:
             print("Starting five-camera capture", flush=True)
             writer = T32Modalities(ep)
+            # Older shared T32 adapters omit the result reference required by
+            # the current shared RGBVideoRecorder integration.
+            writer.result = result
             recorder = RGBVideoRecorder(env, output / "video.mp4", camera_name="cam_head", fps=30,
                                         every_steps=1, all_cameras=True, include_third_person=True,
                                         episode_writer=writer)
             recorder._imageio, result["video_encoder"] = encoder_for(ROOT)
         expert = CupExpert(ep, step, fast=args.fast)
-        result["speed_profile"] = "fast_clean" if args.fast else "original"
+        result["speed_profile"] = "fast_clean_v1" if args.fast else "original"
         def snapshot():
             state = expert.sample()
             if hard_evidence is not None:

@@ -3,7 +3,7 @@ import numpy as np
 from scipy.spatial.transform import Rotation
 from geometry import world_vertices
 
-VERSION='icl030_bins_mesh_support'
+VERSION='icl030_bins_v2_mesh_support'
 TARGETS={**{f'cat0_{i}':'basket0' for i in range(3)},**{f'cat1_{i}':'basket1' for i in range(2)},**{f'cat2_{i}':'basket2' for i in range(2)}}
 
 def box_corners(position, quaternion, extents):

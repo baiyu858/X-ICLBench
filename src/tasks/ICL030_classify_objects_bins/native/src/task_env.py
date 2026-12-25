@@ -9,11 +9,11 @@ class icl030_classify_objects_bins(ClassifyObjectsByLanguageCommon, TaskEnv):
         super().reset(seed=seed,options=options)
         from isaaclab.sim.schemas.schemas import modify_rigid_body_properties
         from isaaclab.sim.schemas.schemas_cfg import RigidBodyPropertiesCfg
-        spec=json.loads((Path(__file__).resolve().parents[2]/'configs/asset_physics.json').read_text())
+        spec=json.loads((Path(__file__).resolve().parents[1]/'configs/asset_physics.json').read_text())
         self.asset_physics_report={'profile':spec['profile'],'objects':{}}
-        if spec.get('container_collision_mode')=='analytic_walls_final':
+        if spec.get('container_collision_mode')=='analytic_walls_v1':
             from pxr import Usd,UsdGeom,UsdPhysics,PhysxSchema,Gf
-            self.asset_physics_report['container_collision_mode']='analytic_walls_final'
+            self.asset_physics_report['container_collision_mode']='analytic_walls_v1'
             self.asset_physics_report['containers']={}
             for obj in self.scene_manager.get_objects(env_ids=[0],object_type='geometry').values():
                 label=str(obj.instance_config.get('label',''))
@@ -57,7 +57,7 @@ class icl030_classify_objects_bins(ClassifyObjectsByLanguageCommon, TaskEnv):
                 raise RuntimeError('Task-asset numerical contact configuration did not apply: '+name)
 
     def gen_instruction(self, env_idx):
-        return [json.loads((Path(__file__).resolve().parents[2]/'configs/task_spec.json').read_text())['instruction']]
+        return [json.loads((Path(__file__).resolve().parents[1]/'configs/task_spec.json').read_text())['instruction']]
 
     def __init__(self,*args,**kwargs):
         super().__init__(*args,**kwargs)

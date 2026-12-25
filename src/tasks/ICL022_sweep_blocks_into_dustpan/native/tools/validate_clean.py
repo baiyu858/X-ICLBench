@@ -33,14 +33,14 @@ def planned_front_contact(result):
 
 
 def check_technique(result, source):
-    root = Path(__file__).resolve().parents[2]
+    root = Path(__file__).resolve().parents[1]
     expected_roles = load(root/('layouts/hard/action_roles.json' if result.get('suite')=='hard' else 'layouts/clean_action_roles.json'))[f"{source['index']:03d}"]
     evidence = result.get('technique', {})
     roles = evidence.get('source_roles', {})
     acquired = evidence.get('acquired', {})
     released = evidence.get('released', {})
-    if (evidence.get('profile') != 'human_bimanual_sweep_final' or not evidence.get('passed')
-            or evidence.get('motion_profile') != 'fast_transit_final'
+    if (evidence.get('profile') != 'human_bimanual_sweep_v1' or not evidence.get('passed')
+            or evidence.get('motion_profile') != 'fast_transit_v1'
             or roles != expected_roles
             or roles.get('source_id') != source['source_id']
             or roles.get('source_review') != 'visual_setup_and_contact_frames'
@@ -112,7 +112,7 @@ def video_shape_and_frames(path, full_decode, av):
 
 
 def check_initial_layout(result, layout):
-    root = Path(__file__).resolve().parents[2]
+    root = Path(__file__).resolve().parents[1]
     source = root/('layouts/hard/official' if result.get('suite')=='hard' else 'layouts/official')/f"{result['layout_id']:03}.json"
     expected = load(source)
     adjustment = result.get('layout_adjustment')
@@ -157,7 +157,7 @@ def check_initial_layout(result, layout):
 
 
 def check_live_replay(directory, row):
-    root = Path(__file__).resolve().parents[2]
+    root = Path(__file__).resolve().parents[1]
     evidence = load(directory/'live_replay_verification.json')
     result_path = (root/evidence['result']).resolve()
     result_path.relative_to(root)
@@ -225,7 +225,7 @@ def check(directory, source, full_decode=True, *, require_human_technique=True):
     if set(row['camera_videos']) != {'cam_head', 'cam_left_wrist', 'cam_right_wrist',
                                      'cam_left_front', 'cam_right_front'}:
         raise ValueError('Camera names differ from the shared five-camera contract')
-    av = load_pyav(Path(__file__).resolve().parents[2])
+    av = load_pyav(Path(__file__).resolve().parents[1])
     first_frames = check_initial_frames(directory,row,CAMERAS,av)
     motion_quality = audit_sweep_motion(directory) if require_human_technique else None
     if motion_quality and motion_quality['requires_recollection']:
@@ -250,7 +250,7 @@ def main():
     parser.add_argument('episode', type=Path)
     parser.add_argument('--headers-only', action='store_true')
     args = parser.parse_args()
-    root = Path(__file__).resolve().parents[2]
+    root = Path(__file__).resolve().parents[1]
     index = load(root/'layouts/source_index.json')['episodes']
     row = load(args.episode/'result.json')
     source = next(item for item in index if item['index'] == row['layout_id'])

@@ -8,8 +8,8 @@ import numpy as np
 from scipy.spatial.transform import Rotation
 
 
-ROOT = Path(__file__).resolve().parents[2]
-MOTION_PROTOCOL = 'screened_pan_placement_measured_bristle_final'
+ROOT = Path(__file__).resolve().parents[1]
+MOTION_PROTOCOL = 'screened_pan_placement_measured_bristle_v1'
 BRISTLE_BASE = np.array([[x,y,0.] for x in (.0535,.0705) for y in (-.042,.042)])
 BRISTLE_FACE = np.array([.0705,0.,.008])
 CUBE_HALF = .012

@@ -1,5 +1,5 @@
 {
-  "path": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Geometry/basket/00004/object.usdz",
+  "path": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Geometry/basket/00004/object.usdz",
   "output": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL030_classify_objects_bins/assets/shared/Assets/Object/RoboDojo/Geometry/basket/00004/object.usdz",
   "bytes_read": 4485428,
   "expected_size": 4485428,

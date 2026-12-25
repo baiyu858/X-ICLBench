@@ -25,8 +25,14 @@ COLORS = dict(starfruit=(.88,.70,.21),mandarin=(.89,.42,.21),peach=(.88,.48,.59)
               button_green=(.25,.52,.30),button_yellow=(.76,.55,.20),
               strawberry=(.68,.17,.18),lemon=(.84,.66,.19),green_pepper=(.29,.47,.25),
               xylophone=(.58,.49,.47),potato=(.72,.54,.34),carrot=(.90,.39,.19))
-
-
+TABLE_STYLES = {
+    'red_diamond': 'red_white_diamond',
+    'sage_woven': 'sage_white_woven',
+    'yellow_woven': 'yellow_white_woven',
+    'warm_solid': 'beige',
+    'purple_solid': 'purple',
+    'blue_solid': 'blue',
+}
 def digest(value):
     return sha256(json.dumps(value,sort_keys=True).encode()).hexdigest()
 
@@ -181,16 +187,23 @@ def observed_green_label(index):
 
 
 def apply_scene(episode,layout):
-    from pxr import Gf, Usd, UsdGeom, Vt
+    from pxr import Gf, Usd, UsdGeom, UsdLux, Vt
     from shared_runtime.clutter_selection import clutter_config_for_episode
     from shared_runtime.distractor_assets import load_distractor_catalog
     from shared_runtime.hard_scene import apply_hard_scene, sample_hard_scene
     from shared_runtime.hard_scene_usd import world_bounds
+    from shared_runtime.table_appearance import sample_table_appearance
 
     args=episode.args
     env=episode.native_env
     source=load(LAYOUTS/'source'/f'{args.layout_id:03}.json')
+    previous_path=args.replay/'hard_scene.json'
+    previous_scene=load(previous_path) if previous_path.is_file() else None
+    if previous_scene and previous_scene.get('source_id')!=source['source_id']:
+        raise ValueError('Replay clutter source does not match the human layout')
     lighting=load(POOL_PATH.with_name('lighting_reference.json'))
+    source_appearance=lighting['episodes'][args.layout_id]
+    table_style=TABLE_STYLES[source_appearance['tabletop_family']]
     config=clutter_config_for_episode(load(POOL_PATH),args.layout_id,clearance_m=.012)
     catalog=load_distractor_catalog(config.catalog_path)
     available={a['id']:a for a in catalog['assets']}
@@ -198,32 +211,44 @@ def apply_scene(episode,layout):
     bounds=np.r_[lower[:2],upper[:2]].tolist()
     protected=protected_regions(layout)
     measured=measured_clearance(args.replay)
-
     def scene_sampler(seed,**kwargs):
         kwargs.pop('config')
         plan=sample_hard_scene(seed,config=replace(config,distractor_count=(0,0)),**kwargs)
-        rng=np.random.default_rng(np.random.SeedSequence([seed,BATCH_SEED,1]))
-        selected=rng.choice(config.distractor_asset_ids,int(rng.integers(9,12)),replace=False)
-        plan['config']=asdict(config)
-        plan['catalog']={key:catalog[key] for key in ('path','sha256','schema_version')}
-        plan['distractors']=pack(seed,[available[key] for key in selected],source,bounds,
-                                 protected,env._official_scene_profile.camera,measured)
-        plan['table'].update(style='human_rgb_solid',kind='solid',texture_file=None,
-                             base_color_rgb=source['table_rgb_srgb'])
+        if previous_scene:
+            plan['config']=previous_scene['config']
+            plan['catalog']=previous_scene['catalog']
+            plan['distractors']=previous_scene['distractors']
+            plan['placement']=previous_scene['placement']
+            plan['perturbations']=previous_scene.get('perturbations',[])
+            plan['distractor_physics']=previous_scene.get('distractor_physics',{})
+            plan['placement_policy']='reused_existing_hard_clutter_layout_v1'
+        else:
+            rng=np.random.default_rng(np.random.SeedSequence([seed,BATCH_SEED,1]))
+            selected=rng.choice(config.distractor_asset_ids,int(rng.integers(9,12)),replace=False)
+            plan['config']=asdict(config)
+            plan['catalog']={key:catalog[key] for key in ('path','sha256','schema_version')}
+            plan['distractors']=pack(seed,[available[key] for key in selected],source,bounds,
+                                     protected,env._official_scene_profile.camera,measured)
+            plan['placement_policy']='source_rgbd_anchors_with_peripheral_geometric_guards'
         plan['source_id']=source['source_id']
-        plan['source_lighting_reference']=lighting['episodes'][args.layout_id]
-        plan['source_clutter_count']=len(source['observed_clutter'])
-        plan['measured_motion_protection']=bool(measured)
-        plan['placement_policy']='source_rgbd_anchors_with_peripheral_geometric_guards'
+        plan['table']=sample_table_appearance(plan['table']['seed'],
+            config={'styles':[table_style]})
+        if plan['table']['kind'] == 'pattern':
+            plan['table']['texture_file'] = 'tablecloth.png'
+        plan['table']['appearance_source_family']=source_appearance['tabletop_family']
+        plan['source_lighting_reference']=source_appearance
+        plan['source_clutter_count']=previous_scene.get('source_clutter_count',
+            len(source['observed_clutter']))
+        plan['measured_motion_protection']=previous_scene.get('measured_motion_protection',False)
         plan['plan_sha256']=digest({k:v for k,v in plan.items() if k!='plan_sha256'})
         return plan
 
     plan=apply_hard_scene(env,args.output_dir,args.seed,episode_index=args.layout_id,batch_seed=lighting['batch_seed'],
         table_bounds_xy=bounds,tabletop_z=TABLE_Z,protected_regions=protected,config=config,
         scene_sampler=scene_sampler,preserve_failed_layer=True)
+    stage,layer=env._shared_hard_layer
     green=observed_green_label(args.layout_id)
     if green:
-        stage,layer=env._shared_hard_layer
         with Usd.EditContext(stage,layer):
             root=stage.GetPrimAtPath(episode.native_objects[green].prim_path)
             for prim in Usd.PrimRange(root):
@@ -235,7 +260,12 @@ def apply_scene(episode,layout):
             raise RuntimeError('Could not export the human green block color override')
         plan['overrides_sha256']=sha256(path.read_bytes()).hexdigest()
         plan['recolored_green_block']=green
-        (args.output_dir/'hard_scene.json').write_text(json.dumps(plan,indent=2)+'\n')
+    path=args.output_dir/plan['overrides_file']
+    if not layer.Export(str(path)):
+        raise RuntimeError('Could not export the final Hard appearance override')
+    plan['overrides_sha256']=sha256(path.read_bytes()).hexdigest()
+    plan['plan_sha256']=digest({k:v for k,v in plan.items() if k!='plan_sha256'})
+    (args.output_dir/'hard_scene.json').write_text(json.dumps(plan,indent=2)+'\n')
     return dict(plan_sha256=plan['plan_sha256'],source_id=plan['source_id'],
                 clutter_count=len(plan['distractors']),green_block=green)
 

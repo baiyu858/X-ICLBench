@@ -2,9 +2,21 @@
 set -euo pipefail
 task_root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd -P)"
 cd "$task_root"
-task_python=${ROBODOJO_PYTHON}
-shared_root=${XICLBENCH_SHARED_ROOT}
-repo_root=${ROBODOJO_SOURCE_ROOT}
+if [[ "${ICL007_BATCH_TAG:-}" == nas_original_v1 && -z "${ICL007_KEEP_KIT:-}" && -f reports/restart_1216/drain ]]; then
+    echo "Waiting for scheduler handoff before initializing this new scene"
+    while [[ -f reports/restart_1216/drain ]]; do sleep 3; done
+fi
+for arg in "$@"; do if [[ "$arg" == --hard ]]; then unset ICL007_KEEP_KIT; fi; done
+if [[ "${ICL007_BATCH_TAG:-}" == fast30* ]]; then
+    while [[ -f reports/fast30/dispatch_hold || -f "reports/fast30/dispatch_hold_${ICL007_BATCH_TAG}" ]]; do
+        echo "Waiting for ICL007 scheduler handoff before initializing this scene"
+        sleep 10
+    done
+fi
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+task_python="${ROBODOJO_PYTHON:-$(command -v python3)}"
+repo_root="$(cd -- "$task_root/../../../.." && pwd -P)"
+robodojo_root="${ROBODOJO_ROOT:-$repo_root/third_party/RoboDojo}"
 cache_root="$task_root/cache"
 if [[ -n "${ICL007_CACHE_SLOT:-}" ]]; then
     [[ "$ICL007_CACHE_SLOT" =~ ^[a-zA-Z0-9_-]+$ ]]
@@ -29,5 +41,5 @@ export ISAACSIM_CACHE_DIR="$cache_root/isaac"
 export CARB_APP_CACHE_PATH="$cache_root/carb"
 export ROBODOJO_KIT_PORTABLE_ROOT="$cache_root/kit"
 export SETUPTOOLS_SCM_PRETEND_VERSION=0.0.0
-export PYTHONPATH="$shared_root:$repo_root"
+export PYTHONPATH="$task_root/tools:$task_root/src:$repo_root/src:$robodojo_root"
 exec "$task_python" -B tools/scene_smoke.py "$@"

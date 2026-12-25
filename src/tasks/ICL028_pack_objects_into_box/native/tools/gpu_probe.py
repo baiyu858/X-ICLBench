@@ -2,7 +2,7 @@
 from pathlib import Path
 import json,os,signal,subprocess,time,fcntl
 
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path(__file__).resolve().parents[1]
 
 class ResourceUnavailable(RuntimeError):pass
 

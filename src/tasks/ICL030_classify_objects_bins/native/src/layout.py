@@ -3,7 +3,7 @@ from pathlib import Path
 import hashlib,json,math
 import numpy as np
 
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path(__file__).resolve().parents[1]
 TABLE_Z=.765
 
 def asset_map():
@@ -79,7 +79,7 @@ def sample(seed,profile='clean'):
         occupied.append((center,half))
         add('Rigid',cat,idx,label,center,yaw=yaw)
     environment={'table_color_rgb':[.352332,.250585,.149786],'lighting_scale':1.,'distractors':[]}
-    manifest={'task_id':'ICL030','profile':profile,'seed':int(seed),'layout_version':('hard_final_half_source' if profile=='hard' else 'clean_reachable_inventory'),
+    manifest={'task_id':'ICL030','profile':profile,'seed':int(seed),'layout_version':('hard_v3_half_source' if profile=='hard' else 'clean_v4_reachable_inventory'),
               'bin_slot_assignment':bin_slot_assignment.tolist(),
               'zone_assignment':assignment.tolist(),'zone_labels':[p[2] for p in pending],
               'initially_sorted':initially_sorted,'initial_sorted_counts':dict(zip(('doll','pen','watch'),sorted_counts)),

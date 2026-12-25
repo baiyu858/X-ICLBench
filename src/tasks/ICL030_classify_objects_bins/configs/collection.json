@@ -6,5 +6,85 @@
     "clean",
     "hard"
   ],
-  "legacy_name": "ICL030_classify_objects_bins"
+  "legacy_name": "ICL030_classify_objects_bins",
+  "schema_version": 1,
+  "parameters": {
+    "task_id": "ICL030",
+    "splits": [
+      "clean",
+      "hard"
+    ],
+    "runner": {},
+    "native_parameters": {
+      "modules.json": {
+        "modules": {},
+        "task": "ICL030_classify_objects_bins"
+      },
+      "collection_policy.json": {
+        "profiles": [
+          "hard"
+        ],
+        "gpus": [
+          5,
+          3,
+          1,
+          2
+        ],
+        "target": 75,
+        "max_attempts": 2000,
+        "layout_version": "hard_final_half_source",
+        "hard_status": "recollect_half_clutter_source_side",
+        "runtime_recovery": {
+          "date": "2026-10-29",
+          "previous_gpus": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "reason": "Repeated GPU4 SDK startup crashes; GPU5 has little remaining VRAM. Use less loaded GPUs3/7; isolate caches per GPU and detect fatal SDK logs early."
+        },
+        "clutter_distribution": {
+          "policy_version": "icl030_clutter_half_source_final",
+          "minimum_front": "ceil(total_count/2)",
+          "minimum_back": 1,
+          "minimum_front_visible": 2,
+          "visible_front_center_y_min": -0.23,
+          "visible_front_center_abs_x_max": 0.4,
+          "minimum_front_fraction": 0.5,
+          "note": "Both sides remain populated; no minimum-three restriction on other side."
+        }
+      },
+      "franka_collection.json": {
+        "source": "sim_franka/ICL030_classify_objects_bins/task_reproduction.tar.gz",
+        "entry": "native/run_franka.py",
+        "verified_splits": [],
+        "source_selection": "ljx_successful_delivery",
+        "source_variants": [
+          {
+            "scope": "clean",
+            "artifact": "L20 ljx successful ICL030_classify_objects_bins delivery",
+            "directory": "native",
+            "entry": "native/run_franka.py"
+          },
+          {
+            "scope": "hard",
+            "artifact": "L20 ljx successful ICL030_classify_objects_bins delivery",
+            "directory": "native",
+            "entry": "native/run_franka.py"
+          }
+        ],
+        "sample_cases": {
+          "clean": {
+            "id": 0,
+            "plan": "native/configs/clean_sample.json"
+          },
+          "hard": {
+            "id": 0,
+            "plan": "native/configs/hard_sample.json"
+          }
+        }
+      }
+    }
+  }
 }

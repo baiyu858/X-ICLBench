@@ -151,8 +151,8 @@ def main():
                       hard_quality_passed=quality["assessment"]["passed"],
                       clean_motion_source=source.name, clean_motion_sha256=hashlib.sha256((source / "commands.jsonl").read_bytes()).hexdigest())
         if args.mode == "smoke":
-            from recording import EpisodeRecorder
-            recorder = EpisodeRecorder(env, config, out, dt)
+            from core.common.episode_recorder import EpisodeRecorder
+            recorder = EpisodeRecorder(env, config, out, dt, bounded_video_encoder=True)
             try:
                 for step in range(round(.5 / dt)):
                     env.sim_step(render=False)

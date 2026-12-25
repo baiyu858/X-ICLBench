@@ -8,7 +8,7 @@ import shutil
 from pxr import Gf, Sdf, Usd, UsdGeom, UsdShade, UsdUtils
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 MODELS = ROOT / 'assets/usd/Articulation/toaster'
 RUNTIME = ROOT / 'runtime/Assets/Object/RoboDojo/Articulation/toaster/00002'
 

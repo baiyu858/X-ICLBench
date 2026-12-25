@@ -53,7 +53,7 @@ def checked(directory, session):
         raise ValueError(f'{session}: physics trace hash mismatch')
     if session == 'session_000':
         review = read(ROOT/'reports/top_black_block_diagnosis/icl028_acceptance/session_000.json')
-        if (review.get('status') != 'pass' or review.get('schema_version') != 'icl028_reference_control_final'
+        if (review.get('status') != 'pass' or review.get('schema_version') != 'icl028_reference_control_v1'
                 or review.get('episode') != session or review.get('asset_sha256') != OFFICIAL_X5_SHA256
                 or sha(directory/'video.mp4') != review.get('video_sha256')):
             raise ValueError('Session 000 lacks matching native ICL028 appearance and occlusion review')

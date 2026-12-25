@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "task_id": "ICL025",
+    "asset_manifests": [
+      "assets/manifest.json"
+    ],
+    "scene_config_sources": []
+  }
+}

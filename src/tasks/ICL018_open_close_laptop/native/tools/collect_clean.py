@@ -10,7 +10,7 @@ from queue import Empty, Queue
 import subprocess
 import time
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 BATCH = ROOT / "reports" / "clean_closed_batch"
 WORKER_SUFFIX = {"extra": "_extra", "capture": "_capture"}.get(os.environ.get("ICL018_WORKER_SLOT"), "")
 

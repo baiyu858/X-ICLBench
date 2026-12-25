@@ -2,7 +2,7 @@
 from pathlib import Path
 import argparse,copy,hashlib,json,os,site,sys,traceback
 import numpy as np
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path(__file__).resolve().parents[1]
 REPO=ROOT/'runtime/RoboDojo'
 
 def arr(v):
@@ -144,7 +144,7 @@ def main():
             from expert import run
             result.update(run(env,cfg,objects,state,manifest,out,dt,max_objects=a.max_objects,replay_source=a.replay_source,object_order=a.object_order))
         else:
-            from recording import EpisodeRecorder
+            from core.common.episode_recorder import EpisodeRecorder
             capture=EpisodeRecorder(env,cfg,out,dt)
             recorder=capture
             timeline=[]

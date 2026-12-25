@@ -11,7 +11,7 @@ from pathlib import Path
 
 from laptop_replay import CLOSED_DEG, INITIAL_CLOSED_DEG
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 COLLECTION = ROOT / "clean_collection"
 RECEIPTS = ROOT / "clean"
 VIDEOS = (
@@ -95,11 +95,14 @@ def publish(entry, collection=COLLECTION):
         "head_views.jpg": review.with_name(visual["image"]),
     })
     if profile == "hard":
-        metadata.update(hard_scene=read(source / "hard_scene.json"),
+        scene = read(source / "hard_scene.json")
+        metadata.update(hard_scene=scene,
                         hard_visual_quality=report["hard_visual_quality"])
         files.update({name: source / name for name in
                       ("hard_scene.json", "hard_scene_overrides.usda", "distractor_catalog.json",
                        "hard_quality.json", "head_clutter_mask.png", "head_table_mask.png")})
+        if texture := scene["table"]["texture_file"]:
+            files[texture] = source / texture
     destination = collection / "episodes" / session
     if destination.exists():
         if (read(destination / "episode.json") != metadata

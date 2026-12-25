@@ -3,7 +3,7 @@ from pathlib import Path
 import json
 import numpy as np
 
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path(__file__).resolve().parents[1]
 
 def linear(a):
     a=np.asarray(a,float);return np.where(a<=.04045,a/12.92,((a+.055)/1.055)**2.4)

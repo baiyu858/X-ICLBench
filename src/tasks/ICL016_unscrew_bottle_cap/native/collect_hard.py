@@ -16,10 +16,10 @@ from collect_replays import EXPECTED
 from install_replay import EPISODES, ROOT, read, sha, write
 
 
-RUN = ROOT / 'hard_collection'
+RUN = ROOT / 'hard_collection_revised_20261215'
 OUTPUT = RUN / 'episodes'
 LOGS = RUN / 'logs'
-PROFILE = 'icl016_shared_hard'
+PROFILE = 'icl016_shared_hard_v8_xiclbench_source_pure_rgb'
 
 
 @contextmanager
@@ -38,8 +38,13 @@ def complete(session):
     if not (folder / 'replay_audit.json').is_file():
         return False
     audit = read(folder / 'replay_audit.json')
+    scene = audit.get('hard_scene_validation', {})
+    clearance = scene.get('full_trace_arm_clearance_m')
+    sides = scene.get('lateral_table_counts', [])
     return (audit.get('session') == session and audit.get('passed') is True
-            and audit.get('hard_scene_validation', {}).get('profile') == PROFILE)
+            and scene.get('profile') == PROFILE
+            and isinstance(clearance, (int, float)) and clearance >= 0
+            and len(sides) == 2 and min(sides) >= 2)
 
 
 def refresh():
@@ -88,7 +93,7 @@ def render(session, gpu, slot):
         process = subprocess.Popen(command, cwd=ROOT, stdout=stream, stderr=subprocess.STDOUT,
                                    env=dict(os.environ, ICL016_CACHE_SLOT=slot), start_new_session=True)
         try:
-            process.wait(timeout=5400)
+            process.wait(timeout=24 * 60 * 60)
         except subprocess.TimeoutExpired:
             os.killpg(process.pid, signal.SIGTERM)
             try:
@@ -202,7 +207,7 @@ def audit_batch():
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     command = parser.add_mutually_exclusive_group(required=True)
-    command.add_argument('--gpu', type=int, choices=(0, 1, 6, 7))
+    command.add_argument('--gpu', type=int, choices=(0, 2, 6, 7))
     command.add_argument('--status', action='store_true')
     command.add_argument('--audit', action='store_true')
     command.add_argument('--requeue-unbalanced', action='store_true')

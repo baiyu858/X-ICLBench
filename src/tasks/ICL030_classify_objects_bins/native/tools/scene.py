@@ -2,7 +2,7 @@
 from pathlib import Path
 import argparse,copy,hashlib,json,os,site,sys,traceback
 import numpy as np
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path(__file__).resolve().parents[1]
 REPO=ROOT/'runtime/RoboDojo'
 
 def arr(v):
@@ -75,8 +75,9 @@ def main():
         save(out/'asset_physics_profile.json',env.asset_physics_report)
         manifest['asset_physics_profile']=env.asset_physics_report;save(out/'layout_manifest.json',manifest)
         if a.profile=='hard':
-            from hard_profile import apply
+            from hard_profile import apply,verify_lighting
             hard=apply(env,out,a.seed,a.episode_index)
+            verify_lighting(env,out,hard,'before')
             manifest['hard_scene']={'episode_index':a.episode_index,'batch_seed':hard['lighting_generalization']['batch_seed'],'plan_sha256':hard['plan_sha256']}
         dt=float(cfg.sim.dt)
         manifest['simulation_timing']={'physics_dt_s':dt,'recording_fps':30,
@@ -142,8 +143,9 @@ def main():
         if a.mode!='smoke':
             from expert import run
             result.update(run(env,cfg,objects,state,manifest,out,dt,max_objects=a.max_objects,replay_source=a.replay_source,object_order=a.object_order))
+            if a.profile=='hard':verify_lighting(env,out,hard,'after')
         else:
-            from recording import EpisodeRecorder
+            from core.common.episode_recorder import EpisodeRecorder
             capture=EpisodeRecorder(env,cfg,out,dt)
             recorder=capture
             timeline=[]

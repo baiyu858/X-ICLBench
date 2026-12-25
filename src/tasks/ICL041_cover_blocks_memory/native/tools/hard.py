@@ -14,7 +14,7 @@ from shared_runtime.distractor_assets import load_distractor_catalog
 from shared_runtime.hard_lighting import hard_lighting_assignment
 from shared_runtime.hard_quality import QualityLimits, assess_rendered_layout
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 CATALOG = Path(__import__("shared_runtime").__file__).parent / "assets/distractors/unified/catalog.json"
 BATCH_SEED = 41041
 TASK = "ICL041_cover_blocks_memory"
@@ -167,6 +167,7 @@ def pack(seed, assets, bounds, table_z, task_points, camera, motion, *, prioriti
 def apply(env, objects, source, args, output):
     from shared_runtime.hard_scene import apply_hard_scene, sample_hard_scene
     from shared_runtime.hard_scene_usd import world_bounds
+    from shared_runtime.table_appearance import sample_table_appearance
     from expert import pose
 
     slot = source["slot"]
@@ -189,6 +190,23 @@ def apply(env, objects, source, args, output):
             if item["asset"]["sha256"] != asset["sha256"]:
                 raise ValueError("Saved Hard asset hash differs from the approved release")
             item["asset"] = asset
+        # Older ICL041 Hard runs saved a patterned style name but forced its
+        # appearance to a solid native-table color. Rebuild the style from its
+        # frozen seed so cloth texture is restored while all scene seeds and
+        # distractor placements stay fixed.
+        table = replay["table"]
+        replay["table"] = sample_table_appearance(
+            table["seed"], {"styles": [table["style"]]})
+        if replay["table"].get("texture_file"):
+            # The shared Hard layer exporter currently rebases this texture
+            # under its documented legacy filename.
+            replay["table"]["texture_file"] = "tablecloth.png"
+        replay.pop("applied_table", None)
+        replay.pop("overrides_sha256", None)
+        replay.pop("status", None)
+        replay["plan_sha256"] = hashlib.sha256(json.dumps(
+            {key: value for key, value in replay.items() if key != "plan_sha256"},
+            sort_keys=True).encode()).hexdigest()
         return apply_hard_scene(env,output,replay["seed"],episode_index=slot,batch_seed=BATCH_SEED,
             table_bounds_xy=bounds,tabletop_z=float(high[2]),protected_regions=[],config=config,
             scene_sampler=lambda seed, **kwargs: replay,preserve_failed_layer=True)
@@ -217,10 +235,10 @@ def apply(env, objects, source, args, output):
                 break
         return max(placements, key=lambda item: item[3]["projected_clutter_bbox_area_sum"], default=None)
     placement = search(False)
-    policy = "cup_surround_clearance_final"
+    policy = "cup_surround_clearance_v1"
     if placement is None:
         placement = search(True)
-        policy = "cup_surround_sparse_regions_final"
+        policy = "cup_surround_sparse_regions_v1"
     if placement is None:
         raise ValueError("No feasible Hard placement in the deterministic candidate group")
     candidate, seed, clutter, surround = placement
@@ -230,7 +248,8 @@ def apply(env, objects, source, args, output):
         plan["config"] = asdict(config)
         plan["catalog"] = {key:catalog[key] for key in ("path","sha256","schema_version")}
         plan["distractors"],plan["surround"] = clutter,surround
-        plan["table"].update(kind="solid",texture_file=None,application="native_table_material_color")
+        if plan["table"].get("texture_file"):
+            plan["table"]["texture_file"] = "tablecloth.png"
         plan["placement_policy"] = policy
         plan["placement_candidate"] = candidate
         plan["plan_sha256"] = hashlib.sha256(json.dumps({k:v for k,v in plan.items() if k!="plan_sha256"},sort_keys=True).encode()).hexdigest()
@@ -379,6 +398,7 @@ def check_rgb_identity(directory):
 
 def validate_episode(directory, result, slot):
     from shared_runtime.distractor_assets import file_sha256
+    from shared_runtime.table_appearance import HARD_TABLE_STYLES, DENSE_CLOTH_STYLES, sample_table_appearance
     def read_local(name):
         return json.loads((directory / name).read_text())
     plan=read_local("hard_scene.json")
@@ -386,11 +406,25 @@ def validate_episode(directory, result, slot):
     evidence=read_local("hard_head_evidence.json")
     assignment=hard_lighting_assignment(slot,BATCH_SEED)
     task_pool=pool()
+    table=plan["table"]
+    expected_table=sample_table_appearance(table["seed"], {"styles": [table["style"]]})
+    expected_texture = "tablecloth.png" if expected_table.get("texture_file") else None
+    table_ok=(table["style"] in HARD_TABLE_STYLES and
+              table.get("kind")==expected_table["kind"] and
+              table.get("texture_file")==expected_texture and
+              table.get("base_color_rgb")==expected_table["base_color_rgb"])
+    texture=table.get("texture_file")
+    applied=plan.get("applied_table", {})
+    if table["style"] in DENSE_CLOTH_STYLES:
+        table_ok = table_ok and bool(texture) and applied.get("mapped_meshes", 0)>0 and \
+            applied.get("texture_sha256")==file_sha256(directory/texture)
+    else:
+        table_ok = table_ok and texture is None and applied.get("mapped_meshes")==0
     if (plan["status"] != "applied" or plan["plan_sha256"] != result["hard_scene"]["plan_sha256"] or
             any(plan["lighting_generalization"][k] != v for k,v in assignment.items()) or
-            plan["table"]["kind"] != "solid" or plan["table"]["texture_file"] is not None or
+            not table_ok or
             abs(plan["placement"]["tabletop_z"]-TABLETOP_Z)>.002):
-        raise ValueError("Hard shared lighting, tabletop or provenance mismatch")
+        raise ValueError("Hard shared lighting, tablecloth appearance or provenance mismatch")
     ids=[item["asset"]["id"] for item in plan["distractors"]]
     split=episode_split(slot)
     if (not 9<=len(ids)<=11 or len(set(ids))!=len(ids) or

@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "result_file": "result.json",
+    "success_field": "success",
+    "failure_reasons_field": "failure_reasons",
+    "eligibility_field": "expert_data_eligible",
+    "success_parameters_in_native_task_logic": true
+  }
+}

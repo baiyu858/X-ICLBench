@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "seed_argument": "--seed",
+    "hard_batch_seed_argument": "--hard-batch-seed",
+    "episode_index_argument": "--hard-episode-index",
+    "layout_and_randomization_sources": [
+      "collection_policy.json",
+      "layout_compatibility.json"
+    ],
+    "native_parameters": {
+      "layout_compatibility.json": {
+        "data_schema": "icl028_five_dynamic_blocks_shallow_box_clean",
+        "note": "Only generation of saved initial poses changes; fixed assets, physics, cameras, recording and task-success contract must still match. Each source SHA is explicitly reviewed.",
+        "generators": [
+          {
+            "source_sha256": "5f3f7e6a53dea5fd4747d7d486404c53e050052e9d518b754463a3209d61fdcd",
+            "layout_version": "icl028_clean_final",
+            "distribution": "three fixed zones with12mm jitter"
+          },
+          {
+            "source_sha256": "c8622622513b4965c88c0c65c69ac27c0d7413f79ed57c27635d633ab4dcb846",
+            "layout_version": "icl028_clean_spatial",
+            "distribution": "36 zone assignments and40mm jitter with conservative source bounds"
+          }
+        ]
+      }
+    }
+  }
+}

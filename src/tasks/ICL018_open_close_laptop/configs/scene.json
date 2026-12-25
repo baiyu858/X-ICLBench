@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "task_id": "ICL018",
+    "asset_manifests": [
+      "assets/franka_object_manifest.json",
+      "assets/layouts/clean/manifest.json"
+    ],
+    "scene_config_sources": []
+  }
+}

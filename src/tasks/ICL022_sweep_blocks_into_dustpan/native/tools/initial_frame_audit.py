@@ -4,7 +4,7 @@ import pyarrow.parquet as pq
 from scipy.spatial.transform import Rotation
 
 
-START_PROTOCOL = 'fresh_scene_published_physx_final'
+START_PROTOCOL = 'fresh_scene_published_physx_v1'
 CAMERA_NAMES = ('cam_head','cam_left_wrist','cam_right_wrist','cam_left_front','cam_right_front')
 SAMPLE_FRAMES = tuple(range(9))
 

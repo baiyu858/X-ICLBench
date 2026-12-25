@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "source": "configs/collection_policy.json",
+    "clean_layout_index": "layouts/clean_session_index.json",
+    "hard_collection_enabled": false
+  }
+}

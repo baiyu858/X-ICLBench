@@ -9,7 +9,7 @@ from export_clean import refresh, write_json
 from laptop_replay import physical_result, read_trace
 from shared_runtime.five_camera_dataset import validate_dataset
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def json_file(path):
@@ -24,7 +24,7 @@ def digest(path):
     return sha.hexdigest()
 
 
-def register(source, replay_dir, review, *, antislip_candidate=False):
+def register(source, replay_dir, review, *, antislip_candidate=False, hard_revision=None):
     for file in (source, replay_dir, review):
         file.relative_to(ROOT)
     report = json_file(source / "diagnostic.json")
@@ -71,10 +71,15 @@ def register(source, replay_dir, review, *, antislip_candidate=False):
         raise ValueError("Replay was run against another motor trajectory")
     if profile == "hard":
         hard = json_file(source / "hard_scene.json")
+        if hard_revision is not None:
+            from hard_policy import verify_appearance
+            hard_revision.relative_to(ROOT)
+            verify_appearance(hard, meta["table_style"], source, replay["hard_scene"])
+        elif (hard["table"]["style"] != meta["table_style"]
+              or hard["table"]["kind"] != "solid" or hard["table"]["texture_file"] is not None):
+            raise ValueError("Hard scene does not match the recorded tabletop")
         if (hard["human_preview_id"] != catalog["id"]
                 or hard["lighting_generalization"]["episode_index"] != meta["episode_index"]
-                or hard["table"]["style"] != meta["table_style"]
-                or hard["table"]["kind"] != "solid" or hard["table"]["texture_file"] is not None
                 or abs(hard["placement"]["tabletop_z"] - .765) > .001
                 or replay["hard_scene"]["plan_sha256"] != hard["plan_sha256"]
                 or not report.get("hard_visual_quality", {}).get("passed")
@@ -93,7 +98,7 @@ def register(source, replay_dir, review, *, antislip_candidate=False):
             raise ValueError("Expected the provisional antislip laptop asset")
         output = ROOT / "reports/antislip_clean/receipts"
     elif profile == "hard":
-        output = ROOT / "hard_collection" / "receipts"
+        output = (hard_revision or ROOT / "hard_collection") / "receipts"
     else:
         output = ROOT / "clean"
     output.mkdir(parents=True, exist_ok=True)
@@ -117,7 +122,7 @@ def register(source, replay_dir, review, *, antislip_candidate=False):
     if antislip_candidate:
         print(f"{session} passed provisional antislip validation")
     elif profile == "hard":
-        print(f"{session} accepted ({refresh(ROOT / 'hard_collection', output)}/75)", flush=True)
+        print(f"{session} accepted ({refresh(output.parent, output)}/75)", flush=True)
     else:
         print(f"{session} accepted ({refresh()}/75)")
 

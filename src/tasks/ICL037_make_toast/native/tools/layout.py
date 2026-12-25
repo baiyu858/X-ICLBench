@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 from scipy.spatial.transform import Rotation
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 BREAD = tuple(f'bread_{index}' for index in range(4))
 RACK_OFFSETS_XY_M = ((0., 0.), (.017, .021), (-.010, .022), (.032, -.006),
                      (-.015, .013), (-.029, .026))

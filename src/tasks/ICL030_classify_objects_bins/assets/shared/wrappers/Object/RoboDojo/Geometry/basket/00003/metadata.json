@@ -110,7 +110,7 @@
     "category": "basket",
     "index": 3,
     "usd": "assets/Object/RoboDojo/Geometry/basket/00003/object.usd",
-    "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Geometry/basket/00003/object.usdz",
+    "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Geometry/basket/00003/object.usdz",
     "source_sha256": "90720dd68441a1ec4c43c2833e7bca2b4000753d3bd28885a2e958c1e83ef9fa",
     "rotation_xyz_deg": [
       0,

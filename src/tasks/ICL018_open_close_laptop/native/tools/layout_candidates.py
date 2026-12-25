@@ -5,7 +5,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 # Lid corners read from 224×126 review tiles with weak or merged boundaries.
 REVIEW_CORNERS = {
     "session_032": [(18, 57), (87, 57), (88, 105), (11, 107)],

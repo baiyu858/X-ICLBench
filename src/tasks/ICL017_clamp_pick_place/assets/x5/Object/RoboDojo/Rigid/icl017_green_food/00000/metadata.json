@@ -1,0 +1,79 @@
+{
+  "uuid": "d82878ef-086f-5736-b979-4133f2e3a191",
+  "physics": {
+    "mass": 0.045,
+    "friction": 0.8
+  },
+  "geometry": {
+    "aligned_bbox": {
+      "vertices": [
+        [
+          -0.06499999761581421,
+          -0.03510894998908043,
+          -0.02093859203159809
+        ],
+        [
+          -0.06499999761581421,
+          -0.03510894998908043,
+          0.02093859203159809
+        ],
+        [
+          -0.06499999761581421,
+          0.03510894998908043,
+          -0.02093859203159809
+        ],
+        [
+          -0.06499999761581421,
+          0.03510894998908043,
+          0.02093859203159809
+        ],
+        [
+          0.06499999761581421,
+          -0.03510894998908043,
+          -0.02093859203159809
+        ],
+        [
+          0.06499999761581421,
+          -0.03510894998908043,
+          0.02093859203159809
+        ],
+        [
+          0.06499999761581421,
+          0.03510894998908043,
+          -0.02093859203159809
+        ],
+        [
+          0.06499999761581421,
+          0.03510894998908043,
+          0.02093859203159809
+        ]
+      ],
+      "extents": [
+        0.12999999523162842,
+        0.07021789997816086,
+        0.04187718406319618
+      ]
+    },
+    "radius": 0.07387582865451733
+  },
+  "provenance": {
+    "dataset": "RoboTwin-OD",
+    "version": "2.0-2025-10-13",
+    "model_id": "069_vagetable/base2",
+    "description": "Green elongated vegetable candidate; reference identity unconfirmed",
+    "visual": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/069_vagetable/visual/base2.glb",
+    "collision": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/069_vagetable/collision/base2.glb",
+    "visual_sha256": "f585ff26c708dc50dea272980fb9d336b01f0f03ae1c847f8898c477fbd7493b",
+    "collision_sha256": "7276130b9985e867b03eaa057ce21e6cf596a93e33d583b7da8b037d02165c34",
+    "uniform_scale": 0.0684902275949249,
+    "source_center": [
+      -0.00019052624702453613,
+      0.512612521648407,
+      0.0005295127630233765
+    ],
+    "license": "pending_source_license_review"
+  },
+  "calibration_status": "engineering_dimensions_pending_real_measurements",
+  "validation_status": "authored_pending_physics",
+  "usd_sha256": "572ba455b295747fc87c2485cda3ddc4ef401c3efccbd9b8540b0b4ab8a2ed15"
+}

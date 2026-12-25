@@ -1,4 +1,4 @@
-"""Verify the collected final files, task stages, motion and layout coverage."""
+"""Verify the collected v2 files, task stages, motion and layout coverage."""
 import argparse
 from collections import Counter
 import hashlib
@@ -81,7 +81,7 @@ def main():
         frame_counts.append(frames)
         sample_counts.append(samples)
 
-    archived = [read(path) for path in (ROOT / 'datasets/archive_final_clean').glob('episode_*/result.json')]
+    archived = [read(path) for path in (ROOT / 'datasets/archive_v1_clean').glob('episode_*/result.json')]
     baseline = statistics.median(item['events'][-1]['step'] * item['physics_dt_s'] for item in archived)
     durations = [item['motion_duration_s'] for item in rows]
     median = statistics.median(durations)

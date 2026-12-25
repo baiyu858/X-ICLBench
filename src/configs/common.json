@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "recording": {
+      "camera_names": [
+        "cam_head",
+        "cam_left_wrist",
+        "cam_right_wrist",
+        "cam_left_front",
+        "cam_right_front"
+      ],
+      "video_frame_index_file": "video_frames.jsonl",
+      "trajectory_file": "trajectory.jsonl",
+      "depth_scale_m": 0.001
+    },
+    "robot_profiles": {
+      "x5": {
+        "physical_arm_order": [
+          "left",
+          "right"
+        ]
+      },
+      "franka": {
+        "table_height": "task-specific configuration"
+      }
+    }
+  }
+}

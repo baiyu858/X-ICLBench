@@ -110,7 +110,7 @@
     "category": "figurine",
     "index": 0,
     "usd": "assets/Object/RoboDojo/Rigid/figurine/00000/object.usd",
-    "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/figurine/00000/object.usdz",
+    "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/figurine/00000/object.usdz",
     "source_sha256": "f95df3387a6c71b6842bcb5ce7b8d17b090db1fca62b41bfe1686309846965f3",
     "rotation_xyz_deg": [
       90,

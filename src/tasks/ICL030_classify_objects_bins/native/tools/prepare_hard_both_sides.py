@@ -8,7 +8,7 @@ from hard_clutter import placement_for_manifest, balanced_sampler, VERSION
 from hard_profile import config, BATCH_SEED
 import shared_runtime.hard_scene as shared
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def verify_geometry(plan):
@@ -57,7 +57,7 @@ def main():
         plans[str(slot)] = selected
         print('PREFLIGHT',slot,len(selected),'total_rejected',len(rejected),flush=True)
     report = dict(prepared_at=datetime.datetime.now().astimezone().isoformat(),
-        layout_version='hard_final_half_source', clutter_policy_version=VERSION, asset_order='sorted_by_id',
+        layout_version='hard_v3_half_source', clutter_policy_version=VERSION, asset_order='sorted_by_id',
         geometry_preflight_only=True, physical_execution_pending=True,
         all75_slots_have5_geometry_feasible_seeds=True,
         checked_layouts=sum(map(len,plans.values())), elapsed_seconds=time.time()-start,
@@ -85,7 +85,7 @@ def main():
         d=plan['placement']['distribution']
         ax.set_title(f"slot{preview['slot']} seed{manifest['seed']} front={d['front_count']} back={d['back_count']}")
         ax.set(xlim=(-.7,.7),ylim=(-.6,.5),xlabel='world X (m)',ylabel='world Y (m)');ax.set_aspect('equal');ax.grid(alpha=.2)
-    fig.suptitle('Hard final: at least half clutter on source side; blue=task objects, orange=clutter')
+    fig.suptitle('Hard v3: at least half clutter on source side; blue=task objects, orange=clutter')
     fig.tight_layout();fig.savefig(ROOT/'reports/hard_both_sides_layout_preview.png',dpi=150);plt.close(fig)
     print('COMPLETE',report['checked_layouts'],report['elapsed_seconds'],flush=True)
 

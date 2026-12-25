@@ -18,8 +18,10 @@ from shared_runtime.hard_lighting import hard_lighting_assignment
 REPORTS = ROOT / 'reports/hard_collection'
 DATASET = ROOT / 'datasets/hard'
 CLEAN = ROOT / 'datasets/clean'
+LEGACY_POLICIES = {'icl037_solid_native_table_surround_v2'}
 HARD_FILES = ('hard_scene.json', 'hard_scene_overrides.usda', 'distractor_catalog.json',
               'hard_layout_quality.json', 'hard_head_rgb.png', 'hard_head_masks.npz')
+TABLECLOTH = 'table_texture.png'
 
 
 def frozen_plan():
@@ -42,7 +44,7 @@ def accepted_rows():
     rows = []
     for path in sorted(DATASET.glob('*/episode_*/acceptance.json')):
         row = read(path)
-        if not (row['accepted'] and row['hard_policy'] == POLICY
+        if not (row['accepted'] and row['hard_policy'] in (LEGACY_POLICIES | {POLICY})
                 and row['split'] == episode_split(row['slot'])
                 and row['split'] == path.parent.parent.name):
             raise ValueError(f'Invalid acceptance at {path}')
@@ -61,12 +63,18 @@ def validate_reproduction(result, reproduced, item, capture, expected_layout):
                and proof.get('layout_sha256') == expected_layout for proof in (result, reproduced)):
         return False
     plan = read(capture/'hard_scene.json')
+    style = plan['table'].get('palette_source', plan['table']['style'])
+    patterned = style in ('red_white_diamond', 'sage_white_woven', 'yellow_white_woven')
+    appearance_valid = (style in ('red_white_diamond', 'sage_white_woven', 'yellow_white_woven',
+                                  'beige', 'purple', 'blue')
+                        and plan['table']['kind'] == ('pattern' if patterned else 'solid')
+                        and bool(plan['table']['texture_file']) == patterned
+                        and ((capture / TABLECLOTH).is_file() == patterned))
     return (reproduced.get('hard_quality_passed')
             and reproduced.get('hard_recorded_motion_clearance', {}).get('minimum_m', 0) >= .052
             and result['hard_plan_sha256'] == reproduced['hard_plan_sha256']
             and reproduced['replay_deviation_m'] <= .025
-            and plan['lighting_generalization'] == item['lighting']
-            and plan['table']['kind'] == 'solid' and plan['table']['texture_file'] is None)
+            and plan['lighting_generalization'] == item['lighting'] and appearance_valid)
 
 
 def choose_motion(gpu, item, source, use_recentered, rack_variant):
@@ -186,7 +194,8 @@ def attempt(gpu, item, trial, attempt_number, use_recentered, rack_variant, enco
                  replay_code, reproduced)
     if not row['accepted']:
         return None, dict(stage='dataset_acceptance', error=row)
-    row['sha256'].update({file: digest(capture/file) for file in HARD_FILES})
+    hard_files = (*HARD_FILES, *((TABLECLOTH,) if (capture/TABLECLOTH).is_file() else ()))
+    row['sha256'].update({file: digest(capture/file) for file in hard_files})
     rack_adjusted = use_recentered and rack_variant < len(RACK_OFFSETS_XY_M)
     row.update(slot=item['slot'], split=item['split'], hard_policy=POLICY, hard_seed=seed,
                clean_layout_sha256=item['layout_sha256'], reference_clean_seed=item['source_seed'],

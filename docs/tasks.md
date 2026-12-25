@@ -54,6 +54,8 @@ Each native result retains its physical success, camera/depth and trajectory che
 
 ICL057 samples train and eval clutter from its collection catalog under `assets/collection_clutter/`. ICL001's attempted physical regression with the available native environment failed the original scene-stability gate. Full physical reproduction has not yet been established for this candidate.
 
+ICL017 keeps its existing Franka embodiment and adds the X5 RoboDojo task class in `src/tasks/ICL017_clamp_pick_place/x5/`. The current X5 source does not provide a portable repository collection entry, so it is not listed as an X5 collection target yet. Its source policy disables Hard collection and its asset manifest reports pending physics review. This code update does not claim an X5 physical regression or start a collection run.
+
 ## Selected implementations
 
 Only the active implementation is packaged for each task. Older-numbered modules that remain imported by that implementation are dependencies, not alternative runnable versions.

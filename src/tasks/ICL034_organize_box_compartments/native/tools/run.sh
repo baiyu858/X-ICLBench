@@ -14,7 +14,7 @@ cp -- "$root"/src/*.py "$snapshot/src/"
 cp -- "$root"/tools/*.{py,sh} "$snapshot/tools/"
 export ROBODOJO_ASSET_ROOT="$root/runtime/official_assets"
 export ROBODOJO_KIT_PORTABLE_ROOT="$run/kit" OMNI_KIT_ACCEPT_EULA=YES
-export PYTHONPATH="$root/src:$root/runtime/RoboDojo:${XICLBENCH_SHARED_ROOT}"
+export PYTHONPATH="$root/src:$root/runtime/RoboDojo:/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo"
 export PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 SETUPTOOLS_SCM_PRETEND_VERSION=0.0.0
 export XDG_CACHE_HOME="$run/cache" XDG_CONFIG_HOME="$run/config" XDG_DATA_HOME="$run/data"
 export OPTIX_CACHE_PATH="$run/optix" CUDA_CACHE_PATH="$run/cuda"
@@ -23,4 +23,4 @@ export TMPDIR=/tmp OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 IM
 exec flock --nonblock "$run/active.lock" bwrap --die-with-parent --ro-bind / / --bind "$root" "$root" --bind "$run/tmp" /tmp \
   --ro-bind "$snapshot/src" "$root/src" --ro-bind "$snapshot/tools" "$root/tools" \
   --dev-bind /dev /dev --proc /proc --chdir "$root" \
-  ${ROBODOJO_PYTHON} -B -u "$@"
+  /data0/ouziyi/miniconda3/envs/RoboDojo/bin/python -B -u "$@"

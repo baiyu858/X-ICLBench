@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "split": "hard",
+    "entry": "collection_tools/collect.py",
+    "runner": [],
+    "layout_sources": [
+      "assets/layouts/human_hard_clutter.json",
+      "assets/layouts/human_hard_layouts.json"
+    ]
+  }
+}

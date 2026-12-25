@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "split": "clean",
+    "layout_index": "layouts/clean_session_index.json",
+    "collection_target": 75,
+    "collection_enabled": false
+  }
+}

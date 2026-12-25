@@ -9,7 +9,7 @@ import pyarrow.parquet as pq
 
 from extract_layouts import contours, load, project, save, table_plane
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT/"inputs/hard"
 OUT = ROOT/"reports/hard_layout_overlays"
 cv2.setNumThreads(1)

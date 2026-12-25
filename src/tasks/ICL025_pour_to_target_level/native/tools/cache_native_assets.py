@@ -1,11 +1,14 @@
 """Copy the active native assets locally under their existing resolver paths."""
-from xiclbench.paths import expand_path
 import hashlib
 from pathlib import Path
 import shutil
+
 from scene import OFFICIAL, ROOT
-ACTIVE = ('Material/material_0122', 'Room/Simple_Room_nolight', 'Robots/x5', 'Background', 'Material/material_0564')
+
+ACTIVE = ('Material/material_0122', 'Room/Simple_Room_nolight', 'Robots/x5',
+          'Background', 'Material/material_0564')
 CACHE = ROOT / 'cache/official_native_assets'
+
 
 def copy_tree(source, target):
     for item in source.iterdir():
@@ -29,6 +32,8 @@ def copy_tree(source, target):
             with item.open('rb') as original_file, temporary.open('wb') as cached_file:
                 shutil.copyfileobj(original_file, cached_file, 1024 * 1024)
             temporary.replace(result)
+
+
 if __name__ == '__main__':
     for subtree in ACTIVE:
         copy = CACHE / subtree
@@ -40,8 +45,9 @@ if __name__ == '__main__':
         copy_tree(OFFICIAL / subtree, copy)
         ready.touch()
         print(f'[ICL025] Official asset cache ready: {subtree}', flush=True)
+
     for module in ('env', 'utils'):
-        source = Path(expand_path('${ROBODOJO_ROOT}')) / module
+        source = Path('/nas/ouziyi/RoboDojo') / module
         local = CACHE / f'native_{module}_sources'
         ready = CACHE / f'native_{module}_sources.ready'
         if ready.is_file():

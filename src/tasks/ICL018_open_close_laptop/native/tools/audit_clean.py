@@ -58,16 +58,29 @@ def audit_episode(session, delivery, catalog, receipts=RECEIPTS, batch=None):
         expected_lighting = batch["lighting"]["assignments"][slot]
         split = "train" if slot < 50 else "eval"
         asset_ids = {row["asset"]["id"] for row in plan["distractors"]}
+        if "icl018_hard_revision" in plan:
+            from hard_policy import verify_appearance
+            verify_appearance(plan, human["table_style"], delivery, repeat["hard_scene"])
+        else:
+            from hard_policy import ALLOWED_STYLES, WOVEN_STYLES
+            expected_kind = "pattern" if plan["table"]["style"] in WOVEN_STYLES else "solid"
+            if (plan["table"]["style"] not in ALLOWED_STYLES
+                    or plan["table"]["style"] != human["table_style"]
+                    or plan["table"]["kind"] != expected_kind
+                    or (expected_kind == "pattern") != (plan["table"]["texture_file"] is not None)
+                    or (plan["lighting_generalization"]["enabled"]
+                        and max(plan["lighting_generalization"]["color_rgb"])
+                        - min(plan["lighting_generalization"]["color_rgb"]) > 1.000001)):
+                raise ValueError(f"Hard appearance violates the ICL018 constraints for {session}")
+        lighting_slot = plan.get("shared_lighting_assignment", plan["lighting_generalization"])
         if (human["episode_index"] != slot or plan["config"]["clutter_split"] != split
                 or len(asset_ids) != batch["clutter_count"] or asset_ids - set(batch[f"{split}_ids"])
-                or any(plan["lighting_generalization"][key] != value
+                or any(lighting_slot[key] != value
                        for key, value in expected_lighting.items())
                 or plan["catalog"]["sha256"] != batch["catalog_sha256"]):
             raise ValueError(f"Hard schedule or asset pool mismatch for {session}")
         if (metadata["hard_scene"] != plan or plan["human_preview_id"] != catalog["id"]
                 or plan["lighting_generalization"]["episode_index"] != human["episode_index"]
-                or plan["table"]["style"] != human["table_style"]
-                or plan["table"]["kind"] != "solid" or plan["table"]["texture_file"] is not None
                 or abs(plan["placement"]["tabletop_z"] - .765) > .001
                 or len(plan["distractors"]) != 10
                 or repeat["hard_scene"]["plan_sha256"] != plan["plan_sha256"]
@@ -105,12 +118,16 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--require-complete", action="store_true")
     parser.add_argument("--hard", action="store_true")
+    parser.add_argument("--hard-collection", type=Path)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     output = args.output.resolve()
     output.relative_to(ROOT)
     profile = "hard" if args.hard else "clean"
-    collection = ROOT / "hard_collection" if args.hard else COLLECTION
+    if args.hard_collection is not None and not args.hard:
+        parser.error("--hard-collection requires --hard")
+    collection = (args.hard_collection or ROOT / "hard_collection").resolve() if args.hard else COLLECTION
+    collection.relative_to(ROOT)
     receipts = collection / "receipts" if args.hard else RECEIPTS
     status = read(collection / "status.json")
     expected = {f"session_{index:03d}" for index in range(75)}

@@ -149,7 +149,7 @@ def main():
             from expert import run
             result.update(run(env,cfg,objects,state,manifest,out,dt,max_objects=a.max_objects,replay_source=a.replay_source,object_order=a.object_order))
         else:
-            from recording import EpisodeRecorder
+            from core.common.episode_recorder import EpisodeRecorder
             capture=EpisodeRecorder(env,cfg,out,dt)
             recorder=capture
             timeline=[]

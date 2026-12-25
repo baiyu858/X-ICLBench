@@ -84,7 +84,7 @@ def main():
               "episodes": audit_rows}
     save(ROOT / "reports/final_audit.json", report)
     if passed:
-        with (OUTPUT.with_name("clean_final_index.jsonl")).open("w") as stream:
+        with (OUTPUT.with_name("clean_v1_index.jsonl")).open("w") as stream:
             for row in audit_rows:
                 stream.write(json.dumps(row) + "\n")
     return 0 if passed else 1

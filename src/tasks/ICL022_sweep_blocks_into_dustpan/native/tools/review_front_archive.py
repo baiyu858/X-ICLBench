@@ -5,7 +5,7 @@ from pathlib import Path
 
 from validate_clean import load, planned_front_contact
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT/'datasets/clean'
 ARCHIVE = ROOT/'reports/action_review/side_sweep_archive'
 

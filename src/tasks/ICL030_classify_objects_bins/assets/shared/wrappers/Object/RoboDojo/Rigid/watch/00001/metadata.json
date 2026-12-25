@@ -110,7 +110,7 @@
     "category": "watch",
     "index": 1,
     "usd": "assets/Object/RoboDojo/Rigid/watch/00001/object.usd",
-    "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/watch/00001/object.usdz",
+    "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/watch/00001/object.usdz",
     "source_sha256": "f3cc7b021c6770469985bdcd66d83d5485adf71fd6cca340e6a87548172309c8",
     "rotation_xyz_deg": [
       0,

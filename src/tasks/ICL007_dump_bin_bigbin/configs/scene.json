@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "task_id": "ICL007",
+    "asset_manifests": [
+      "assets/cup_manifest.json",
+      "assets/manifest.json",
+      "assets/rim_bowl_manifest.json",
+      "assets/tab_bowl_manifest.json"
+    ],
+    "scene_config_sources": []
+  }
+}

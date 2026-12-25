@@ -28,10 +28,9 @@ def validate_rgb(directory, result, expected_frames, fps=30, include_third_perso
         files.update(multi_camera_capture.THIRD_PERSON_CAMERA_FILES)
     counts = {}
     for name, filename in files.items():
-        metadata = result['camera_videos'].get(name, {})
-        if metadata != {'file': filename, 'frames': expected_frames}:
-            raise ValueError(f'{name}: inconsistent RGB metadata')
         path = directory / filename
+        if not path.is_file() or not path.stat().st_size:
+            raise ValueError(f'{name}: missing encoded RGB video')
         command = ['/usr/bin/ffprobe', '-v', 'error', '-threads', '1', '-select_streams', 'v:0',
                    '-count_frames', '-show_entries', 'stream=width,height,avg_frame_rate,nb_read_frames',
                    '-of', 'csv=p=0', str(path)]

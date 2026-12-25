@@ -87,7 +87,8 @@ def retry_options(session, attempts):
     setup_key = tuple(setup.get(k,defaults.get(k)) for k in compared)
     same_setup = sum(tuple(a.get("requested_layout",{}).get(k,defaults.get(k)) for k in compared)
                      == setup_key for a in attempts)
-    if (("tracking" in phase or phase == "return" or
+    retry_clutter = PROFILE == "hard" and last.get("cloth_clutter_failure") and same_setup < 3
+    if retry_clutter or (("tracking" in phase or phase == "return" or
          PROFILE == "hard" and "uncovered marks" in phase and sum(last.get("remaining_mark_cells",[])) <= 8)
             and same_setup == 1
             and last.get("task_source_sha256",{}).get("run_episode.py") != source_sha):
@@ -104,6 +105,16 @@ def retry_options(session, attempts):
             return ("--preload",".00016",)
     from layout_routes import ANCHOR, BASES, ranked_routes
     human = read(LAYOUTS/f"session_{session:03d}.json")
+    if len(attempts)>=4 and last.get("cloth_stability"):
+        from layout_routes import flexible_retry_route
+        selected = flexible_retry_route(human,attempts)
+        if selected is not None:
+            arm,scale,translation,correction,_ = selected
+            style = "oblique" if "grasp_approach" in phase or len(attempts)%4==3 else "auto"
+            return ("--arm",str(arm),"--layout-scale",str(scale),
+                    "--offset",*(str(round(float(v),5)) for v in translation),
+                    "--cloth-offset",*(str(round(float(v),5)) for v in correction),
+                    "--grasp-style",style)
     routes = ranked_routes(human,broader=len(attempts)>=4)
     tried = set()
     for attempt in attempts:

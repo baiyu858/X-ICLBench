@@ -3,7 +3,7 @@
 set -euo pipefail
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.."
 report=reports/hard_batch
-python=${ROBODOJO_PYTHON}
+python=/data0/ouziyi/miniconda3/envs/RoboDojo/bin/python
 export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1
 flock --exclusive "$report/supervisor.lock" true
 if ! "$python" -B tools/audit_hard_archive.py; then

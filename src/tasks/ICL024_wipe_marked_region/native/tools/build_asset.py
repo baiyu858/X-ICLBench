@@ -6,7 +6,7 @@ from pathlib import Path
 
 from pxr import Gf, Sdf, Usd, UsdGeom, UsdPhysics, UsdShade
 
-ROOT = Path(__file__).resolve().parents[2] / "assets/objects/Rigid/clean_cloth_soft/00000"
+ROOT = Path(__file__).resolve().parents[1] / "assets/objects/Rigid/clean_cloth_soft/00000"
 SIZE = (.21, .17, .034)
 
 

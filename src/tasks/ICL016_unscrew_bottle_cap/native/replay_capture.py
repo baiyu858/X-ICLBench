@@ -145,7 +145,7 @@ def capture_streams(env, objects, frames, states, work):
 
 def run(args):
     source, out = args.source.resolve(), args.output.resolve()
-    output_root = ROOT / ("hard_collection/episodes" if args.hard else "reports")
+    output_root = ROOT / ("hard_collection_revised_20261215/episodes" if args.hard else "reports")
     if not source.is_relative_to(ROOT) or not out.is_relative_to(output_root) or out.exists():
         raise ValueError(f"Use a new output under {output_root}")
     result = read_json(source/"episode.json")
@@ -264,8 +264,18 @@ def finish(source,out,work,result,session,frames,videos,paths,visuals,selection)
     write_json(work/"episode.json",result)
     report = audit(work,session)
     if "hard_collection" in result:
-        from hard_profile import validate_scene
+        from hard_profile import (audit_full_arm_clearance, lateral_coverage,
+                                  validate_scene)
         report["hard_scene_validation"] = validate_scene(work, read_json(work/"episode.json"))
+        plan = result["hard_scene"]
+        rectangles = np.asarray([row["normalized_image_bounds"]
+                                 for row in plan["head_view_validation"]["distractors"]])
+        sides = lateral_coverage(rectangles)
+        if min(sides) < 2 or plan.get("lateral_table_counts", sides) != sides:
+            raise ValueError(f"Hard scene lacks balanced distractor coverage: {sides}")
+        report["hard_scene_validation"]["lateral_table_counts"] = sides
+        report["hard_scene_validation"]["full_trace_arm_clearance_m"] = audit_full_arm_clearance(
+            work, plan["distractors"], plan["placement"]["tabletop_z"])
     result["dataset_validation"] = {key: report[key] for key in (
         "passed", "camera_count", "camera_names", "video_frames", "trajectory_rows",
         "depth_rows", "depth_total_rows", "depth_scale_m", "physics_samples")}

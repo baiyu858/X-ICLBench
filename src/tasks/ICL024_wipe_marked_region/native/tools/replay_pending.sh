@@ -6,12 +6,12 @@ gpu="$1"
 slot="$2"
 shift 2
 for index in "$@"; do
-    if [[ -f "datasets/clean_final/session_$index/acceptance.json" ]]; then continue; fi
+    if [[ -f "datasets/clean_v2/session_$index/acceptance.json" ]]; then continue; fi
     plan="$(python -B - "$index" <<'PY'
 import json
 import sys
 from pathlib import Path
-for p in sorted(Path('reports/collection_final/session_'+sys.argv[1]).glob('plan_*/result.json')):
+for p in sorted(Path('reports/collection_v2/session_'+sys.argv[1]).glob('plan_*/result.json')):
     if json.loads(p.read_text()).get('passed'):
         print(p.parent)
         break

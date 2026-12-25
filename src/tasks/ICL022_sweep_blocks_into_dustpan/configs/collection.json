@@ -6,5 +6,20 @@
     "clean",
     "hard"
   ],
-  "legacy_name": "ICL022_sweep_blocks_into_dustpan"
+  "legacy_name": "ICL022_sweep_blocks_into_dustpan",
+  "schema_version": 1,
+  "parameters": {
+    "task_id": "ICL022",
+    "splits": [
+      "clean",
+      "hard"
+    ],
+    "runner": {},
+    "native_parameters": {
+      "modules.json": {
+        "modules": {},
+        "task": "ICL022_sweep_blocks_into_dustpan"
+      }
+    }
+  }
 }

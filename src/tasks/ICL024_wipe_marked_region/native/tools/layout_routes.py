@@ -58,3 +58,72 @@ def ranked_routes(human, *, broader=False):
         seen.add(signature)
         result.append((arm,scale,translation,correction,largest))
     return result
+
+
+def flexible_retry_route(human, attempts):
+    """Choose a reachable, distinct layout under the existing landmark limits."""
+    cloth = np.asarray(human["cloth_center_m"])
+    marks = [np.asarray(p) for p in human["mark_polygons_m"]]
+    centers = np.stack([p.mean(0) for p in marks])
+    vertices = np.concatenate(marks)
+    heading = human["cloth_yaw_rad"]
+    axes = np.array([[np.cos(heading),-np.sin(heading)],[np.sin(heading),np.cos(heading)]])
+    half = .5*np.array(human["cloth_dimensions_m"])
+    # A finer translation grid can move an obstructed mark inward without
+    # reducing the size of the whole stain layout.
+    angles = np.arange(32)*np.pi/16
+    offsets = np.vstack([np.zeros((1,2))]+
+                        [radius*np.c_[np.cos(angles),np.sin(angles)]
+                         for radius in (.02,.04,.052,.0599)])
+    scales = np.array([1.,.96,.92,.88,.85,.83,.80,.77])
+    scale = np.repeat(scales,len(offsets))
+    offset = np.tile(offsets,(len(scales),1))
+    mark_xy = centers*scale[:,None,None]+offset[:,None,:]+ANCHOR
+    mark_delta = np.linalg.norm(vertices*(scale[:,None,None]-1)+offset[:,None,:],axis=2).max(1)
+    nominal = cloth*scale[:,None]+offset+ANCHOR
+    best = None
+    for arm,base in enumerate(BASES):
+        parked = np.array([-base[0],-.258])
+        distances = np.linalg.norm(mark_xy-base,axis=2)
+        clearance = np.linalg.norm(mark_xy-parked,axis=2).min(1)
+        reach = distances.max(1)
+        radius = np.linalg.norm(nominal-base,axis=1)
+        toward = (base-nominal)/np.maximum(radius[:,None],1e-6)
+        for shift in (0.,-.028,.025,.05,.08,.105,.13,.155):
+            correction = toward*shift
+            pickup = nominal+correction
+            largest = np.maximum(mark_delta,np.linalg.norm(pickup-cloth-ANCHOR,axis=1))
+            radius_now = np.linalg.norm(pickup-base,axis=1)
+            pickup_clear = np.linalg.norm(pickup-parked,axis=1)
+            # Reject cloth-only shifts that would cover a stain at spawn.
+            local = ((vertices-cloth)*scale[:,None,None]-correction[:,None,:]) @ axes
+            overlap = np.any(np.all(np.abs(local)<half+.003,axis=2),axis=1)
+            center_distance = np.linalg.norm(mark_xy-nominal[:,None,:],axis=2).min(1)
+            cost = (largest+.35*abs(shift)+.12*(1.-scale)
+                    +4.*np.maximum(0.,reach-.465)+3.*np.maximum(0.,.18-distances.min(1))
+                    +4.*np.maximum(0.,.22-clearance)+3.*np.maximum(0.,.20-pickup_clear)
+                    +5.*np.maximum(0.,.24-center_distance)
+                    +3.*np.maximum(0.,radius_now-.46)+3.*np.maximum(0.,.245-radius_now))
+            cost[(largest>.15495) | overlap] = np.inf
+            for report in attempts:
+                setup = report.get("requested_layout",{})
+                if setup.get("arm") != arm:
+                    continue
+                prev_scale = setup.get("scale",1.)
+                prev_xy = np.asarray(setup.get("offset",[0.,0.]))
+                prev_pick = cloth*prev_scale+prev_xy+ANCHOR+setup.get("cloth_offset",[0.,0.])
+                delta = np.linalg.norm((scale[:,None,None]-prev_scale)*centers+
+                                       (offset-prev_xy)[:,None,:],axis=2).max(1)
+                pick_delta = np.linalg.norm(pickup-prev_pick,axis=1)
+                cost += 2.5*np.maximum(0.,.036-delta-.45*pick_delta)
+                cost[(delta<.006)&(pick_delta<.008)] = np.inf
+                if report.get("cloth_clutter_failure"):
+                    previous_regions = report["cloth_clutter_failure"].get("cloth_bounds_xy_m",[])
+                    if len(previous_regions)==4:
+                        previous_center=(np.asarray(previous_regions[:2])+np.asarray(previous_regions[2:]))/2
+                        predicted = centers.mean(axis=0)*scale[:,None]+offset+ANCHOR
+                        cost[np.linalg.norm(predicted-previous_center,axis=1)<.18] += .06
+            i = int(cost.argmin())
+            if np.isfinite(cost[i]) and (best is None or cost[i] < best[0]):
+                best = (cost[i],arm,scale[i],offset[i],correction[i],largest[i])
+    return best[1:] if best is not None else None

@@ -110,7 +110,7 @@
     "category": "pen",
     "index": 0,
     "usd": "assets/Object/RoboDojo/Rigid/pen/00000/object.usd",
-    "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/pen/00000/object.usdz",
+    "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/pen/00000/object.usdz",
     "source_sha256": "6b557305841de9ea67ebccfb237cc0c69d55a6de806f0b12a3224f33f6ab6340",
     "rotation_xyz_deg": [
       0,

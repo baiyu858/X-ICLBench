@@ -1,5 +1,5 @@
 {
-  "source": "${ROBODOJO_EXTERNAL_ASSETS}/robotwin_od/2.0-2025-10-13/raw/objects/100_seal/visual/base0.glb",
+  "source": "external source path omitted",
   "sha256": "b2ef334be7543be02321961b32ba003ee0a3a5b7bb0674e0c51b8fffafd79374",
   "visual": "source mesh, calibrated dimensions and clean material"
 }

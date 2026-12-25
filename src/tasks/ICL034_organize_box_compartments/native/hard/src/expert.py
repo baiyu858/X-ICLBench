@@ -8,7 +8,7 @@ import numpy as np
 from scipy.spatial.transform import Rotation
 from shapely.geometry import Polygon
 
-from recording import EpisodeRecorder, TCP, arr
+from core.common.episode_recorder import EpisodeRecorder, TCP, arr
 from shared_runtime.curobo_planning import quaternion, resample_path
 from shared_runtime.fast30 import retime_path
 from shared_runtime.native_curobo import NativeCuroboBackend
@@ -205,7 +205,7 @@ def run_expert(env, cfg, props, toolbox, out, dt, replay_source=None, dry=False,
             }
         return stable
 
-    capture = None if dry else EpisodeRecorder(env, cfg, out, dt)
+    capture = None if dry else EpisodeRecorder(env, cfg, out, dt, bounded_video_encoder=True)
     commands = (out / "commands.jsonl").open("w")
     observations = (out / "physics_trace.jsonl").open("w")
 

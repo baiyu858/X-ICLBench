@@ -344,9 +344,9 @@ class HumanSweepEpisode(MobilePanEpisode):
                         (attempted['cube'],np.asarray(attempted['start']),np.asarray(attempted['end']),selected))
             if self.failed_brush_landings:
                 self.brush_pitch_candidates = (*self.brush_pitch_candidates,13.)
-        self.technique = dict(profile='human_bimanual_sweep_final', source_roles=self.roles,
+        self.technique = dict(profile='human_bimanual_sweep_v1', source_roles=self.roles,
             acquired={}, released={}, swept=[], brushed_while_holding_pan=0,
-            gripper_loss_samples=0, max_pan_grip_drift_m=0., motion_profile='fast_transit_final',
+            gripper_loss_samples=0, max_pan_grip_drift_m=0., motion_profile='fast_transit_v1',
             front_brush=dict(profile='leading_bristle_face',max_yaw_offset_deg=max(self.brush_yaw_offsets),
                 samples={name:0 for name in native.CUBES},
                 side_samples={name:0 for name in native.CUBES}))

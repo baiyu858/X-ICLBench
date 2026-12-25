@@ -10,7 +10,7 @@ cache="$task_root/cache/gpu${gpu}_slot${slot}"
 mkdir -p "$cache/tmp"
 export PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 SETUPTOOLS_SCM_PRETEND_VERSION=0.0.0
 export OMNI_KIT_ACCEPT_EULA=YES PRIVACY_CONSENT=Y
-export ROBODOJO_ASSET_ROOT=${ROBODOJO_ASSET_ROOT}
+export ROBODOJO_ASSET_ROOT=/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets
 export ROBODOJO_KIT_PORTABLE_ROOT="$cache/kit"
 export ROBODOJO_SIM_THREADS=4
 export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=2
@@ -22,8 +22,8 @@ for key in XDG_CACHE_HOME XDG_CONFIG_HOME XDG_STATE_HOME XDG_DATA_HOME CUDA_CACH
     mkdir -p "$value"
     export "$key=$value"
 done
-code=${ROBODOJO_SOURCE_ROOT}
-shared=${XICLBENCH_SHARED_ROOT}
+code=/data0/ouziyi/workspace/RoboDojo
+shared=/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo
 export PYTHONPATH="$shared:$code:$task_root/tools:$task_root/cache/python"
 wait_for_capacity() {
     local min_gpu_mib="${ICL024_MIN_GPU_MIB:-12288}"
@@ -32,7 +32,7 @@ wait_for_capacity() {
     local gate="$task_root/cache/hard-worker-admission"
     local gate_fd user_rss=0 last_start=0 now
     while :; do
-        if [[ "${ICL024_PROFILE:-clean}" == hard ]]; then
+        if [[ "${ICL024_PROFILE:-clean}" == hard || "${ICL024_SHARED_ADMISSION:-0}" == 1 ]]; then
             exec {gate_fd}>"$gate.lock"
             flock "$gate_fd"
             if ! user_rss="$(ps -u "$UID" -o rss= | awk '{rss+=$1} END {printf "%.0f",rss}')" ||
@@ -72,7 +72,7 @@ wait_for_capacity() {
 if [[ "${1:-}" == tools/run_episode.py ]]; then wait_for_capacity; fi
 sandbox=(bwrap --die-with-parent --ro-bind / / --bind "$task_root" "$task_root"
     --bind "$TMPDIR" /tmp --bind "$TMPDIR" /var/tmp --dev-bind /dev /dev --proc /proc --chdir "$task_root"
-    ${ROBODOJO_PYTHON} -B -u)
+    /data0/ouziyi/miniconda3/envs/RoboDojo/bin/python -B -u)
 if [[ "${1:-}" != tools/run_episode.py ]]; then
     exec "${sandbox[@]}" "$@"
 fi
@@ -83,8 +83,14 @@ cp -- "$task_root"/tools/*.py "$source_snapshot/"
 python_at=${#sandbox[@]}
 python_at=$((python_at - 3))
 sdk_sandbox=("${sandbox[@]:0:python_at}" --ro-bind "$source_snapshot" "$task_root/tools" "${sandbox[@]:python_at}")
+run_simulator() {
+    # A wedged GPU physics step can hold an entire queue slot indefinitely.
+    # Leave the attempt directory intact for inspection and queue recovery.
+    timeout --signal=TERM --kill-after=20s "${ICL024_SIM_TIMEOUT:-25m}" \
+        "${sdk_sandbox[@]}" tools/run_episode.py "$@"
+}
 rc=0
-"${sdk_sandbox[@]}" tools/run_episode.py "${job_args[@]}" || rc=$?
+run_simulator "${job_args[@]}" || rc=$?
 for delay in 25 45 60; do
     if (( rc == 0 )); then
         [[ "${ICL024_PROFILE:-clean}" == hard ]] || break
@@ -97,7 +103,7 @@ for delay in 25 45 60; do
     sleep "$delay" || true
     wait_for_capacity
     rc=0
-    "${sdk_sandbox[@]}" tools/run_episode.py --batch "$restart" || rc=$?
+    run_simulator --batch "$restart" || rc=$?
 done
 "${sandbox[@]}" tools/finalize_captures.py "${job_args[@]}" || {
     if (( rc == 0 )); then rc=1; fi

@@ -1,6 +1,6 @@
 {
   "task_id": "ICL028",
-  "profile": "human015_shallow_box_five_blocks",
+  "profile": "human015_shallow_box_five_blocks_v1",
   "assets": [
     {
       "label": "pack_box",
@@ -78,7 +78,7 @@
       ],
       "source": {
         "method": "dimensioned thin-wall reconstruction from human shallow cardboard tray; inspected RoboTwin wooden_box used as geometric reference, not copied mesh",
-        "reference": "${ROBODOJO_EXTERNAL_ASSETS}/robotwin_od/2.0-2025-10-13/raw/objects/042_wooden_box/visual/base0.glb",
+        "reference": "external source path omitted",
         "reference_sha256": "8467f1844fd9443ef97f4e1d49667dab65ec1aa38bfcf64a21f4cf12c4081777"
       },
       "sha256": "298f706d2a4493bd9651077a9762a48bbb3b2caba46c54966bb739c58c3bc8ae",
@@ -9276,7 +9276,7 @@
       ],
       "source": {
         "method": "RoboTwin wooden cube GLB converted to Z-up USD, resized and painted to human reference",
-        "source": "${ROBODOJO_EXTERNAL_ASSETS}/robotwin_od/2.0-2025-10-13/raw/objects/086_woodenblock/visual/base0.glb",
+        "source": "external source path omitted",
         "source_sha256": "32df275334333911566565bb0d24074c640b71260f7df7ef23a5a77261009c09",
         "license": "inherited RoboTwin-OD source distribution; see assets/source_notes.json; not published externally"
       },
@@ -16979,7 +16979,7 @@
       ],
       "source": {
         "method": "RoboTwin wooden cube GLB converted to Z-up USD, resized and painted to human reference",
-        "source": "${ROBODOJO_EXTERNAL_ASSETS}/robotwin_od/2.0-2025-10-13/raw/objects/086_woodenblock/visual/base0.glb",
+        "source": "external source path omitted",
         "source_sha256": "32df275334333911566565bb0d24074c640b71260f7df7ef23a5a77261009c09",
         "license": "inherited RoboTwin-OD source distribution; see assets/source_notes.json; not published externally"
       },
@@ -24682,7 +24682,7 @@
       ],
       "source": {
         "method": "RoboTwin wooden cube GLB converted to Z-up USD, resized and painted to human reference",
-        "source": "${ROBODOJO_EXTERNAL_ASSETS}/robotwin_od/2.0-2025-10-13/raw/objects/086_woodenblock/visual/base0.glb",
+        "source": "external source path omitted",
         "source_sha256": "32df275334333911566565bb0d24074c640b71260f7df7ef23a5a77261009c09",
         "license": "inherited RoboTwin-OD source distribution; see assets/source_notes.json; not published externally"
       },
@@ -32385,7 +32385,7 @@
       ],
       "source": {
         "method": "RoboTwin wooden cube GLB converted to Z-up USD, resized and painted to human reference",
-        "source": "${ROBODOJO_EXTERNAL_ASSETS}/robotwin_od/2.0-2025-10-13/raw/objects/086_woodenblock/visual/base0.glb",
+        "source": "external source path omitted",
         "source_sha256": "32df275334333911566565bb0d24074c640b71260f7df7ef23a5a77261009c09",
         "license": "inherited RoboTwin-OD source distribution; see assets/source_notes.json; not published externally"
       },

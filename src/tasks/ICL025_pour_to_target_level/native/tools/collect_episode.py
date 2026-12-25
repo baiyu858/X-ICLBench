@@ -4,6 +4,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import shutil
 import traceback
 from unittest.mock import patch
 
@@ -248,6 +249,26 @@ def run(args, record, *, shared_app=None):
                 setattr(args, name, setting)
             args.probe = True
     else:
+        recapture_prior = (json.loads((args.recapture_from / 'episode.json').read_text())
+                           if args.recapture_from else None)
+        if recapture_prior:
+            args.source_shift = tuple(recapture_prior['source_shift_xy_m'])
+            args.cup_shift = tuple(recapture_prior['cup_shift_xy_m'])
+            for name, setting in recapture_prior.get('motion_settings', {}).items():
+                if hasattr(args, name):
+                    setattr(args, name, setting)
+            if args.recapture_controller and args.hard:
+                # Only use feedback from failed attempts at this same layout.
+                previous = sorted((f.parent for f in args.output.parent.glob(f'{args.session}_*/failure.txt')
+                                   if (f.parent / 'recapture_attempt.json').is_file()
+                                   and (f.parent / 'source_layout.json').read_bytes() ==
+                                       (args.recapture_from / 'source_layout.json').read_bytes()),
+                                  key=lambda d: (d / 'failure.txt').stat().st_mtime_ns)
+                if any((d / 'expert_progress.json').is_file() for d in previous):
+                    from replay_clean import feedback_overrides
+                    args.replay_motion = feedback_overrides(previous)
+                    for name, setting in args.replay_motion.items():
+                        setattr(args, name, setting)
         scene = make_layout(record, source_shift=args.source_shift, cup_shift=args.cup_shift, rule=args.rule)
     result_dir = args.output
     result_dir.mkdir(parents=True)
@@ -432,7 +453,12 @@ def run(args, record, *, shared_app=None):
                 write_json(result_dir / 'initial_fluid.json', scene['initial'])
                 raise RuntimeError(f'Initial liquid state invalid: {settled}')
             from hard_profile import apply_profile, create_guard, inspect_render
-            scene['hard_placement_variant'] = source['hard_placement_variant'] if args.replay else args.hard_variant
+            prior_hard_scene = args.replay or args.recapture_from
+            if prior_hard_scene:
+                prior_plan = json.loads((prior_hard_scene / 'hard_scene.json').read_text())
+                scene['hard_placement_variant'] = prior_plan['placement_variant']
+            else:
+                scene['hard_placement_variant'] = args.hard_variant
             hard_plan = apply_profile(env, args, scene, record)
             args.hard_guard = create_guard(env, hard_plan, result_dir)
             if not args.replay:
@@ -462,14 +488,33 @@ def run(args, record, *, shared_app=None):
             replay(env, config, args.replay, result_dir, liquid, visibility_probe=args.visibility_probe,
                    optics_sweep=args.optics_sweep, hard_guard=getattr(args, 'hard_guard', None))
         elif args.recapture_from:
-            from replay import replay
             prior = json.loads((args.recapture_from / 'episode.json').read_text())
             if (prior.get('collection_revision') not in (COLLECTION_REVISION, COMPATIBLE_MOTION_REVISION)
                     or prior['human']['preview_video_id'] != record['preview_video_id'] or prior['seed'] != scene['seed']
                     or prior['source_shift_xy_m'] != scene['source_shift_xy_m']
                     or prior['cup_shift_xy_m'] != scene['cup_shift_xy_m']):
                 raise ValueError('Recapture must use the selected human layout and simulation seed')
-            scene.update(replay(env, config, args.recapture_from, result_dir, liquid, record=True))
+            if args.recapture_controller:
+                actual = run_expert(env, config, args, liquid)
+                checks = {
+                    'same_source_layout_sha256': scene['source_layout_sha256'] == prior['source_layout_sha256'],
+                    'same_seed': scene['seed'] == prior['seed'],
+                    'strict_amount_and_two_arm_contract': all(actual['amount_checks'].values()),
+                }
+                report = {'passed': all(checks.values()), 'method': 'closed_loop_from_saved_layout_and_seed',
+                          'checks': checks, 'final_fluid': actual['final_fluid'],
+                          'step_count': actual['steps_completed'],
+                          'level_difference_m': abs(actual['final_fluid']['cup_level_m'] -
+                                                    prior['final_fluid']['cup_level_m'])}
+                write_json(result_dir / 'physics_replay.json', report)
+                print(f'[ICL025] Recapture controller {report}', flush=True)
+                if not report['passed']:
+                    raise RuntimeError('Closed-loop recapture missed the saved task contract')
+                scene.update(actual, recapture_controller_source=str(args.recapture_from.relative_to(ROOT)))
+            else:
+                from replay import replay
+                scene.update(replay(env, config, args.recapture_from, result_dir, liquid, record=True,
+                                    hard_guard=getattr(args, 'hard_guard', None)))
             if args.output.name.startswith('v12_pilot_'):
                 from cup_qa import save_level_side_view
                 save_level_side_view(env, object_pose(env, 'cup')[0], result_dir)
@@ -514,6 +559,8 @@ def parse_request(argv=None):
     parser.add_argument('--visibility-probe', action='store_true')
     parser.add_argument('--optics-sweep', action='store_true')
     parser.add_argument('--recapture-from', type=Path)
+    parser.add_argument('--recapture-controller', action='store_true',
+                        help='Regenerate the motion with the expert from the saved layout and seed')
     parser.add_argument('--grasp-height-offset-m', nargs=2, type=float, default=(0., 0.))
     parser.add_argument('--native-warm-start', action='store_true')
     parser.add_argument('--source-shift', nargs=2, type=float, default=(0., 0.))
@@ -571,6 +618,8 @@ def parse_request(argv=None):
         args.recapture_from = args.recapture_from.resolve()
         if args.mode != 'recorded' or not args.recapture_from.is_relative_to(ROOT):
             parser.error('Recapture requires a prior recorded episode in the project')
+    if args.recapture_controller and not args.recapture_from:
+        parser.error('--recapture-controller requires --recapture-from')
     if not (args.smoke or args.probe) and args.rule != record['amount_rule']:
         parser.error('Recorded episodes must follow the identified human amount rule')
     adapt_to_recorded_failures(args, record)
