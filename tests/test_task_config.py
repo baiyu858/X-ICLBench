@@ -27,3 +27,12 @@ class TaskConfigTests(unittest.TestCase):
 
     def test_config_loader_rejects_missing_schema(self):
         self.assertEqual(len(CONFIG_NAMES), 7)
+
+    def test_icl017_x5_clean_collection_is_registered(self):
+        import json
+        task = ROOT / 'src' / 'tasks' / 'ICL017_clamp_pick_place'
+        collection = json.loads((task / 'configs' / 'collection.json').read_text())
+        clean = json.loads((task / 'configs' / 'clean.json').read_text())
+        self.assertTrue(collection['parameters']['collection_enabled'])
+        self.assertIn('clean', collection['splits'])
+        self.assertTrue(clean['parameters']['collection_enabled'])

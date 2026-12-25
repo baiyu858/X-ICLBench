@@ -11,8 +11,7 @@
     "robot": "x5",
     "task_class": "x5.task.clamp_pick_place",
     "collection_adapter": "RoboDojo TaskEnv task-factory integration",
-    "collection_enabled": false,
-    "disabled_reason": "X5 task class is included, but the current task workspace does not provide a portable collection entry in this repository runtime.",
+    "collection_enabled": true,
     "native_parameters": {
       "franka_collection.json": {
         "source": "AutoDL archive icl017_clean_public_wood_tong_yaw_v95_20261117/code_revision/native_tasks/icl017",
