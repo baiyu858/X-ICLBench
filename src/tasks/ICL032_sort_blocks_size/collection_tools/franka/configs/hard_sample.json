@@ -1,0 +1,48 @@
+{
+  "task": "ICL032_sort_blocks_size",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "resources_sha256": "55ca23757473fef88abf2767fa78d805e15af96f9e8b064a7096bcd64a63edab",
+  "collection_profile_sha256": "6f2d7c2d935f35a33f56035b7dde5cc09638f009cf561388ad13c49f7c73ff35",
+  "file_sha256": {},
+  "rows": [
+    {
+      "case_id": 0,
+      "episode_id": 0,
+      "split": "hard",
+      "layout": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/configs/hard_episode000/layout.json",
+      "layout_sha256": "9b8ab9229e621306218c56879ea3d9e1b35b28a8e2ed519f9b4dc5ef2c50b664",
+      "assets": {
+        "ballpoint_pen": "${XICLBENCH_SHARED_ASSETS}/distractors/models/ballpoint_pen/object.usdc",
+        "peach": "${XICLBENCH_SHARED_ASSETS}/distractors/models/peach/object.usdc",
+        "mineral_water_bottle": "${XICLBENCH_SHARED_ASSETS}/distractors/models/mineral_water_bottle/object.usdc",
+        "pear": "${XICLBENCH_SHARED_ASSETS}/distractors/models/pear/object.usdc",
+        "screw": "${XICLBENCH_SHARED_ASSETS}/distractors/models/screw/object.usdc",
+        "onion": "${XICLBENCH_SHARED_ASSETS}/distractors/models/onion/object.usdc",
+        "socket": "${XICLBENCH_SHARED_ASSETS}/distractors/models/socket/object.usdc",
+        "mandarin": "${XICLBENCH_SHARED_ASSETS}/distractors/models/mandarin/object.usdc",
+        "nut": "${XICLBENCH_SHARED_ASSETS}/distractors/models/nut/object.usdc",
+        "input_source_layout_json": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/configs/hard_episode000/source_layout.json",
+        "input_hard_scene_json": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/configs/hard_episode000/hard_scene.json",
+        "input_table_texture_png": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/configs/hard_episode000/table_texture.png",
+        "input_distractor_catalog_json": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/configs/hard_episode000/distractor_catalog.json"
+      },
+      "asset_sha256": {
+        "ballpoint_pen": "e94f2623dcaa79a03443bf02c3b7a63ad341013e934f5a0da34189b8f56368f9",
+        "peach": "bf42920aa8d47f2efd2a2ec069ef9a98c3d238ed70b93a731db993d9686c3c2f",
+        "mineral_water_bottle": "84dc712ed58c1cec1dde85692db290130f49d187a96612ac1c54bc336cc6c492",
+        "pear": "38e396360ddc90d96b07a047826006667e7742b704510fa63f4ccf9f11d59f09",
+        "screw": "5ddaff431e53f375222b66bd0d86ba38596748ec0a742a004ae8d08a196e2a1d",
+        "onion": "c3b63c1ca02d805847a2909232fb3fa819cd2eace52c370bf0a284fbc92984dd",
+        "socket": "df1dd975f7c05d6e529c20561b16cda1e5a2af55e7c786566c8d30fab29189ed",
+        "mandarin": "213934665a0efacdc8bbe13649620ee8d593e4df3bf9659100cb3d6e469e922d",
+        "nut": "5b1ad568df188924923072bb1c7db470d30a5b20a0cdb139a1f40060938f4d7f",
+        "input_source_layout_json": "c86320376cdd6ad0af1864af776cd132ebb6e40739fb0b45c3395e00273149b0",
+        "input_hard_scene_json": "b09d2b4afc06650d74886cbca137946d624f46558d843beeca41d85a887cd072",
+        "input_table_texture_png": "0cd055f21ab3a33dd9c3d8a87413d4b8c01ffc0a37b3752ad7c9fdc586db8e4c",
+        "input_distractor_catalog_json": "2df47d1ad459f4e9b5fc725b72b09e935f19e1fd26a5013e662ff809d8437f55"
+      },
+      "source_episode": "/nas/ouziyi/datasets/sim_franka/ICL032_sort_blocks_size/hard/episode000",
+      "source_layout_sha256": "bd3a0f4e2df3b4020c05c8a91137dcc233edf1b82172151998147b9777dc64f2"
+    }
+  ]
+}

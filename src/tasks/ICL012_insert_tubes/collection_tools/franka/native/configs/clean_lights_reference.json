@@ -1,0 +1,466 @@
+{
+  "table": {
+    "world_matrix": [
+      [
+        1.399999976158142,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.100000023841858,
+        0.0,
+        -0.05000000074505806
+      ],
+      [
+        0.0,
+        0.0,
+        0.05000000074505806,
+        0.7400000095367432
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "source_expected": {
+      "default": "material_0122",
+      "scale": [
+        1.4,
+        1.1,
+        0.05
+      ],
+      "default_pos": [
+        0.0,
+        -0.05,
+        0.74
+      ],
+      "default_ori": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "prim_path": "/World/envs/env_0/Table/material_0122/material_0122_0_2",
+    "shaders": {
+      "/World/envs/env_0/Table/material_0122/material_0122_0_2/Material/Shader": {
+        "inputs:diffuse_texture": "None",
+        "inputs:project_uvw": "None",
+        "inputs:texture_rotate": "None",
+        "inputs:texture_scale": "None"
+      },
+      "/World/envs/env_0/Table/material_0122/material_0122_0_2/Ego2SimVisualColor/shader": {
+        "inputs:diffuseColor": "(0.352332, 0.250585, 0.149786)"
+      }
+    }
+  },
+  "lights": [
+    {
+      "path": "/World/envs/env_0/Rooms/Simple_Room_nolight/Simple_Room_nolight_0_1/simple_room/RectLight",
+      "type": "RectLight",
+      "active": true,
+      "world_matrix": [
+        [
+          0.004999999888241291,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.004999999888241291,
+          0.0,
+          -0.6291450262069702
+        ],
+        [
+          0.0,
+          0.0,
+          0.004999999888241291,
+          2.0427199840545653
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "attributes": {
+        "inputs:color": "(1, 1, 1)",
+        "inputs:colorTemperature": "6500.0",
+        "inputs:diffuse": "1.0",
+        "inputs:enableColorTemperature": "False",
+        "inputs:exposure": "1.0",
+        "inputs:height": "50.0",
+        "inputs:intensity": "15000.0",
+        "inputs:normalize": "False",
+        "inputs:shaping:cone:angle": "180.0",
+        "inputs:shaping:cone:softness": "0.0",
+        "inputs:shaping:focus": "0.0",
+        "inputs:shaping:focusTint": "(0, 0, 0)",
+        "inputs:shaping:ies:angleScale": "0.0",
+        "inputs:shaping:ies:file": "None",
+        "inputs:shaping:ies:normalize": "False",
+        "inputs:specular": "1.0",
+        "inputs:texture:file": "None",
+        "inputs:width": "500.0"
+      }
+    },
+    {
+      "path": "/World/background",
+      "type": "DomeLight",
+      "active": true,
+      "world_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "attributes": {
+        "inputs:color": "(1, 1, 1)",
+        "inputs:colorTemperature": "6500.0",
+        "inputs:diffuse": "1.0",
+        "inputs:enableColorTemperature": "False",
+        "inputs:exposure": "0.0",
+        "inputs:intensity": "1000.0",
+        "inputs:normalize": "False",
+        "inputs:specular": "1.0",
+        "inputs:texture:file": "@/root/autodl-tmp/ljx-f/fs_mirror/official/ICL012_insert_tubes/assets/shared/verified_common/objects/36/368251c254a47dc7aaf532a515c0bd9ad3708ce5a3c5bb520b1628bcb9a37bc0.hdr@",
+        "inputs:texture:format": "automatic"
+      }
+    }
+  ],
+  "robots": {
+    "left": [
+      -0.35,
+      -0.45,
+      0.765,
+      0.7071067811865476,
+      0.0,
+      0.0,
+      0.7071067811865476
+    ],
+    "right": [
+      0.35,
+      -0.45,
+      0.765,
+      0.7071067811865476,
+      0.0,
+      0.0,
+      0.7071067811865476
+    ]
+  },
+  "initial_tubes": {
+    "tube0": {
+      "tip": [
+        -0.1839459091424942,
+        -0.12635406851768494,
+        0.7783025503158569
+      ],
+      "axis": [
+        0.6304908050877631,
+        0.7754246501595214,
+        0.03461151000416217
+      ],
+      "quaternion_wxyz": [
+        0.9420977612400142,
+        0.02291560492418949,
+        0.012811453715873037,
+        -0.33430906354928186
+      ],
+      "speed": 0.0,
+      "angular_speed": 0.0
+    },
+    "tube1": {
+      "tip": [
+        0.2760293781757355,
+        -0.08242622017860413,
+        0.7783025503158569
+      ],
+      "axis": [
+        -0.792461511217395,
+        0.6089390584894891,
+        0.034611794015582995
+      ],
+      "quaternion_wxyz": [
+        0.8965637237005358,
+        0.006797392034386773,
+        0.025357811202346384,
+        0.44213602682521397
+      ],
+      "speed": 0.0,
+      "angular_speed": 0.0
+    },
+    "tube2": {
+      "tip": [
+        -0.33167707920074463,
+        -0.20830804109573364,
+        0.7783025503158569
+      ],
+      "axis": [
+        -0.12467487708599105,
+        0.9915937746397577,
+        0.034611574931947255
+      ],
+      "quaternion_wxyz": [
+        0.9976797889078466,
+        0.01603749323647172,
+        0.020782832450693522,
+        0.06281649059610951
+      ],
+      "speed": 0.0,
+      "angular_speed": 0.0
+    }
+  },
+  "slot_world": [
+    0.0,
+    0.02389836509943101,
+    0.795
+  ],
+  "cameras": {
+    "cam_head": {
+      "prim_path": "/World/envs/env_0/Camera_0/cam_head",
+      "world_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.8659541909909834,
+          -0.500123323896368,
+          -0.5
+        ],
+        [
+          0.0,
+          0.500123323896368,
+          0.8659541909909834,
+          1.7000000476837158
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "focal_length_mm": 19.0,
+      "horizontal_aperture_mm": 20.954999923706055,
+      "vertical_aperture_mm": 15.7162504196167,
+      "clipping_range_m": [
+        0.05000000074505806,
+        10.0
+      ]
+    },
+    "cam_left_wrist": {
+      "prim_path": "/World/envs/env_0/robot0/panda_hand/Camera_1/cam_left_wrist",
+      "world_matrix": [
+        [
+          0.04464487100291576,
+          0.9989953164076832,
+          -0.0038975476169594903,
+          -0.17750360982625346
+        ],
+        [
+          -0.9989881673293421,
+          0.04466469242328708,
+          0.005148649236184721,
+          -0.4099311372233296
+        ],
+        [
+          0.005317559238291139,
+          0.003663747568625585,
+          0.9999785497403306,
+          1.2615637832392068
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "focal_length_mm": 13.0,
+      "horizontal_aperture_mm": 20.954999923706055,
+      "vertical_aperture_mm": 15.7162504196167,
+      "clipping_range_m": [
+        9.999999747378752e-05,
+        10.0
+      ]
+    },
+    "cam_right_wrist": {
+      "prim_path": "/World/envs/env_0/robot1/panda_hand/Camera_2/cam_right_wrist",
+      "world_matrix": [
+        [
+          0.044645393517157246,
+          -0.9989952919544394,
+          0.003897830073882537,
+          0.1775033431235061
+        ],
+        [
+          0.9989881452079236,
+          0.04466521553562942,
+          0.005148403393925889,
+          -0.409930955615634
+        ],
+        [
+          -0.00531732817198544,
+          0.003664037939354419,
+          0.9999785499051305,
+          1.2615640347175476
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "focal_length_mm": 13.0,
+      "horizontal_aperture_mm": 20.954999923706055,
+      "vertical_aperture_mm": 15.7162504196167,
+      "clipping_range_m": [
+        9.999999747378752e-05,
+        10.0
+      ]
+    },
+    "cam_left_front": {
+      "prim_path": "/World/envs/env_0/Camera_3/cam_left_front",
+      "world_matrix": [
+        [
+          -0.7264097601131909,
+          0.12423533086087968,
+          -0.6759396740672833,
+          -0.9140827059745789
+        ],
+        [
+          -0.6872618572365973,
+          -0.13131207102048847,
+          0.7144426356202531,
+          0.7661507725715637
+        ],
+        [
+          -2.1269287664438252e-08,
+          0.9835256593349249,
+          0.18076857423181003,
+          1.2744557857513428
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "focal_length_mm": 16.0,
+      "horizontal_aperture_mm": 20.954999923706055,
+      "vertical_aperture_mm": 15.7162504196167,
+      "clipping_range_m": [
+        0.029999999329447746,
+        10.0
+      ]
+    },
+    "cam_right_front": {
+      "prim_path": "/World/envs/env_0/Camera_4/cam_right_front",
+      "world_matrix": [
+        [
+          -0.7264097601131909,
+          -0.12423533086087968,
+          0.6759396740672833,
+          0.9140827059745789
+        ],
+        [
+          0.6872618572365973,
+          -0.13131207102048847,
+          0.7144426356202531,
+          0.7661507725715637
+        ],
+        [
+          2.1269287664438252e-08,
+          0.9835256593349249,
+          0.18076857423181003,
+          1.2744557857513428
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "focal_length_mm": 16.0,
+      "horizontal_aperture_mm": 20.954999923706055,
+      "vertical_aperture_mm": 15.7162504196167,
+      "clipping_range_m": [
+        0.029999999329447746,
+        10.0
+      ]
+    }
+  },
+  "source_visual_readback": {
+    "bound_table_material": "/World/envs/env_0/Table/material_0122/material_0122_0_2/Ego2SimVisualColor",
+    "table_diffuse": [
+      0.3523319959640503,
+      0.25058498978614807,
+      0.14978599548339844
+    ],
+    "table_roughness": null,
+    "table_texture_path": null,
+    "table_texture_sha256": null,
+    "distractors": [],
+    "lights": [
+      {
+        "path": "/World/envs/env_0/Rooms/Simple_Room_nolight/Simple_Room_nolight_0_1/simple_room/RectLight",
+        "type": "RectLight",
+        "active": true,
+        "intensity": 15000.0,
+        "exposure": 1.0,
+        "color": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "texture_sha256": null
+      },
+      {
+        "path": "/World/background",
+        "type": "DomeLight",
+        "active": true,
+        "intensity": 1000.0,
+        "exposure": 0.0,
+        "color": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "texture_sha256": "368251c254a47dc7aaf532a515c0bd9ad3708ce5a3c5bb520b1628bcb9a37bc0"
+      }
+    ]
+  }
+}

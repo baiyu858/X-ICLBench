@@ -1,0 +1,504 @@
+{
+  "task": "ICL003_stack_blocks_three",
+  "native_task": "stack_blocks",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "source": "ICL003_stack_blocks_three/clean/episode_000/source_correspondence.json",
+  "source_sha256": "957c11b397c71777a74380e6d8d91dd7c2d1ba101801ce5877722ed92b6f1e76",
+  "rows": [
+    {
+      "split": "clean",
+      "source_name": "episode0000003_seed00010",
+      "source_episode": "/nas/ouziyi/datasets/sim/ICL003_stack_blocks_three/clean/episode0000003_seed00010",
+      "delivery_episode": "episode_000",
+      "episode_id": 0,
+      "case_id": 0,
+      "source_head_video": "/nas/ouziyi/datasets/sim/ICL003_stack_blocks_three/clean/episode0000003_seed00010/episode_0000003_cam_d435i_collect_success.mp4",
+      "source_duration_s": 10.2,
+      "duration_limit_s": 14.2,
+      "layout": {
+        "Background": {
+          "category_name": "brown_photostudio_02_4k.hdr",
+          "intensity": 1000
+        },
+        "Geometry": {
+          "camera_stand": [
+            {
+              "category": "camera_stand",
+              "category_idx": 0,
+              "check_mode": "bbox",
+              "default_ori": [
+                0.707,
+                -0.707,
+                0.0,
+                0.0
+              ],
+              "default_pos": [
+                0.0,
+                -0.47,
+                0.765
+              ],
+              "group": null,
+              "label": "camera_stand",
+              "margin": 0.01,
+              "need_check_stable": true,
+              "physics": {
+                "type": "geometry"
+              },
+              "place_tag": null,
+              "qpos": [
+                0.707,
+                -0.707,
+                0.0,
+                0.0
+              ],
+              "relative_plane": "Ground",
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "visual": {},
+              "xlim": [
+                0.0,
+                0.0
+              ],
+              "ylim": [
+                -0.47,
+                -0.47
+              ],
+              "zlim": [
+                0.715,
+                0.715
+              ]
+            }
+          ]
+        },
+        "Ground": {
+          "axis": "Z",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "geometry": "cube",
+          "materials": {
+            "default": "material_0564",
+            "random": false,
+            "type": "mdl"
+          },
+          "physics_material": {
+            "compliant_contact_damping": 0.0,
+            "compliant_contact_stiffness": 0.0,
+            "dynamic_friction": 1.0,
+            "friction_combine_mode": "multiply",
+            "restitution": 0.0,
+            "restitution_combine_mode": "multiply",
+            "static_friction": 1.0
+          },
+          "thickness": 0.1
+        },
+        "Rigid": {
+          "block": [
+            {
+              "category": "block",
+              "category_idx": 6,
+              "check_mode": "bbox",
+              "default_ori": [
+                0.9999991350011223,
+                0.00019999982700022448,
+                -0.001299998875501459,
+                0.0
+              ],
+              "default_pos": [
+                -0.2980197356499367,
+                -0.032301272720785035,
+                0.7824999394501048
+              ],
+              "group": "size1",
+              "label": "block_0",
+              "margin": 0.01,
+              "need_check_stable": true,
+              "physics": {
+                "mass": 0.25,
+                "type": "rigid"
+              },
+              "place_tag": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "relative_plane": "Table",
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "visual": {},
+              "xlim": [
+                -0.45,
+                0.45
+              ],
+              "ylim": [
+                -0.25,
+                0.0
+              ],
+              "zlim": null
+            },
+            {
+              "category": "block",
+              "category_idx": 9,
+              "check_mode": "bbox",
+              "default_ori": [
+                0.9999991350011223,
+                0.00019999982700022448,
+                -0.001299998875501459,
+                0.0
+              ],
+              "default_pos": [
+                -0.17750105530484245,
+                -0.006573417495636166,
+                0.7824999394501048
+              ],
+              "group": "size1",
+              "label": "block_1",
+              "margin": 0.01,
+              "need_check_stable": true,
+              "physics": {
+                "mass": 0.25,
+                "type": "rigid"
+              },
+              "place_tag": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "relative_plane": "Table",
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "visual": {},
+              "xlim": [
+                -0.45,
+                0.45
+              ],
+              "ylim": [
+                -0.25,
+                0.0
+              ],
+              "zlim": null
+            },
+            {
+              "category": "block",
+              "category_idx": 12,
+              "check_mode": "bbox",
+              "default_ori": [
+                0.9999991350011223,
+                0.00019999982700022448,
+                -0.001299998875501459,
+                0.0
+              ],
+              "default_pos": [
+                0.21926736607816077,
+                -0.20689731877539788,
+                0.7824999394501048
+              ],
+              "group": "size1",
+              "label": "block_2",
+              "margin": 0.01,
+              "need_check_stable": true,
+              "physics": {
+                "mass": 0.25,
+                "type": "rigid"
+              },
+              "place_tag": null,
+              "qpos": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "relative_plane": "Table",
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "visual": {},
+              "xlim": [
+                -0.45,
+                0.45
+              ],
+              "ylim": [
+                -0.25,
+                0.0
+              ],
+              "zlim": null
+            }
+          ]
+        },
+        "Room": {
+          "default": "Simple_Room_nolight",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "default_rot": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "Table": {
+          "default": "material_0122",
+          "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "default_pos": [
+            0.0,
+            -0.05,
+            0.74
+          ],
+          "scale": [
+            1.4,
+            1.1,
+            0.05
+          ]
+        }
+      },
+      "status": "requires_recollection",
+      "issues": [
+        "source_duration_plus4_exceeded",
+        "source_table_mismatch"
+      ],
+      "existing_video_measurements": [
+        {
+          "kind": "sim_franka",
+          "split": "clean",
+          "source_name": "episode_000",
+          "path": "/nas/ouziyi/datasets/sim_franka/ICL003_stack_blocks_three/clean/episode_000/video.mp4",
+          "size": 7746686,
+          "movie": {
+            "timescale": 1000,
+            "duration_ticks": 28334,
+            "duration_s": 28.334
+          },
+          "video": {
+            "timescale": 15360,
+            "duration_ticks": 435200,
+            "duration_s": 28.333333333333332,
+            "handler": "vide",
+            "sample_count": 850,
+            "sample_duration_ticks": 435200,
+            "stts": [
+              [
+                850,
+                512
+              ]
+            ]
+          },
+          "actual_duration_s": 28.334,
+          "video_media_duration_s": 28.333333333333332,
+          "moov_sha256": "6399fa8a7925a46c55bb8e4a15a46e5f482e3513a9ff44da7077d52fcea1d89b",
+          "measured_unix": 1795501237.0900676,
+          "method": "read_only_actual_MP4_mvhd_mdhd_stts"
+        },
+        {
+          "kind": "sim_franka",
+          "split": "clean",
+          "source_name": "episode_000",
+          "path": "/nas/ouziyi/datasets/sim_franka/ICL003_stack_blocks_three/clean/episode_000/video_left_front.mp4",
+          "size": 7739417,
+          "movie": {
+            "timescale": 1000,
+            "duration_ticks": 28334,
+            "duration_s": 28.334
+          },
+          "video": {
+            "timescale": 15360,
+            "duration_ticks": 435200,
+            "duration_s": 28.333333333333332,
+            "handler": "vide",
+            "sample_count": 850,
+            "sample_duration_ticks": 435200,
+            "stts": [
+              [
+                850,
+                512
+              ]
+            ]
+          },
+          "actual_duration_s": 28.334,
+          "video_media_duration_s": 28.333333333333332,
+          "moov_sha256": "c84bf899a42338d7eb9318540a130380cb62b1c7c46051dec2b48972e3f1cddb",
+          "measured_unix": 1795501237.0901177,
+          "method": "read_only_actual_MP4_mvhd_mdhd_stts"
+        },
+        {
+          "kind": "sim_franka",
+          "split": "clean",
+          "source_name": "episode_000",
+          "path": "/nas/ouziyi/datasets/sim_franka/ICL003_stack_blocks_three/clean/episode_000/video_left_wrist.mp4",
+          "size": 6569776,
+          "movie": {
+            "timescale": 1000,
+            "duration_ticks": 28334,
+            "duration_s": 28.334
+          },
+          "video": {
+            "timescale": 15360,
+            "duration_ticks": 435200,
+            "duration_s": 28.333333333333332,
+            "handler": "vide",
+            "sample_count": 850,
+            "sample_duration_ticks": 435200,
+            "stts": [
+              [
+                850,
+                512
+              ]
+            ]
+          },
+          "actual_duration_s": 28.334,
+          "video_media_duration_s": 28.333333333333332,
+          "moov_sha256": "83500cb27558bb0624b1138688fecb774d1556906f6b88996c55484b8de6984c",
+          "measured_unix": 1795501237.0901647,
+          "method": "read_only_actual_MP4_mvhd_mdhd_stts"
+        },
+        {
+          "kind": "sim_franka",
+          "split": "clean",
+          "source_name": "episode_000",
+          "path": "/nas/ouziyi/datasets/sim_franka/ICL003_stack_blocks_three/clean/episode_000/video_right_front.mp4",
+          "size": 6950712,
+          "movie": {
+            "timescale": 1000,
+            "duration_ticks": 28334,
+            "duration_s": 28.334
+          },
+          "video": {
+            "timescale": 15360,
+            "duration_ticks": 435200,
+            "duration_s": 28.333333333333332,
+            "handler": "vide",
+            "sample_count": 850,
+            "sample_duration_ticks": 435200,
+            "stts": [
+              [
+                850,
+                512
+              ]
+            ]
+          },
+          "actual_duration_s": 28.334,
+          "video_media_duration_s": 28.333333333333332,
+          "moov_sha256": "38aecf34aebe4cecd18d342de297a55f7647c4dd2688442dfd4a8ba92b4337e6",
+          "measured_unix": 1795501237.0902128,
+          "method": "read_only_actual_MP4_mvhd_mdhd_stts"
+        },
+        {
+          "kind": "sim_franka",
+          "split": "clean",
+          "source_name": "episode_000",
+          "path": "/nas/ouziyi/datasets/sim_franka/ICL003_stack_blocks_three/clean/episode_000/video_right_wrist.mp4",
+          "size": 5217704,
+          "movie": {
+            "timescale": 1000,
+            "duration_ticks": 28334,
+            "duration_s": 28.334
+          },
+          "video": {
+            "timescale": 15360,
+            "duration_ticks": 435200,
+            "duration_s": 28.333333333333332,
+            "handler": "vide",
+            "sample_count": 850,
+            "sample_duration_ticks": 435200,
+            "stts": [
+              [
+                850,
+                512
+              ]
+            ]
+          },
+          "actual_duration_s": 28.334,
+          "video_media_duration_s": 28.333333333333332,
+          "moov_sha256": "10a6d5b534f95ba602c71056ed2002c6e8a219a0dbc2ffa05a3ad50989987620",
+          "measured_unix": 1795501237.0902607,
+          "method": "read_only_actual_MP4_mvhd_mdhd_stts"
+        }
+      ],
+      "assets": {
+        "block_0": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/block/00006/object.usdz",
+        "block_1": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/block/00009/object.usdz",
+        "block_2": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/block/00012/object.usdz"
+      },
+      "asset_sha256": {
+        "block_0": "4ef81752cbaaf830dfd0e0d547f2e1f088c41adbee5833c28bf774f159675d00",
+        "block_1": "edce904abea5428dbcc91972d3a26ac9bf6482511d962c9485d9c96ed7d1f46e",
+        "block_2": "de1de2a3912a3a3cba5cc4d07c41205272eb958e50c4882d0fe28ea690730c6e"
+      },
+      "source_files_sha256": {
+        "layout.json": "589839b20ac04bc7aa63ab6449b0765c08ab19bc0a10ab57154dc3f7db5ee04f",
+        "episode_0000003_seed_00010.json": "4a516c5207a21d8edd8788a63f905aa4dca4036224e42f4ce0a4c73555d20548",
+        "layout_generation.json": "59aae5d2b4ec247991a5ce06b812c2cc124235bc2d7622f5e8c0484a80ef5887",
+        "recorded_layout.json": "589839b20ac04bc7aa63ab6449b0765c08ab19bc0a10ab57154dc3f7db5ee04f"
+      },
+      "scene_metadata": {},
+      "source_appearance": {
+        "mode": "native_material",
+        "color_rgb": null,
+        "source_metadata_path": "/nas/ouziyi/datasets/sim/ICL003_stack_blocks_three/clean/episode0000003_seed00010/episode_0000003_seed_00010.json",
+        "source_metadata_sha256": "4a516c5207a21d8edd8788a63f905aa4dca4036224e42f4ce0a4c73555d20548",
+        "recorded_override": {
+          "applied": false,
+          "reason": "official table appearance retained"
+        },
+        "native_mdl": "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Material/material_0122/Mahogany_Planks.mdl",
+        "native_mdl_sha256": "c3c19fec59419b77a73deb0dfca6f8303fa6629af1ad93b8f4d792da8131b4cb",
+        "table_geometry": {
+          "default": "material_0122",
+          "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "default_pos": [
+            0.0,
+            -0.05,
+            0.74
+          ],
+          "scale": [
+            1.4,
+            1.1,
+            0.05
+          ]
+        }
+      }
+    }
+  ]
+}

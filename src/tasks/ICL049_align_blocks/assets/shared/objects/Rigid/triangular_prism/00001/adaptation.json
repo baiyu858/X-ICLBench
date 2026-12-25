@@ -1,0 +1,30 @@
+{
+  "source": "/data0/yanting/ICL049_align_blocks/runtime_assets/Object/RoboDojo/Rigid/triangular_prism/00000/object.usd",
+  "source_sha256": "33ddccca891e6c29da73c43566287d787e86b7511d421cf35c466c1da19c2ed9",
+  "derived": "/data0/yanting/ICL049_align_blocks/runtime_assets/Object/RoboDojo/Rigid/triangular_prism/00001/object.usd",
+  "derived_sha256": "43ff97f61f22ce75f3278e1db403b7c8d8f77c6e47c96dc29e5b1b5134463b1b",
+  "baked_scale": [
+    0.45454545454545453,
+    1.0,
+    1.0
+  ],
+  "runtime_scale": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "bounds_m": [
+    [
+      -0.12500268491831693,
+      -0.013512784615159035,
+      -0.00998864509165287
+    ],
+    [
+      0.12499732050028714,
+      0.013487215153872967,
+      0.010011354461312294
+    ]
+  ],
+  "mesh_count": 2,
+  "collider_count": 1
+}

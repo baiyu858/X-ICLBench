@@ -1,0 +1,177 @@
+{
+  "source_layout": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T02_hanging_mug/assets/official_layouts/arx_x5/1/hang_mugs_1.json",
+  "objects": {
+    "mug0": {
+      "category": "mug",
+      "category_idx": 4,
+      "position_m": [
+        0.1699584573507309,
+        -0.07846781611442566,
+        0.8030672669410706
+      ],
+      "quaternion_wxyz": [
+        0.1610049307346344,
+        -0.0002553984522819519,
+        -0.00012968340888619423,
+        0.986953616142273
+      ],
+      "mass_kg": 0.25,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "cup_holder": {
+      "category": "cup_holder",
+      "category_idx": 0,
+      "position_m": [
+        -0.007672870997339487,
+        0.04603450372815132,
+        0.9394000172615051
+      ],
+      "quaternion_wxyz": [
+        0.9772446751594543,
+        0.0,
+        0.0,
+        0.21211516857147217
+      ],
+      "mass_kg": 0.0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "target_mug": "mug0",
+  "environment": "official",
+  "layout_adaptation": false,
+  "selection": {
+    "source_mug_label": "mug1",
+    "target_hook_index": 5,
+    "grasp_supported_categories": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+    ],
+    "task_scope": "one selected mug on highest hook; not the upstream three-mug reward"
+  },
+  "robot_configs": [
+    {
+      "robot_type": "arm",
+      "robot_name": "x5",
+      "coupled": false,
+      "default_root_pos": [
+        -0.3,
+        -0.45,
+        0.765
+      ],
+      "default_root_rot": [
+        0.707,
+        0,
+        0,
+        0.707
+      ],
+      "grasp_perfect_direction": "top_down_little_right"
+    },
+    {
+      "robot_type": "arm",
+      "robot_name": "x5",
+      "coupled": false,
+      "default_root_pos": [
+        0.3,
+        -0.45,
+        0.765
+      ],
+      "default_root_rot": [
+        0.707,
+        0,
+        0,
+        0.707
+      ],
+      "grasp_perfect_direction": "top_down_little_left"
+    }
+  ],
+  "scene_interface": {
+    "interface_version": "official_scene_v1",
+    "profile": {
+      "camera": {
+        "position": [
+          0.0,
+          -0.34,
+          1.5150000000000001
+        ],
+        "quaternion_wxyz": [
+          0.9762960071,
+          0.2164396139,
+          0.0,
+          0.0
+        ],
+        "resolution": [
+          640,
+          480
+        ],
+        "focal_length_mm": 16.0,
+        "horizontal_aperture_mm": 20.955,
+        "vertical_aperture_mm": 15.71625,
+        "clipping_range_m": [
+          0.03,
+          10.0
+        ],
+        "fps": null,
+        "camera_name": "cam_head",
+        "native_camera": false
+      },
+      "table_color_mode": "fixed",
+      "fixed_table_color": [
+        0.352332,
+        0.250585,
+        0.149786
+      ],
+      "embodiment": "arx_x5"
+    },
+    "seed": 4176921142,
+    "table_color_rgb": [
+      0.352332,
+      0.250585,
+      0.149786
+    ],
+    "color_policy": "t11_episode002_clean_fixed_v1",
+    "table_color_source": "T11_plug_in_charger/reports/expert/episode002/result.json:visual_overrides.color_rgb"
+  },
+  "asset_verification": {
+    "mug0": {
+      "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/mug/00004/object.usdz",
+      "sha256": "c3958e636da2af31932b1d8616ea3e7c9a2fcdc4acbfab007326dd9e72b1f050"
+    },
+    "cup_holder": {
+      "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Geometry/cup_holder/00000/object.usdz",
+      "sha256": "8a5aab5c880d741c34030104e3f52ebf0fd68e4680d286f973b5cb6654f1e77c"
+    }
+  },
+  "parking_joints_rad": [
+    [
+      5.115573763203596e-13,
+      -1.156113046245908e-15,
+      1.7671085895749932e-17,
+      7.853062682560905e-16,
+      -9.987133732861087e-13,
+      2.5006574502078882e-12
+    ],
+    [
+      5.115581894719889e-13,
+      -1.1561081758064613e-15,
+      1.7667335458852616e-17,
+      7.853033565803343e-16,
+      -9.987132648658914e-13,
+      2.5006570165270192e-12
+    ]
+  ]
+}

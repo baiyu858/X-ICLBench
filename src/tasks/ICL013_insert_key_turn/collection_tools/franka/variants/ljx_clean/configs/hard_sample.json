@@ -1,0 +1,857 @@
+{
+  "task": "ICL013_insert_key_turn",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "rows": [
+    {
+      "case_id": 0,
+      "assets": {
+        "stand": "assets/hard_000/bbbc7287a9c14ab0/key_stand.usda",
+        "padlock": "assets/hard_000/fed160e70e30cffc/padlock_scene.usda",
+        "runtime_layout": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/variants/ljx_clean/configs/hard000/runtime_layout.json",
+        "source_result": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/variants/ljx_clean/configs/hard000/result.json",
+        "source_hard_scene_json": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/variants/ljx_clean/configs/hard000/hard_scene.json",
+        "source_source_layout_json": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/variants/ljx_clean/configs/hard000/source_layout.json",
+        "source_table_texture_png": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/variants/ljx_clean/configs/hard000/table_texture.png",
+        "source_key_stand_json": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/variants/ljx_clean/configs/hard000/key_stand.json",
+        "source_workspace_adaptation_json": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/variants/ljx_clean/configs/hard000/workspace_adaptation.json",
+        "source_distractor_catalog_json": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/variants/ljx_clean/configs/hard000/distractor_catalog.json",
+        "source_hard_scene_overrides_usda": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/variants/ljx_clean/configs/hard000/hard_scene_overrides.usda",
+        "hard_audit": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/variants/ljx_clean/configs/hard000/hard_asset_audit.json",
+        "motion_recipe": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/variants/ljx_clean/configs/hard000/motion_recipe.json",
+        "hard_dependency_001": "assets/hard_000/04f64f3bafe202d3/object.usdc",
+        "hard_dependency_003": "assets/hard_000/105e452251a96291/object.usda",
+        "hard_dependency_005": "assets/hard_000/20ed5ee8d16307d5/object.usdc",
+        "hard_dependency_007": "assets/hard_000/23e91b0edf4f4a28/object.usdc",
+        "hard_dependency_009": "assets/hard_000/2894b10831d00378/object.usda",
+        "hard_dependency_011": "assets/hard_000/3303119f24217844/object.usda",
+        "hard_dependency_013": "assets/hard_000/47662f405a78cb4e/object.usdc",
+        "hard_dependency_015": "assets/hard_000/4ddf935b756bf5c4/object.usdc",
+        "hard_dependency_017": "assets/hard_000/4f6525dd46e38344/object.usdc",
+        "hard_dependency_019": "assets/hard_000/5977b4faaca1a102/object.usda",
+        "hard_dependency_021": "assets/hard_000/5d556b4e01c9d6fa/object.usdc",
+        "hard_dependency_023": "assets/hard_000/60b412ccb9225fc1/object.usda",
+        "hard_dependency_025": "assets/hard_000/641392fa62368f75/967fd83b4fa2eaf7b33a2d8d3f9470b7e004a26bb8eb417a9240c4c5b84bb60b_ashwood_metal-ashwood_smooth.png",
+        "hard_dependency_027": "assets/hard_000/6d7870ecdea1b2c6/object.usda",
+        "hard_dependency_029": "assets/hard_000/6fe5f38d9894c65a/object.usdc",
+        "hard_dependency_031": "assets/hard_000/864a0ea05bda87d6/object.usda",
+        "hard_dependency_033": "assets/hard_000/99fa8385d9d6b518/object.usda",
+        "hard_dependency_035": "assets/hard_000/9eca14b5b1593921/object.usda",
+        "hard_dependency_037": "assets/hard_000/a3f63ca750a0bd01/object.usda",
+        "hard_dependency_039": "assets/hard_000/abea25694dad5810/dfc5794aa3c6db3d2d2b8054f8e1a90f977b2087d8e20ae0890e6f165d7a72a5_ashwood_diffuse.jpg",
+        "hard_dependency_041": "assets/hard_000/bbbc7287a9c14ab0/key_stand.usda",
+        "hard_dependency_043": "assets/hard_000/c0e88548abc2c57b/ef7c83801699b635787b8ed76e6e347311ca7e2494c9b80eff8a0e2fa2e4a813_generic_normal.jpg",
+        "hard_dependency_045": "assets/hard_000/cec29f2ef72df357/object.usdc",
+        "hard_dependency_047": "assets/hard_000/d058c72fcea29140/object.usdc",
+        "hard_dependency_049": "assets/hard_000/d0cd58b1d4858fbc/1ff93df8c7b2607ec2a114fe66a709dbe6f904d888a8dd3c62911edffc310e88_generic_metal-generic_smooth.png",
+        "hard_dependency_051": "assets/hard_000/dd5d93c01eae90a0/339433949527e6323ef1eb986ce2dc877ad4fbd6ce4a2d4cdac3f9ffe526acee_ashwood_normal.jpg",
+        "hard_dependency_053": "assets/hard_000/eeb643167bcb1d7a/object.usda",
+        "hard_dependency_055": "assets/hard_000/fdfb9506d1b14ebf/object.usdc",
+        "hard_dependency_057": "assets/hard_000/fed160e70e30cffc/padlock_scene.usda",
+        "common_dependency_000": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/resources/02f1bc30b5cf94feb88d084b0e2cd6328dda4395b703ffcdd6cd4f487ac77d4d_metallicRoughnessTexture_000.png",
+        "common_dependency_001": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/resources/0e3acea43fb0342b271883141088fc3a3df55b64d8bc419990775be9589ce957_normalTexture_000.png",
+        "common_dependency_002": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/resources/1ff93df8c7b2607ec2a114fe66a709dbe6f904d888a8dd3c62911edffc310e88_generic_metal-generic_smooth.png",
+        "common_dependency_003": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/resources/339433949527e6323ef1eb986ce2dc877ad4fbd6ce4a2d4cdac3f9ffe526acee_ashwood_normal.jpg",
+        "common_dependency_004": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/resources/3c1a8b27682c8143cd00356647ac79ba0a3b54cf567f23177c06f768447d78e2_normalTexture_000.png",
+        "common_dependency_005": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/resources/4b86801e1784d3f98f75c6b503443de37567229e3cb203638e1cfb4d4d673101_texture_000.png",
+        "common_dependency_006": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/resources/4c49f06a18f6426b4f9f278c5414493588aea89ee10e2fa3fd6e1e37a7a5377a_toast_base_color_000.png",
+        "common_dependency_007": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/resources/4d0b0a12acef121567b75de14bedb784eecdfe4e42783ff944f542a556c31a1e_metallicRoughnessTexture_000.png",
+        "common_dependency_008": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/resources/6a9267ae3e5134a815e7de21b274e86b997184dff6016fc80ebb51ed81413271_38dbd03f52f9aca45c9d755f971a19b7.png",
+        "common_dependency_009": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/resources/907e5d79a004fb464dbde60e4d757443e5da8a4066c78bf04631089717226764_normalTexture_000.png",
+        "common_dependency_010": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/resources/967fd83b4fa2eaf7b33a2d8d3f9470b7e004a26bb8eb417a9240c4c5b84bb60b_ashwood_metal-ashwood_smooth.png",
+        "common_dependency_011": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/resources/9b1b13803e79d4fc9ab3349b304aaa3a149bd716c3ec21b3d2bad6f70f6b78c3_texture_000.png",
+        "common_dependency_012": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/resources/abb282baf16e9ca435c5f19cbaa703e4e8615fdcd9795af420b51df6fb5f2b88_5815cfcb1e5263e80f151f0200479e85.png",
+        "common_dependency_013": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/resources/b908f611fcb0db22b2d61c87024ee3bb293da30289c44f049c442498424e3140_normalTexture_000.png",
+        "common_dependency_014": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/resources/c1db6fdb8a72e3f82f6a4c39277ef245a9e4d0fc4cbecd5b50814d611f5e0136_metallicRoughnessTexture_000.png",
+        "common_dependency_015": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/resources/c22b21971d11dbd4c261d8e36794863c042d2fdc6ab7bb4ba0934a7ef961c369_texture_000.png",
+        "common_dependency_016": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/resources/cd2a9a71b99effc28cf03b3592307be0cbf62767829988a20820eaea5d39b09b_texture_000.png",
+        "common_dependency_017": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/resources/dfc5794aa3c6db3d2d2b8054f8e1a90f977b2087d8e20ae0890e6f165d7a72a5_ashwood_diffuse.jpg",
+        "common_dependency_018": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/resources/ef7c83801699b635787b8ed76e6e347311ca7e2494c9b80eff8a0e2fa2e4a813_generic_normal.jpg",
+        "common_dependency_019": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/resources/f898c1d2eb01a18d94069c51ed4009eb52c7a3f0d74cfee083ddcf02beead7a7_metallicRoughnessTexture_000.png",
+        "common_dependency_020": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/shaders/core/mdl/gltf/pbr.mdl",
+        "hard_manifest": "assets/hard_000/manifest.json"
+      },
+      "asset_sha256": {
+        "stand": "44dfb78879518f92f3ef88b81f6b72579102fb7556cd0a860f9914eb91c7b993",
+        "padlock": "303bf1d1f5ce1427006b6945d983f6de2b715e1238ba4c2d25567af1b7d28eeb",
+        "runtime_layout": "078cc4bca0ecc99650157862b2bd8438b133625a07aafe41aa7c87e435d9eac7",
+        "source_result": "6be71fcebff94a69347787396185da6634cfe6eeedfc6965553198af49d58c09",
+        "source_hard_scene_json": "af233007050c2922500ecb46b5dc5fcd8f0d2c982cbf357496c8e54ecd45e8e5",
+        "source_source_layout_json": "078cc4bca0ecc99650157862b2bd8438b133625a07aafe41aa7c87e435d9eac7",
+        "source_table_texture_png": "0cd055f21ab3a33dd9c3d8a87413d4b8c01ffc0a37b3752ad7c9fdc586db8e4c",
+        "source_key_stand_json": "da1bde9a69907d995820c638f59272ba226ac0ab4446dc6f8fa2a3ba71d8799a",
+        "source_workspace_adaptation_json": "c6d2a0d176ac7c76f3737c81e96852a7bc0b5d447e343808e9d1c04612e09e1d",
+        "source_distractor_catalog_json": "72d0ca7523fb403c8d31fa99ffe7abb2694a1f786d4b05cf797bf207d2113ad7",
+        "source_hard_scene_overrides_usda": "741c1712866684a661d82d999b85c4fe424dc88696975a2dd0d72b2b3efa2b29",
+        "hard_audit": "52557b9b2b1bae5e6979b1170a18aab66437efc94ded13e79083447497704551",
+        "motion_recipe": "97de70541850b00f4eef02dede44f4cd8b354f52d0e573dfc3a3fef212a183a5",
+        "hard_dependency_001": "9a109a648b3c207e9f8ad9250f32c5a664cd6eed652d90ff17606d940b9430ac",
+        "hard_dependency_003": "a8445bf18c3d2f66d3fcad5ebbd46ca9546a8439365c352a27dfd53d088752c3",
+        "hard_dependency_005": "e8df6369b6c30d9a746ed643aff6124fcf975df1eae6e8f89ec0a9c7845e161d",
+        "hard_dependency_007": "73d754c6cc5e2008f4761b22ccda1644adcfefb2a9683ebfc781bdceb474b9d2",
+        "hard_dependency_009": "fdee815a4bce4d8dc38a6f905e5eaa77f49361a5609b894421b6af73c717db47",
+        "hard_dependency_011": "84eb9a5616ee65d6bfcb1a186a1abfd6f7ff1023a14482539767ffd420f00165",
+        "hard_dependency_013": "e41f53f0d0ac72e919aa63cbae5a1848637870b761742475143a86f5c06d6123",
+        "hard_dependency_015": "25ba839d338a2d373224ef8e763509674e22e2dcb358b255ec0e3b4121f60daf",
+        "hard_dependency_017": "ed4e922621463794b9df90f2612f91f6ff9f599a4546a1ce1735739965bb5b09",
+        "hard_dependency_019": "e800b88f8a7f84f436de40c07e8c2ff3b7737333a766baa45c007a817750724a",
+        "hard_dependency_021": "93d7368847c62a0f0d713414a336b04192d430999119dbac3f0c4aeee7a5a764",
+        "hard_dependency_023": "41a72d9f5b0b51f71c5ab4189bfce185773c2f51c4528f1c7c0cdfbcdee12527",
+        "hard_dependency_025": "967fd83b4fa2eaf7b33a2d8d3f9470b7e004a26bb8eb417a9240c4c5b84bb60b",
+        "hard_dependency_027": "9a70a6a7cba209d4cf0fd0b4f40d24760e78a2cf9bdbb5f2c990df914a9fb57b",
+        "hard_dependency_029": "88af8c78d50231224d68474fd39b1842b15a65c492fafae8303e76c9e8cf2fdb",
+        "hard_dependency_031": "01e7407daa18d3236133b04dcfb8ab65e4dcb19d04979779ddf651fbf07f6d18",
+        "hard_dependency_033": "c10ee404a122edec5e6b41f1afe2c10fd9704a1da730c9bd3cc2ce27fd956260",
+        "hard_dependency_035": "1bcfd4c51d60c92c286582fd86610c8ecbfb31eba227fb9780c2950e546fa1ae",
+        "hard_dependency_037": "6bdaca90bf129f8497f63029b6eec625c38eb05a634c2f4d059f9fc4e7c060b7",
+        "hard_dependency_039": "dfc5794aa3c6db3d2d2b8054f8e1a90f977b2087d8e20ae0890e6f165d7a72a5",
+        "hard_dependency_041": "44dfb78879518f92f3ef88b81f6b72579102fb7556cd0a860f9914eb91c7b993",
+        "hard_dependency_043": "ef7c83801699b635787b8ed76e6e347311ca7e2494c9b80eff8a0e2fa2e4a813",
+        "hard_dependency_045": "3fb3f61b5a9d537358e5e8cd0c5ff43702d3e9042bc2eec45462e9624a818a6d",
+        "hard_dependency_047": "57dfdb84086e92a37fc33b87efe17c4a7f3b336a1d00a948a89371b790a95b43",
+        "hard_dependency_049": "1ff93df8c7b2607ec2a114fe66a709dbe6f904d888a8dd3c62911edffc310e88",
+        "hard_dependency_051": "339433949527e6323ef1eb986ce2dc877ad4fbd6ce4a2d4cdac3f9ffe526acee",
+        "hard_dependency_053": "d1decec7fa4230ac6f90081c2743a916f3f886d7c04a4297f1a6eaf3e440f36b",
+        "hard_dependency_055": "f786fd8793e4feccf0d7e1f75f917dc0e1f86c708d04ffc390ae93e07506edbc",
+        "hard_dependency_057": "303bf1d1f5ce1427006b6945d983f6de2b715e1238ba4c2d25567af1b7d28eeb",
+        "common_dependency_000": "02f1bc30b5cf94feb88d084b0e2cd6328dda4395b703ffcdd6cd4f487ac77d4d",
+        "common_dependency_001": "0e3acea43fb0342b271883141088fc3a3df55b64d8bc419990775be9589ce957",
+        "common_dependency_002": "1ff93df8c7b2607ec2a114fe66a709dbe6f904d888a8dd3c62911edffc310e88",
+        "common_dependency_003": "339433949527e6323ef1eb986ce2dc877ad4fbd6ce4a2d4cdac3f9ffe526acee",
+        "common_dependency_004": "3c1a8b27682c8143cd00356647ac79ba0a3b54cf567f23177c06f768447d78e2",
+        "common_dependency_005": "4b86801e1784d3f98f75c6b503443de37567229e3cb203638e1cfb4d4d673101",
+        "common_dependency_006": "4c49f06a18f6426b4f9f278c5414493588aea89ee10e2fa3fd6e1e37a7a5377a",
+        "common_dependency_007": "4d0b0a12acef121567b75de14bedb784eecdfe4e42783ff944f542a556c31a1e",
+        "common_dependency_008": "6a9267ae3e5134a815e7de21b274e86b997184dff6016fc80ebb51ed81413271",
+        "common_dependency_009": "907e5d79a004fb464dbde60e4d757443e5da8a4066c78bf04631089717226764",
+        "common_dependency_010": "967fd83b4fa2eaf7b33a2d8d3f9470b7e004a26bb8eb417a9240c4c5b84bb60b",
+        "common_dependency_011": "9b1b13803e79d4fc9ab3349b304aaa3a149bd716c3ec21b3d2bad6f70f6b78c3",
+        "common_dependency_012": "abb282baf16e9ca435c5f19cbaa703e4e8615fdcd9795af420b51df6fb5f2b88",
+        "common_dependency_013": "b908f611fcb0db22b2d61c87024ee3bb293da30289c44f049c442498424e3140",
+        "common_dependency_014": "c1db6fdb8a72e3f82f6a4c39277ef245a9e4d0fc4cbecd5b50814d611f5e0136",
+        "common_dependency_015": "c22b21971d11dbd4c261d8e36794863c042d2fdc6ab7bb4ba0934a7ef961c369",
+        "common_dependency_016": "cd2a9a71b99effc28cf03b3592307be0cbf62767829988a20820eaea5d39b09b",
+        "common_dependency_017": "dfc5794aa3c6db3d2d2b8054f8e1a90f977b2087d8e20ae0890e6f165d7a72a5",
+        "common_dependency_018": "ef7c83801699b635787b8ed76e6e347311ca7e2494c9b80eff8a0e2fa2e4a813",
+        "common_dependency_019": "f898c1d2eb01a18d94069c51ed4009eb52c7a3f0d74cfee083ddcf02beead7a7",
+        "common_dependency_020": "2c7c14d7bbf7cacea990f90e8ecc92700d8a7fe9805e44970096796e2be88b78",
+        "hard_manifest": "4fbf7ac993310e10d8af0148abe21f7e2f4b95467a4d47b2bc9f994b5601e1ee"
+      },
+      "effective_scene": {
+        "task": "ICL013_insert_key_turn",
+        "source_episode": "hard/episode000",
+        "delivery_episode": "hard/episode000",
+        "source_root": "/nas/ouziyi/datasets/sim/ICL013_insert_key_turn/hard/episode000",
+        "original_layout": {
+          "Rigid": {
+            "key": [
+              {
+                "category": "key",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                  -0.007430310983459962,
+                  -0.007430310983459962
+                ],
+                "ylim": [
+                  -0.21289634321235062,
+                  -0.21289634321235062
+                ],
+                "zlim": [
+                  0.8242999999999999,
+                  0.8242999999999999
+                ],
+                "qpos": [
+                  0.9997972340331723,
+                  0.0,
+                  0.0,
+                  -0.02013680261655351
+                ],
+                "rotate_deg": 0,
+                "rotate_rand": false,
+                "relative_plane": "Table",
+                "place_tag": null,
+                "margin": 0.01,
+                "check_mode": "bbox",
+                "need_check_stable": false,
+                "label": "key",
+                "default_pos": [
+                  -0.007430310983459962,
+                  -0.21289634321235062,
+                  0.8242999999999999
+                ],
+                "default_ori": [
+                  0.9997972340331723,
+                  0.0,
+                  0.0,
+                  -0.02013680261655351
+                ],
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "physics": {
+                  "size": [
+                    0.022765745395852716,
+                    0.01002438921814205,
+                    0.063
+                  ],
+                  "mass": 0.2,
+                  "friction": 0.0,
+                  "type": "rigid"
+                },
+                "visual": {}
+              }
+            ]
+          },
+          "Geometry": {
+            "key_slot": [
+              {
+                "category": "key_slot",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                  -0.194358522491684,
+                  -0.194358522491684
+                ],
+                "ylim": [
+                  -0.21892908706024516,
+                  -0.21892908706024516
+                ],
+                "zlim": [
+                  0.7655,
+                  0.7655
+                ],
+                "qpos": [
+                  0.9877341222622139,
+                  0.0,
+                  0.0,
+                  0.1561451367122718
+                ],
+                "rotate_deg": 0,
+                "rotate_rand": false,
+                "relative_plane": "Table",
+                "place_tag": null,
+                "margin": 0.01,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "slot",
+                "default_pos": [
+                  -0.194358522491684,
+                  -0.21892908706024516,
+                  0.7655
+                ],
+                "default_ori": [
+                  0.9877341222622139,
+                  0.0,
+                  0.0,
+                  0.1561451367122718
+                ],
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "physics": {
+                  "size": [
+                    0.09999999525872173,
+                    0.09999999525872173,
+                    0.055
+                  ],
+                  "mass": 0.0,
+                  "friction": 0.0,
+                  "type": "geometry"
+                },
+                "visual": {}
+              }
+            ],
+            "camera_stand": [
+              {
+                "category": "camera_stand",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                  0.0,
+                  0.0
+                ],
+                "ylim": [
+                  -0.47,
+                  -0.47
+                ],
+                "zlim": [
+                  0.715,
+                  0.715
+                ],
+                "qpos": [
+                  0.707,
+                  -0.707,
+                  0.0,
+                  0.0
+                ],
+                "rotate_deg": 0,
+                "rotate_rand": false,
+                "relative_plane": "Ground",
+                "place_tag": null,
+                "margin": 0.01,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "camera_stand",
+                "default_pos": [
+                  0.0,
+                  -0.47,
+                  0.765
+                ],
+                "default_ori": [
+                  0.707,
+                  -0.707,
+                  0.0,
+                  0.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "physics": {
+                  "type": "geometry"
+                },
+                "visual": {}
+              }
+            ]
+          },
+          "Room": {
+            "default": "Simple_Room_nolight",
+            "default_pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "default_rot": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "default_ori": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "Table": {
+            "default": "material_0122",
+            "scale": [
+              1.4,
+              1.1,
+              0.05
+            ],
+            "default_pos": [
+              0.0,
+              -0.05,
+              0.74
+            ],
+            "default_ori": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "Ground": {
+            "geometry": "cube",
+            "thickness": 0.1,
+            "axis": "Z",
+            "default_pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "materials": {
+              "type": "mdl",
+              "default": "material_0564",
+              "random": false
+            },
+            "physics_material": {
+              "static_friction": 1.0,
+              "dynamic_friction": 1.0,
+              "restitution": 0.0,
+              "friction_combine_mode": "multiply",
+              "restitution_combine_mode": "multiply",
+              "compliant_contact_stiffness": 0.0,
+              "compliant_contact_damping": 0.0
+            }
+          },
+          "Background": {
+            "intensity": 1000,
+            "category_name": "brown_photostudio_02_4k.hdr",
+            "default": "brown_photostudio_02_4k.hdr"
+          }
+        },
+        "source_runtime_layout": {
+          "Rigid": {
+            "key": [
+              {
+                "category": "key",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                  -0.007430310983459962,
+                  -0.007430310983459962
+                ],
+                "ylim": [
+                  -0.21289634321235062,
+                  -0.21289634321235062
+                ],
+                "zlim": [
+                  0.8242999999999999,
+                  0.8242999999999999
+                ],
+                "qpos": [
+                  0.9997972340331723,
+                  0.0,
+                  0.0,
+                  -0.02013680261655351
+                ],
+                "rotate_deg": 0,
+                "rotate_rand": false,
+                "relative_plane": "Table",
+                "place_tag": null,
+                "margin": 0.01,
+                "check_mode": "bbox",
+                "need_check_stable": false,
+                "label": "key",
+                "default_pos": [
+                  -0.007430310983459962,
+                  -0.21289634321235062,
+                  0.8242999999999999
+                ],
+                "default_ori": [
+                  0.9997972340331723,
+                  0.0,
+                  0.0,
+                  -0.02013680261655351
+                ],
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "physics": {
+                  "size": [
+                    0.022765745395852716,
+                    0.01002438921814205,
+                    0.063
+                  ],
+                  "mass": 0.2,
+                  "friction": 0.0,
+                  "type": "rigid"
+                },
+                "visual": {}
+              }
+            ]
+          },
+          "Geometry": {
+            "key_slot": [
+              {
+                "category": "key_slot",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                  -0.194358522491684,
+                  -0.194358522491684
+                ],
+                "ylim": [
+                  -0.21892908706024516,
+                  -0.21892908706024516
+                ],
+                "zlim": [
+                  0.7655,
+                  0.7655
+                ],
+                "qpos": [
+                  0.9877341222622139,
+                  0.0,
+                  0.0,
+                  0.1561451367122718
+                ],
+                "rotate_deg": 0,
+                "rotate_rand": false,
+                "relative_plane": "Table",
+                "place_tag": null,
+                "margin": 0.01,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "slot",
+                "default_pos": [
+                  -0.194358522491684,
+                  -0.21892908706024516,
+                  0.7655
+                ],
+                "default_ori": [
+                  0.9877341222622139,
+                  0.0,
+                  0.0,
+                  0.1561451367122718
+                ],
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "physics": {
+                  "size": [
+                    0.09999999525872173,
+                    0.09999999525872173,
+                    0.055
+                  ],
+                  "mass": 0.0,
+                  "friction": 0.0,
+                  "type": "geometry"
+                },
+                "visual": {}
+              }
+            ]
+          },
+          "Room": {
+            "default": "Simple_Room_nolight",
+            "default_pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "default_rot": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "default_ori": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "Table": {
+            "default": "material_0122",
+            "scale": [
+              1.4,
+              1.1,
+              0.05
+            ],
+            "default_pos": [
+              0.0,
+              -0.05,
+              0.74
+            ],
+            "default_ori": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "Ground": {
+            "geometry": "cube",
+            "thickness": 0.1,
+            "axis": "Z",
+            "default_pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "materials": {
+              "type": "mdl",
+              "default": "material_0564",
+              "random": false
+            },
+            "physics_material": {
+              "static_friction": 1.0,
+              "dynamic_friction": 1.0,
+              "restitution": 0.0,
+              "friction_combine_mode": "multiply",
+              "restitution_combine_mode": "multiply",
+              "compliant_contact_stiffness": 0.0,
+              "compliant_contact_damping": 0.0
+            }
+          },
+          "Background": {
+            "intensity": 1000,
+            "category_name": "brown_photostudio_02_4k.hdr",
+            "default": "brown_photostudio_02_4k.hdr"
+          }
+        },
+        "effective_layout": {
+          "Rigid": {
+            "key": [
+              {
+                "category": "key",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                  -0.007430310983459962,
+                  -0.007430310983459962
+                ],
+                "ylim": [
+                  -0.21289634321235062,
+                  -0.21289634321235062
+                ],
+                "zlim": [
+                  0.8242999999999999,
+                  0.8242999999999999
+                ],
+                "qpos": [
+                  0.9997972340331723,
+                  0.0,
+                  0.0,
+                  -0.02013680261655351
+                ],
+                "rotate_deg": 0,
+                "rotate_rand": false,
+                "relative_plane": "Table",
+                "place_tag": null,
+                "margin": 0.01,
+                "check_mode": "bbox",
+                "need_check_stable": false,
+                "label": "key",
+                "default_pos": [
+                  -0.007430310983459962,
+                  -0.21289634321235062,
+                  0.8242999999999999
+                ],
+                "default_ori": [
+                  0.9997972340331723,
+                  0.0,
+                  0.0,
+                  -0.02013680261655351
+                ],
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "physics": {
+                  "size": [
+                    0.022765745395852716,
+                    0.01002438921814205,
+                    0.063
+                  ],
+                  "mass": 0.2,
+                  "friction": 0.0,
+                  "type": "rigid"
+                },
+                "visual": {}
+              }
+            ]
+          },
+          "Geometry": {
+            "key_slot": [
+              {
+                "category": "key_slot",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                  -0.194358522491684,
+                  -0.194358522491684
+                ],
+                "ylim": [
+                  -0.21892908706024516,
+                  -0.21892908706024516
+                ],
+                "zlim": [
+                  0.7655,
+                  0.7655
+                ],
+                "qpos": [
+                  0.9877341222622139,
+                  0.0,
+                  0.0,
+                  0.1561451367122718
+                ],
+                "rotate_deg": 0,
+                "rotate_rand": false,
+                "relative_plane": "Table",
+                "place_tag": null,
+                "margin": 0.01,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "slot",
+                "default_pos": [
+                  -0.194358522491684,
+                  -0.21892908706024516,
+                  0.7655
+                ],
+                "default_ori": [
+                  0.9877341222622139,
+                  0.0,
+                  0.0,
+                  0.1561451367122718
+                ],
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "physics": {
+                  "size": [
+                    0.09999999525872173,
+                    0.09999999525872173,
+                    0.055
+                  ],
+                  "mass": 0.0,
+                  "friction": 0.0,
+                  "type": "geometry"
+                },
+                "visual": {}
+              }
+            ]
+          },
+          "Room": {
+            "default": "Simple_Room_nolight",
+            "default_pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "default_rot": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "default_ori": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "Table": {
+            "default": "material_0122",
+            "scale": [
+              1.4,
+              1.1,
+              0.05
+            ],
+            "default_pos": [
+              0.0,
+              -0.05,
+              0.74
+            ],
+            "default_ori": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "Ground": {
+            "geometry": "cube",
+            "thickness": 0.1,
+            "axis": "Z",
+            "default_pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "materials": {
+              "type": "mdl",
+              "default": "material_0564",
+              "random": false
+            },
+            "physics_material": {
+              "static_friction": 1.0,
+              "dynamic_friction": 1.0,
+              "restitution": 0.0,
+              "friction_combine_mode": "multiply",
+              "restitution_combine_mode": "multiply",
+              "compliant_contact_stiffness": 0.0,
+              "compliant_contact_damping": 0.0
+            }
+          },
+          "Background": {
+            "intensity": 1000,
+            "category_name": "brown_photostudio_02_4k.hdr",
+            "default": "brown_photostudio_02_4k.hdr"
+          }
+        },
+        "hardware_authority": {
+          "path": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/configs/franka.yml",
+          "sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc"
+        },
+        "source_runtime_sha256": "078cc4bca0ecc99650157862b2bd8438b133625a07aafe41aa7c87e435d9eac7",
+        "asset_root": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL013_insert_key_turn/assets/shared/Assets",
+        "readiness": "current_source_and_native_USD_exact_pose_verified",
+        "runtime_derivation": "current key_stand key pose and result source padlock_body_pose; preserve source layout/table; exact authored USD kept unchanged",
+        "source_authored_body_settlement_delta_m": 0.00015692996994933034,
+        "table_authority": {
+          "policy": "exact_corresponding_source_experiment",
+          "geometry": {
+            "default": "material_0122",
+            "scale": [
+              1.4,
+              1.1,
+              0.05
+            ],
+            "default_pos": [
+              0.0,
+              -0.05,
+              0.74
+            ],
+            "default_ori": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "material_evidence": {
+            "table_material_validation": {
+              "passed": true,
+              "source": "shared Hard material verification",
+              "checked_prims": 1,
+              "table_path": "/World/envs/env_0/Table/material_0122/material_0122_0_5",
+              "color_rgb": [
+                0.5294117647058824,
+                0.5882352941176471,
+                0.4196078431372549
+              ]
+            },
+            "result_sha256": "6be71fcebff94a69347787396185da6634cfe6eeedfc6965553198af49d58c09"
+          }
+        }
+      },
+      "key_sha256": {
+        "object.usdz": "b1f712655c6e2ad36aea7cc680841aa96d7762b63d38a9d4fd4ffc6cbe0c87ea",
+        "metadata.json": "c5a6f1a996ab3672f4b60acb60cddfb0cb302bcb7090f514b31a34543c6d0d42"
+      },
+      "split": "hard",
+      "hard_source_files": {
+        "hard_scene.json": "source_hard_scene_json",
+        "source_layout.json": "source_source_layout_json",
+        "table_texture.png": "source_table_texture_png",
+        "runtime_layout.json": "runtime_layout",
+        "key_stand.json": "source_key_stand_json",
+        "workspace_adaptation.json": "source_workspace_adaptation_json",
+        "distractor_catalog.json": "source_distractor_catalog_json",
+        "hard_scene_overrides.usda": "source_hard_scene_overrides_usda"
+      }
+    }
+  ]
+}

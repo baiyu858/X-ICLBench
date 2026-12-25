@@ -1,0 +1,134 @@
+{
+  "version": "t13_reachable_pair_v1",
+  "pair_translation_m": [
+    0.0,
+    0.0
+  ],
+  "pair_yaw_deg": 0.0,
+  "world_transform_4x4": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "max_translation_m": 0.24,
+  "max_yaw_deg": 30.0,
+  "original_padlock_body_pose": {
+    "position_m": [
+      -0.194358522491684,
+      -0.21892908706024516,
+      0.7655
+    ],
+    "quaternion_wxyz": [
+      0.9877341222622139,
+      0.0,
+      0.0,
+      0.1561451367122718
+    ]
+  },
+  "relative_geometry_preserved": true,
+  "source_layout_unchanged": true,
+  "endpoint_screen": {
+    "passed": true,
+    "objects": {
+      "key": {
+        "arm": 0,
+        "candidate": "key_upper_handle_-1"
+      },
+      "slot": {
+        "arm": 1,
+        "candidate": "lock_adaptive_lock_upper_face_1_0.032_0_15"
+      }
+    },
+    "joint_cost": 10.50712466736584,
+    "scope": "finger geometry and grasp/approach/lift endpoint IK; native full route still required",
+    "reset_view_screen": {
+      "passed": true,
+      "margin": 0.03,
+      "method": "authored padlock and supported key projected bounds",
+      "rectangles": {
+        "key": [
+          0.4786803969394522,
+          0.7517128224757288,
+          0.5073960161476581,
+          0.7880607546573996
+        ],
+        "body": [
+          0.21719163199072555,
+          0.7116212245643252,
+          0.3564833984320127,
+          0.8538184571757754
+        ],
+        "core": [
+          0.26663182296508636,
+          0.8099206824670456,
+          0.32719966650284305,
+          0.8449780711037963
+        ],
+        "shackle": [
+          0.22699871388271442,
+          0.6549453096979916,
+          0.3348568678406062,
+          0.8095172406871043
+        ],
+        "stand_floor": [
+          0.45225583567656563,
+          0.7328854736953023,
+          0.5318394404981882,
+          0.8270892284064606
+        ],
+        "stand_wall_0_0": [
+          0.47390090429594467,
+          0.758867347646125,
+          0.48273908993376774,
+          0.7948941055592198
+        ],
+        "stand_wall_0_2": [
+          0.5046130544093926,
+          0.7605249764320355,
+          0.5131220191656832,
+          0.7965780930693316
+        ],
+        "stand_wall_1_0": [
+          0.4738829439283475,
+          0.7821290876624389,
+          0.5124250862263399,
+          0.7965780930693316
+        ],
+        "stand_wall_1_2": [
+          0.47482090199112464,
+          0.758867347646125,
+          0.5129976005595007,
+          0.7733571228443199
+        ]
+      }
+    }
+  },
+  "candidate_cost": 0.0,
+  "candidate_rank": 0,
+  "workspace_search_policy": {
+    "policy": "nearest_source"
+  },
+  "requested_candidate_rank": 0,
+  "workspace_fallbacks": []
+}

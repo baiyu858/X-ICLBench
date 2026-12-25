@@ -1,0 +1,48 @@
+time_scale: 2.0
+pregrasp_height: 0.06
+lift_height: 0.12
+grasp_depth: 0.0
+table_clearance: 0.002
+release_clearance: 0.045
+planner_self_collision_buffer_m:
+  panda_link1: 0.035
+physics_dt_s: 0.004
+grasp_yaw_degrees_by_case:
+  clean:004:
+  - 90
+  - 0
+  - 180
+  - -90
+  hard:014:
+  - 90
+  - 0
+  - 180
+  - -90
+  clean:003:
+  - 90
+  - 0
+  - 180
+  - -90
+  clean:009:
+  - 90
+  - 0
+  - 180
+  - -90
+  clean:000:
+  - 0
+  - 90
+  - 180
+  - -90
+  hard:000:
+  - 0
+  - 90
+  - 180
+  - -90
+time_scale_by_phase:
+  approach: 0.65
+  lift: 0.7
+  carry: 0.7
+  place: 0.7
+  retreat: 0.65
+  home: 0.65
+vertical_descent_max_command_speed_mps: 0.04

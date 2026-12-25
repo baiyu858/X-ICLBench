@@ -1,0 +1,11 @@
+{
+  "asset_root_environment": "ROBODOJO_ASSET_ROOT",
+  "scope": "registered frozen Clean case 0",
+  "source_evidence": "collection_tools/franka/configs/clean_sample.json",
+  "matches_delivered_asset_hashes": true,
+  "model_sha256": {
+    "Object/RoboDojo/Rigid/block/00006/object.usdz": "4ef81752cbaaf830dfd0e0d547f2e1f088c41adbee5833c28bf774f159675d00",
+    "Object/RoboDojo/Rigid/block/00009/object.usdz": "edce904abea5428dbcc91972d3a26ac9bf6482511d962c9485d9c96ed7d1f46e",
+    "Object/RoboDojo/Rigid/block/00012/object.usdz": "de1de2a3912a3a3cba5cc4d07c41205272eb958e50c4882d0fe28ea690730c6e"
+  }
+}

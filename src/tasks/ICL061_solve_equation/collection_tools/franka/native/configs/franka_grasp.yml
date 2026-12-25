@@ -1,0 +1,28 @@
+tcp_offset: 0.0968
+gripper_open: 0.04
+gripper_close: -0.01
+time_scale: 2.0
+pregrasp_height: 0.1
+lift_height: 0.15
+carry_above_release: 0.05
+wrist_camera:
+  link: panda_hand
+  pos:
+  - 0.07
+  - 0.0
+  - 0.03
+  rot_wxyz:
+  - 0.061628
+  - 0.704416
+  - 0.704416
+  - 0.061628
+fingertip_offset: 0.1034
+grasp_depth: 0.0
+table_clearance: 0.001
+release_clearance: 0.01
+sources:
+- /data0/ouziyi/workspace/franka_validation_kn/custom_env/embodiments.yml
+- /data0/ouziyi/workspace/franka_validation_kn/custom_env/skills_lib.py
+- /data0/ouziyi/workspace/franka_validation_kn/out/t01_franka_v5_summary/summary.json
+planner_self_collision_buffer_m:
+  panda_link1: 0.035

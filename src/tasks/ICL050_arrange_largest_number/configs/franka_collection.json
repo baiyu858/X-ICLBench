@@ -1,0 +1,36 @@
+{
+  "source": "sim_franka/ICL050_arrange_largest_number/hard/episode000/code_snapshot.tar.gz",
+  "entry": "native/run_franka.py",
+  "verified_splits": [],
+  "source_selection": "nas_delivery",
+  "source_variants": [
+    {
+      "scope": "hard",
+      "artifact": "sim_franka/ICL050_arrange_largest_number/hard/episode000/code_snapshot.tar.gz",
+      "source_file_count": 35,
+      "imported_content_sha256": "68669bef60402b12b8edfe5f72f58e85bce06c9a27fa19dc7dd906a492499dfe",
+      "artifact_sha256": "182891d9df1c1e985572c76d9c4efdf3d06b9f4acedda16c3087d33add6f946f",
+      "directory": "variants/local_clean",
+      "entry": "variants/local_clean/run_franka.py"
+    },
+    {
+      "scope": "clean",
+      "artifact": "AutoDL archive package050.zip",
+      "directory": "variants/local_clean",
+      "selection": "local_fallback",
+      "entry": "variants/local_clean/run_franka.py",
+      "grasp_strategy_source": "L20 Franka_all_tasks_code_backup_20261215T184512+0800/sources/ljx-f/fs_mirror/official/ICL050_arrange_largest_number/code/task_strategy.py",
+      "grasp_strategy_source_sha256": "69fb0178da67ee619e396abf19a546dd2b5c5c44d377a9775baa7a81eef15591"
+    }
+  ],
+  "sample_cases": {
+    "clean": {
+      "id": 0,
+      "plan": "configs/clean_sample.json"
+    },
+    "hard": {
+      "id": 0,
+      "plan": "configs/hard_sample.json"
+    }
+  }
+}

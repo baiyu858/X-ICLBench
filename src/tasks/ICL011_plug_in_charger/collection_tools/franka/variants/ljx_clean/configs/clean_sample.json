@@ -1,0 +1,823 @@
+{
+  "task": "ICL011_plug_in_charger",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "rows": [
+    {
+      "case_id": 0,
+      "assets": {
+        "charger": "assets/objects/charger/object.usdz",
+        "socket": "assets/objects/socket/object.usdz",
+        "charger_metadata": "assets/objects/charger/metadata.json",
+        "socket_metadata": "assets/objects/socket/metadata.json"
+      },
+      "asset_sha256": {
+        "charger": "50532876b868d0cc5a0add9c35be0aa8b72f89e02e06e04a6fd021de95b1ecd0",
+        "socket": "3539a25ac55c7379d35ac547734fc7a6b573e14615e55fae89a11d2176e78e92",
+        "charger_metadata": "3a462763b4f0922067d5df8fcdb78b26bb566afb1af7cc831d7e27af16dbd59f",
+        "socket_metadata": "7b9afc3bc8aa2d46844447a33f4cc623a80618970aaa599e074f6b0f145d14ba"
+      },
+      "effective_scene": {
+        "task": "ICL011_plug_in_charger",
+        "source_episode": "clean/episode000",
+        "source_path": "/nas/ouziyi/datasets/sim/ICL011_plug_in_charger/clean/episode000",
+        "source_layout_sha256": "3548aeab1ce8bde836e71ece90f0401f57669e8b99b100e8d3372ad867ebdfc6",
+        "source_verification": "current_NAS_helper_read",
+        "source_layout": {
+          "Rigid": {
+            "charger": [
+              {
+                "category": "charger",
+                "category_idx": 0,
+                "xlim": [
+                  [
+                    -0.45,
+                    -0.1
+                  ],
+                  [
+                    0.1,
+                    0.45
+                  ]
+                ],
+                "ylim": [
+                  -0.25,
+                  -0.1
+                ],
+                "zlim": null,
+                "qpos": [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "rotate_deg": 30,
+                "rotate_rand": true,
+                "relative_plane": "Table",
+                "place_tag": null,
+                "margin": 0.01,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "charger",
+                "default_pos": [
+                  -0.30353976053981896,
+                  -0.14579733816338178,
+                  0.7785608673787927
+                ],
+                "default_ori": [
+                  0.9793998457766575,
+                  0.0005959597845605232,
+                  -0.002062719233702196,
+                  -0.20191912270500234
+                ],
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "physics": {
+                  "mass": 0.03,
+                  "friction": 0.45,
+                  "size": [
+                    0.041993668374983625,
+                    0.06306500350970716,
+                    0.026999999999999996
+                  ],
+                  "type": "rigid"
+                },
+                "visual": {}
+              }
+            ],
+            "socket": [
+              {
+                "category": "socket",
+                "category_idx": 0,
+                "xlim": [
+                  [
+                    -0.4,
+                    -0.15
+                  ],
+                  [
+                    0.15,
+                    0.4
+                  ]
+                ],
+                "ylim": [
+                  -0.15,
+                  -0.05
+                ],
+                "zlim": null,
+                "qpos": [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "rotate_deg": 30,
+                "rotate_rand": true,
+                "relative_plane": "Table",
+                "place_tag": null,
+                "margin": 0.01,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "socket",
+                "default_pos": [
+                  0.2367120022194846,
+                  -0.07872856259693442,
+                  0.7642
+                ],
+                "default_ori": [
+                  0.9864070888741713,
+                  0.0,
+                  0.0,
+                  0.16431997754011224
+                ],
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "physics": {
+                  "size": [
+                    0.1586687078252984,
+                    0.03667060473130968,
+                    0.021
+                  ],
+                  "mass": 0.0,
+                  "friction": 0.0,
+                  "type": "rigid"
+                },
+                "visual": {}
+              }
+            ]
+          },
+          "Geometry": {
+            "camera_stand": [
+              {
+                "category": "camera_stand",
+                "category_idx": 0,
+                "xlim": [
+                  0.0,
+                  0.0
+                ],
+                "ylim": [
+                  -0.47,
+                  -0.47
+                ],
+                "zlim": [
+                  0.715,
+                  0.715
+                ],
+                "qpos": [
+                  0.707,
+                  -0.707,
+                  0.0,
+                  0.0
+                ],
+                "rotate_deg": 0,
+                "rotate_rand": false,
+                "relative_plane": "Ground",
+                "place_tag": null,
+                "margin": 0.01,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "camera_stand",
+                "default_pos": [
+                  0.0,
+                  -0.47,
+                  0.765
+                ],
+                "default_ori": [
+                  0.707,
+                  -0.707,
+                  0.0,
+                  0.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "physics": {
+                  "type": "geometry"
+                },
+                "visual": {}
+              }
+            ]
+          },
+          "Room": {
+            "default": "Simple_Room_nolight",
+            "default_pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "default_rot": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              0.5,
+              0.5,
+              0.5
+            ]
+          },
+          "Table": {
+            "default": "material_0122",
+            "scale": [
+              1.4,
+              1.1,
+              0.05
+            ],
+            "default_pos": [
+              0.0,
+              -0.05,
+              0.74
+            ],
+            "default_ori": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "Ground": {
+            "geometry": "cube",
+            "thickness": 0.1,
+            "axis": "Z",
+            "default_pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "materials": {
+              "type": "mdl",
+              "default": "material_0564",
+              "random": false
+            },
+            "physics_material": {
+              "static_friction": 1.0,
+              "dynamic_friction": 1.0,
+              "restitution": 0.0,
+              "friction_combine_mode": "multiply",
+              "restitution_combine_mode": "multiply",
+              "compliant_contact_stiffness": 0.0,
+              "compliant_contact_damping": 0.0
+            }
+          },
+          "Background": {
+            "intensity": 1000,
+            "category_name": "brown_photostudio_02_4k.hdr"
+          }
+        },
+        "effective_layout": {
+          "Rigid": {
+            "charger": [
+              {
+                "category": "charger",
+                "category_idx": 0,
+                "xlim": [
+                  [
+                    -0.45,
+                    -0.1
+                  ],
+                  [
+                    0.1,
+                    0.45
+                  ]
+                ],
+                "ylim": [
+                  -0.25,
+                  -0.1
+                ],
+                "zlim": null,
+                "qpos": [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "rotate_deg": 30,
+                "rotate_rand": true,
+                "relative_plane": "Table",
+                "place_tag": null,
+                "margin": 0.01,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "charger",
+                "default_pos": [
+                  -0.30353976053981896,
+                  -0.14579733816338178,
+                  0.7785608673787927
+                ],
+                "default_ori": [
+                  0.9793998457766575,
+                  0.0005959597845605232,
+                  -0.002062719233702196,
+                  -0.20191912270500234
+                ],
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "physics": {
+                  "mass": 0.03,
+                  "friction": 0.45,
+                  "size": [
+                    0.041993668374983625,
+                    0.06306500350970716,
+                    0.026999999999999996
+                  ],
+                  "type": "rigid"
+                },
+                "visual": {}
+              }
+            ],
+            "socket": [
+              {
+                "category": "socket",
+                "category_idx": 0,
+                "xlim": [
+                  [
+                    -0.4,
+                    -0.15
+                  ],
+                  [
+                    0.15,
+                    0.4
+                  ]
+                ],
+                "ylim": [
+                  -0.15,
+                  -0.05
+                ],
+                "zlim": null,
+                "qpos": [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "rotate_deg": 30,
+                "rotate_rand": true,
+                "relative_plane": "Table",
+                "place_tag": null,
+                "margin": 0.01,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "socket",
+                "default_pos": [
+                  0.2367120022194846,
+                  -0.07872856259693442,
+                  0.7642
+                ],
+                "default_ori": [
+                  0.9864070888741713,
+                  0.0,
+                  0.0,
+                  0.16431997754011224
+                ],
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "physics": {
+                  "size": [
+                    0.1586687078252984,
+                    0.03667060473130968,
+                    0.021
+                  ],
+                  "mass": 0.0,
+                  "friction": 0.0,
+                  "type": "rigid"
+                },
+                "visual": {}
+              }
+            ]
+          },
+          "Geometry": {},
+          "Room": {
+            "default": "Simple_Room_nolight",
+            "default_pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "default_rot": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              0.5,
+              0.5,
+              0.5
+            ]
+          },
+          "Table": {
+            "default": "material_0122",
+            "scale": [
+              1.4,
+              1.1,
+              0.05
+            ],
+            "default_pos": [
+              0.0,
+              -0.05,
+              0.74
+            ],
+            "default_ori": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "Ground": {
+            "geometry": "cube",
+            "thickness": 0.1,
+            "axis": "Z",
+            "default_pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "materials": {
+              "type": "mdl",
+              "default": "material_0564",
+              "random": false
+            },
+            "physics_material": {
+              "static_friction": 1.0,
+              "dynamic_friction": 1.0,
+              "restitution": 0.0,
+              "friction_combine_mode": "multiply",
+              "restitution_combine_mode": "multiply",
+              "compliant_contact_stiffness": 0.0,
+              "compliant_contact_damping": 0.0
+            }
+          },
+          "Background": {
+            "intensity": 1000,
+            "category_name": "brown_photostudio_02_4k.hdr"
+          }
+        },
+        "hardware_config_path": "/autodl-fs/data/kangning/franka_config/franka.yml",
+        "hardware_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+        "hardware_overrides": {
+          "version": 1,
+          "robot": {
+            "usd_path": "/autodl-fs/data/kangning/franka_config/robot_assets/franka/Franka.usd",
+            "arm_joint_names": [
+              "panda_joint1",
+              "panda_joint2",
+              "panda_joint3",
+              "panda_joint4",
+              "panda_joint5",
+              "panda_joint6",
+              "panda_joint7"
+            ],
+            "finger_joint_names": [
+              "panda_finger_joint1",
+              "panda_finger_joint2"
+            ],
+            "tcp_parent_link": "panda_hand",
+            "tcp_offset_m": 0.1034,
+            "fingertip_offset_m": 0.1034,
+            "gripper_open_m": 0.04,
+            "gripper_close_m": 0.0,
+            "initial_joint_pos": [
+              -0.4627126619983589,
+              -1.2125111094681724,
+              0.25518614217230157,
+              -2.672792741127844,
+              0.23447820369642616,
+              1.4704977267393218,
+              1.9630860629943623
+            ],
+            "single_arm": "left",
+            "arms": {
+              "left": {
+                "base_pos": [
+                  -0.35,
+                  -0.45,
+                  0.765
+                ],
+                "base_quat_wxyz": [
+                  0.7071067811865476,
+                  0,
+                  0,
+                  0.7071067811865476
+                ],
+                "initial_joint_pos": [
+                  -1.625291642393368,
+                  -1.4508256475244008,
+                  0.12939793123648471,
+                  -2.7138354047857627,
+                  0.12928436936677867,
+                  1.270513489100559,
+                  0.7407597944903386
+                ]
+              },
+              "right": {
+                "base_pos": [
+                  0.35,
+                  -0.45,
+                  0.765
+                ],
+                "base_quat_wxyz": [
+                  0.7071067811865476,
+                  0,
+                  0,
+                  0.7071067811865476
+                ],
+                "initial_joint_pos": [
+                  1.6252791510932851,
+                  -1.4508241333589178,
+                  -0.12939356774275157,
+                  -2.713835749381367,
+                  -0.12927969214038518,
+                  1.2705150450351985,
+                  0.8300260004149244
+                ]
+              }
+            }
+          },
+          "table": {
+            "size_m": [
+              1.7,
+              1.4,
+              0.05
+            ],
+            "center_m": [
+              0.0,
+              -0.1,
+              0.74
+            ]
+          },
+          "camera_stand": {
+            "usd": "/autodl-fs/data/kangning/franka_config/robot_assets/camera_stand/object.usd",
+            "source": "RoboDojo env_cfg/scene/default.yml Geometry.camera_stand",
+            "anchor_pos_m": [
+              0.0,
+              -0.65,
+              0.715
+            ],
+            "quat_wxyz": [
+              0.7071067811865476,
+              -0.7071067811865476,
+              0.0,
+              0.0
+            ],
+            "native_height_m": 0.6131525722528174,
+            "top_clearance_above_optical_center_m": 0.055,
+            "mounting_style": "level_table_native_flat_base"
+          },
+          "physics": {
+            "dt_s": 0.004
+          },
+          "cameras": {
+            "fps": 30,
+            "head": {
+              "pos": [
+                0.0,
+                -0.5,
+                1.7
+              ],
+              "look_at": [
+                0.0,
+                0.04,
+                0.765
+              ],
+              "up": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "resolution": [
+                640,
+                480
+              ],
+              "focal_length_mm": 19.0,
+              "horizontal_aperture_mm": 20.955,
+              "vertical_aperture_mm": 15.71625,
+              "clipping_range_m": [
+                0.05,
+                10.0
+              ]
+            },
+            "wrist": {
+              "mount_link": "panda_hand",
+              "pos": [
+                0.045000000000000005,
+                -4.329869796038111e-18,
+                0.042
+              ],
+              "quat_wxyz": [
+                -9.813077866773596e-17,
+                0.7071067811865477,
+                0.7071067811865475,
+                3.925231146709437e-17
+              ],
+              "resolution": [
+                640,
+                480
+              ],
+              "focal_length_mm": 13.0,
+              "horizontal_aperture_mm": 20.955,
+              "vertical_aperture_mm": 15.71625,
+              "clipping_range_m": [
+                0.0001,
+                10.0
+              ],
+              "visual": {
+                "enabled": true,
+                "usd_path": "/autodl-fs/data/kangning/franka_config/assets/d435_robotwin/robotwin_d435_with_mount.usdc",
+                "model": "RealSense D435 \u2014 RoboTwin Franka mount",
+                "mount_anchor_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bracket_width_m": 0.018,
+                "bracket_thickness_m": 0.006,
+                "bracket_enabled": false
+              }
+            },
+            "front": {
+              "cam_left_front": {
+                "pos": [
+                  -0.9140826900810081,
+                  0.7661507563968648,
+                  1.2744558081116855
+                ],
+                "look_at": [
+                  0.0,
+                  -0.2,
+                  1.03
+                ],
+                "up": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "resolution": [
+                  640,
+                  480
+                ],
+                "focal_length_mm": 16.0,
+                "horizontal_aperture_mm": 20.955,
+                "vertical_aperture_mm": 15.71625,
+                "clipping_range_m": [
+                  0.03,
+                  10.0
+                ]
+              },
+              "cam_right_front": {
+                "pos": [
+                  0.9140826900810081,
+                  0.7661507563968648,
+                  1.2744558081116855
+                ],
+                "look_at": [
+                  0.0,
+                  -0.2,
+                  1.03
+                ],
+                "up": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "resolution": [
+                  640,
+                  480
+                ],
+                "focal_length_mm": 16.0,
+                "horizontal_aperture_mm": 20.955,
+                "vertical_aperture_mm": 15.71625,
+                "clipping_range_m": [
+                  0.03,
+                  10.0
+                ]
+              }
+            }
+          }
+        },
+        "asset_bindings": {
+          "charger": {
+            "original_asset": "Rigid/charger/00000/object.usdz",
+            "runtime_path": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL011_plug_in_charger/assets/shared/Assets/Object/RoboDojo/Rigid/charger/00000/object.usdz",
+            "sha256": "50532876b868d0cc5a0add9c35be0aa8b72f89e02e06e04a6fd021de95b1ecd0"
+          },
+          "socket": {
+            "original_asset": "Rigid/socket/00000/object.usdz",
+            "runtime_path": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL011_plug_in_charger/assets/shared/Assets/Object/RoboDojo/Rigid/socket/00000/object.usdz",
+            "sha256": "3539a25ac55c7379d35ac547734fc7a6b573e14615e55fae89a11d2176e78e92"
+          }
+        },
+        "hard_scene_file": null,
+        "output_relpath": "clean/episode000",
+        "status": "prepared_input; scene_and_physical_task_qualification_pending",
+        "table_authority": "exact corresponding source experiment dimensions/pose/material and actual recorded visual overrides",
+        "source_table_visual_overrides": {
+          "table_path": "/World/envs/env_0/Table/material_0122/material_0122_0_5",
+          "color_rgb": [
+            0.352332,
+            0.250585,
+            0.149786
+          ],
+          "physics_modified": false,
+          "camera_profile": {
+            "position": [
+              0.0,
+              -0.34,
+              1.5150000000000001
+            ],
+            "quaternion_wxyz": [
+              0.9762960071,
+              0.2164396139,
+              0.0,
+              0.0
+            ],
+            "resolution": [
+              640,
+              480
+            ],
+            "focal_length_mm": 16.0,
+            "horizontal_aperture_mm": 20.955,
+            "vertical_aperture_mm": 15.71625,
+            "clipping_range_m": [
+              0.03,
+              10.0
+            ],
+            "fps": null,
+            "camera_name": "cam_head",
+            "native_camera": false
+          },
+          "scene_query_support": false,
+          "scene_interface": {
+            "interface_version": "official_scene_v1",
+            "profile": {
+              "camera": {
+                "position": [
+                  0.0,
+                  -0.34,
+                  1.5150000000000001
+                ],
+                "quaternion_wxyz": [
+                  0.9762960071,
+                  0.2164396139,
+                  0.0,
+                  0.0
+                ],
+                "resolution": [
+                  640,
+                  480
+                ],
+                "focal_length_mm": 16.0,
+                "horizontal_aperture_mm": 20.955,
+                "vertical_aperture_mm": 15.71625,
+                "clipping_range_m": [
+                  0.03,
+                  10.0
+                ],
+                "fps": null,
+                "camera_name": "cam_head",
+                "native_camera": false
+              },
+              "table_color_mode": "fixed",
+              "fixed_table_color": [
+                0.352332,
+                0.250585,
+                0.149786
+              ],
+              "embodiment": "arx_x5"
+            },
+            "seed": 1000000,
+            "table_color_rgb": [
+              0.352332,
+              0.250585,
+              0.149786
+            ],
+            "color_policy": "t11_episode002_clean_fixed_v1",
+            "table_color_source": "T11_plug_in_charger/reports/expert/episode002/result.json:visual_overrides.color_rgb"
+          }
+        },
+        "source_environment_overrides": [
+          "camera",
+          "table_visual_color",
+          "charger_socket_physx_collision_and_solver",
+          "charger_socket_single_compound_rigid_body"
+        ],
+        "excluded_canonical_sections": [
+          "table"
+        ]
+      },
+      "source_result_sha256": "010b85219d6701dca4bd7fea8e711ef0e8ff7385a726390771478ae613ef4b30"
+    }
+  ]
+}

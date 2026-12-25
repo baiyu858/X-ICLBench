@@ -1,0 +1,492 @@
+version: 1
+environment:
+  room:
+    usd: Room/Simple_Room_nolight/simple_room_nolight.usd
+    default_pos:
+    - 0.0
+    - 0.0
+    - 0.0
+    default_ori:
+    - 1.0
+    - 0.0
+    - 0.0
+    - 0.0
+    scale:
+    - 0.5
+    - 0.5
+    - 0.5
+  ground:
+    env_spacing: 7.0
+    geometry: cube
+    thickness: 0.1
+    axis: Z
+    default_pos:
+    - 0.0
+    - 0.0
+    - 0.0
+    materials:
+      type: mdl
+      default: material_0564
+      random: false
+    physics_material:
+      static_friction: 1.0
+      dynamic_friction: 1.0
+      restitution: 0.0
+      friction_combine_mode: multiply
+      restitution_combine_mode: multiply
+      compliant_contact_stiffness: 0.0
+      compliant_contact_damping: 0.0
+lights:
+  active: 0
+  presets:
+  - name: reference_neutral_white
+    type: dome
+    intensity: 1000.0
+    texture: null
+    color_rgb:
+    - 1.0
+    - 1.0
+    - 1.0
+appearance:
+  defaults:
+    table_style: clean
+    table_seed: 0
+    cabinet_color: original
+  table_styles:
+  - name: clean
+    kind: wood
+    rgb:
+    - 0.352332
+    - 0.250585
+    - 0.149786
+    source: shared_runtime.official_environment.CLEAN_TABLE_COLOR_RGB
+  - name: ivory
+    kind: solid
+    rgb:
+    - 0.84
+    - 0.8
+    - 0.7
+  - name: walnut
+    kind: wood
+    rgb:
+    - 0.36
+    - 0.21
+    - 0.12
+  - name: slate_blue
+    kind: solid
+    rgb:
+    - 0.27
+    - 0.4
+    - 0.53
+  - name: maple
+    kind: wood
+    rgb:
+    - 0.83
+    - 0.67
+    - 0.43
+  - name: charcoal
+    kind: solid
+    rgb:
+    - 0.15
+    - 0.18
+    - 0.22
+  - name: mahogany
+    kind: wood
+    rgb:
+    - 0.52
+    - 0.23
+    - 0.14
+  - name: muted_teal
+    kind: solid
+    rgb:
+    - 0.22
+    - 0.47
+    - 0.46
+  - name: weathered_oak
+    kind: wood
+    rgb:
+    - 0.58
+    - 0.57
+    - 0.5
+  - name: clay
+    kind: solid
+    rgb:
+    - 0.65
+    - 0.43
+    - 0.32
+  - name: ebony
+    kind: wood
+    rgb:
+    - 0.22
+    - 0.15
+    - 0.1
+  - name: sand
+    kind: solid
+    rgb:
+    - 0.69
+    - 0.63
+    - 0.49
+  - name: golden_oak
+    kind: wood
+    rgb:
+    - 0.66
+    - 0.43
+    - 0.19
+  - name: red_white_check
+    kind: pattern
+    rgb:
+    - 0.87
+    - 0.5
+    - 0.5
+  - name: yellow_white_diamond
+    kind: pattern
+    rgb:
+    - 0.95
+    - 0.83
+    - 0.5
+  - name: red_white_diamond
+    kind: pattern
+    rgb:
+    - 0.84
+    - 0.22
+    - 0.25
+  - name: sage_white_woven
+    kind: pattern
+    rgb:
+    - 0.58
+    - 0.64
+    - 0.46
+  - name: yellow_white_woven
+    kind: pattern
+    rgb:
+    - 0.87
+    - 0.69
+    - 0.2
+  - name: beige
+    kind: solid
+    rgb:
+    - 0.9607843137254902
+    - 0.8117647058823529
+    - 0.4392156862745098
+  - name: purple
+    kind: solid
+    rgb:
+    - 0.611764705882353
+    - 0.47843137254901963
+    - 0.7607843137254902
+  - name: blue
+    kind: solid
+    rgb:
+    - 0.37254901960784315
+    - 0.7529411764705882
+    - 0.8941176470588236
+objects:
+  right:
+    name: small_wood_block
+    usd: ../../../assets/block_reference_green.usda
+    pos:
+    - 0.155314
+    - 0.05291799999999999
+    - 0.7875
+    yaw_deg: 0
+    target_position:
+    - -0.0464755
+    - -0.013914500000000024
+    - 0.79
+    target_yaw_deg: 0
+    tcp_height_m: 0.126
+task:
+  id: ICL017
+  instruction: Use the nearest Franka arm to pick up the loose red tongs, transfer
+    the green block into the purple plate, return the tongs to the table, and return
+    the arm home.
+  position_tolerance_m: 0.04
+  toe_tolerance_deg: 180
+grasp:
+  pad_static_friction: 8.0
+  pad_dynamic_friction: 6.0
+  tcp_reference_m: 0.1034
+  candidates:
+  - forward_m: 0
+    tcp_height_m: 0.126
+motion:
+  backend: curobo
+  time_scale: 1.0
+  return_home_seconds: 1.5
+  source: /data0/ouziyi/workspace/franka_validation_kn/custom_env/skills_lib.py
+  planner_collision_scope: self/table; installed tongs not in cuRobo collision mesh,
+    physical collision remains enabled
+  self_collision_buffer_overrides_m:
+    panda_link1: 0.035
+  post_move_hold_s: 0.03333333333333333
+  travel_gain: 4.4
+  travel_joint_step_rad: 0.07
+  precision_gain: 2.8
+  precision_joint_step_rad: 0.04
+  precision_distance_m: 0.06
+  dls_max_joint_delta_rad: 0.06
+  vertical_segments: 8
+  vertical_min_frames_per_segment: 3
+  vertical_joint_delta_rad: 0.035
+  table_release_s: 0.4
+  phase_seconds:
+    approach_flat_tongs_from_above: 1.25
+    descend_vertically_to_handle: 1.5
+    lift_flat_tongs: 0.8
+    roll_held_tongs_1: 0.5
+    roll_held_tongs_2: 0.5
+    raise_wide_tongs_clear_table: 0.75
+    carry_tongs_to_targets: 1.0
+    descend_tongs_around_wood: 1.1
+    lift_objects_with_tongs: 0.7
+    carry_with_spring_tongs: 1.1
+    place_with_spring_tongs: 0.9
+    retreat_with_tongs: 0.7
+    carry_empty_tongs_to_table: 1.0
+    unroll_empty_tongs_1: 0.5
+    unroll_empty_tongs_2: 0.5
+    lower_empty_tongs_to_table: 1.25
+    withdraw_empty_hand: 0.8
+    refine_vertical_handle_contact: 0.3
+    align_measured_handle_xy: 0.3
+    center_above_handle_before_final_descent: 0.35
+    align_tongs_above_wood: 0.45
+    align_empty_tongs_above_table: 0.6
+  pause_seconds:
+    initial_static: 0.3
+    before_pickup: 0.1
+    finger_contact_step: 0.03333333333333333
+    after_contact: 0.15
+    seat_fingers: 0.3
+    vertical_endpoint: 0.15
+    gap_progress: 0.1
+    squeeze_object: 0.4
+    object_lift_probe: 0.15
+    table_release_settle: 0.25
+    home_endpoint: 0.3
+    final_static: 0.6
+  duration_policy:
+    target_recording_s: 30.0
+    reference_s: 35.0
+    hard_limit: null
+    clock: full original synchronized 30FPS recording
+    includes: initial observed state, pickup, block transfer, tong putdown, arm return
+      and final stability
+  vertical_backend: waypoint_feedback
+  vertical_transition_tolerance_m: 0.006
+  object_contact_refine_max_s: 0.6
+tool:
+  mode: loose_flat_spring_joint_tongs
+  asset_variant: shared_red_food_tongs_articulated_grip
+  tong_asset_name: red_food_tongs_articulated_flat_grip.usda
+  pickup_x_bias_m:
+    right: 0.0
+  friction_contact_finger_effort_N: 40.0
+  placements:
+    right:
+    - 0.235
+    - -0.185
+    - 0.748
+  pickup_y_offset_m: 0.05
+  pickup_tcp_above_table_m: 0.018
+  seat_finger_joint_m: 0.008
+  friction_only_grasp: true
+  placement_release_bias_m:
+  - 0.0
+  - 0.0
+  - 0.0
+  grip_yaw_deg: 90.0
+  operation_finger_joint_m: 0.026
+  active_finger_open: true
+  early_release_stop: true
+  release_opening_finger_lead_fraction: 0.2
+  release_operation_finger_joint_m: 0.024
+  post_release_finger_joint_m: 0.024
+  min_open_tip_gap_m: 0.04
+  max_open_tip_gap_m: 0.12
+  post_attachment_finger_effort_N: 60.0
+  hinge_damping_after_grasp: 0.003
+  hinge_open_ramp_s: 0.7
+  hinge_target_tip_gap_m: 0.048
+  opening_finger_lead_fraction: 0.4
+  friction_open_speed_m_s: 0.012
+  post_lift_roll_deg: -60.0
+  passive_hinge_stiffness: 0.03
+  hinge_close_ramp_s: 0.4
+  hinge_close_stiffness: 0.1
+  hinge_close_max_force: 1.0
+  hinge_open_max_force: 1.0
+  hinge_open_angle_deg: 26.0
+  unrecorded_open_settle_s: 1.5
+  hub_mass_kg: 0.05
+  rail_mass_kg: 0.025
+  robot_solver_position_iterations: 32
+  robot_solver_velocity_iterations: 8
+  tool_solver_position_iterations: 32
+  tool_solver_velocity_iterations: 8
+  release_finger_effort_N: 60.0
+  object_squeeze_finger_effort_N: 60.0
+  placement_yaw_deg: -32.85
+  max_handle_contact_vertical_error_m: 0.018
+  object_squeeze_finger_joint_m: 0.016
+  object_squeeze_ramp_s: 0.35
+  seat_ramp_s: 0.4
+  object_squeeze_min_finger_joint_m: 0.012
+  object_contact_min_force_N: 0.25
+  object_tip_center_offset_m: 0.0
+  object_hold_min_finger_joint_m: 0.012
+  object_hold_min_force_N: 0.55
+  object_hold_close_step_m: 0.0005
+  micro_release_enabled: true
+  micro_release_step_m: 0.00015
+  micro_release_preload_m: 0.00075
+receivers:
+  right:
+    center_xy_m:
+    - -0.0464755
+    - -0.013914500000000024
+    radius_m: 0.105
+    visual_usd: /autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/plate_purple/object.usdc
+    visual_scale: 1.4
+    color_rgb:
+    - 0.61
+    - 0.47
+    - 0.69
+    wall_height_m: 0.012
+reserve_objects: {}
+hard:
+  protected_regions_xy:
+  - - -0.49
+    - -0.43
+    - 0.49
+    - 0.34
+  - - -0.15
+    - -0.8
+    - 0.15
+    - -0.4
+  - - -0.63
+    - -0.049999999999999996
+    - -0.45000000000000007
+    - 0.13
+  - - -0.63
+    - 0.15000000000000002
+    - -0.45000000000000007
+    - 0.33
+  desired_clutter_count: 15
+  minimum_clutter_count: 10
+distractors:
+- name: reference_red
+  category: reference_red
+  usd: ../../../assets/block_reference_red.usda
+  pos_xy_m:
+  - -0.54
+  - 0.04
+  initial_z_m: 0.79
+  yaw_deg: 0.0
+  mass_kg: 0.025
+  scale:
+  - 1.0
+  - 1.0
+  - 1.0
+  radius_xy_m: 0.025
+  planner_box:
+    center_m:
+    - -0.54
+    - 0.04
+    - 0.8
+    dims_m:
+    - 0.04
+    - 0.035
+    - 0.05
+  source_image_xy_px:
+  - 199.64976958525347
+  - 219.7557603686636
+  workspace_shift_m:
+  - -0.3793387465437789
+  - 0.06166483640552999
+- name: reference_potato
+  category: reference_potato
+  usd: /autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/potato/object.usdc
+  pos_xy_m:
+  - -0.54
+  - 0.24000000000000002
+  initial_z_m: 0.79
+  yaw_deg: 0.0
+  mass_kg: 0.025
+  scale:
+  - 1.0
+  - 1.0
+  - 1.0
+  radius_xy_m: 0.04
+  planner_box:
+    center_m:
+    - -0.54
+    - 0.24000000000000002
+    - 0.8
+    dims_m:
+    - 0.085
+    - 0.065
+    - 0.065
+  source_image_xy_px:
+  - 169.0991869918699
+  - 243.79186991869918
+  workspace_shift_m:
+  - -0.3125857235772358
+  - 0.3141837357723577
+collection_plan:
+  task: ICL017
+  kind: clean
+  episode_id: 0
+  source:
+    episode_id: 0
+    source: /nas/ouziyi/datasets/ICL017_clamp_pick_place/clean/session_000/head/chunk_000.mp4
+    source_meta_sha256: 23adaa9a409a3fe262105cccaf962a71e765a41b1f808a88a73d0e6d6a3f4b47
+    source_frame_sha256: cdd86ace8737f8dfba332fac5e90d802247d4ed6cc40a776b9bc47df089b68a4
+    outcome: success
+  source_layout:
+    episode_id: 0
+    human_session: session_000
+    source_video: /nas/ouziyi/datasets/ICL017_clamp_pick_place/clean/session_000/head/chunk_000.mp4
+    source_frame_index: 0
+    image_xy_px:
+      tong_hub:
+      - 380.73
+      - 294.51
+      block:
+      - 344.26
+      - 185.62
+      plate:
+      - 251.91
+      - 216.21
+    image_tong_tip_px:
+    - 431.05
+    - 216.58
+    tong_yaw_deg: -32.85
+    target_block_color_in_human: green
+    world_xy_m:
+      tong_hub:
+      - 0.13968
+      - -0.25987
+      block:
+      - 0.0558
+      - -0.00943
+      plate:
+      - -0.15661
+      - -0.07978
+    selected_arm: right
+    scene_config: clean/episode_000.yml
+    detection_quality:
+      tong_hub_width_px: 24.15
+      tong_tip_width_px: 42.97
+      tong_area_px: 1334
+      plate_area_px: 4010
+  similarity_scale: 0.95
+  translation_xy_m:
+  - 0.102304
+  - 0.06187649999999997
+  workspace_adjustments: []
+  hardware_source: /autodl-fs/data/kangning/franka_config/franka.yml
+  hardware_sha256: 91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc
+  dynamic_reachability: must pass unchanged cuRobo and physical execution; geometry
+    alone is not IK proof
+  motion_revision: v78 task30s held-object force feedback and shared beige clean table

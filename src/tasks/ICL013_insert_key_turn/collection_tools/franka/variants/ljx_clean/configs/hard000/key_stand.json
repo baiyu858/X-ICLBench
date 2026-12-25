@@ -1,0 +1,54 @@
+{
+  "version": "plastic_open_key_groove_v2",
+  "source_key_pose": {
+    "position_m": [
+      -0.007430310983459962,
+      -0.21289634321235062,
+      0.8242999999999999
+    ],
+    "quaternion_wxyz": [
+      0.9997972340331723,
+      0.0,
+      0.0,
+      -0.02013680261655351
+    ]
+  },
+  "position_m": [
+    -0.007430310983459962,
+    -0.21289634321235062,
+    0.765
+  ],
+  "quaternion_wxyz": [
+    0.9997972340331723,
+    0.0,
+    0.0,
+    -0.02013680261655351
+  ],
+  "key_position_m": [
+    -0.007430310983459962,
+    -0.21289634321235062,
+    0.8242999999999999
+  ],
+  "key_quaternion_wxyz": [
+    0.9997972340331723,
+    0.0,
+    0.0,
+    -0.02013680261655351
+  ],
+  "table_z_m": 0.765,
+  "local_low_m": [
+    -0.01,
+    -0.005,
+    -0.0528
+  ],
+  "local_high_m": [
+    0.0127,
+    0.005,
+    0.01
+  ],
+  "floor_height_m": 0.006,
+  "groove_depth_m": 0.008,
+  "clearance_per_side_m": 0.0006,
+  "key_is_dynamic": true,
+  "pose_override": "reset_only_upright_key; original XY retained"
+}

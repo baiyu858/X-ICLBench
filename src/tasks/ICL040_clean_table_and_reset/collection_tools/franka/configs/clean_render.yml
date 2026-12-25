@@ -1,0 +1,176 @@
+environment:
+  room:
+    usd: Room/Simple_Room_nolight/simple_room_nolight.usd
+    default_pos:
+    - 0.0
+    - 0.0
+    - 0.0
+    default_ori:
+    - 1.0
+    - 0.0
+    - 0.0
+    - 0.0
+    scale:
+    - 0.5
+    - 0.5
+    - 0.5
+  ground:
+    env_spacing: 7.0
+    geometry: cube
+    thickness: 0.1
+    axis: Z
+    default_pos:
+    - 0.0
+    - 0.0
+    - 0.0
+    materials:
+      type: mdl
+      default: material_0564
+      random: false
+    physics_material:
+      static_friction: 1.0
+      dynamic_friction: 1.0
+      restitution: 0.0
+      friction_combine_mode: multiply
+      restitution_combine_mode: multiply
+      compliant_contact_stiffness: 0.0
+      compliant_contact_damping: 0.0
+lights:
+  active: 0
+  presets:
+  - name: t20_photostudio
+    type: dome
+    intensity: 1000.0
+    texture: Background/brown_photostudio_02_4k.hdr
+appearance:
+  defaults:
+    table_style: clean
+    table_seed: 0
+    cabinet_color: original
+  table_styles:
+  - name: clean
+    kind: clean
+    rgb:
+    - 0.352332
+    - 0.250585
+    - 0.149786
+  - name: ivory
+    kind: solid
+    rgb:
+    - 0.84
+    - 0.8
+    - 0.7
+  - name: walnut
+    kind: wood
+    rgb:
+    - 0.36
+    - 0.21
+    - 0.12
+  - name: slate_blue
+    kind: solid
+    rgb:
+    - 0.27
+    - 0.4
+    - 0.53
+  - name: maple
+    kind: wood
+    rgb:
+    - 0.83
+    - 0.67
+    - 0.43
+  - name: charcoal
+    kind: solid
+    rgb:
+    - 0.15
+    - 0.18
+    - 0.22
+  - name: mahogany
+    kind: wood
+    rgb:
+    - 0.52
+    - 0.23
+    - 0.14
+  - name: muted_teal
+    kind: solid
+    rgb:
+    - 0.22
+    - 0.47
+    - 0.46
+  - name: weathered_oak
+    kind: wood
+    rgb:
+    - 0.58
+    - 0.57
+    - 0.5
+  - name: clay
+    kind: solid
+    rgb:
+    - 0.65
+    - 0.43
+    - 0.32
+  - name: ebony
+    kind: wood
+    rgb:
+    - 0.22
+    - 0.15
+    - 0.1
+  - name: sand
+    kind: solid
+    rgb:
+    - 0.69
+    - 0.63
+    - 0.49
+  - name: golden_oak
+    kind: wood
+    rgb:
+    - 0.66
+    - 0.43
+    - 0.19
+  - name: red_white_check
+    kind: pattern
+    rgb:
+    - 0.87
+    - 0.5
+    - 0.5
+  - name: yellow_white_diamond
+    kind: pattern
+    rgb:
+    - 0.95
+    - 0.83
+    - 0.5
+  - name: red_white_diamond
+    kind: pattern
+    rgb:
+    - 0.84
+    - 0.22
+    - 0.25
+  - name: sage_white_woven
+    kind: pattern
+    rgb:
+    - 0.58
+    - 0.64
+    - 0.46
+  - name: yellow_white_woven
+    kind: pattern
+    rgb:
+    - 0.87
+    - 0.69
+    - 0.2
+  - name: beige
+    kind: solid
+    rgb:
+    - 0.8
+    - 0.73
+    - 0.61
+  - name: purple
+    kind: solid
+    rgb:
+    - 0.58
+    - 0.42
+    - 0.67
+  - name: blue
+    kind: solid
+    rgb:
+    - 0.31
+    - 0.45
+    - 0.65

@@ -1,0 +1,3305 @@
+{
+  "task": "ICL018_open_close_laptop",
+  "native_task": "store_laptop_and_headphones",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "rows": [
+    {
+      "case_id": 5,
+      "split": "hard",
+      "source_name": "session_005",
+      "source_episode": "/nas/ouziyi/datasets/sim_franka/ICL018_open_close_laptop/hard/session_005",
+      "layout": {
+        "Room": {
+          "default": "Simple_Room_nolight",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "Table": {
+          "default": "material_0122",
+          "scale": [
+            1.4,
+            1.1,
+            0.05
+          ],
+          "default_pos": [
+            0.0,
+            -0.05,
+            0.74
+          ],
+          "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Ground": {
+          "geometry": "cube",
+          "thickness": 0.1,
+          "axis": "Z",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "materials": {
+            "type": "mdl",
+            "default": "material_0564"
+          },
+          "physics_material": {
+            "static_friction": 1.0,
+            "dynamic_friction": 1.0,
+            "restitution": 0.0,
+            "friction_combine_mode": "multiply",
+            "restitution_combine_mode": "multiply",
+            "compliant_contact_stiffness": 0.0,
+            "compliant_contact_damping": 0.0
+          }
+        },
+        "Background": {
+          "intensity": 1000,
+          "category_name": "brown_photostudio_02_4k.hdr"
+        },
+        "Geometry": {},
+        "Articulation": {
+          "laptop": [
+            {
+              "category": "laptop",
+              "category_idx": 0,
+              "label": "laptop",
+              "default_pos": [
+                -0.17852469440757185,
+                -0.11900089744405871,
+                0.765
+              ],
+              "default_ori": [
+                0.9997786973563267,
+                0.0,
+                0.0,
+                0.021037022424442005
+              ],
+              "qpos": [
+                0.9997786973563267,
+                0.0,
+                0.0,
+                0.021037022424442005
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "xlim": [
+                -0.17852469440757185,
+                -0.17852469440757185
+              ],
+              "ylim": [
+                -0.11900089744405871,
+                -0.11900089744405871
+              ],
+              "zlim": [
+                0.765,
+                0.765
+              ],
+              "relative_plane": "Ground",
+              "rotate_rand": false,
+              "need_check_stable": false,
+              "physics": {
+                "type": "articulation",
+                "friction": 0.65,
+                "collision": true,
+                "fixed_base": false
+              },
+              "visual": {
+                "visible": true
+              }
+            }
+          ]
+        }
+      },
+      "assets": {
+        "laptop": "assets/variants/closed_lid_antislip/objects/Articulation/laptop/00000/object.usd"
+      },
+      "asset_sha256": {
+        "laptop": "71b2046e0db3112fd8d7a550e2096d978439b2387febd2d67437f10082026850"
+      },
+      "source_files_sha256": {
+        "layout.json": "86c1cce61d96df6ba9bb6d5df62360b13ed844a7ad00545df01dfe039d79e058",
+        "hard_scene.json": "5b9afd08fc5418d814ac127a60b78bc53366f89d3f2f7df912ef2b770cfd6e55",
+        "hard_source_mapping.json": "802f8a2a35731807980e972da0fd06cd79f260eb0cc5bcc5966c3c351d88d3d9"
+      },
+      "duration_limit_s": 20.0,
+      "hard_scene": {
+        "policy_version": "shared_hard_scene_v5_icl053_room_lighting",
+        "seed": 28005,
+        "split": "hard",
+        "status": "applied",
+        "config": {
+          "table_styles": [
+            "sage_white_woven"
+          ],
+          "light_intensity_scale": [
+            1.0,
+            1.0
+          ],
+          "light_exposure_ev": [
+            0.0,
+            0.0
+          ],
+          "light_rotation_jitter_deg": 0.0,
+          "distractor_count": [
+            10,
+            10
+          ],
+          "distractor_scale": [
+            0.9,
+            1.05
+          ],
+          "distractor_tags": [],
+          "distractor_asset_ids": [
+            "green_long_pepper",
+            "strawberry",
+            "pumpkin",
+            "starfruit",
+            "button_green",
+            "xylophone",
+            "potato",
+            "button_yellow",
+            "mandarin",
+            "mango",
+            "peach",
+            "pear",
+            "lemon",
+            "onion",
+            "coaster"
+          ],
+          "clutter_split": "train",
+          "clutter_pool_sha256": "",
+          "clearance_m": 0.016,
+          "max_placement_attempts": 300,
+          "catalog_path": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/unified/catalog.json"
+        },
+        "table": {
+          "policy": "distinct_table_styles_v1",
+          "seed": 28005,
+          "style": "sage_white_woven",
+          "kind": "solid",
+          "base_color_rgb": [
+            0.5294117647058824,
+            0.5882352941176471,
+            0.4196078431372549
+          ],
+          "texture_seed": 1457720045,
+          "grain_direction": 1,
+          "roughness": 0.82,
+          "texture_file": null,
+          "physics_modified": false,
+          "pattern_scale_version": "dense_28x22_v2",
+          "palette_version": "sage_green_only_mild_v2",
+          "pattern_palette_rgb": [
+            [
+              135,
+              150,
+              107
+            ],
+            [
+              232.05,
+              229.5,
+              237.15
+            ],
+            [
+              173.4,
+              183.6,
+              153.0
+            ]
+          ],
+          "native_plain_color_from_human_style": "sage_white_woven"
+        },
+        "lighting": [
+          {
+            "prim_path": "/World/SharedHardICL053Light",
+            "type": "dome",
+            "policy_version": "icl053_dome1000_preserve_room_v3",
+            "color_name": "green",
+            "color_rgb": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "actual_intensity": 1000.0,
+            "actual_exposure_ev": 0.0,
+            "actual_color_rgb": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "actual_enable_color_temperature": false,
+            "texture": "/autodl-fs/data/ouziyi/Assets/Background/brown_photostudio_02_4k.hdr",
+            "texture_sha256": "368251c254a47dc7aaf532a515c0bd9ad3708ce5a3c5bb520b1628bcb9a37bc0",
+            "disabled_native_lights": [
+              {
+                "prim_path": "/World/background",
+                "base_intensity": 1000.0,
+                "base_active": true
+              }
+            ],
+            "preserved_native_lights": [
+              {
+                "prim_path": "/World/envs/env_0/Rooms/Simple_Room_nolight/Simple_Room_nolight_0_305/simple_room/RectLight",
+                "type": "RectLight",
+                "intensity": 15000.0,
+                "exposure_ev": 1.0,
+                "color_rgb": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              }
+            ]
+          }
+        ],
+        "lighting_profile": "icl053_dome1000_preserve_room_v3",
+        "lighting_generalization": {
+          "episode_index": 32,
+          "enabled": true,
+          "color_name": "green",
+          "color_rgb": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "batch_seed": 18075,
+          "policy_version": "hard75_rgb_half_v1",
+          "schedule_sha256": "131bf8f0472c123df5377eb4ddba7d0e159df67cb728f98e53f5e08f804d18bb"
+        },
+        "distractors": [
+          {
+            "asset": {
+              "id": "xylophone",
+              "label_zh": "xylophone",
+              "kind": "usd",
+              "path": "models/xylophone/object.usda",
+              "size_m": [
+                0.3044211268424988,
+                0.17444483935832977,
+                0.015333334915339947
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+              "dependencies": {
+                "shaders/core/mdl/gltf/pbr.mdl": "2c7c14d7bbf7cacea990f90e8ecc92700d8a7fe9805e44970096796e2be88b78",
+                "resources/dfc5794aa3c6db3d2d2b8054f8e1a90f977b2087d8e20ae0890e6f165d7a72a5_ashwood_diffuse.jpg": "dfc5794aa3c6db3d2d2b8054f8e1a90f977b2087d8e20ae0890e6f165d7a72a5",
+                "resources/967fd83b4fa2eaf7b33a2d8d3f9470b7e004a26bb8eb417a9240c4c5b84bb60b_ashwood_metal-ashwood_smooth.png": "967fd83b4fa2eaf7b33a2d8d3f9470b7e004a26bb8eb417a9240c4c5b84bb60b",
+                "resources/339433949527e6323ef1eb986ce2dc877ad4fbd6ce4a2d4cdac3f9ffe526acee_ashwood_normal.jpg": "339433949527e6323ef1eb986ce2dc877ad4fbd6ce4a2d4cdac3f9ffe526acee",
+                "resources/1ff93df8c7b2607ec2a114fe66a709dbe6f904d888a8dd3c62911edffc310e88_generic_metal-generic_smooth.png": "1ff93df8c7b2607ec2a114fe66a709dbe6f904d888a8dd3c62911edffc310e88",
+                "resources/ef7c83801699b635787b8ed76e6e347311ca7e2494c9b80eff8a0e2fa2e4a813_generic_normal.jpg": "ef7c83801699b635787b8ed76e6e347311ca7e2494c9b80eff8a0e2fa2e4a813",
+                "shaders/core/.packman.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "shaders/core/.packman.sha1": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "shaders/core/CHANGELOG.md": "801612267a84e70d0d5304d89416f165ca23190b9c90b9cca203e985247b8eb6",
+                "shaders/core/VERSION.md": "f4eaae07c72dd003028a4583ee93e5146e4fb2e5ba80566d3e79d73edd39ee36",
+                "shaders/core/Base/OmniEmissive.mdl": "556e2cce98e1b11d4f27e16c7bf6dd3d4115a7df9fcfa5b728f7108776378fd0",
+                "shaders/core/Base/OmniGlass.mdl": "c3f9555fbf8db2c4d47ac25501afaf23720260255381bde3df003fecf01869af",
+                "shaders/core/Base/OmniGlass_Opacity.mdl": "87facd037b11888d3052b663bb20e41367b769095bde4c9cf686925fa17eb2a4",
+                "shaders/core/Base/OmniHair.mdl": "fe19f2da8be47c4106741b1353f8242b1be2fe2762f538db6f41aaa575060344",
+                "shaders/core/Base/OmniHairPresets.mdl": "16bae6aa40ebc10636ace14014e65e991129f4e66c27e9f949a0bf440fbfd33e",
+                "shaders/core/Base/OmniPBR.mdl": "685a82c18b381f1cd29831490e4c356e61dbeac2d86803babc115cd6a4a845db",
+                "shaders/core/Base/OmniPBRBase.mdl": "edcc669a238798a4d90ce36bd535282d23f88cddc544d68a532a5b732432788e",
+                "shaders/core/Base/OmniPBR_ClearCoat.mdl": "53f5f5e5ca67477f9e105cdc17db13201a876ef54f005978286fef428221bfd8",
+                "shaders/core/Base/OmniPBR_ClearCoat_Opacity.mdl": "17317ed689dcd0dc1924c320a8912b53eeba8c39082638b8ed6d9c807083a5e0",
+                "shaders/core/Base/OmniPBR_Opacity.mdl": "b9378c8cb61a8732228409ba350994421754d15533ab6c6d7e618cdfe4191470",
+                "shaders/core/Base/OmniSurface.mdl": "f16f788a3b8c19524992c6ef01c45d552cf57735c6fddade9da3316bc897b222",
+                "shaders/core/Base/OmniSurfaceBlend.mdl": "7b6f81983ef25cd206f604ae00a4481f8f7174511c908572ece390dc8a749c82",
+                "shaders/core/Base/OmniSurfaceLite.mdl": "0175002c1c361e8c016e1131196ed0c76fef911b87b4dd016bb39fc0e77ee23b",
+                "shaders/core/Base/OmniSurfacePresets.mdl": "5c86c8545a1e215ec4b99e60eb66f9112ca5952cc66ca13ec0c26687dcfcb930",
+                "shaders/core/Base/SimPBR.mdl": "4785ad1b5f20b218b5a9ac5a459f94ffc3a1d61748295e4d9bb24b3e2df65678",
+                "shaders/core/Base/SimPBR_Model.mdl": "226ced4797f8a55aeb0a98c1e349f7ffc1ade86c5d08bb1fb176eac01b061551",
+                "shaders/core/Base/SimPBR_Translucent.mdl": "47f8491ff7aa137b38dda9d9af4b13af19eb9b113a6ac88704a04825a98d3aae",
+                "shaders/core/Base/baking_annotations.mdl": "f473ece71a5ce50368a0989e53880b51a907e7329ae19f140dff0234c25719f6",
+                "shaders/core/Blender/ramp.mdl": "5f2ba7d4fb32782c52379b9d97d62df5a3c05659aaa53c2d023023a0c2ec60eb",
+                "shaders/core/Blender/transform_color.mdl": "75ebf8be76fc5d8cc6c9143011878d4f4b0472d1dafdcb0ce63d5d702548defd",
+                "shaders/core/Nonvisual/nonvisual_materials.json": "b9e41baf07f9b4944a7b25c0745fafdea3f9972d2dd9dd6f4d03d172451c187c",
+                "shaders/core/PACKAGE-LICENSES/omni-core-materials-LICENSE.md": "3c5c6d31a551669412ef3767eaf0a9b9c453fae15ba0f6676ed61f33500eed11",
+                "shaders/core/Ue4/OmniUe4Base.mdl": "0d175f24abf3ae9db81a48e3f4d20fc9bdbfe46a67ec6fc15372cf8577b310f0",
+                "shaders/core/Ue4/OmniUe4Function.mdl": "edd3067b28e9e123c8140a132c6cc33a8c555def0a7b22b50e174e5f26532ff3",
+                "shaders/core/Ue4/OmniUe4FunctionExtension17.mdl": "fa604ffdfbcedbdde9fc23bd424eac65f13be24f6e4e712f7e15f2d7ef7696b6",
+                "shaders/core/Ue4/OmniUe4Subsurface.mdl": "fac178130a159bb541958afdae3e80a2973bfd35db3d4030dddd882ce0e52223",
+                "shaders/core/Ue4/OmniUe4Translucent.mdl": "f8f8398c2f421a2176827f7012a80f65a03c0bd2067d768e2094a4350f67a0af",
+                "shaders/core/VRay/ad_3dsmax_maps.mdl": "d192286908fd2aa3bb7a65d6ff35380f41181eaa9216969296a06ad004e86e6c",
+                "shaders/core/VRay/ad_3dsmax_materials.mdl": "96f5f6339e94d4f8a32fe21298b1cd6a66b173d88bd5f2a8c9288f09f1e8c677",
+                "shaders/core/VRay/vray_maps.mdl": "279d9e8ded03c2db928033c843b40a04b104f3fd6fc7ccd284aadc6459a2aa1c",
+                "shaders/core/VRay/vray_materials.mdl": "c6af23334a9efd90f79bf757b3efa1282b4c8a0ae1d22073c99d648ea400bc64",
+                "shaders/core/Volume/OmniVolumeDensity.mdl": "3e977f206cfd7691b936329d9d42b1bfc26083651ac494b546dddb7d03730524",
+                "shaders/core/Volume/OmniVolumeNoise.mdl": "a709e927cafd0d73119784f4ee7941612feb19b5b4dd04a264acb624a51ea0f7",
+                "shaders/core/mdl/anno.mdl": "8e3d11abeaefdd05ca6ff68085c7a82a9f94e56a2a6d0463a8f22d56faac1892",
+                "shaders/core/mdl/base.mdl": "2234cdb8dec19edc3583f76dc44506eb400812f384c306446871a9e72d89b25d",
+                "shaders/core/mdl/debug.mdl": "25dd41c1a8e86f2bddcb8bde06a045b675f77f7d6f97dd06684a34bdafa915a7",
+                "shaders/core/mdl/df.mdl": "217fff80256ea6c407719b7a687226e79f11689f8f8796cfb827be4165dab2f6",
+                "shaders/core/mdl/limits.mdl": "9025d82e139948d0e64336cdd98754eb9b674fd899085574a282358661562e3e",
+                "shaders/core/mdl/math.mdl": "7e786db3a735ab0525cf51130084063e86211e4e5018201ae3aebb2fbd54509c",
+                "shaders/core/mdl/mdl-builtin.mdl": "a119e9a19aac78b10f4e9071cdab4dc3096a2d547e3763b8562e5083837fafbb",
+                "shaders/core/mdl/scene.mdl": "c35a6affad55e518ff185348c79c0580b8c919f5f539acaeb11cd973e47e577d",
+                "shaders/core/mdl/state.mdl": "40f532ab951e7d330069aea714ec4f030e70b48fc9f5ef10be8371ff46d1db9d",
+                "shaders/core/mdl/std.mdl": "744b876be5709966b308312c6cc590535bc579ff9d79575f83c17aa13f10d063",
+                "shaders/core/mdl/tex.mdl": "61be9ba4ea814631b5ad0731f6d507ad34656c67eb19bc43855540ac5c31769f",
+                "shaders/core/mdl/OmniSurface/OmniHairBase.mdl": "07503962f208791c6ec03711d4cd2bfe741b2884f8ee566ccc4ab869d69a52fd",
+                "shaders/core/mdl/OmniSurface/OmniImage.mdl": "25601c038c9cca778506c8434a4cb7e7cb48f2dbd9a4dff848738a702e2de64e",
+                "shaders/core/mdl/OmniSurface/OmniShared.mdl": "c52816bc2ecb4cebb36f9e28c14bf21f05cef962dd45e89278508a1e1b551275",
+                "shaders/core/mdl/OmniSurface/OmniSurfaceBase.mdl": "50336376f1298511f22cfe54847487dc96b17f203448cd8d63124a5985d3f895",
+                "shaders/core/mdl/OmniSurface/OmniSurfaceBlendBase.mdl": "34ec232d94b8da7655a54a8e7cb6cf0d33f14f13153a6ac4fd143d687636965a",
+                "shaders/core/mdl/OmniSurface/OmniSurfaceLiteBase.mdl": "832583420e96f4367f8b510c17aa5ae94198a60f38c8dedd59d70fd43d27649e",
+                "shaders/core/mdl/adobe/anisotropy.mdl": "3f0f80e59c2f738af9009c9cfd3ff790343eed9363367c4d519c70874f00a14e",
+                "shaders/core/mdl/adobe/annotations.mdl": "d7ef6acc20d98a9c745cdae4ae77dc4c0932d3e5b7c813c47e53ecdc3f905c1b",
+                "shaders/core/mdl/adobe/convert.mdl": "efdbc5d07a94769079fccb219fa8a9b3a12c6997d310570df23b939c73c31afd",
+                "shaders/core/mdl/adobe/materials.mdl": "eb47c5ecb9c80b736adc84488149937cc856c4d1a1aaf930c85e0abc4456f557",
+                "shaders/core/mdl/adobe/mtl.mdl": "d76e5089b1c6ff549c804ae50fc128d56bf743714113143c0c71920615d6c961",
+                "shaders/core/mdl/adobe/util.mdl": "0cb85115a97f2cf50806c6e87ddcc92cbda3727dead11b91e40cbb221a54fb40",
+                "shaders/core/mdl/adobe/volume.mdl": "65e3e20319a021bdf9854dedf45961859a153739d59f630e3270fd82f51d05e6",
+                "shaders/core/mdl/alg/base/annotations.mdl": "7b3c6ebdc40c42428cc152bf260f753af225a5f40d0ac7b54cb5b5a4e4df9a44",
+                "shaders/core/mdl/alg/base/core.mdl": "8d543b766566ddcd2ea05508ed6fcd4f07194e01a79cb13ef87e25444e102e0f",
+                "shaders/core/mdl/alg/base/normalmapping.mdl": "9fbcb4eacc352a133989249465ae293c7911a848d0d37eb694d5a1f45987aa18",
+                "shaders/core/mdl/alg/materials/blinn.mdl": "78bc817b59fbd0b7258e29276e008c50718f74c27e0d0bc7189a4d1ff6f30622",
+                "shaders/core/mdl/alg/materials/designer.mdl": "9d3b49021178f15427318b39a3f2a1ddfa4b9857e7b2494785c60e37c09a3a92",
+                "shaders/core/mdl/alg/materials/lambert.mdl": "c103e86c8d1e19379d378040f4744f2c30399e65ff20d0f3eb9e394a8b473177",
+                "shaders/core/mdl/alg/materials/lights.mdl": "fc6bbdd1f222c7d14f239f6a5c583ca37b27005f4adbcf67a19ec842d33ef16c",
+                "shaders/core/mdl/alg/materials/physically_metallic_roughness.mdl": "733851068107373ac1a35915aad34b274dffb23a3c6c98f747c36a68f74125a5",
+                "shaders/core/mdl/alg/materials/physically_specular_glossiness.mdl": "11ffccbfbd5ca78034977cbe7f4a0cde9ddfe57c60439f8f6065842801b7437f",
+                "shaders/core/mdl/alg/materials/asm/standard_scatter.mdl": "c77be7eed20fd823dee704f106098f2c7c18771aea5f590db167f009cf73dd9a",
+                "shaders/core/mdl/alg/materials/designer/blinn.mdl": "af19408109dedc7109ad6a10fa3236997efd3398fd131788dcce21e28d6d7c02",
+                "shaders/core/mdl/alg/materials/designer/lambert.mdl": "e7bf8cfc36cb82a058055d50b82993d246cbb7f7d9f5fbd83b508ca1e1a725a2",
+                "shaders/core/mdl/alg/materials/designer/lights.mdl": "dc1488639019e5015810e9192204749f0566c6ca90f2cfebdd64fd64b80dc98b",
+                "shaders/core/mdl/alg/materials/designer/package.pkg": "558029d3f50da4859b33e3dcd72f85cddbc743f862fea8ce0c9435a702ba9c50",
+                "shaders/core/mdl/alg/materials/designer/pbr.mdl": "d641389c07ea4b0569d6541a09768f6a1ab7098cbb42e55288fe5b9fda461277",
+                "shaders/core/mdl/alg/materials/designer/skin.mdl": "614c095f8455180747019578a18dbdd70c141f801444c0a3c739a061464b7f83",
+                "shaders/core/mdl/alg/materials/designer/legacy/physically_metallic_roughness.mdl": "092b3029e7fd93651f9003d9ba414c5c2cfc336b8af0b2f75fd733527fe4bf13",
+                "shaders/core/mdl/alg/materials/designer/legacy/physically_metallic_roughness_coated.mdl": "5f1a30c228afcc9844b3274d8e68b8d3fc38c026e142f409fe971886a1bbf647",
+                "shaders/core/mdl/alg/materials/designer/legacy/physically_metallic_roughness_sss.mdl": "c2faa4fd7a2eab48ee571ab303b35b964d9436572417c3f2e02bbed0f2b0ec5f",
+                "shaders/core/mdl/alg/materials/designer/legacy/physically_specular_glossiness.mdl": "08fe8d3a04dee414905a20aa4704b417165ab31b77034149286ece0448a147e7",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_ambient.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_ambientocclusion.png": "0031aca1be4fb446e05b7b3c0619ec14ba3beebb8a6122a39734fc8f0127bad4",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_anisotropyangle.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_anisotropylevel.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_basecolor.png": "208aedff1c8dca8a98b8e7e1368005c304f8c4f725c18ba5bd44f64aff39000e",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_bump.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_detailnormal.png": "6e8b02af22ea99ab4cc316ad50f0f96ce61a44f4be4bc90836b73950b62c5c40",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_diffuse.png": "208aedff1c8dca8a98b8e7e1368005c304f8c4f725c18ba5bd44f64aff39000e",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_displacement.png": "12b0d3ca9342aa440571106aa620cd8e49043b7ef02f8daaa593100f8cc44065",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_emissive.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_environment.png": "0031aca1be4fb446e05b7b3c0619ec14ba3beebb8a6122a39734fc8f0127bad4",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_glossiness.png": "0031aca1be4fb446e05b7b3c0619ec14ba3beebb8a6122a39734fc8f0127bad4",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_height.png": "1d17ba4aa83d5e444948963c65bea8dc9827194575924b9df50fbb090f01095d",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_ior.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_mask.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_metallic.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_normal.png": "986805547e29cd1a898c64098419fbbcc335d01c1550aa9d889343204c3c0252",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_opacity.png": "0031aca1be4fb446e05b7b3c0619ec14ba3beebb8a6122a39734fc8f0127bad4",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_panorama.png": "0031aca1be4fb446e05b7b3c0619ec14ba3beebb8a6122a39734fc8f0127bad4",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_reflection.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_refraction.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_roughness.png": "208aedff1c8dca8a98b8e7e1368005c304f8c4f725c18ba5bd44f64aff39000e",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_samplespostable.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_scaterring0.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_scaterring1.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_scaterring2.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_scaterring3.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_specular.png": "208aedff1c8dca8a98b8e7e1368005c304f8c4f725c18ba5bd44f64aff39000e",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_specularcolor.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_specularlevel.png": "208aedff1c8dca8a98b8e7e1368005c304f8c4f725c18ba5bd44f64aff39000e",
+                "shaders/core/mdl/alg/materials/designer/legacy/textures/default_transmissive.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/textures/default_ambient.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/textures/default_ambientocclusion.png": "0031aca1be4fb446e05b7b3c0619ec14ba3beebb8a6122a39734fc8f0127bad4",
+                "shaders/core/mdl/alg/materials/textures/default_anisotropyangle.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/textures/default_anisotropylevel.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/textures/default_basecolor.png": "208aedff1c8dca8a98b8e7e1368005c304f8c4f725c18ba5bd44f64aff39000e",
+                "shaders/core/mdl/alg/materials/textures/default_bump.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/textures/default_detailnormal.png": "6e8b02af22ea99ab4cc316ad50f0f96ce61a44f4be4bc90836b73950b62c5c40",
+                "shaders/core/mdl/alg/materials/textures/default_diffuse.png": "208aedff1c8dca8a98b8e7e1368005c304f8c4f725c18ba5bd44f64aff39000e",
+                "shaders/core/mdl/alg/materials/textures/default_displacement.png": "12b0d3ca9342aa440571106aa620cd8e49043b7ef02f8daaa593100f8cc44065",
+                "shaders/core/mdl/alg/materials/textures/default_emissive.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/textures/default_environment.png": "0031aca1be4fb446e05b7b3c0619ec14ba3beebb8a6122a39734fc8f0127bad4",
+                "shaders/core/mdl/alg/materials/textures/default_glossiness.png": "0031aca1be4fb446e05b7b3c0619ec14ba3beebb8a6122a39734fc8f0127bad4",
+                "shaders/core/mdl/alg/materials/textures/default_height.png": "1d17ba4aa83d5e444948963c65bea8dc9827194575924b9df50fbb090f01095d",
+                "shaders/core/mdl/alg/materials/textures/default_ior.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/textures/default_mask.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/textures/default_metallic.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/textures/default_normal.png": "986805547e29cd1a898c64098419fbbcc335d01c1550aa9d889343204c3c0252",
+                "shaders/core/mdl/alg/materials/textures/default_opacity.png": "0031aca1be4fb446e05b7b3c0619ec14ba3beebb8a6122a39734fc8f0127bad4",
+                "shaders/core/mdl/alg/materials/textures/default_panorama.png": "0031aca1be4fb446e05b7b3c0619ec14ba3beebb8a6122a39734fc8f0127bad4",
+                "shaders/core/mdl/alg/materials/textures/default_reflection.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/textures/default_refraction.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/textures/default_roughness.png": "208aedff1c8dca8a98b8e7e1368005c304f8c4f725c18ba5bd44f64aff39000e",
+                "shaders/core/mdl/alg/materials/textures/default_samplespostable.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/textures/default_scaterring0.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/textures/default_scaterring1.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/textures/default_scaterring2.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/textures/default_scaterring3.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/textures/default_specular.png": "208aedff1c8dca8a98b8e7e1368005c304f8c4f725c18ba5bd44f64aff39000e",
+                "shaders/core/mdl/alg/materials/textures/default_specularcolor.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/alg/materials/textures/default_specularlevel.png": "208aedff1c8dca8a98b8e7e1368005c304f8c4f725c18ba5bd44f64aff39000e",
+                "shaders/core/mdl/alg/materials/textures/default_transmissive.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                "shaders/core/mdl/materialx/core.mdl": "484d1a4a05a54f9a8b30105a23ab260bd3e349cd7c56531c3b20ffcf0bb49bbc",
+                "shaders/core/mdl/materialx/hsv.mdl": "0e0dc294e3484979e050434796a46406a94b1d57247abecc929aacbcfa26f90f",
+                "shaders/core/mdl/materialx/noise.mdl": "ff7b85d8d65d9928b4706a342661fce8e5d99d0fba10969425e049d17513315b",
+                "shaders/core/mdl/materialx/pbrlib.mdl": "5d391dfb583725da97207349e6c1744bb45264bf2ce78a07aedac66dffa77f03",
+                "shaders/core/mdl/materialx/pbrlib_1_10.mdl": "176633c2db80d2ac9222160bdce1914075f21b69676fa3acd6fd7b14ed638648",
+                "shaders/core/mdl/materialx/pbrlib_1_6.mdl": "04b3eda0c19be678e65b6832ec0b0291af307a089076be231a346f265567887d",
+                "shaders/core/mdl/materialx/pbrlib_1_7.mdl": "3c0139ccdecea3fa615361be4513d02b50bdb0f60640986297f410f8f0a06ba0",
+                "shaders/core/mdl/materialx/pbrlib_1_8.mdl": "89b751d528c7ffc803c61960bab218d3d24bf9256c5bb983d295140b72c86edc",
+                "shaders/core/mdl/materialx/pbrlib_1_9.mdl": "6f3d6fd9e4bbec2d5f31541ea55d3c7a875d5b370f91953133dc2cc56c675d99",
+                "shaders/core/mdl/materialx/sampling.mdl": "5dfd7876a63f0091a2f67d7261d7dd018e89ac448308fc08b58ccf1c573df4d1",
+                "shaders/core/mdl/materialx/stdlib.mdl": "c719d313983ab10355ba33632e75416ee39511271dbd7145f69e135a8e4d6cab",
+                "shaders/core/mdl/materialx/stdlib_1_10.mdl": "18ec9fd95d9e9f33cd45a7b398d78a451552d4ec505a5a7cda4776e38c140e1a",
+                "shaders/core/mdl/materialx/stdlib_1_6.mdl": "3f09b672061f9b75c28955a7de3550a1e3a7728b165facd582ceba6da84f28bd",
+                "shaders/core/mdl/materialx/stdlib_1_7.mdl": "67cab16916b6439fe057214f2cb2435dcfb554663727957199bdfa6724e8e758",
+                "shaders/core/mdl/materialx/stdlib_1_8.mdl": "0cb4701a8f95dab8c98a2eb5bc52c027ac1e0a439a0075cce8cd1b714c08fa05",
+                "shaders/core/mdl/materialx/stdlib_1_9.mdl": "205c043453d4740690ad42c17a9a73175009e852a95aebbef6c04fda355e2d5f",
+                "shaders/core/mdl/materialx/swizzle.mdl": "6ebace1e2458f7c020250d9d6af5ff2cf4f2f23c6aff66e0e7681afdf7540334",
+                "shaders/core/mdl/nvidia/aux_definitions.mdl": "168c28acdc30f3a3e0828d006b262644f555951a737b08663c55158868d6361a",
+                "shaders/core/mdl/nvidia/core_definitions.mdl": "e020d5c2865b0c24563b09620b739f8b147661f6e0f221030757a426cfe00e83",
+                "shaders/core/mdl/nvidia/core_definitions_de.xlf": "43b623637fab5b15c0a312f50773940795fefa2166e9d7a51207b0efcfd94465",
+                "shaders/core/mdl/nvidia/core_definitions_fr.xlf": "72c2a956f1fa1029a1bb8c8833bb61dcfacb24d339fe9e8e3d6d4780a39497f8",
+                "shaders/core/mdl/nvidia/support_definitions.mdl": "c04891737fff406e650e4522e44ec28e8b204c0016f2d4e2de9d7680ca216d73",
+                "shaders/core/mdl/nvidia/.thumbs/add_cutout.png": "072caddc6e66acc99fdcad245371b637ab211fa3903ce5a993d1bc0e604e9d75",
+                "shaders/core/mdl/nvidia/.thumbs/add_displacement.png": "a836d55cae239956ea3d55a7813cb61bdea67515ff663bcb6832490192e8c56e",
+                "shaders/core/mdl/nvidia/.thumbs/add_emission.png": "869641d53cebd6517a8e5c22be5aad4484f704b24c8a6202c815eef0d740f623",
+                "shaders/core/mdl/nvidia/.thumbs/add_globalbump.png": "9f4b58b9cf461f66cb444240741ea6836e075ce6604cebd60c32faf83eb2c817",
+                "shaders/core/mdl/nvidia/.thumbs/add_simple_sticker.png": "7eb327297193acf0966cc22b5abb47bba0f86adccb39fa857e94e9a11ce44248",
+                "shaders/core/mdl/nvidia/.thumbs/add_thermal_emission.png": "869641d53cebd6517a8e5c22be5aad4484f704b24c8a6202c815eef0d740f623",
+                "shaders/core/mdl/nvidia/.thumbs/apply_clearcoat.png": "b2f5c733e721693b05559e01c3be62189458f0f3b42238f04a4abecd5b00c82f",
+                "shaders/core/mdl/nvidia/.thumbs/apply_colorfalloff.png": "3d995f47ab3d2244816c15d7b37776489a04d3a4fc8ae8b2975a023b1ff550e9",
+                "shaders/core/mdl/nvidia/.thumbs/apply_cutout.png": "072caddc6e66acc99fdcad245371b637ab211fa3903ce5a993d1bc0e604e9d75",
+                "shaders/core/mdl/nvidia/.thumbs/apply_dustcover.png": "4a079be3fb3bbe3c9f8fcad59619307c71f86c53ead096055f2b1646366c3dfa",
+                "shaders/core/mdl/nvidia/.thumbs/apply_global_bump.png": "9f4b58b9cf461f66cb444240741ea6836e075ce6604cebd60c32faf83eb2c817",
+                "shaders/core/mdl/nvidia/.thumbs/apply_metalcoat.png": "b642d6bfa0ee0776546bc8a9e0e963d55281fb36692ac92e34857749faaabff0",
+                "shaders/core/mdl/nvidia/.thumbs/apply_metallicflakes.png": "2335f92938f328a24dc8424fc034a657740dee0db12ac9a8b668901c57e15bb3",
+                "shaders/core/mdl/nvidia/.thumbs/apply_thinfilm.png": "486c371c24bf4564eb296b4945fb447aae80a6aff56d60cf08594fe8be0c064d",
+                "shaders/core/mdl/nvidia/.thumbs/blend.png": "bb11c60417ce50ac8183b7597e4b60fad1621a09b1b53d75e3417b1f832c0f47",
+                "shaders/core/mdl/nvidia/.thumbs/blend_colors.png": "17852be799c88cbf071be524485a9e4b1dd4d2d05a4ab3d4eb1dbd58f66fb45a",
+                "shaders/core/mdl/nvidia/.thumbs/blend_normals.png": "5e89f581f856eaf43ef77b0bfa297722130052385061c16e78098f4522cab225",
+                "shaders/core/mdl/nvidia/.thumbs/checker_bump_texture.png": "c055a6d6ac64837d2e25eaae328bc3b7ec1821b6bdbc6f038e7ec9e35e45fd82",
+                "shaders/core/mdl/nvidia/.thumbs/checker_texture.png": "9491f1b08e7888c9150e9bfc22f1e3056056b443d0799b24036e65570c0335cf",
+                "shaders/core/mdl/nvidia/.thumbs/diffuse.png": "4fbffd22f339f1b20610b3e25052c3f074d152f18d6106bf3f0bb044883807b4",
+                "shaders/core/mdl/nvidia/.thumbs/file_bump_texture.png": "7bba5ddcd8bd68459e721684e39220d010944df7e5ddfdccb0d94af94dc7c0b1",
+                "shaders/core/mdl/nvidia/.thumbs/file_texture.png": "6b1cee4168a5cc2f36814054d94c7ee4a01f16a58b5ff9e5a679ace23eac5ecb",
+                "shaders/core/mdl/nvidia/.thumbs/flake_paint.png": "655c3c4cfac915dd0c5589db8b95e3f9a9ab831d34d196b955267044c3eb4a70",
+                "shaders/core/mdl/nvidia/.thumbs/flex_material.png": "5af7014c91d35345cb802b5f9f1a9d81f659069e3f321b7d28fe6a723f9cfb8d",
+                "shaders/core/mdl/nvidia/.thumbs/flow_noise_bump_texture.png": "b1a14e9c5a0eaa552889eae8fc0d4e30c4479d3ceaa247c1afa93456e32be1ce",
+                "shaders/core/mdl/nvidia/.thumbs/flow_noise_texture.png": "7b0267d1b5f934276adcc91818fa26f9e52ce550c13bd6567488e4a47bf14b98",
+                "shaders/core/mdl/nvidia/.thumbs/light_ies.png": "8317606dde171311761c6215d1ff0eee5dbf77a6e4bfdaf91e3b96cc4455dacb",
+                "shaders/core/mdl/nvidia/.thumbs/light_omni.png": "8d4c7182e739599af9af99371c4db6da299462f6b62fc9c0736b2fa92a3d16f4",
+                "shaders/core/mdl/nvidia/.thumbs/light_spot.png": "a9aed104c458c3467c3c3076005feb5bcfd56bbb8535dd4535bd31ef8727c3e9",
+                "shaders/core/mdl/nvidia/.thumbs/metal.png": "29fc57e76d7dbab16cc7ae2cd052b547c12de486388eba15bde3780d3598b9e3",
+                "shaders/core/mdl/nvidia/.thumbs/normalmap_texture.png": "7463d4932c44ee777a806f1231204317c0a66bd5b17eb0363985930d71626220",
+                "shaders/core/mdl/nvidia/.thumbs/perlin_noise_bump_texture.png": "843f3f5ede02343768fdcf459ba803f3e6ec347f6b1c4cd87acaca67e699ba60",
+                "shaders/core/mdl/nvidia/.thumbs/perlin_noise_texture.png": "2f41d07c25522ebabff3cb3772e33c703b2bc05af516d6c050c2c7d1ebdf5204",
+                "shaders/core/mdl/nvidia/.thumbs/plastic.png": "67fb6f22658087c4a2306270bd3ef9635d3d6ab4f6fe72a33eb374c5df541fa4",
+                "shaders/core/mdl/nvidia/.thumbs/retroreflective.png": "f0db440416b9da077caf4bce882ca4fca2eb24a142473ecedc94aaed971389f8",
+                "shaders/core/mdl/nvidia/.thumbs/scratched_metal.png": "43b949f5857560ee54704afaa0b33b035c43b958caf61d72c8f5231baa94bed8",
+                "shaders/core/mdl/nvidia/.thumbs/scratched_plastic.png": "89fd8d450cd979fe57153a81d3021175c2de5892e551e8edbde23d4944f60191",
+                "shaders/core/mdl/nvidia/.thumbs/surface_falloff.png": "4a25fe6a6704cb1dcc00c7715bd8203fdd9e6d8e6a2dd37b4ee49bc24d66de17",
+                "shaders/core/mdl/nvidia/.thumbs/thick_glass.png": "789b3ecae0669d1f9f368b07f5f5aa4cea4bf946d3b51acb002c1122630f9725",
+                "shaders/core/mdl/nvidia/.thumbs/thick_translucent.png": "b7baedc47d38f26527caeff83f189b300c5f553a5a21d9463f1e14af206f4f2e",
+                "shaders/core/mdl/nvidia/.thumbs/thin_glass.png": "37940065aa5f7ed8282b91785808450f0c0f2628139fb460a5fef6cfaca86786",
+                "shaders/core/mdl/nvidia/.thumbs/thin_translucent.png": "1c6a060830a037e4a04b0c972b8bcd2b58ffb4ffe0959654004f8e503ddafb8d",
+                "shaders/core/mdl/nvidia/.thumbs/worley_noise_bump_texture.png": "bd44d4089bb13f7c100f0c14d3c2918a5bb56339aaf1a3ce6519bd5730e50668",
+                "shaders/core/mdl/nvidia/.thumbs/worley_noise_texture.png": "77b450205e574398551e6bf518bcedf7527f9ae3d4fb8a292031b9bb8314a72c",
+                "shaders/core/mdl/nvidia/axf_importer/axf_importer.mdl": "ba0d3482d2bfabb5fc73a075bd86070b2278f1594a5c8124b50010bf8878b793",
+                "shaders/core/mdl/nvidia/digital_human_tech/color_correct.mdl": "078765d0aa09c3320d889b4fdbd9ac6880dfeb9ceec52d109a1ac1920fccb477",
+                "shaders/core/mdl/nvidia/digital_human_tech/random_value.mdl": "5f4c0fa6383515bae3b4dfb21800e253049f34011ab8310ec6e244f424359c6a",
+                "models/xylophone/variants/pose_00/object.usdc": "c443ff40998c59f2ebccde5fa92b5140501bffd61dec3b33c8f01c8fb71fdb19"
+              },
+              "tags": [
+                "curated",
+                "train",
+                "xylophone"
+              ],
+              "provenance": {
+                "import_method": "released_verified_source_material_and_rest_pose_v1",
+                "release_id": "hard_clutter_20261116_material_color_rest_v1",
+                "source_origin": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Geometry/xylophone/00000/object.usdz",
+                "source_ids": [
+                  "xylophone"
+                ]
+              },
+              "quality_certificate": {
+                "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json",
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false
+              },
+              "variants": [
+                {
+                  "id": "pose_00",
+                  "asset_id": "xylophone",
+                  "path": "models/xylophone/variants/pose_00/object.usdc",
+                  "sha256": "c443ff40998c59f2ebccde5fa92b5140501bffd61dec3b33c8f01c8fb71fdb19",
+                  "size_m": [
+                    0.3044211268424988,
+                    0.17444483935832977,
+                    0.015333334915339947
+                  ],
+                  "dependencies": {
+                    "shaders/core/mdl/gltf/pbr.mdl": "2c7c14d7bbf7cacea990f90e8ecc92700d8a7fe9805e44970096796e2be88b78",
+                    "resources/dfc5794aa3c6db3d2d2b8054f8e1a90f977b2087d8e20ae0890e6f165d7a72a5_ashwood_diffuse.jpg": "dfc5794aa3c6db3d2d2b8054f8e1a90f977b2087d8e20ae0890e6f165d7a72a5",
+                    "resources/967fd83b4fa2eaf7b33a2d8d3f9470b7e004a26bb8eb417a9240c4c5b84bb60b_ashwood_metal-ashwood_smooth.png": "967fd83b4fa2eaf7b33a2d8d3f9470b7e004a26bb8eb417a9240c4c5b84bb60b",
+                    "resources/339433949527e6323ef1eb986ce2dc877ad4fbd6ce4a2d4cdac3f9ffe526acee_ashwood_normal.jpg": "339433949527e6323ef1eb986ce2dc877ad4fbd6ce4a2d4cdac3f9ffe526acee",
+                    "resources/1ff93df8c7b2607ec2a114fe66a709dbe6f904d888a8dd3c62911edffc310e88_generic_metal-generic_smooth.png": "1ff93df8c7b2607ec2a114fe66a709dbe6f904d888a8dd3c62911edffc310e88",
+                    "resources/ef7c83801699b635787b8ed76e6e347311ca7e2494c9b80eff8a0e2fa2e4a813_generic_normal.jpg": "ef7c83801699b635787b8ed76e6e347311ca7e2494c9b80eff8a0e2fa2e4a813",
+                    "shaders/core/.packman.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                    "shaders/core/.packman.sha1": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                    "shaders/core/CHANGELOG.md": "801612267a84e70d0d5304d89416f165ca23190b9c90b9cca203e985247b8eb6",
+                    "shaders/core/VERSION.md": "f4eaae07c72dd003028a4583ee93e5146e4fb2e5ba80566d3e79d73edd39ee36",
+                    "shaders/core/Base/OmniEmissive.mdl": "556e2cce98e1b11d4f27e16c7bf6dd3d4115a7df9fcfa5b728f7108776378fd0",
+                    "shaders/core/Base/OmniGlass.mdl": "c3f9555fbf8db2c4d47ac25501afaf23720260255381bde3df003fecf01869af",
+                    "shaders/core/Base/OmniGlass_Opacity.mdl": "87facd037b11888d3052b663bb20e41367b769095bde4c9cf686925fa17eb2a4",
+                    "shaders/core/Base/OmniHair.mdl": "fe19f2da8be47c4106741b1353f8242b1be2fe2762f538db6f41aaa575060344",
+                    "shaders/core/Base/OmniHairPresets.mdl": "16bae6aa40ebc10636ace14014e65e991129f4e66c27e9f949a0bf440fbfd33e",
+                    "shaders/core/Base/OmniPBR.mdl": "685a82c18b381f1cd29831490e4c356e61dbeac2d86803babc115cd6a4a845db",
+                    "shaders/core/Base/OmniPBRBase.mdl": "edcc669a238798a4d90ce36bd535282d23f88cddc544d68a532a5b732432788e",
+                    "shaders/core/Base/OmniPBR_ClearCoat.mdl": "53f5f5e5ca67477f9e105cdc17db13201a876ef54f005978286fef428221bfd8",
+                    "shaders/core/Base/OmniPBR_ClearCoat_Opacity.mdl": "17317ed689dcd0dc1924c320a8912b53eeba8c39082638b8ed6d9c807083a5e0",
+                    "shaders/core/Base/OmniPBR_Opacity.mdl": "b9378c8cb61a8732228409ba350994421754d15533ab6c6d7e618cdfe4191470",
+                    "shaders/core/Base/OmniSurface.mdl": "f16f788a3b8c19524992c6ef01c45d552cf57735c6fddade9da3316bc897b222",
+                    "shaders/core/Base/OmniSurfaceBlend.mdl": "7b6f81983ef25cd206f604ae00a4481f8f7174511c908572ece390dc8a749c82",
+                    "shaders/core/Base/OmniSurfaceLite.mdl": "0175002c1c361e8c016e1131196ed0c76fef911b87b4dd016bb39fc0e77ee23b",
+                    "shaders/core/Base/OmniSurfacePresets.mdl": "5c86c8545a1e215ec4b99e60eb66f9112ca5952cc66ca13ec0c26687dcfcb930",
+                    "shaders/core/Base/SimPBR.mdl": "4785ad1b5f20b218b5a9ac5a459f94ffc3a1d61748295e4d9bb24b3e2df65678",
+                    "shaders/core/Base/SimPBR_Model.mdl": "226ced4797f8a55aeb0a98c1e349f7ffc1ade86c5d08bb1fb176eac01b061551",
+                    "shaders/core/Base/SimPBR_Translucent.mdl": "47f8491ff7aa137b38dda9d9af4b13af19eb9b113a6ac88704a04825a98d3aae",
+                    "shaders/core/Base/baking_annotations.mdl": "f473ece71a5ce50368a0989e53880b51a907e7329ae19f140dff0234c25719f6",
+                    "shaders/core/Blender/ramp.mdl": "5f2ba7d4fb32782c52379b9d97d62df5a3c05659aaa53c2d023023a0c2ec60eb",
+                    "shaders/core/Blender/transform_color.mdl": "75ebf8be76fc5d8cc6c9143011878d4f4b0472d1dafdcb0ce63d5d702548defd",
+                    "shaders/core/Nonvisual/nonvisual_materials.json": "b9e41baf07f9b4944a7b25c0745fafdea3f9972d2dd9dd6f4d03d172451c187c",
+                    "shaders/core/PACKAGE-LICENSES/omni-core-materials-LICENSE.md": "3c5c6d31a551669412ef3767eaf0a9b9c453fae15ba0f6676ed61f33500eed11",
+                    "shaders/core/Ue4/OmniUe4Base.mdl": "0d175f24abf3ae9db81a48e3f4d20fc9bdbfe46a67ec6fc15372cf8577b310f0",
+                    "shaders/core/Ue4/OmniUe4Function.mdl": "edd3067b28e9e123c8140a132c6cc33a8c555def0a7b22b50e174e5f26532ff3",
+                    "shaders/core/Ue4/OmniUe4FunctionExtension17.mdl": "fa604ffdfbcedbdde9fc23bd424eac65f13be24f6e4e712f7e15f2d7ef7696b6",
+                    "shaders/core/Ue4/OmniUe4Subsurface.mdl": "fac178130a159bb541958afdae3e80a2973bfd35db3d4030dddd882ce0e52223",
+                    "shaders/core/Ue4/OmniUe4Translucent.mdl": "f8f8398c2f421a2176827f7012a80f65a03c0bd2067d768e2094a4350f67a0af",
+                    "shaders/core/VRay/ad_3dsmax_maps.mdl": "d192286908fd2aa3bb7a65d6ff35380f41181eaa9216969296a06ad004e86e6c",
+                    "shaders/core/VRay/ad_3dsmax_materials.mdl": "96f5f6339e94d4f8a32fe21298b1cd6a66b173d88bd5f2a8c9288f09f1e8c677",
+                    "shaders/core/VRay/vray_maps.mdl": "279d9e8ded03c2db928033c843b40a04b104f3fd6fc7ccd284aadc6459a2aa1c",
+                    "shaders/core/VRay/vray_materials.mdl": "c6af23334a9efd90f79bf757b3efa1282b4c8a0ae1d22073c99d648ea400bc64",
+                    "shaders/core/Volume/OmniVolumeDensity.mdl": "3e977f206cfd7691b936329d9d42b1bfc26083651ac494b546dddb7d03730524",
+                    "shaders/core/Volume/OmniVolumeNoise.mdl": "a709e927cafd0d73119784f4ee7941612feb19b5b4dd04a264acb624a51ea0f7",
+                    "shaders/core/mdl/anno.mdl": "8e3d11abeaefdd05ca6ff68085c7a82a9f94e56a2a6d0463a8f22d56faac1892",
+                    "shaders/core/mdl/base.mdl": "2234cdb8dec19edc3583f76dc44506eb400812f384c306446871a9e72d89b25d",
+                    "shaders/core/mdl/debug.mdl": "25dd41c1a8e86f2bddcb8bde06a045b675f77f7d6f97dd06684a34bdafa915a7",
+                    "shaders/core/mdl/df.mdl": "217fff80256ea6c407719b7a687226e79f11689f8f8796cfb827be4165dab2f6",
+                    "shaders/core/mdl/limits.mdl": "9025d82e139948d0e64336cdd98754eb9b674fd899085574a282358661562e3e",
+                    "shaders/core/mdl/math.mdl": "7e786db3a735ab0525cf51130084063e86211e4e5018201ae3aebb2fbd54509c",
+                    "shaders/core/mdl/mdl-builtin.mdl": "a119e9a19aac78b10f4e9071cdab4dc3096a2d547e3763b8562e5083837fafbb",
+                    "shaders/core/mdl/scene.mdl": "c35a6affad55e518ff185348c79c0580b8c919f5f539acaeb11cd973e47e577d",
+                    "shaders/core/mdl/state.mdl": "40f532ab951e7d330069aea714ec4f030e70b48fc9f5ef10be8371ff46d1db9d",
+                    "shaders/core/mdl/std.mdl": "744b876be5709966b308312c6cc590535bc579ff9d79575f83c17aa13f10d063",
+                    "shaders/core/mdl/tex.mdl": "61be9ba4ea814631b5ad0731f6d507ad34656c67eb19bc43855540ac5c31769f",
+                    "shaders/core/mdl/OmniSurface/OmniHairBase.mdl": "07503962f208791c6ec03711d4cd2bfe741b2884f8ee566ccc4ab869d69a52fd",
+                    "shaders/core/mdl/OmniSurface/OmniImage.mdl": "25601c038c9cca778506c8434a4cb7e7cb48f2dbd9a4dff848738a702e2de64e",
+                    "shaders/core/mdl/OmniSurface/OmniShared.mdl": "c52816bc2ecb4cebb36f9e28c14bf21f05cef962dd45e89278508a1e1b551275",
+                    "shaders/core/mdl/OmniSurface/OmniSurfaceBase.mdl": "50336376f1298511f22cfe54847487dc96b17f203448cd8d63124a5985d3f895",
+                    "shaders/core/mdl/OmniSurface/OmniSurfaceBlendBase.mdl": "34ec232d94b8da7655a54a8e7cb6cf0d33f14f13153a6ac4fd143d687636965a",
+                    "shaders/core/mdl/OmniSurface/OmniSurfaceLiteBase.mdl": "832583420e96f4367f8b510c17aa5ae94198a60f38c8dedd59d70fd43d27649e",
+                    "shaders/core/mdl/adobe/anisotropy.mdl": "3f0f80e59c2f738af9009c9cfd3ff790343eed9363367c4d519c70874f00a14e",
+                    "shaders/core/mdl/adobe/annotations.mdl": "d7ef6acc20d98a9c745cdae4ae77dc4c0932d3e5b7c813c47e53ecdc3f905c1b",
+                    "shaders/core/mdl/adobe/convert.mdl": "efdbc5d07a94769079fccb219fa8a9b3a12c6997d310570df23b939c73c31afd",
+                    "shaders/core/mdl/adobe/materials.mdl": "eb47c5ecb9c80b736adc84488149937cc856c4d1a1aaf930c85e0abc4456f557",
+                    "shaders/core/mdl/adobe/mtl.mdl": "d76e5089b1c6ff549c804ae50fc128d56bf743714113143c0c71920615d6c961",
+                    "shaders/core/mdl/adobe/util.mdl": "0cb85115a97f2cf50806c6e87ddcc92cbda3727dead11b91e40cbb221a54fb40",
+                    "shaders/core/mdl/adobe/volume.mdl": "65e3e20319a021bdf9854dedf45961859a153739d59f630e3270fd82f51d05e6",
+                    "shaders/core/mdl/alg/base/annotations.mdl": "7b3c6ebdc40c42428cc152bf260f753af225a5f40d0ac7b54cb5b5a4e4df9a44",
+                    "shaders/core/mdl/alg/base/core.mdl": "8d543b766566ddcd2ea05508ed6fcd4f07194e01a79cb13ef87e25444e102e0f",
+                    "shaders/core/mdl/alg/base/normalmapping.mdl": "9fbcb4eacc352a133989249465ae293c7911a848d0d37eb694d5a1f45987aa18",
+                    "shaders/core/mdl/alg/materials/blinn.mdl": "78bc817b59fbd0b7258e29276e008c50718f74c27e0d0bc7189a4d1ff6f30622",
+                    "shaders/core/mdl/alg/materials/designer.mdl": "9d3b49021178f15427318b39a3f2a1ddfa4b9857e7b2494785c60e37c09a3a92",
+                    "shaders/core/mdl/alg/materials/lambert.mdl": "c103e86c8d1e19379d378040f4744f2c30399e65ff20d0f3eb9e394a8b473177",
+                    "shaders/core/mdl/alg/materials/lights.mdl": "fc6bbdd1f222c7d14f239f6a5c583ca37b27005f4adbcf67a19ec842d33ef16c",
+                    "shaders/core/mdl/alg/materials/physically_metallic_roughness.mdl": "733851068107373ac1a35915aad34b274dffb23a3c6c98f747c36a68f74125a5",
+                    "shaders/core/mdl/alg/materials/physically_specular_glossiness.mdl": "11ffccbfbd5ca78034977cbe7f4a0cde9ddfe57c60439f8f6065842801b7437f",
+                    "shaders/core/mdl/alg/materials/asm/standard_scatter.mdl": "c77be7eed20fd823dee704f106098f2c7c18771aea5f590db167f009cf73dd9a",
+                    "shaders/core/mdl/alg/materials/designer/blinn.mdl": "af19408109dedc7109ad6a10fa3236997efd3398fd131788dcce21e28d6d7c02",
+                    "shaders/core/mdl/alg/materials/designer/lambert.mdl": "e7bf8cfc36cb82a058055d50b82993d246cbb7f7d9f5fbd83b508ca1e1a725a2",
+                    "shaders/core/mdl/alg/materials/designer/lights.mdl": "dc1488639019e5015810e9192204749f0566c6ca90f2cfebdd64fd64b80dc98b",
+                    "shaders/core/mdl/alg/materials/designer/package.pkg": "558029d3f50da4859b33e3dcd72f85cddbc743f862fea8ce0c9435a702ba9c50",
+                    "shaders/core/mdl/alg/materials/designer/pbr.mdl": "d641389c07ea4b0569d6541a09768f6a1ab7098cbb42e55288fe5b9fda461277",
+                    "shaders/core/mdl/alg/materials/designer/skin.mdl": "614c095f8455180747019578a18dbdd70c141f801444c0a3c739a061464b7f83",
+                    "shaders/core/mdl/alg/materials/designer/legacy/physically_metallic_roughness.mdl": "092b3029e7fd93651f9003d9ba414c5c2cfc336b8af0b2f75fd733527fe4bf13",
+                    "shaders/core/mdl/alg/materials/designer/legacy/physically_metallic_roughness_coated.mdl": "5f1a30c228afcc9844b3274d8e68b8d3fc38c026e142f409fe971886a1bbf647",
+                    "shaders/core/mdl/alg/materials/designer/legacy/physically_metallic_roughness_sss.mdl": "c2faa4fd7a2eab48ee571ab303b35b964d9436572417c3f2e02bbed0f2b0ec5f",
+                    "shaders/core/mdl/alg/materials/designer/legacy/physically_specular_glossiness.mdl": "08fe8d3a04dee414905a20aa4704b417165ab31b77034149286ece0448a147e7",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_ambient.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_ambientocclusion.png": "0031aca1be4fb446e05b7b3c0619ec14ba3beebb8a6122a39734fc8f0127bad4",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_anisotropyangle.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_anisotropylevel.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_basecolor.png": "208aedff1c8dca8a98b8e7e1368005c304f8c4f725c18ba5bd44f64aff39000e",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_bump.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_detailnormal.png": "6e8b02af22ea99ab4cc316ad50f0f96ce61a44f4be4bc90836b73950b62c5c40",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_diffuse.png": "208aedff1c8dca8a98b8e7e1368005c304f8c4f725c18ba5bd44f64aff39000e",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_displacement.png": "12b0d3ca9342aa440571106aa620cd8e49043b7ef02f8daaa593100f8cc44065",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_emissive.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_environment.png": "0031aca1be4fb446e05b7b3c0619ec14ba3beebb8a6122a39734fc8f0127bad4",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_glossiness.png": "0031aca1be4fb446e05b7b3c0619ec14ba3beebb8a6122a39734fc8f0127bad4",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_height.png": "1d17ba4aa83d5e444948963c65bea8dc9827194575924b9df50fbb090f01095d",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_ior.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_mask.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_metallic.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_normal.png": "986805547e29cd1a898c64098419fbbcc335d01c1550aa9d889343204c3c0252",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_opacity.png": "0031aca1be4fb446e05b7b3c0619ec14ba3beebb8a6122a39734fc8f0127bad4",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_panorama.png": "0031aca1be4fb446e05b7b3c0619ec14ba3beebb8a6122a39734fc8f0127bad4",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_reflection.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_refraction.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_roughness.png": "208aedff1c8dca8a98b8e7e1368005c304f8c4f725c18ba5bd44f64aff39000e",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_samplespostable.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_scaterring0.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_scaterring1.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_scaterring2.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_scaterring3.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_specular.png": "208aedff1c8dca8a98b8e7e1368005c304f8c4f725c18ba5bd44f64aff39000e",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_specularcolor.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_specularlevel.png": "208aedff1c8dca8a98b8e7e1368005c304f8c4f725c18ba5bd44f64aff39000e",
+                    "shaders/core/mdl/alg/materials/designer/legacy/textures/default_transmissive.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/textures/default_ambient.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/textures/default_ambientocclusion.png": "0031aca1be4fb446e05b7b3c0619ec14ba3beebb8a6122a39734fc8f0127bad4",
+                    "shaders/core/mdl/alg/materials/textures/default_anisotropyangle.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/textures/default_anisotropylevel.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/textures/default_basecolor.png": "208aedff1c8dca8a98b8e7e1368005c304f8c4f725c18ba5bd44f64aff39000e",
+                    "shaders/core/mdl/alg/materials/textures/default_bump.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/textures/default_detailnormal.png": "6e8b02af22ea99ab4cc316ad50f0f96ce61a44f4be4bc90836b73950b62c5c40",
+                    "shaders/core/mdl/alg/materials/textures/default_diffuse.png": "208aedff1c8dca8a98b8e7e1368005c304f8c4f725c18ba5bd44f64aff39000e",
+                    "shaders/core/mdl/alg/materials/textures/default_displacement.png": "12b0d3ca9342aa440571106aa620cd8e49043b7ef02f8daaa593100f8cc44065",
+                    "shaders/core/mdl/alg/materials/textures/default_emissive.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/textures/default_environment.png": "0031aca1be4fb446e05b7b3c0619ec14ba3beebb8a6122a39734fc8f0127bad4",
+                    "shaders/core/mdl/alg/materials/textures/default_glossiness.png": "0031aca1be4fb446e05b7b3c0619ec14ba3beebb8a6122a39734fc8f0127bad4",
+                    "shaders/core/mdl/alg/materials/textures/default_height.png": "1d17ba4aa83d5e444948963c65bea8dc9827194575924b9df50fbb090f01095d",
+                    "shaders/core/mdl/alg/materials/textures/default_ior.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/textures/default_mask.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/textures/default_metallic.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/textures/default_normal.png": "986805547e29cd1a898c64098419fbbcc335d01c1550aa9d889343204c3c0252",
+                    "shaders/core/mdl/alg/materials/textures/default_opacity.png": "0031aca1be4fb446e05b7b3c0619ec14ba3beebb8a6122a39734fc8f0127bad4",
+                    "shaders/core/mdl/alg/materials/textures/default_panorama.png": "0031aca1be4fb446e05b7b3c0619ec14ba3beebb8a6122a39734fc8f0127bad4",
+                    "shaders/core/mdl/alg/materials/textures/default_reflection.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/textures/default_refraction.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/textures/default_roughness.png": "208aedff1c8dca8a98b8e7e1368005c304f8c4f725c18ba5bd44f64aff39000e",
+                    "shaders/core/mdl/alg/materials/textures/default_samplespostable.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/textures/default_scaterring0.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/textures/default_scaterring1.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/textures/default_scaterring2.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/textures/default_scaterring3.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/textures/default_specular.png": "208aedff1c8dca8a98b8e7e1368005c304f8c4f725c18ba5bd44f64aff39000e",
+                    "shaders/core/mdl/alg/materials/textures/default_specularcolor.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/alg/materials/textures/default_specularlevel.png": "208aedff1c8dca8a98b8e7e1368005c304f8c4f725c18ba5bd44f64aff39000e",
+                    "shaders/core/mdl/alg/materials/textures/default_transmissive.png": "087fe39657c2dc2ae34f9f54cde07864d7b2d31d3cac2c648cb070938871726a",
+                    "shaders/core/mdl/materialx/core.mdl": "484d1a4a05a54f9a8b30105a23ab260bd3e349cd7c56531c3b20ffcf0bb49bbc",
+                    "shaders/core/mdl/materialx/hsv.mdl": "0e0dc294e3484979e050434796a46406a94b1d57247abecc929aacbcfa26f90f",
+                    "shaders/core/mdl/materialx/noise.mdl": "ff7b85d8d65d9928b4706a342661fce8e5d99d0fba10969425e049d17513315b",
+                    "shaders/core/mdl/materialx/pbrlib.mdl": "5d391dfb583725da97207349e6c1744bb45264bf2ce78a07aedac66dffa77f03",
+                    "shaders/core/mdl/materialx/pbrlib_1_10.mdl": "176633c2db80d2ac9222160bdce1914075f21b69676fa3acd6fd7b14ed638648",
+                    "shaders/core/mdl/materialx/pbrlib_1_6.mdl": "04b3eda0c19be678e65b6832ec0b0291af307a089076be231a346f265567887d",
+                    "shaders/core/mdl/materialx/pbrlib_1_7.mdl": "3c0139ccdecea3fa615361be4513d02b50bdb0f60640986297f410f8f0a06ba0",
+                    "shaders/core/mdl/materialx/pbrlib_1_8.mdl": "89b751d528c7ffc803c61960bab218d3d24bf9256c5bb983d295140b72c86edc",
+                    "shaders/core/mdl/materialx/pbrlib_1_9.mdl": "6f3d6fd9e4bbec2d5f31541ea55d3c7a875d5b370f91953133dc2cc56c675d99",
+                    "shaders/core/mdl/materialx/sampling.mdl": "5dfd7876a63f0091a2f67d7261d7dd018e89ac448308fc08b58ccf1c573df4d1",
+                    "shaders/core/mdl/materialx/stdlib.mdl": "c719d313983ab10355ba33632e75416ee39511271dbd7145f69e135a8e4d6cab",
+                    "shaders/core/mdl/materialx/stdlib_1_10.mdl": "18ec9fd95d9e9f33cd45a7b398d78a451552d4ec505a5a7cda4776e38c140e1a",
+                    "shaders/core/mdl/materialx/stdlib_1_6.mdl": "3f09b672061f9b75c28955a7de3550a1e3a7728b165facd582ceba6da84f28bd",
+                    "shaders/core/mdl/materialx/stdlib_1_7.mdl": "67cab16916b6439fe057214f2cb2435dcfb554663727957199bdfa6724e8e758",
+                    "shaders/core/mdl/materialx/stdlib_1_8.mdl": "0cb4701a8f95dab8c98a2eb5bc52c027ac1e0a439a0075cce8cd1b714c08fa05",
+                    "shaders/core/mdl/materialx/stdlib_1_9.mdl": "205c043453d4740690ad42c17a9a73175009e852a95aebbef6c04fda355e2d5f",
+                    "shaders/core/mdl/materialx/swizzle.mdl": "6ebace1e2458f7c020250d9d6af5ff2cf4f2f23c6aff66e0e7681afdf7540334",
+                    "shaders/core/mdl/nvidia/aux_definitions.mdl": "168c28acdc30f3a3e0828d006b262644f555951a737b08663c55158868d6361a",
+                    "shaders/core/mdl/nvidia/core_definitions.mdl": "e020d5c2865b0c24563b09620b739f8b147661f6e0f221030757a426cfe00e83",
+                    "shaders/core/mdl/nvidia/core_definitions_de.xlf": "43b623637fab5b15c0a312f50773940795fefa2166e9d7a51207b0efcfd94465",
+                    "shaders/core/mdl/nvidia/core_definitions_fr.xlf": "72c2a956f1fa1029a1bb8c8833bb61dcfacb24d339fe9e8e3d6d4780a39497f8",
+                    "shaders/core/mdl/nvidia/support_definitions.mdl": "c04891737fff406e650e4522e44ec28e8b204c0016f2d4e2de9d7680ca216d73",
+                    "shaders/core/mdl/nvidia/.thumbs/add_cutout.png": "072caddc6e66acc99fdcad245371b637ab211fa3903ce5a993d1bc0e604e9d75",
+                    "shaders/core/mdl/nvidia/.thumbs/add_displacement.png": "a836d55cae239956ea3d55a7813cb61bdea67515ff663bcb6832490192e8c56e",
+                    "shaders/core/mdl/nvidia/.thumbs/add_emission.png": "869641d53cebd6517a8e5c22be5aad4484f704b24c8a6202c815eef0d740f623",
+                    "shaders/core/mdl/nvidia/.thumbs/add_globalbump.png": "9f4b58b9cf461f66cb444240741ea6836e075ce6604cebd60c32faf83eb2c817",
+                    "shaders/core/mdl/nvidia/.thumbs/add_simple_sticker.png": "7eb327297193acf0966cc22b5abb47bba0f86adccb39fa857e94e9a11ce44248",
+                    "shaders/core/mdl/nvidia/.thumbs/add_thermal_emission.png": "869641d53cebd6517a8e5c22be5aad4484f704b24c8a6202c815eef0d740f623",
+                    "shaders/core/mdl/nvidia/.thumbs/apply_clearcoat.png": "b2f5c733e721693b05559e01c3be62189458f0f3b42238f04a4abecd5b00c82f",
+                    "shaders/core/mdl/nvidia/.thumbs/apply_colorfalloff.png": "3d995f47ab3d2244816c15d7b37776489a04d3a4fc8ae8b2975a023b1ff550e9",
+                    "shaders/core/mdl/nvidia/.thumbs/apply_cutout.png": "072caddc6e66acc99fdcad245371b637ab211fa3903ce5a993d1bc0e604e9d75",
+                    "shaders/core/mdl/nvidia/.thumbs/apply_dustcover.png": "4a079be3fb3bbe3c9f8fcad59619307c71f86c53ead096055f2b1646366c3dfa",
+                    "shaders/core/mdl/nvidia/.thumbs/apply_global_bump.png": "9f4b58b9cf461f66cb444240741ea6836e075ce6604cebd60c32faf83eb2c817",
+                    "shaders/core/mdl/nvidia/.thumbs/apply_metalcoat.png": "b642d6bfa0ee0776546bc8a9e0e963d55281fb36692ac92e34857749faaabff0",
+                    "shaders/core/mdl/nvidia/.thumbs/apply_metallicflakes.png": "2335f92938f328a24dc8424fc034a657740dee0db12ac9a8b668901c57e15bb3",
+                    "shaders/core/mdl/nvidia/.thumbs/apply_thinfilm.png": "486c371c24bf4564eb296b4945fb447aae80a6aff56d60cf08594fe8be0c064d",
+                    "shaders/core/mdl/nvidia/.thumbs/blend.png": "bb11c60417ce50ac8183b7597e4b60fad1621a09b1b53d75e3417b1f832c0f47",
+                    "shaders/core/mdl/nvidia/.thumbs/blend_colors.png": "17852be799c88cbf071be524485a9e4b1dd4d2d05a4ab3d4eb1dbd58f66fb45a",
+                    "shaders/core/mdl/nvidia/.thumbs/blend_normals.png": "5e89f581f856eaf43ef77b0bfa297722130052385061c16e78098f4522cab225",
+                    "shaders/core/mdl/nvidia/.thumbs/checker_bump_texture.png": "c055a6d6ac64837d2e25eaae328bc3b7ec1821b6bdbc6f038e7ec9e35e45fd82",
+                    "shaders/core/mdl/nvidia/.thumbs/checker_texture.png": "9491f1b08e7888c9150e9bfc22f1e3056056b443d0799b24036e65570c0335cf",
+                    "shaders/core/mdl/nvidia/.thumbs/diffuse.png": "4fbffd22f339f1b20610b3e25052c3f074d152f18d6106bf3f0bb044883807b4",
+                    "shaders/core/mdl/nvidia/.thumbs/file_bump_texture.png": "7bba5ddcd8bd68459e721684e39220d010944df7e5ddfdccb0d94af94dc7c0b1",
+                    "shaders/core/mdl/nvidia/.thumbs/file_texture.png": "6b1cee4168a5cc2f36814054d94c7ee4a01f16a58b5ff9e5a679ace23eac5ecb",
+                    "shaders/core/mdl/nvidia/.thumbs/flake_paint.png": "655c3c4cfac915dd0c5589db8b95e3f9a9ab831d34d196b955267044c3eb4a70",
+                    "shaders/core/mdl/nvidia/.thumbs/flex_material.png": "5af7014c91d35345cb802b5f9f1a9d81f659069e3f321b7d28fe6a723f9cfb8d",
+                    "shaders/core/mdl/nvidia/.thumbs/flow_noise_bump_texture.png": "b1a14e9c5a0eaa552889eae8fc0d4e30c4479d3ceaa247c1afa93456e32be1ce",
+                    "shaders/core/mdl/nvidia/.thumbs/flow_noise_texture.png": "7b0267d1b5f934276adcc91818fa26f9e52ce550c13bd6567488e4a47bf14b98",
+                    "shaders/core/mdl/nvidia/.thumbs/light_ies.png": "8317606dde171311761c6215d1ff0eee5dbf77a6e4bfdaf91e3b96cc4455dacb",
+                    "shaders/core/mdl/nvidia/.thumbs/light_omni.png": "8d4c7182e739599af9af99371c4db6da299462f6b62fc9c0736b2fa92a3d16f4",
+                    "shaders/core/mdl/nvidia/.thumbs/light_spot.png": "a9aed104c458c3467c3c3076005feb5bcfd56bbb8535dd4535bd31ef8727c3e9",
+                    "shaders/core/mdl/nvidia/.thumbs/metal.png": "29fc57e76d7dbab16cc7ae2cd052b547c12de486388eba15bde3780d3598b9e3",
+                    "shaders/core/mdl/nvidia/.thumbs/normalmap_texture.png": "7463d4932c44ee777a806f1231204317c0a66bd5b17eb0363985930d71626220",
+                    "shaders/core/mdl/nvidia/.thumbs/perlin_noise_bump_texture.png": "843f3f5ede02343768fdcf459ba803f3e6ec347f6b1c4cd87acaca67e699ba60",
+                    "shaders/core/mdl/nvidia/.thumbs/perlin_noise_texture.png": "2f41d07c25522ebabff3cb3772e33c703b2bc05af516d6c050c2c7d1ebdf5204",
+                    "shaders/core/mdl/nvidia/.thumbs/plastic.png": "67fb6f22658087c4a2306270bd3ef9635d3d6ab4f6fe72a33eb374c5df541fa4",
+                    "shaders/core/mdl/nvidia/.thumbs/retroreflective.png": "f0db440416b9da077caf4bce882ca4fca2eb24a142473ecedc94aaed971389f8",
+                    "shaders/core/mdl/nvidia/.thumbs/scratched_metal.png": "43b949f5857560ee54704afaa0b33b035c43b958caf61d72c8f5231baa94bed8",
+                    "shaders/core/mdl/nvidia/.thumbs/scratched_plastic.png": "89fd8d450cd979fe57153a81d3021175c2de5892e551e8edbde23d4944f60191",
+                    "shaders/core/mdl/nvidia/.thumbs/surface_falloff.png": "4a25fe6a6704cb1dcc00c7715bd8203fdd9e6d8e6a2dd37b4ee49bc24d66de17",
+                    "shaders/core/mdl/nvidia/.thumbs/thick_glass.png": "789b3ecae0669d1f9f368b07f5f5aa4cea4bf946d3b51acb002c1122630f9725",
+                    "shaders/core/mdl/nvidia/.thumbs/thick_translucent.png": "b7baedc47d38f26527caeff83f189b300c5f553a5a21d9463f1e14af206f4f2e",
+                    "shaders/core/mdl/nvidia/.thumbs/thin_glass.png": "37940065aa5f7ed8282b91785808450f0c0f2628139fb460a5fef6cfaca86786",
+                    "shaders/core/mdl/nvidia/.thumbs/thin_translucent.png": "1c6a060830a037e4a04b0c972b8bcd2b58ffb4ffe0959654004f8e503ddafb8d",
+                    "shaders/core/mdl/nvidia/.thumbs/worley_noise_bump_texture.png": "bd44d4089bb13f7c100f0c14d3c2918a5bb56339aaf1a3ce6519bd5730e50668",
+                    "shaders/core/mdl/nvidia/.thumbs/worley_noise_texture.png": "77b450205e574398551e6bf518bcedf7527f9ae3d4fb8a292031b9bb8314a72c",
+                    "shaders/core/mdl/nvidia/axf_importer/axf_importer.mdl": "ba0d3482d2bfabb5fc73a075bd86070b2278f1594a5c8124b50010bf8878b793",
+                    "shaders/core/mdl/nvidia/digital_human_tech/color_correct.mdl": "078765d0aa09c3320d889b4fdbd9ac6880dfeb9ceec52d109a1ac1920fccb477",
+                    "shaders/core/mdl/nvidia/digital_human_tech/random_value.mdl": "5f4c0fa6383515bae3b4dfb21800e253049f34011ab8310ec6e244f424359c6a"
+                  },
+                  "source_id": "xylophone",
+                  "source_group": "shared84",
+                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/xylophone/physical_rest.usdc",
+                  "source_candidate_sha256": "6f098c8ebc200f3aaa4d7b2e546b205b335a92cdb61f9a6e3b54c4353bdff11a",
+                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/xylophone/object.usda",
+                  "source_material_sha256": "8cc888ae1dee644a46f5ab0d44614f714fa104f4d9ef6f1e80844e0db50ae507",
+                  "material_signature_sha256": "e788d7ea195872e1ec9837e48af413eb0861bc0459bca1c5aa41e97ad290d115",
+                  "geometry_transfer_error_m": 0.0,
+                  "source_material_graphs_preserved": true,
+                  "static_support_passed": true,
+                  "real_render_approved": true,
+                  "canonical_COM_m": [
+                    0.006009255142627622,
+                    -0.01022153030371669,
+                    0.007619242742567547
+                  ],
+                  "support_margin_m": 0.047145803809051354,
+                  "quality_certificate": {
+                    "sha256": "c443ff40998c59f2ebccde5fa92b5140501bffd61dec3b33c8f01c8fb71fdb19",
+                    "source_shader_graphs_preserved": true,
+                    "static_support_passed": true,
+                    "real_render_approved": true,
+                    "approval_scope": "static_visual_hard_clutter",
+                    "dynamic_contact_qualified": false,
+                    "render_evidence": "validation/render_acceptance.json",
+                    "physical_evidence": "validation/static_support.json"
+                  },
+                  "physical_certificate": {
+                    "id": "xylophone",
+                    "group": "shared84",
+                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/xylophone/physical_rest.usdc",
+                    "sha256": "6f098c8ebc200f3aaa4d7b2e546b205b335a92cdb61f9a6e3b54c4353bdff11a",
+                    "passed": true,
+                    "issues": [],
+                    "geometry_rigid_transform_error_m": 7.363972376328576e-09,
+                    "minimum_mesh_z_m": 0.0,
+                    "COM_support_margin_m": 0.047145803809051354,
+                    "canonical_COM_m": [
+                      0.006009255142627622,
+                      -0.01022153030371669,
+                      0.007619242742567547
+                    ],
+                    "source_gravity_passed": true,
+                    "analytical_rest_pose": false,
+                    "dynamic_contact_qualified": false
+                  }
+                }
+              ],
+              "family": "xylophone",
+              "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/xylophone/object.usda",
+              "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors/unified",
+              "original_resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/xylophone/object.usda"
+            },
+            "scale": 0.9053606889933691,
+            "size_m": [
+              0.2756109211422625,
+              0.15793549995279504,
+              0.013882198663518256
+            ],
+            "position_xyz_m": [
+              0.188415510592146,
+              0.18425202140797783,
+              0.7650000099092722
+            ],
+            "yaw_deg": 72.11106502104482,
+            "footprint_radius_m": 0.15882773844500978,
+            "human_clutter_observation": 6,
+            "human_clutter_offset_m": 0.04000000000000001,
+            "prim_path": "/World/SharedHardDistractors/item_000",
+            "actual_bounds_world_m": [
+              [
+                0.07093546681367659,
+                0.028852191520323485,
+                0.7650000099092733
+              ],
+              [
+                0.3058955543706153,
+                0.33965185129563213,
+                0.7788822087216258
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "pumpkin",
+              "label_zh": "pumpkin",
+              "kind": "usd",
+              "path": "models/pumpkin/object.usda",
+              "size_m": [
+                0.09013643860816956,
+                0.08914192765951157,
+                0.07022730261087418
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+              "dependencies": {
+                "models/pumpkin/variants/pose_00/object.usdc": "e7343c5b3d52b6334ec3a4aeccc3a58c61881f38e735b6ea61006c5bab7f24a3",
+                "models/pumpkin/variants/pose_01/object.usdc": "3b3789e537332e5022126b53599a0e3a77d6a61ecc182cac553cafccdab6e50c"
+              },
+              "tags": [
+                "curated",
+                "pumpkin",
+                "reference_variant",
+                "train"
+              ],
+              "provenance": {
+                "import_method": "released_verified_source_material_and_rest_pose_v1",
+                "release_id": "hard_clutter_20261116_material_color_rest_v1",
+                "source_origin": "complete_t02/orange_lobed_fruit",
+                "source_ids": [
+                  "pumpkin",
+                  "t02_orange_lobed_fruit"
+                ]
+              },
+              "quality_certificate": {
+                "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json",
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false
+              },
+              "variants": [
+                {
+                  "id": "pose_00",
+                  "asset_id": "pumpkin",
+                  "path": "models/pumpkin/variants/pose_00/object.usdc",
+                  "sha256": "e7343c5b3d52b6334ec3a4aeccc3a58c61881f38e735b6ea61006c5bab7f24a3",
+                  "size_m": [
+                    0.09013643860816956,
+                    0.08914192765951157,
+                    0.07022730261087418
+                  ],
+                  "dependencies": {},
+                  "source_id": "pumpkin",
+                  "source_group": "shared84",
+                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/pumpkin/physical_rest.usdc",
+                  "source_candidate_sha256": "e7a1712c8d3c8f1ccf2b55b3044bef615390251b39255383aa98c5991b8ad5e0",
+                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/pumpkin/object.usda",
+                  "source_material_sha256": "a99a0b0a0b949a9df6dd21ebfe6379a16b53bbea27a694b99de750073bdc5bc9",
+                  "material_signature_sha256": "9150ee286cfe5335dbc9a8b623a5e36d2c33d27334a90d39d605bdba6f72a08b",
+                  "geometry_transfer_error_m": 0.0,
+                  "source_material_graphs_preserved": true,
+                  "static_support_passed": true,
+                  "real_render_approved": true,
+                  "canonical_COM_m": [
+                    0.0005577935235584757,
+                    -0.000738889609044213,
+                    0.03139539583254548
+                  ],
+                  "support_margin_m": 0.00541325484299043,
+                  "quality_certificate": {
+                    "sha256": "e7343c5b3d52b6334ec3a4aeccc3a58c61881f38e735b6ea61006c5bab7f24a3",
+                    "source_shader_graphs_preserved": true,
+                    "static_support_passed": true,
+                    "real_render_approved": true,
+                    "approval_scope": "static_visual_hard_clutter",
+                    "dynamic_contact_qualified": false,
+                    "render_evidence": "validation/render_acceptance.json",
+                    "physical_evidence": "validation/static_support.json"
+                  },
+                  "physical_certificate": {
+                    "id": "pumpkin",
+                    "group": "shared84",
+                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/pumpkin/physical_rest.usdc",
+                    "sha256": "e7a1712c8d3c8f1ccf2b55b3044bef615390251b39255383aa98c5991b8ad5e0",
+                    "passed": true,
+                    "issues": [],
+                    "geometry_rigid_transform_error_m": 3.7182787682166207e-09,
+                    "minimum_mesh_z_m": 0.0,
+                    "COM_support_margin_m": 0.00541325484299043,
+                    "canonical_COM_m": [
+                      0.0005577935235584757,
+                      -0.000738889609044213,
+                      0.03139539583254548
+                    ],
+                    "source_gravity_passed": true,
+                    "analytical_rest_pose": false,
+                    "dynamic_contact_qualified": false
+                  }
+                },
+                {
+                  "id": "pose_01",
+                  "asset_id": "pumpkin",
+                  "path": "models/pumpkin/variants/pose_01/object.usdc",
+                  "sha256": "3b3789e537332e5022126b53599a0e3a77d6a61ecc182cac553cafccdab6e50c",
+                  "size_m": [
+                    0.0651014894247055,
+                    0.06437799334526062,
+                    0.0507197231054306
+                  ],
+                  "dependencies": {},
+                  "source_id": "t02_orange_lobed_fruit",
+                  "source_group": "060_reference25",
+                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_orange_lobed_fruit/physical_rest.usdc",
+                  "source_candidate_sha256": "1542e8a42b21271f90a44092e4962d153613cc871708784c2545bbd283c1f404",
+                  "source_material": "/autodl-fs/data/ouziyi/ICL060_put_bottles_into_dustbin/hard_collection_bundle/robodojo/shared_runtime/assets/distractors/complete_t02/orange_lobed_fruit/object.usda",
+                  "source_material_sha256": "15f4f8ce3570daca5f6c721370c472ad05b366d51464b6ddb5c468913c4bc145",
+                  "material_signature_sha256": "9150ee286cfe5335dbc9a8b623a5e36d2c33d27334a90d39d605bdba6f72a08b",
+                  "geometry_transfer_error_m": 0.0,
+                  "source_material_graphs_preserved": true,
+                  "static_support_passed": true,
+                  "real_render_approved": true,
+                  "canonical_COM_m": [
+                    0.0004009381329413593,
+                    -0.0005353757754439159,
+                    0.022673637790624483
+                  ],
+                  "support_margin_m": 0.005644899697357859,
+                  "quality_certificate": {
+                    "sha256": "3b3789e537332e5022126b53599a0e3a77d6a61ecc182cac553cafccdab6e50c",
+                    "source_shader_graphs_preserved": true,
+                    "static_support_passed": true,
+                    "real_render_approved": true,
+                    "approval_scope": "static_visual_hard_clutter",
+                    "dynamic_contact_qualified": false,
+                    "render_evidence": "validation/render_acceptance.json",
+                    "physical_evidence": "validation/static_support.json"
+                  },
+                  "physical_certificate": {
+                    "id": "t02_orange_lobed_fruit",
+                    "group": "060_reference25",
+                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_orange_lobed_fruit/physical_rest.usdc",
+                    "sha256": "1542e8a42b21271f90a44092e4962d153613cc871708784c2545bbd283c1f404",
+                    "passed": true,
+                    "issues": [],
+                    "geometry_rigid_transform_error_m": 1.8625667883021002e-09,
+                    "minimum_mesh_z_m": 0.0,
+                    "COM_support_margin_m": 0.005644899697357859,
+                    "canonical_COM_m": [
+                      0.0004009381329413593,
+                      -0.0005353757754439159,
+                      0.022673637790624483
+                    ],
+                    "source_gravity_passed": true,
+                    "analytical_rest_pose": false,
+                    "dynamic_contact_qualified": false
+                  }
+                }
+              ],
+              "family": "pumpkin",
+              "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/pumpkin/object.usda",
+              "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors/unified",
+              "original_resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/pumpkin/object.usda"
+            },
+            "scale": 1.0328739857840412,
+            "size_m": [
+              0.09309958260959862,
+              0.09207237812215238,
+              0.07253595395855561
+            ],
+            "position_xyz_m": [
+              -0.32589782038269827,
+              0.23525939992191625,
+              0.7650000099092722
+            ],
+            "yaw_deg": -175.44758203113847,
+            "footprint_radius_m": 0.06546918186282398,
+            "human_clutter_observation": 0,
+            "human_clutter_offset_m": 0.13,
+            "prim_path": "/World/SharedHardDistractors/item_001",
+            "actual_bounds_world_m": [
+              [
+                -0.3759546939852567,
+                0.1856737430787881,
+                0.7650000099092722
+              ],
+              [
+                -0.2758409467801394,
+                0.28484505676504396,
+                0.8375359640340916
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "mango",
+              "label_zh": "mango",
+              "kind": "usd",
+              "path": "models/mango/object.usda",
+              "size_m": [
+                0.10354376584291458,
+                0.06883417814970016,
+                0.054324597120285034
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+              "dependencies": {
+                "resources/bd3f421fec41858f1476bccfbc94f91592ba48877f5b48363876eb0837dea442_texture_000.png": "bd3f421fec41858f1476bccfbc94f91592ba48877f5b48363876eb0837dea442",
+                "models/mango/variants/pose_00/object.usdc": "6164d09384b6c92e3b63795af4f4968fad2c3955952bfdd9e82e0d263e881408",
+                "resources/bd3f421fec41858f1476bccfbc94f91592ba48877f5b48363876eb0837dea442_bd3f421fec41_texture_000.png": "bd3f421fec41858f1476bccfbc94f91592ba48877f5b48363876eb0837dea442",
+                "models/mango/variants/pose_01/object.usdc": "fe94227980185b50bbe915c8d89fa394fd1c1034c5399dcdbda233c8e8290539"
+              },
+              "tags": [
+                "curated",
+                "mango",
+                "reference_variant",
+                "train"
+              ],
+              "provenance": {
+                "import_method": "released_verified_source_material_and_rest_pose_v1",
+                "release_id": "hard_clutter_20261116_material_color_rest_v1",
+                "source_origin": "complete_t02/mango_red_yellow",
+                "source_ids": [
+                  "mango",
+                  "t02_mango_red_yellow"
+                ]
+              },
+              "quality_certificate": {
+                "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json",
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false
+              },
+              "variants": [
+                {
+                  "id": "pose_00",
+                  "asset_id": "mango",
+                  "path": "models/mango/variants/pose_00/object.usdc",
+                  "sha256": "6164d09384b6c92e3b63795af4f4968fad2c3955952bfdd9e82e0d263e881408",
+                  "size_m": [
+                    0.10354376584291458,
+                    0.06883417814970016,
+                    0.054324597120285034
+                  ],
+                  "dependencies": {
+                    "resources/bd3f421fec41858f1476bccfbc94f91592ba48877f5b48363876eb0837dea442_texture_000.png": "bd3f421fec41858f1476bccfbc94f91592ba48877f5b48363876eb0837dea442"
+                  },
+                  "source_id": "mango",
+                  "source_group": "shared84",
+                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/mango/physical_rest.usdc",
+                  "source_candidate_sha256": "7758883a36193b711d84f497dc900ad8ca731da978db948aab6c00d5e803a335",
+                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/mango/object.usda",
+                  "source_material_sha256": "99b6d214ba0ea4dedff9d9035d341b550f7afc05a83e18af49fa62abb5001603",
+                  "material_signature_sha256": "13f1f8e92d8edd7177442f078b244c1ba11365271d4a098a6227666f0a38c32a",
+                  "geometry_transfer_error_m": 0.0,
+                  "source_material_graphs_preserved": true,
+                  "static_support_passed": true,
+                  "real_render_approved": true,
+                  "canonical_COM_m": [
+                    -0.0028920045535074028,
+                    -8.615877930530369e-06,
+                    0.025310382290698288
+                  ],
+                  "support_margin_m": 0.009868679801908937,
+                  "quality_certificate": {
+                    "sha256": "6164d09384b6c92e3b63795af4f4968fad2c3955952bfdd9e82e0d263e881408",
+                    "source_shader_graphs_preserved": true,
+                    "static_support_passed": true,
+                    "real_render_approved": true,
+                    "approval_scope": "static_visual_hard_clutter",
+                    "dynamic_contact_qualified": false,
+                    "render_evidence": "validation/render_acceptance.json",
+                    "physical_evidence": "validation/static_support.json"
+                  },
+                  "physical_certificate": {
+                    "id": "mango",
+                    "group": "shared84",
+                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/mango/physical_rest.usdc",
+                    "sha256": "7758883a36193b711d84f497dc900ad8ca731da978db948aab6c00d5e803a335",
+                    "passed": true,
+                    "issues": [],
+                    "geometry_rigid_transform_error_m": 1.8579187563427801e-09,
+                    "minimum_mesh_z_m": 0.0,
+                    "COM_support_margin_m": 0.009868679801908937,
+                    "canonical_COM_m": [
+                      -0.0028920045535074028,
+                      -8.615877930530369e-06,
+                      0.025310382290698288
+                    ],
+                    "source_gravity_passed": true,
+                    "analytical_rest_pose": false,
+                    "dynamic_contact_qualified": false
+                  }
+                },
+                {
+                  "id": "pose_01",
+                  "asset_id": "mango",
+                  "path": "models/mango/variants/pose_01/object.usdc",
+                  "sha256": "fe94227980185b50bbe915c8d89fa394fd1c1034c5399dcdbda233c8e8290539",
+                  "size_m": [
+                    0.10354351997375488,
+                    0.06882813572883606,
+                    0.05432460084557533
+                  ],
+                  "dependencies": {
+                    "resources/bd3f421fec41858f1476bccfbc94f91592ba48877f5b48363876eb0837dea442_bd3f421fec41_texture_000.png": "bd3f421fec41858f1476bccfbc94f91592ba48877f5b48363876eb0837dea442"
+                  },
+                  "source_id": "t02_mango_red_yellow",
+                  "source_group": "060_reference25",
+                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_mango_red_yellow/physical_rest.usdc",
+                  "source_candidate_sha256": "4b29aaf5fb452cf7fe77834b1b62244970107faa95a522aa94401c45d2186eca",
+                  "source_material": "/autodl-fs/data/ouziyi/ICL060_put_bottles_into_dustbin/hard_collection_bundle/robodojo/shared_runtime/assets/distractors/complete_t02/mango_red_yellow/object.usda",
+                  "source_material_sha256": "4eedc2210e12ce05377ed2cdda651fb200f4fbd074f487bb742856689e89679b",
+                  "material_signature_sha256": "13f1f8e92d8edd7177442f078b244c1ba11365271d4a098a6227666f0a38c32a",
+                  "geometry_transfer_error_m": 0.0,
+                  "source_material_graphs_preserved": true,
+                  "static_support_passed": true,
+                  "real_render_approved": true,
+                  "canonical_COM_m": [
+                    -0.00289135315941197,
+                    -8.806041029294745e-06,
+                    0.025310382774853944
+                  ],
+                  "support_margin_m": 0.009868681198191122,
+                  "quality_certificate": {
+                    "sha256": "fe94227980185b50bbe915c8d89fa394fd1c1034c5399dcdbda233c8e8290539",
+                    "source_shader_graphs_preserved": true,
+                    "static_support_passed": true,
+                    "real_render_approved": true,
+                    "approval_scope": "static_visual_hard_clutter",
+                    "dynamic_contact_qualified": false,
+                    "render_evidence": "validation/render_acceptance.json",
+                    "physical_evidence": "validation/static_support.json"
+                  },
+                  "physical_certificate": {
+                    "id": "t02_mango_red_yellow",
+                    "group": "060_reference25",
+                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_mango_red_yellow/physical_rest.usdc",
+                    "sha256": "4b29aaf5fb452cf7fe77834b1b62244970107faa95a522aa94401c45d2186eca",
+                    "passed": true,
+                    "issues": [],
+                    "geometry_rigid_transform_error_m": 1.8483939032143404e-09,
+                    "minimum_mesh_z_m": 0.0,
+                    "COM_support_margin_m": 0.009868681198191122,
+                    "canonical_COM_m": [
+                      -0.00289135315941197,
+                      -8.806041029294745e-06,
+                      0.025310382774853944
+                    ],
+                    "source_gravity_passed": true,
+                    "analytical_rest_pose": false,
+                    "dynamic_contact_qualified": false
+                  }
+                }
+              ],
+              "family": "mango",
+              "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/mango/object.usda",
+              "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors/unified",
+              "original_resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/mango/object.usda"
+            },
+            "scale": 1.006995775062272,
+            "size_m": [
+              0.10426813473785218,
+              0.06931572657663182,
+              0.054704639782087096
+            ],
+            "position_xyz_m": [
+              0.41176282582229146,
+              0.0309387986931385,
+              0.7650000099092722
+            ],
+            "yaw_deg": -91.44484075089704,
+            "footprint_radius_m": 0.06260294296707879,
+            "human_clutter_observation": 9,
+            "human_clutter_offset_m": 0.06500000000000002,
+            "prim_path": "/World/SharedHardDistractors/item_002",
+            "actual_bounds_world_m": [
+              [
+                0.375801444570305,
+                -0.02205257634994817,
+                0.7650000099092709
+              ],
+              [
+                0.44772420707427746,
+                0.08393017373622512,
+                0.8197046508916608
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "starfruit",
+              "label_zh": "starfruit",
+              "kind": "usd",
+              "path": "models/starfruit/object.usda",
+              "size_m": [
+                0.08734764158725739,
+                0.05669384077191353,
+                0.05118897184729576
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+              "dependencies": {
+                "models/starfruit/variants/pose_00/object.usdc": "b2844fa8b3914bce4eb8a31d606f6864e07d1eb7dfa0189bf20e04d7d0048c2e",
+                "models/starfruit/variants/pose_01/object.usdc": "eab7d3db63d7d9e79d91e1fc315fbcf5beec0c55791a933a2ab3ddb828c6d295"
+              },
+              "tags": [
+                "curated",
+                "reference_variant",
+                "starfruit",
+                "train"
+              ],
+              "provenance": {
+                "import_method": "released_verified_source_material_and_rest_pose_v1",
+                "release_id": "hard_clutter_20261116_material_color_rest_v1",
+                "source_origin": "complete_t02/yellow_ridged_fruit",
+                "source_ids": [
+                  "starfruit",
+                  "t02_yellow_ridged_fruit"
+                ]
+              },
+              "quality_certificate": {
+                "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json",
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false
+              },
+              "variants": [
+                {
+                  "id": "pose_00",
+                  "asset_id": "starfruit",
+                  "path": "models/starfruit/variants/pose_00/object.usdc",
+                  "sha256": "b2844fa8b3914bce4eb8a31d606f6864e07d1eb7dfa0189bf20e04d7d0048c2e",
+                  "size_m": [
+                    0.08734764158725739,
+                    0.05669384077191353,
+                    0.05118897184729576
+                  ],
+                  "dependencies": {},
+                  "source_id": "starfruit",
+                  "source_group": "shared84",
+                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/starfruit/physical_rest.usdc",
+                  "source_candidate_sha256": "a26ea23379ca7bd882a293ecf8b887f487b9526f731be01df23942187491b7fb",
+                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/starfruit/object.usda",
+                  "source_material_sha256": "c5e7ec423f1d3a13d0897f24db37f029df47c061d8a4590b61ca2b938f1caeb2",
+                  "material_signature_sha256": "5562b6d4150b4f2190ba1ea9504000acd99c544c4c3d1d39c2e1932f3f25bbba",
+                  "geometry_transfer_error_m": 0.0,
+                  "source_material_graphs_preserved": true,
+                  "static_support_passed": true,
+                  "real_render_approved": true,
+                  "canonical_COM_m": [
+                    0.00019906705632650058,
+                    -0.00038722896663316575,
+                    0.023515980277714545
+                  ],
+                  "support_margin_m": 0.01054674592897953,
+                  "quality_certificate": {
+                    "sha256": "b2844fa8b3914bce4eb8a31d606f6864e07d1eb7dfa0189bf20e04d7d0048c2e",
+                    "source_shader_graphs_preserved": true,
+                    "static_support_passed": true,
+                    "real_render_approved": true,
+                    "approval_scope": "static_visual_hard_clutter",
+                    "dynamic_contact_qualified": false,
+                    "render_evidence": "validation/render_acceptance.json",
+                    "physical_evidence": "validation/static_support.json"
+                  },
+                  "physical_certificate": {
+                    "id": "starfruit",
+                    "group": "shared84",
+                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/starfruit/physical_rest.usdc",
+                    "sha256": "a26ea23379ca7bd882a293ecf8b887f487b9526f731be01df23942187491b7fb",
+                    "passed": true,
+                    "issues": [],
+                    "geometry_rigid_transform_error_m": 1.862547741038334e-09,
+                    "minimum_mesh_z_m": 0.0,
+                    "COM_support_margin_m": 0.01054674592897953,
+                    "canonical_COM_m": [
+                      0.00019906705632650058,
+                      -0.00038722896663316575,
+                      0.023515980277714545
+                    ],
+                    "source_gravity_passed": true,
+                    "analytical_rest_pose": false,
+                    "dynamic_contact_qualified": false
+                  }
+                },
+                {
+                  "id": "pose_01",
+                  "asset_id": "starfruit",
+                  "path": "models/starfruit/variants/pose_01/object.usdc",
+                  "sha256": "eab7d3db63d7d9e79d91e1fc315fbcf5beec0c55791a933a2ab3ddb828c6d295",
+                  "size_m": [
+                    0.0873829573392868,
+                    0.05658479407429695,
+                    0.05118897557258606
+                  ],
+                  "dependencies": {},
+                  "source_id": "t02_yellow_ridged_fruit",
+                  "source_group": "060_reference25",
+                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_yellow_ridged_fruit/physical_rest.usdc",
+                  "source_candidate_sha256": "676518c14c525583c0393d5460cd0d1e295448eb150261f83797fcccd88bf335",
+                  "source_material": "/autodl-fs/data/ouziyi/ICL060_put_bottles_into_dustbin/hard_collection_bundle/robodojo/shared_runtime/assets/distractors/complete_t02/yellow_ridged_fruit/object.usda",
+                  "source_material_sha256": "ece5baf8898f299416158eb39aa6c93bf66da0e744d6cdd03bc992114688614b",
+                  "material_signature_sha256": "5562b6d4150b4f2190ba1ea9504000acd99c544c4c3d1d39c2e1932f3f25bbba",
+                  "geometry_transfer_error_m": 0.0,
+                  "source_material_graphs_preserved": true,
+                  "static_support_passed": true,
+                  "real_render_approved": true,
+                  "canonical_COM_m": [
+                    0.00019817184502673524,
+                    -0.00038997402313104,
+                    0.023515980511028198
+                  ],
+                  "support_margin_m": 0.010546760808079488,
+                  "quality_certificate": {
+                    "sha256": "eab7d3db63d7d9e79d91e1fc315fbcf5beec0c55791a933a2ab3ddb828c6d295",
+                    "source_shader_graphs_preserved": true,
+                    "static_support_passed": true,
+                    "real_render_approved": true,
+                    "approval_scope": "static_visual_hard_clutter",
+                    "dynamic_contact_qualified": false,
+                    "render_evidence": "validation/render_acceptance.json",
+                    "physical_evidence": "validation/static_support.json"
+                  },
+                  "physical_certificate": {
+                    "id": "t02_yellow_ridged_fruit",
+                    "group": "060_reference25",
+                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_yellow_ridged_fruit/physical_rest.usdc",
+                    "sha256": "676518c14c525583c0393d5460cd0d1e295448eb150261f83797fcccd88bf335",
+                    "passed": true,
+                    "issues": [],
+                    "geometry_rigid_transform_error_m": 1.8624169567660331e-09,
+                    "minimum_mesh_z_m": 0.0,
+                    "COM_support_margin_m": 0.010546760808079488,
+                    "canonical_COM_m": [
+                      0.00019817184502673524,
+                      -0.00038997402313104,
+                      0.023515980511028198
+                    ],
+                    "source_gravity_passed": true,
+                    "analytical_rest_pose": false,
+                    "dynamic_contact_qualified": false
+                  }
+                }
+              ],
+              "family": "starfruit",
+              "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/starfruit/object.usda",
+              "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors/unified",
+              "original_resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/starfruit/object.usda"
+            },
+            "scale": 1.039381240022274,
+            "size_m": [
+              0.09078750002598472,
+              0.05892651452313684,
+              0.05320485703410754
+            ],
+            "position_xyz_m": [
+              -0.20171338561454027,
+              0.33665081043135403,
+              0.7650000099092722
+            ],
+            "yaw_deg": 55.60729243424268,
+            "footprint_radius_m": 0.05411724372788592,
+            "prim_path": "/World/SharedHardDistractors/item_003",
+            "actual_bounds_world_m": [
+              [
+                -0.25166724018822223,
+                0.28254987553198263,
+                0.7650000099092731
+              ],
+              [
+                -0.1517595310408592,
+                0.3907517453307259,
+                0.8182048682547389
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "button_green",
+              "label_zh": "\u7eff\u8272\u6309\u94ae",
+              "kind": "usd",
+              "path": "models/button_green/object.usda",
+              "size_m": [
+                0.07999588549137115,
+                0.07999588549137115,
+                0.02500000409781933
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+              "dependencies": {
+                "models/button_green/variants/pose_00/object.usdc": "c98e40f44d93cf0522f67ab072691b94b24f8236c9a6cb3dfaf8f9343a2c309a",
+                "models/button_green/variants/pose_01/object.usdc": "883425a2a12fb9d9c9e49c0f2023a55390b7f7f944198feab305719241d0f019",
+                "models/button_green/variants/pose_02/object.usdc": "8bde6b860059d2e651ba3376bf90297b550a477bdc24b3a419bfe2f7967ba17f",
+                "models/button_green/variants/pose_03/object.usdc": "b776b88add87bb04feaf523e9fe4ce0b17489c09159b9037320ecfbc4708333d",
+                "models/button_green/variants/pose_04/object.usdc": "22cb3286db68e3bf309fed08d8e8e54af3516eea2bf702df6e52746c0f8a7691"
+              },
+              "tags": [
+                "button_blue",
+                "button_green",
+                "button_red",
+                "button_yellow",
+                "curated",
+                "reference_variant",
+                "train"
+              ],
+              "provenance": {
+                "import_method": "released_verified_source_material_and_rest_pose_v1",
+                "release_id": "hard_clutter_20261116_material_color_rest_v1",
+                "source_origin": "complete_t02/button_green",
+                "source_ids": [
+                  "button_blue",
+                  "button_green",
+                  "button_red",
+                  "button_yellow",
+                  "t02_button_green"
+                ]
+              },
+              "quality_certificate": {
+                "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json",
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false
+              },
+              "variants": [
+                {
+                  "id": "pose_00",
+                  "asset_id": "button_green",
+                  "path": "models/button_green/variants/pose_00/object.usdc",
+                  "sha256": "c98e40f44d93cf0522f67ab072691b94b24f8236c9a6cb3dfaf8f9343a2c309a",
+                  "size_m": [
+                    0.07999588549137115,
+                    0.07999588549137115,
+                    0.02500000409781933
+                  ],
+                  "dependencies": {},
+                  "source_id": "button_blue",
+                  "source_group": "shared84",
+                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/button_blue/physical_rest.usdc",
+                  "source_candidate_sha256": "056b8e92779ba5515d8a19b6728636911958ddae70f3847c8a3407843889a4f3",
+                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/button_blue/object.usda",
+                  "source_material_sha256": "9ebd1e288626dac1d7e3a409c6521139ca0bbc9b8ea5014cce2e29e2ce6b9455",
+                  "material_signature_sha256": "a3f00df61cbea765aa72494f6157ae8e7c01de618446e2c4f344bcfa7f4647fa",
+                  "geometry_transfer_error_m": 0.0,
+                  "source_material_graphs_preserved": true,
+                  "static_support_passed": true,
+                  "real_render_approved": true,
+                  "canonical_COM_m": [
+                    -1.1288644671814093e-10,
+                    -2.2105204472433455e-10,
+                    0.011227493770298889
+                  ],
+                  "support_margin_m": 0.03991435557867801,
+                  "quality_certificate": {
+                    "sha256": "c98e40f44d93cf0522f67ab072691b94b24f8236c9a6cb3dfaf8f9343a2c309a",
+                    "source_shader_graphs_preserved": true,
+                    "static_support_passed": true,
+                    "real_render_approved": true,
+                    "approval_scope": "static_visual_hard_clutter",
+                    "dynamic_contact_qualified": false,
+                    "render_evidence": "validation/render_acceptance.json",
+                    "physical_evidence": "validation/static_support.json"
+                  },
+                  "physical_certificate": {
+                    "id": "button_blue",
+                    "group": "shared84",
+                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/button_blue/physical_rest.usdc",
+                    "sha256": "056b8e92779ba5515d8a19b6728636911958ddae70f3847c8a3407843889a4f3",
+                    "passed": true,
+                    "issues": [],
+                    "geometry_rigid_transform_error_m": 1.8563125619985854e-09,
+                    "minimum_mesh_z_m": 0.0,
+                    "COM_support_margin_m": 0.03991435557867801,
+                    "canonical_COM_m": [
+                      -1.1288644671814093e-10,
+                      -2.2105204472433455e-10,
+                      0.011227493770298889
+                    ],
+                    "source_gravity_passed": true,
+                    "analytical_rest_pose": false,
+                    "dynamic_contact_qualified": false
+                  }
+                },
+                {
+                  "id": "pose_01",
+                  "asset_id": "button_green",
+                  "path": "models/button_green/variants/pose_01/object.usdc",
+                  "sha256": "883425a2a12fb9d9c9e49c0f2023a55390b7f7f944198feab305719241d0f019",
+                  "size_m": [
+                    0.07999624311923981,
+                    0.07999624311923981,
+                    0.02500000223517418
+                  ],
+                  "dependencies": {},
+                  "source_id": "button_green",
+                  "source_group": "shared84",
+                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/button_green/physical_rest.usdc",
+                  "source_candidate_sha256": "1e6fe5041ea124db2503105f1fb2a22f15e0a2de970d1f3368dff90cbb3cd8ec",
+                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/button_green/object.usda",
+                  "source_material_sha256": "9ebd1e288626dac1d7e3a409c6521139ca0bbc9b8ea5014cce2e29e2ce6b9455",
+                  "material_signature_sha256": "a3f00df61cbea765aa72494f6157ae8e7c01de618446e2c4f344bcfa7f4647fa",
+                  "geometry_transfer_error_m": 0.0,
+                  "source_material_graphs_preserved": true,
+                  "static_support_passed": true,
+                  "real_render_approved": true,
+                  "canonical_COM_m": [
+                    1.3979434276834018e-10,
+                    -7.036230278978373e-11,
+                    0.01122749183557605
+                  ],
+                  "support_margin_m": 0.03991435533908036,
+                  "quality_certificate": {
+                    "sha256": "883425a2a12fb9d9c9e49c0f2023a55390b7f7f944198feab305719241d0f019",
+                    "source_shader_graphs_preserved": true,
+                    "static_support_passed": true,
+                    "real_render_approved": true,
+                    "approval_scope": "static_visual_hard_clutter",
+                    "dynamic_contact_qualified": false,
+                    "render_evidence": "validation/render_acceptance.json",
+                    "physical_evidence": "validation/static_support.json"
+                  },
+                  "physical_certificate": {
+                    "id": "button_green",
+                    "group": "shared84",
+                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/button_green/physical_rest.usdc",
+                    "sha256": "1e6fe5041ea124db2503105f1fb2a22f15e0a2de970d1f3368dff90cbb3cd8ec",
+                    "passed": true,
+                    "issues": [],
+                    "geometry_rigid_transform_error_m": 1.8558201017593312e-09,
+                    "minimum_mesh_z_m": 0.0,
+                    "COM_support_margin_m": 0.03991435533908036,
+                    "canonical_COM_m": [
+                      1.3979434276834018e-10,
+                      -7.036230278978373e-11,
+                      0.01122749183557605
+                    ],
+                    "source_gravity_passed": true,
+                    "analytical_rest_pose": false,
+                    "dynamic_contact_qualified": false
+                  }
+                },
+                {
+                  "id": "pose_02",
+                  "asset_id": "button_green",
+                  "path": "models/button_green/variants/pose_02/object.usdc",
+                  "sha256": "8bde6b860059d2e651ba3376bf90297b550a477bdc24b3a419bfe2f7967ba17f",
+                  "size_m": [
+                    0.07999589294195175,
+                    0.07999589294195175,
+                    0.02500000037252903
+                  ],
+                  "dependencies": {},
+                  "source_id": "button_red",
+                  "source_group": "shared84",
+                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/button_red/physical_rest.usdc",
+                  "source_candidate_sha256": "f2a2de3e4b83cd14e1f0b733eaf2389f34d4a8847d17ace314998a2a663d745f",
+                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/button_red/object.usda",
+                  "source_material_sha256": "9ebd1e288626dac1d7e3a409c6521139ca0bbc9b8ea5014cce2e29e2ce6b9455",
+                  "material_signature_sha256": "a3f00df61cbea765aa72494f6157ae8e7c01de618446e2c4f344bcfa7f4647fa",
+                  "geometry_transfer_error_m": 0.0,
+                  "source_material_graphs_preserved": true,
+                  "static_support_passed": true,
+                  "real_render_approved": true,
+                  "canonical_COM_m": [
+                    1.8555261493968792e-10,
+                    5.3966348750877835e-11,
+                    0.011227491808136859
+                  ],
+                  "support_margin_m": 0.039914356211001256,
+                  "quality_certificate": {
+                    "sha256": "8bde6b860059d2e651ba3376bf90297b550a477bdc24b3a419bfe2f7967ba17f",
+                    "source_shader_graphs_preserved": true,
+                    "static_support_passed": true,
+                    "real_render_approved": true,
+                    "approval_scope": "static_visual_hard_clutter",
+                    "dynamic_contact_qualified": false,
+                    "render_evidence": "validation/render_acceptance.json",
+                    "physical_evidence": "validation/static_support.json"
+                  },
+                  "physical_certificate": {
+                    "id": "button_red",
+                    "group": "shared84",
+                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/button_red/physical_rest.usdc",
+                    "sha256": "f2a2de3e4b83cd14e1f0b733eaf2389f34d4a8847d17ace314998a2a663d745f",
+                    "passed": true,
+                    "issues": [],
+                    "geometry_rigid_transform_error_m": 1.769664637052415e-09,
+                    "minimum_mesh_z_m": 0.0,
+                    "COM_support_margin_m": 0.039914356211001256,
+                    "canonical_COM_m": [
+                      1.8555261493968792e-10,
+                      5.3966348750877835e-11,
+                      0.011227491808136859
+                    ],
+                    "source_gravity_passed": true,
+                    "analytical_rest_pose": false,
+                    "dynamic_contact_qualified": false
+                  }
+                },
+                {
+                  "id": "pose_03",
+                  "asset_id": "button_green",
+                  "path": "models/button_green/variants/pose_03/object.usdc",
+                  "sha256": "b776b88add87bb04feaf523e9fe4ce0b17489c09159b9037320ecfbc4708333d",
+                  "size_m": [
+                    0.07999589294195175,
+                    0.07999589294195175,
+                    0.02500000037252903
+                  ],
+                  "dependencies": {},
+                  "source_id": "button_yellow",
+                  "source_group": "shared84",
+                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/button_yellow/physical_rest.usdc",
+                  "source_candidate_sha256": "0fb473089d4cd9de6fb1add4d9308fdec32aeb88efb5f46cf744ee68de535270",
+                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/button_yellow/object.usda",
+                  "source_material_sha256": "9ebd1e288626dac1d7e3a409c6521139ca0bbc9b8ea5014cce2e29e2ce6b9455",
+                  "material_signature_sha256": "a3f00df61cbea765aa72494f6157ae8e7c01de618446e2c4f344bcfa7f4647fa",
+                  "geometry_transfer_error_m": 0.0,
+                  "source_material_graphs_preserved": true,
+                  "static_support_passed": true,
+                  "real_render_approved": true,
+                  "canonical_COM_m": [
+                    1.6603405109116847e-10,
+                    -6.88575099716538e-11,
+                    0.011227491709161751
+                  ],
+                  "support_margin_m": 0.039914355585608616,
+                  "quality_certificate": {
+                    "sha256": "b776b88add87bb04feaf523e9fe4ce0b17489c09159b9037320ecfbc4708333d",
+                    "source_shader_graphs_preserved": true,
+                    "static_support_passed": true,
+                    "real_render_approved": true,
+                    "approval_scope": "static_visual_hard_clutter",
+                    "dynamic_contact_qualified": false,
+                    "render_evidence": "validation/render_acceptance.json",
+                    "physical_evidence": "validation/static_support.json"
+                  },
+                  "physical_certificate": {
+                    "id": "button_yellow",
+                    "group": "shared84",
+                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/button_yellow/physical_rest.usdc",
+                    "sha256": "0fb473089d4cd9de6fb1add4d9308fdec32aeb88efb5f46cf744ee68de535270",
+                    "passed": true,
+                    "issues": [],
+                    "geometry_rigid_transform_error_m": 1.7087124146164534e-09,
+                    "minimum_mesh_z_m": 0.0,
+                    "COM_support_margin_m": 0.039914355585608616,
+                    "canonical_COM_m": [
+                      1.6603405109116847e-10,
+                      -6.88575099716538e-11,
+                      0.011227491709161751
+                    ],
+                    "source_gravity_passed": true,
+                    "analytical_rest_pose": false,
+                    "dynamic_contact_qualified": false
+                  }
+                },
+                {
+                  "id": "pose_04",
+                  "asset_id": "button_green",
+                  "path": "models/button_green/variants/pose_04/object.usdc",
+                  "sha256": "22cb3286db68e3bf309fed08d8e8e54af3516eea2bf702df6e52746c0f8a7691",
+                  "size_m": [
+                    0.08000142127275467,
+                    0.08000192791223526,
+                    0.02501716837286949
+                  ],
+                  "dependencies": {},
+                  "source_id": "t02_button_green",
+                  "source_group": "060_reference25",
+                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_button_green/physical_rest.usdc",
+                  "source_candidate_sha256": "6360dd921cd5b1521b885671d1de8c7e1f36fab8acd7eb644266a0ea531a6eb0",
+                  "source_material": "/autodl-fs/data/ouziyi/ICL060_put_bottles_into_dustbin/hard_collection_bundle/robodojo/shared_runtime/assets/distractors/complete_t02/button_green/object.usda",
+                  "source_material_sha256": "a7ed3e6d9044fc3423a691e31526e9ac4d6e74d502d74a2a9d0e56c87e184b3a",
+                  "material_signature_sha256": "a3f00df61cbea765aa72494f6157ae8e7c01de618446e2c4f344bcfa7f4647fa",
+                  "geometry_transfer_error_m": 0.0,
+                  "source_material_graphs_preserved": true,
+                  "static_support_passed": true,
+                  "real_render_approved": true,
+                  "canonical_COM_m": [
+                    8.627489143653302e-07,
+                    1.1581024615368862e-06,
+                    0.011237028552999215
+                  ],
+                  "support_margin_m": 0.03991168225685687,
+                  "quality_certificate": {
+                    "sha256": "22cb3286db68e3bf309fed08d8e8e54af3516eea2bf702df6e52746c0f8a7691",
+                    "source_shader_graphs_preserved": true,
+                    "static_support_passed": true,
+                    "real_render_approved": true,
+                    "approval_scope": "static_visual_hard_clutter",
+                    "dynamic_contact_qualified": false,
+                    "render_evidence": "validation/render_acceptance.json",
+                    "physical_evidence": "validation/static_support.json"
+                  },
+                  "physical_certificate": {
+                    "id": "t02_button_green",
+                    "group": "060_reference25",
+                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_button_green/physical_rest.usdc",
+                    "sha256": "6360dd921cd5b1521b885671d1de8c7e1f36fab8acd7eb644266a0ea531a6eb0",
+                    "passed": true,
+                    "issues": [],
+                    "geometry_rigid_transform_error_m": 1.8542913315933163e-09,
+                    "minimum_mesh_z_m": 0.0,
+                    "COM_support_margin_m": 0.03991168225685687,
+                    "canonical_COM_m": [
+                      8.627489143653302e-07,
+                      1.1581024615368862e-06,
+                      0.011237028552999215
+                    ],
+                    "source_gravity_passed": true,
+                    "analytical_rest_pose": false,
+                    "dynamic_contact_qualified": false
+                  }
+                }
+              ],
+              "family": "button",
+              "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/button_green/object.usda",
+              "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors/unified",
+              "original_resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/button_green/object.usda"
+            },
+            "scale": 0.9523315175125263,
+            "size_m": [
+              0.07618260302475578,
+              0.07618260302475578,
+              0.023808291840295658
+            ],
+            "position_xyz_m": [
+              0.23845587610769065,
+              -0.04416406374520732,
+              0.7650000099092722
+            ],
+            "yaw_deg": -38.7582521349685,
+            "footprint_radius_m": 0.0538692352072476,
+            "human_clutter_observation": 5,
+            "human_clutter_offset_m": 0.065,
+            "prim_path": "/World/SharedHardDistractors/item_004",
+            "actual_bounds_world_m": [
+              [
+                0.184905975978562,
+                -0.09771396387433576,
+                0.7650000099092717
+              ],
+              [
+                0.2920057762368192,
+                0.009385836383921424,
+                0.7888083023859731
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "potato",
+              "label_zh": "potato",
+              "kind": "usd",
+              "path": "models/potato/object.usda",
+              "size_m": [
+                0.0923406332731247,
+                0.058967720717191696,
+                0.05634356662631035
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+              "dependencies": {
+                "resources/9b74d94f9fddb1f2860e7987828ed98fbbf8f14f87c7664fd9571819230860e9_texture_000.png": "9b74d94f9fddb1f2860e7987828ed98fbbf8f14f87c7664fd9571819230860e9",
+                "resources/9c87eaaa6235bc8adc6794870dd25e39a78b6faf5f40983f1ba237426fa57b0a_metallicRoughnessTexture_000.png": "9c87eaaa6235bc8adc6794870dd25e39a78b6faf5f40983f1ba237426fa57b0a",
+                "resources/b65d0bfe1f0ca7333e336d69d0a2296a354fb06a380e27c47f5a84f3dc195059_normalTexture_000.png": "b65d0bfe1f0ca7333e336d69d0a2296a354fb06a380e27c47f5a84f3dc195059",
+                "models/potato/variants/pose_00/object.usdc": "3deb42b4da51d54031edc6182d4ab66c5a87203bffbf59fc8cbad43f9ca119fb"
+              },
+              "tags": [
+                "curated",
+                "potato",
+                "train"
+              ],
+              "provenance": {
+                "import_method": "released_verified_source_material_and_rest_pose_v1",
+                "release_id": "hard_clutter_20261116_material_color_rest_v1",
+                "source_origin": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/069_vagetable/visual/base0.glb",
+                "source_ids": [
+                  "potato"
+                ]
+              },
+              "quality_certificate": {
+                "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json",
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false
+              },
+              "variants": [
+                {
+                  "id": "pose_00",
+                  "asset_id": "potato",
+                  "path": "models/potato/variants/pose_00/object.usdc",
+                  "sha256": "3deb42b4da51d54031edc6182d4ab66c5a87203bffbf59fc8cbad43f9ca119fb",
+                  "size_m": [
+                    0.0923406332731247,
+                    0.058967720717191696,
+                    0.05634356662631035
+                  ],
+                  "dependencies": {
+                    "resources/9b74d94f9fddb1f2860e7987828ed98fbbf8f14f87c7664fd9571819230860e9_texture_000.png": "9b74d94f9fddb1f2860e7987828ed98fbbf8f14f87c7664fd9571819230860e9",
+                    "resources/9c87eaaa6235bc8adc6794870dd25e39a78b6faf5f40983f1ba237426fa57b0a_metallicRoughnessTexture_000.png": "9c87eaaa6235bc8adc6794870dd25e39a78b6faf5f40983f1ba237426fa57b0a",
+                    "resources/b65d0bfe1f0ca7333e336d69d0a2296a354fb06a380e27c47f5a84f3dc195059_normalTexture_000.png": "b65d0bfe1f0ca7333e336d69d0a2296a354fb06a380e27c47f5a84f3dc195059"
+                  },
+                  "source_id": "potato",
+                  "source_group": "shared84",
+                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/potato/physical_rest.usdc",
+                  "source_candidate_sha256": "a44906e105bf841c4036f32c847cd627538c8e8bae9195cfe12c88bc1ef7dc7e",
+                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/potato/object.usdc",
+                  "source_material_sha256": "a14ad6b204cafcc5450d35eb75ec2a392357de72b969c974703b2570176d5bee",
+                  "material_signature_sha256": "e79f989a30037141f1978d43263e29b1e45603e78098e04c95673fea02eee268",
+                  "geometry_transfer_error_m": 0.0,
+                  "source_material_graphs_preserved": true,
+                  "static_support_passed": true,
+                  "real_render_approved": true,
+                  "canonical_COM_m": [
+                    -0.0005656629746824087,
+                    -0.00045116117278371295,
+                    0.028331200205773795
+                  ],
+                  "support_margin_m": 0.006719358346889483,
+                  "quality_certificate": {
+                    "sha256": "3deb42b4da51d54031edc6182d4ab66c5a87203bffbf59fc8cbad43f9ca119fb",
+                    "source_shader_graphs_preserved": true,
+                    "static_support_passed": true,
+                    "real_render_approved": true,
+                    "approval_scope": "static_visual_hard_clutter",
+                    "dynamic_contact_qualified": false,
+                    "render_evidence": "validation/render_acceptance.json",
+                    "physical_evidence": "validation/static_support.json"
+                  },
+                  "physical_certificate": {
+                    "id": "potato",
+                    "group": "shared84",
+                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/potato/physical_rest.usdc",
+                    "sha256": "a44906e105bf841c4036f32c847cd627538c8e8bae9195cfe12c88bc1ef7dc7e",
+                    "passed": true,
+                    "issues": [],
+                    "geometry_rigid_transform_error_m": 1.8623906444803495e-09,
+                    "minimum_mesh_z_m": 0.0,
+                    "COM_support_margin_m": 0.006719358346889483,
+                    "canonical_COM_m": [
+                      -0.0005656629746824087,
+                      -0.00045116117278371295,
+                      0.028331200205773795
+                    ],
+                    "source_gravity_passed": true,
+                    "analytical_rest_pose": false,
+                    "dynamic_contact_qualified": false
+                  }
+                }
+              ],
+              "family": "potato",
+              "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/potato/object.usda",
+              "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors/unified",
+              "original_resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/potato/object.usda"
+            },
+            "scale": 0.9691652580549767,
+            "size_m": [
+              0.08949333367510785,
+              0.057149466265790885,
+              0.05460622728912584
+            ],
+            "position_xyz_m": [
+              -0.056884726692670876,
+              0.231446988082617,
+              0.7650000099092722
+            ],
+            "yaw_deg": 94.62733030930673,
+            "footprint_radius_m": 0.0530921799014435,
+            "human_clutter_observation": 4,
+            "human_clutter_offset_m": 0.12999999999999998,
+            "prim_path": "/World/SharedHardDistractors/item_005",
+            "actual_bounds_world_m": [
+              [
+                -0.08897622826439505,
+                0.18454092469984462,
+                0.765000009909272
+              ],
+              [
+                -0.02479322512094664,
+                0.2783530514653892,
+                0.819606237621266
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "onion",
+              "label_zh": "onion",
+              "kind": "usd",
+              "path": "models/onion/object.usda",
+              "size_m": [
+                0.06818182021379471,
+                0.06818182021379471,
+                0.07499999552965164
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+              "dependencies": {
+                "models/onion/variants/pose_00/object.usdc": "d311498e4e385c0e14596e93d08a2922f2b4e8a52e698ac8ad4b56b7a3c20428",
+                "models/onion/variants/pose_01/object.usdc": "c7ffa46e72790c054c32df5d3c21cfbc2ced21d0c39057dce16d4bf0834bef8f"
+              },
+              "tags": [
+                "curated",
+                "onion",
+                "reference_variant",
+                "train"
+              ],
+              "provenance": {
+                "import_method": "released_verified_source_material_and_rest_pose_v1",
+                "release_id": "hard_clutter_20261116_material_color_rest_v1",
+                "source_origin": "complete_t02/purple_onion_like",
+                "source_ids": [
+                  "onion",
+                  "t02_purple_onion_like"
+                ]
+              },
+              "quality_certificate": {
+                "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json",
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false
+              },
+              "variants": [
+                {
+                  "id": "pose_00",
+                  "asset_id": "onion",
+                  "path": "models/onion/variants/pose_00/object.usdc",
+                  "sha256": "d311498e4e385c0e14596e93d08a2922f2b4e8a52e698ac8ad4b56b7a3c20428",
+                  "size_m": [
+                    0.06818182021379471,
+                    0.06818182021379471,
+                    0.07499999552965164
+                  ],
+                  "dependencies": {},
+                  "source_id": "onion",
+                  "source_group": "shared84",
+                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/onion/physical_rest.usdc",
+                  "source_candidate_sha256": "31b0e8d0142a8202004739f9089ef3d81beaeea7aace675e7d82406c2aec704b",
+                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/onion/object.usda",
+                  "source_material_sha256": "ae75e3d358f3b7fff48ed2c13d7e026b806ad532062cdab00edcce995b1425e5",
+                  "material_signature_sha256": "f64cdfc7611fb11f0465af640a81592927ce3301195418c118eb70a3e99e0706",
+                  "geometry_transfer_error_m": 0.0,
+                  "source_material_graphs_preserved": true,
+                  "static_support_passed": true,
+                  "real_render_approved": true,
+                  "canonical_COM_m": [
+                    -0.0001329743245150946,
+                    -5.03693140104085e-06,
+                    0.03379480947000015
+                  ],
+                  "support_margin_m": 0.006479029177067291,
+                  "quality_certificate": {
+                    "sha256": "d311498e4e385c0e14596e93d08a2922f2b4e8a52e698ac8ad4b56b7a3c20428",
+                    "source_shader_graphs_preserved": true,
+                    "static_support_passed": true,
+                    "real_render_approved": true,
+                    "approval_scope": "static_visual_hard_clutter",
+                    "dynamic_contact_qualified": false,
+                    "render_evidence": "validation/render_acceptance.json",
+                    "physical_evidence": "validation/static_support.json"
+                  },
+                  "physical_certificate": {
+                    "id": "onion",
+                    "group": "shared84",
+                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/onion/physical_rest.usdc",
+                    "sha256": "31b0e8d0142a8202004739f9089ef3d81beaeea7aace675e7d82406c2aec704b",
+                    "passed": true,
+                    "issues": [],
+                    "geometry_rigid_transform_error_m": 3.7117004331177483e-09,
+                    "minimum_mesh_z_m": 0.0,
+                    "COM_support_margin_m": 0.006479029177067291,
+                    "canonical_COM_m": [
+                      -0.0001329743245150946,
+                      -5.03693140104085e-06,
+                      0.03379480947000015
+                    ],
+                    "source_gravity_passed": false,
+                    "analytical_rest_pose": true,
+                    "dynamic_contact_qualified": false
+                  }
+                },
+                {
+                  "id": "pose_01",
+                  "asset_id": "onion",
+                  "path": "models/onion/variants/pose_01/object.usdc",
+                  "sha256": "c7ffa46e72790c054c32df5d3c21cfbc2ced21d0c39057dce16d4bf0834bef8f",
+                  "size_m": [
+                    0.049679145216941833,
+                    0.04401393234729767,
+                    0.043136849999427795
+                  ],
+                  "dependencies": {},
+                  "source_id": "t02_purple_onion_like",
+                  "source_group": "060_reference25",
+                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_purple_onion_like/physical_rest.usdc",
+                  "source_candidate_sha256": "67e80055f3882fb8ae7b4746729569c4a38a778106c72dd8263fa58543f5e467",
+                  "source_material": "/autodl-fs/data/ouziyi/ICL060_put_bottles_into_dustbin/hard_collection_bundle/robodojo/shared_runtime/assets/distractors/complete_t02/purple_onion_like/object.usda",
+                  "source_material_sha256": "071916f0738a1122fc180bf9055ffbf61d40bd2931846acf6eb61d05c14528d0",
+                  "material_signature_sha256": "f64cdfc7611fb11f0465af640a81592927ce3301195418c118eb70a3e99e0706",
+                  "geometry_transfer_error_m": 0.0,
+                  "source_material_graphs_preserved": true,
+                  "static_support_passed": true,
+                  "real_render_approved": true,
+                  "canonical_COM_m": [
+                    0.0001364023323761395,
+                    0.0003377835203486057,
+                    0.022004264979530307
+                  ],
+                  "support_margin_m": 0.0010334634670290054,
+                  "quality_certificate": {
+                    "sha256": "c7ffa46e72790c054c32df5d3c21cfbc2ced21d0c39057dce16d4bf0834bef8f",
+                    "source_shader_graphs_preserved": true,
+                    "static_support_passed": true,
+                    "real_render_approved": true,
+                    "approval_scope": "static_visual_hard_clutter",
+                    "dynamic_contact_qualified": false,
+                    "render_evidence": "validation/render_acceptance.json",
+                    "physical_evidence": "validation/static_support.json"
+                  },
+                  "physical_certificate": {
+                    "id": "t02_purple_onion_like",
+                    "group": "060_reference25",
+                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_purple_onion_like/physical_rest.usdc",
+                    "sha256": "67e80055f3882fb8ae7b4746729569c4a38a778106c72dd8263fa58543f5e467",
+                    "passed": true,
+                    "issues": [],
+                    "geometry_rigid_transform_error_m": 1.8625798473004274e-09,
+                    "minimum_mesh_z_m": 0.0,
+                    "COM_support_margin_m": 0.0010334634670290054,
+                    "canonical_COM_m": [
+                      0.0001364023323761395,
+                      0.0003377835203486057,
+                      0.022004264979530307
+                    ],
+                    "source_gravity_passed": true,
+                    "analytical_rest_pose": false,
+                    "dynamic_contact_qualified": false
+                  }
+                }
+              ],
+              "family": "onion",
+              "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/onion/object.usda",
+              "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors/unified",
+              "original_resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/onion/object.usda"
+            },
+            "scale": 1.0283507517038077,
+            "size_m": [
+              0.07011482606938967,
+              0.07011482606938967,
+              0.07712630178069949
+            ],
+            "position_xyz_m": [
+              0.45890801924497265,
+              0.1936083347137958,
+              0.7650000099092722
+            ],
+            "yaw_deg": -52.01861559592565,
+            "footprint_radius_m": 0.04957866897538076,
+            "human_clutter_observation": 10,
+            "human_clutter_offset_m": 0.09500000000000001,
+            "prim_path": "/World/SharedHardDistractors/item_006",
+            "actual_bounds_world_m": [
+              [
+                0.4097008698201391,
+                0.1444011852889624,
+                0.7650000099092722
+              ],
+              [
+                0.5081151686698062,
+                0.2428154841386294,
+                0.8421263086273489
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "peach",
+              "label_zh": "peach",
+              "kind": "usd",
+              "path": "models/peach/object.usda",
+              "size_m": [
+                0.06257076561450958,
+                0.06418974697589874,
+                0.05978972464799881
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+              "dependencies": {
+                "resources/329959a8a54589be867efa6ad912f7338ccbf729f43dba8eff4f3c5cc0888c31_texture_000.png": "329959a8a54589be867efa6ad912f7338ccbf729f43dba8eff4f3c5cc0888c31",
+                "models/peach/variants/pose_00/object.usdc": "d824de9af72a2155d69a9177ad475fc707271555afd6fbeb67c887ede50d9967",
+                "resources/329959a8a54589be867efa6ad912f7338ccbf729f43dba8eff4f3c5cc0888c31_329959a8a545_texture_000.png": "329959a8a54589be867efa6ad912f7338ccbf729f43dba8eff4f3c5cc0888c31",
+                "models/peach/variants/pose_01/object.usdc": "9de486d95359620a357644507f6486a95a7f59b62605c6334fdbb24f40c40524"
+              },
+              "tags": [
+                "curated",
+                "peach",
+                "reference_variant",
+                "train"
+              ],
+              "provenance": {
+                "import_method": "released_verified_source_material_and_rest_pose_v1",
+                "release_id": "hard_clutter_20261116_material_color_rest_v1",
+                "source_origin": "complete_t02/peach",
+                "source_ids": [
+                  "peach",
+                  "t02_peach"
+                ]
+              },
+              "quality_certificate": {
+                "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json",
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false
+              },
+              "variants": [
+                {
+                  "id": "pose_00",
+                  "asset_id": "peach",
+                  "path": "models/peach/variants/pose_00/object.usdc",
+                  "sha256": "d824de9af72a2155d69a9177ad475fc707271555afd6fbeb67c887ede50d9967",
+                  "size_m": [
+                    0.06257076561450958,
+                    0.06418974697589874,
+                    0.05978972464799881
+                  ],
+                  "dependencies": {
+                    "resources/329959a8a54589be867efa6ad912f7338ccbf729f43dba8eff4f3c5cc0888c31_texture_000.png": "329959a8a54589be867efa6ad912f7338ccbf729f43dba8eff4f3c5cc0888c31"
+                  },
+                  "source_id": "peach",
+                  "source_group": "shared84",
+                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/peach/physical_rest.usdc",
+                  "source_candidate_sha256": "d6be9b9597bb4aeabcdc8cf1fb0eaaa446bf6e18fc23f3a019311e73dd5082c1",
+                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/peach/object.usda",
+                  "source_material_sha256": "99b6d214ba0ea4dedff9d9035d341b550f7afc05a83e18af49fa62abb5001603",
+                  "material_signature_sha256": "e4b3fdd2fd2a016eef4019659b96de56f25195da234b564815da18d2d4bec333",
+                  "geometry_transfer_error_m": 0.0,
+                  "source_material_graphs_preserved": true,
+                  "static_support_passed": true,
+                  "real_render_approved": true,
+                  "canonical_COM_m": [
+                    -0.00040998725488269736,
+                    -0.00036923775896814236,
+                    0.029776680332667203
+                  ],
+                  "support_margin_m": 0.012636560321991083,
+                  "quality_certificate": {
+                    "sha256": "d824de9af72a2155d69a9177ad475fc707271555afd6fbeb67c887ede50d9967",
+                    "source_shader_graphs_preserved": true,
+                    "static_support_passed": true,
+                    "real_render_approved": true,
+                    "approval_scope": "static_visual_hard_clutter",
+                    "dynamic_contact_qualified": false,
+                    "render_evidence": "validation/render_acceptance.json",
+                    "physical_evidence": "validation/static_support.json"
+                  },
+                  "physical_certificate": {
+                    "id": "peach",
+                    "group": "shared84",
+                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/peach/physical_rest.usdc",
+                    "sha256": "d6be9b9597bb4aeabcdc8cf1fb0eaaa446bf6e18fc23f3a019311e73dd5082c1",
+                    "passed": true,
+                    "issues": [],
+                    "geometry_rigid_transform_error_m": 1.8623925318594914e-09,
+                    "minimum_mesh_z_m": 0.0,
+                    "COM_support_margin_m": 0.012636560321991083,
+                    "canonical_COM_m": [
+                      -0.00040998725488269736,
+                      -0.00036923775896814236,
+                      0.029776680332667203
+                    ],
+                    "source_gravity_passed": true,
+                    "analytical_rest_pose": false,
+                    "dynamic_contact_qualified": false
+                  }
+                },
+                {
+                  "id": "pose_01",
+                  "asset_id": "peach",
+                  "path": "models/peach/variants/pose_01/object.usdc",
+                  "sha256": "9de486d95359620a357644507f6486a95a7f59b62605c6334fdbb24f40c40524",
+                  "size_m": [
+                    0.06257451325654984,
+                    0.06419123709201813,
+                    0.059789758175611496
+                  ],
+                  "dependencies": {
+                    "resources/329959a8a54589be867efa6ad912f7338ccbf729f43dba8eff4f3c5cc0888c31_329959a8a545_texture_000.png": "329959a8a54589be867efa6ad912f7338ccbf729f43dba8eff4f3c5cc0888c31"
+                  },
+                  "source_id": "t02_peach",
+                  "source_group": "060_reference25",
+                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_peach/physical_rest.usdc",
+                  "source_candidate_sha256": "04eaf6bcc1ba7b402093bc63760e1c01d9d1d0a26530c417213cabc4745ce723",
+                  "source_material": "/autodl-fs/data/ouziyi/ICL060_put_bottles_into_dustbin/hard_collection_bundle/robodojo/shared_runtime/assets/distractors/complete_t02/peach/object.usda",
+                  "source_material_sha256": "be0dfe58e090c856e9218d939683837e7b6ca4c30b216fe957b8fb0bfbe25505",
+                  "material_signature_sha256": "e4b3fdd2fd2a016eef4019659b96de56f25195da234b564815da18d2d4bec333",
+                  "geometry_transfer_error_m": 0.0,
+                  "source_material_graphs_preserved": true,
+                  "static_support_passed": true,
+                  "real_render_approved": true,
+                  "canonical_COM_m": [
+                    -0.0004097437165466944,
+                    -0.0003693120507520457,
+                    0.02977668657806653
+                  ],
+                  "support_margin_m": 0.012636615036605708,
+                  "quality_certificate": {
+                    "sha256": "9de486d95359620a357644507f6486a95a7f59b62605c6334fdbb24f40c40524",
+                    "source_shader_graphs_preserved": true,
+                    "static_support_passed": true,
+                    "real_render_approved": true,
+                    "approval_scope": "static_visual_hard_clutter",
+                    "dynamic_contact_qualified": false,
+                    "render_evidence": "validation/render_acceptance.json",
+                    "physical_evidence": "validation/static_support.json"
+                  },
+                  "physical_certificate": {
+                    "id": "t02_peach",
+                    "group": "060_reference25",
+                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_peach/physical_rest.usdc",
+                    "sha256": "04eaf6bcc1ba7b402093bc63760e1c01d9d1d0a26530c417213cabc4745ce723",
+                    "passed": true,
+                    "issues": [],
+                    "geometry_rigid_transform_error_m": 1.8624377387532753e-09,
+                    "minimum_mesh_z_m": 0.0,
+                    "COM_support_margin_m": 0.012636615036605708,
+                    "canonical_COM_m": [
+                      -0.0004097437165466944,
+                      -0.0003693120507520457,
+                      0.02977668657806653
+                    ],
+                    "source_gravity_passed": true,
+                    "analytical_rest_pose": false,
+                    "dynamic_contact_qualified": false
+                  }
+                }
+              ],
+              "family": "peach",
+              "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/peach/object.usda",
+              "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors/unified",
+              "original_resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/peach/object.usda"
+            },
+            "scale": 0.9798374129137549,
+            "size_m": [
+              0.061309177103754005,
+              0.06289551561245314,
+              0.05858420911792092
+            ],
+            "position_xyz_m": [
+              0.32211550393174526,
+              0.37581783505918365,
+              0.7650000099092722
+            ],
+            "yaw_deg": -166.0578280536919,
+            "footprint_radius_m": 0.043916571705040375,
+            "prim_path": "/World/SharedHardDistractors/item_007",
+            "actual_bounds_world_m": [
+              [
+                0.2847869186275901,
+                0.33791055584631435,
+                0.7650000099092735
+              ],
+              [
+                0.35944408923590043,
+                0.4137251142720545,
+                0.8235842193075356
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "pear",
+              "label_zh": "pear",
+              "kind": "usd",
+              "path": "models/pear/object.usda",
+              "size_m": [
+                0.05862177535891533,
+                0.05846034735441208,
+                0.08978953957557678
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+              "dependencies": {
+                "resources/a7ae7328cd4e67bd5eb0c8eff9f3bd80b7bbfeb98bee140add2eb9424643f5ae_image_1.png": "a7ae7328cd4e67bd5eb0c8eff9f3bd80b7bbfeb98bee140add2eb9424643f5ae",
+                "resources/96e2110d5711b809852cf2816da89820829c36b47e3856a5c3676a234b10f418_image_2.png": "96e2110d5711b809852cf2816da89820829c36b47e3856a5c3676a234b10f418",
+                "resources/8ccbd691fdad18b413c59fd776ae3d0f98cb868e792cf58ab0674fc83e5dc66a_image_0.png": "8ccbd691fdad18b413c59fd776ae3d0f98cb868e792cf58ab0674fc83e5dc66a",
+                "models/pear/variants/pose_00/object.usdc": "ed29881495b55dc1611fb2fddd5acfad79fe0703f4f7c6e7bf4d53fa50f6a5dc"
+              },
+              "tags": [
+                "curated",
+                "pear",
+                "train"
+              ],
+              "provenance": {
+                "import_method": "released_verified_source_material_and_rest_pose_v1",
+                "release_id": "hard_clutter_20261116_material_color_rest_v1",
+                "source_origin": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/ego2sim_fruit_pear/00000/object.usd",
+                "source_ids": [
+                  "pear"
+                ]
+              },
+              "quality_certificate": {
+                "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json",
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false
+              },
+              "variants": [
+                {
+                  "id": "pose_00",
+                  "asset_id": "pear",
+                  "path": "models/pear/variants/pose_00/object.usdc",
+                  "sha256": "ed29881495b55dc1611fb2fddd5acfad79fe0703f4f7c6e7bf4d53fa50f6a5dc",
+                  "size_m": [
+                    0.05862177535891533,
+                    0.05846034735441208,
+                    0.08978953957557678
+                  ],
+                  "dependencies": {
+                    "resources/a7ae7328cd4e67bd5eb0c8eff9f3bd80b7bbfeb98bee140add2eb9424643f5ae_image_1.png": "a7ae7328cd4e67bd5eb0c8eff9f3bd80b7bbfeb98bee140add2eb9424643f5ae",
+                    "resources/96e2110d5711b809852cf2816da89820829c36b47e3856a5c3676a234b10f418_image_2.png": "96e2110d5711b809852cf2816da89820829c36b47e3856a5c3676a234b10f418",
+                    "resources/8ccbd691fdad18b413c59fd776ae3d0f98cb868e792cf58ab0674fc83e5dc66a_image_0.png": "8ccbd691fdad18b413c59fd776ae3d0f98cb868e792cf58ab0674fc83e5dc66a"
+                  },
+                  "source_id": "pear",
+                  "source_group": "shared84",
+                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/pear/physical_rest.usdc",
+                  "source_candidate_sha256": "cb033d04a069db531be8762cdefa37f2f4640a1576c80bf659c7c7d452aca239",
+                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/pear/object.usda",
+                  "source_material_sha256": "f8ff74f7d435541e0eec46609d567b0dcca0b2fce9472610162667bbeb105620",
+                  "material_signature_sha256": "b6c705053c457ee10aa0a99f0e3475f73351376515d2ee24b92962f2cd8e8b36",
+                  "geometry_transfer_error_m": 0.0,
+                  "source_material_graphs_preserved": true,
+                  "static_support_passed": true,
+                  "real_render_approved": true,
+                  "canonical_COM_m": [
+                    0.00010900826579405244,
+                    0.0016089474871775903,
+                    0.03281562326895208
+                  ],
+                  "support_margin_m": 0.004505796787199043,
+                  "quality_certificate": {
+                    "sha256": "ed29881495b55dc1611fb2fddd5acfad79fe0703f4f7c6e7bf4d53fa50f6a5dc",
+                    "source_shader_graphs_preserved": true,
+                    "static_support_passed": true,
+                    "real_render_approved": true,
+                    "approval_scope": "static_visual_hard_clutter",
+                    "dynamic_contact_qualified": false,
+                    "render_evidence": "validation/render_acceptance.json",
+                    "physical_evidence": "validation/static_support.json"
+                  },
+                  "physical_certificate": {
+                    "id": "pear",
+                    "group": "shared84",
+                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/pear/physical_rest.usdc",
+                    "sha256": "cb033d04a069db531be8762cdefa37f2f4640a1576c80bf659c7c7d452aca239",
+                    "passed": true,
+                    "issues": [],
+                    "geometry_rigid_transform_error_m": 3.7239775568798095e-09,
+                    "minimum_mesh_z_m": 0.0,
+                    "COM_support_margin_m": 0.004505796787199043,
+                    "canonical_COM_m": [
+                      0.00010900826579405244,
+                      0.0016089474871775903,
+                      0.03281562326895208
+                    ],
+                    "source_gravity_passed": true,
+                    "analytical_rest_pose": false,
+                    "dynamic_contact_qualified": false
+                  }
+                }
+              ],
+              "family": "pear",
+              "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/pear/object.usda",
+              "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors/unified",
+              "original_resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/pear/object.usda"
+            },
+            "scale": 1.0170058976858152,
+            "size_m": [
+              0.059618691272829885,
+              0.059454518040198426,
+              0.0913164912988555
+            ],
+            "position_xyz_m": [
+              0.10515267246323778,
+              0.4017343418959096,
+              0.7650000099092722
+            ],
+            "yaw_deg": 136.08706804046938,
+            "footprint_radius_m": 0.04209877689576409,
+            "prim_path": "/World/SharedHardDistractors/item_008",
+            "actual_bounds_world_m": [
+              [
+                0.06306041037205702,
+                0.35964428219786937,
+                0.7650000099092727
+              ],
+              [
+                0.14724493455441826,
+                0.44382440159394987,
+                0.8563165032485364
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "strawberry",
+              "label_zh": "strawberry",
+              "kind": "usd",
+              "path": "models/strawberry/object.usda",
+              "size_m": [
+                0.04733992740511894,
+                0.046580374240875244,
+                0.04386467486619949
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+              "dependencies": {
+                "models/strawberry/variants/pose_00/object.usdc": "caced754f0cfc853df051151435bcde973eeedc4b9a2e6b1c5a4ebb8ff4ac1ec"
+              },
+              "tags": [
+                "reference_variant",
+                "train"
+              ],
+              "provenance": {
+                "import_method": "released_verified_source_material_and_rest_pose_v1",
+                "release_id": "hard_clutter_20261116_material_color_rest_v1",
+                "source_origin": "complete_t02/strawberry",
+                "source_ids": [
+                  "t02_strawberry"
+                ]
+              },
+              "quality_certificate": {
+                "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json",
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false
+              },
+              "variants": [
+                {
+                  "id": "pose_00",
+                  "asset_id": "strawberry",
+                  "path": "models/strawberry/variants/pose_00/object.usdc",
+                  "sha256": "caced754f0cfc853df051151435bcde973eeedc4b9a2e6b1c5a4ebb8ff4ac1ec",
+                  "size_m": [
+                    0.04733992740511894,
+                    0.046580374240875244,
+                    0.04386467486619949
+                  ],
+                  "dependencies": {},
+                  "source_id": "t02_strawberry",
+                  "source_group": "060_reference25",
+                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_strawberry/physical_rest.usdc",
+                  "source_candidate_sha256": "10c4bd1913233f5eaecf0ceaefb5831e7fcf1a985919c0c776d8f69b4ca84562",
+                  "source_material": "/autodl-fs/data/ouziyi/ICL060_put_bottles_into_dustbin/hard_collection_bundle/robodojo/shared_runtime/assets/distractors/complete_t02/strawberry/object.usda",
+                  "source_material_sha256": "f9a55553d25058f5be3d4cd6ea4317ef45c49483237ee277bbb1ba8cd8d9eb4c",
+                  "material_signature_sha256": "dd7ed606b412e5c5cfa15abed77dcb789ef6065ccd52ab516176a269c73c9348",
+                  "geometry_transfer_error_m": 0.0,
+                  "source_material_graphs_preserved": true,
+                  "static_support_passed": true,
+                  "real_render_approved": true,
+                  "canonical_COM_m": [
+                    0.0026628558566861166,
+                    0.002905472612313019,
+                    0.019170967224042837
+                  ],
+                  "support_margin_m": 0.004628516090268956,
+                  "quality_certificate": {
+                    "sha256": "caced754f0cfc853df051151435bcde973eeedc4b9a2e6b1c5a4ebb8ff4ac1ec",
+                    "source_shader_graphs_preserved": true,
+                    "static_support_passed": true,
+                    "real_render_approved": true,
+                    "approval_scope": "static_visual_hard_clutter",
+                    "dynamic_contact_qualified": false,
+                    "render_evidence": "validation/render_acceptance.json",
+                    "physical_evidence": "validation/static_support.json"
+                  },
+                  "physical_certificate": {
+                    "id": "t02_strawberry",
+                    "group": "060_reference25",
+                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_strawberry/physical_rest.usdc",
+                    "sha256": "10c4bd1913233f5eaecf0ceaefb5831e7fcf1a985919c0c776d8f69b4ca84562",
+                    "passed": true,
+                    "issues": [],
+                    "geometry_rigid_transform_error_m": 1.8613321994820353e-09,
+                    "minimum_mesh_z_m": 0.0,
+                    "COM_support_margin_m": 0.004628516090268956,
+                    "canonical_COM_m": [
+                      0.0026628558566861166,
+                      0.002905472612313019,
+                      0.019170967224042837
+                    ],
+                    "source_gravity_passed": true,
+                    "analytical_rest_pose": false,
+                    "dynamic_contact_qualified": false
+                  }
+                }
+              ],
+              "family": "strawberry",
+              "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/strawberry/object.usda",
+              "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors/unified",
+              "original_resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/strawberry/object.usda"
+            },
+            "scale": 0.9719136049311555,
+            "size_m": [
+              0.04601031950148835,
+              0.045272099447491394,
+              0.042632674278341005
+            ],
+            "position_xyz_m": [
+              -0.42557946830717547,
+              0.04853753163924014,
+              0.7650000099092722
+            ],
+            "yaw_deg": -78.1376761391253,
+            "footprint_radius_m": 0.03227426408538462,
+            "human_clutter_observation": 1,
+            "human_clutter_offset_m": 0.065,
+            "prim_path": "/World/SharedHardDistractors/item_009",
+            "actual_bounds_world_m": [
+              [
+                -0.45246106798333374,
+                0.022535632092300303,
+                0.7650000099092724
+              ],
+              [
+                -0.39869786863101675,
+                0.07163009119090322,
+                0.807632682924089
+              ]
+            ]
+          }
+        ],
+        "catalog": {
+          "path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/catalog.json",
+          "sha256": "72d0ca7523fb403c8d31fa99ffe7abb2694a1f786d4b05cf797bf207d2113ad7",
+          "schema_version": 1,
+          "snapshot_file": "distractor_catalog.json"
+        },
+        "placement": {
+          "table_bounds_xy": [
+            -0.699999988079071,
+            -0.600000012665987,
+            0.699999988079071,
+            0.5000000111758709
+          ],
+          "tabletop_z": 0.7650000099092722,
+          "protected_regions": [
+            [
+              -0.37232289988332623,
+              -0.1532858455909679,
+              0.00599226484800678,
+              0.13585280528890603
+            ],
+            [
+              -0.34600905841237795,
+              -0.49597883717551317,
+              -0.25399096542947996,
+              -0.40402113898262926
+            ],
+            [
+              -0.3552613241032331,
+              -0.48792362460839284,
+              -0.2447433966253147,
+              -0.3965283943207495
+            ],
+            [
+              -0.35226448343650274,
+              -0.7380109293389624,
+              -0.25366791827638013,
+              -0.3859908783559326
+            ],
+            [
+              -0.3542590139791955,
+              -0.7275115549387211,
+              -0.24567039697079168,
+              -0.40438848318155723
+            ],
+            [
+              0.25399096542948013,
+              -0.495978837175513,
+              0.3460090584123781,
+              -0.4040211389826291
+            ],
+            [
+              0.24473869973862467,
+              -0.48792362460839284,
+              0.35525662721654305,
+              -0.3965283943207495
+            ],
+            [
+              0.2477355404053554,
+              -0.7380109293389628,
+              0.346332105565478,
+              -0.3859908783559328
+            ],
+            [
+              0.24574100986266256,
+              -0.7275115549387208,
+              0.3543296268710664,
+              -0.4043884831815569
+            ],
+            [
+              -0.33999998807907106,
+              -0.840000012665987,
+              -0.299999988079071,
+              -0.800000012665987
+            ],
+            [
+              0.2600000119209289,
+              -0.840000012665987,
+              0.30000001192092896,
+              -0.800000012665987
+            ],
+            [
+              0.18000001192092907,
+              -0.800000012665987,
+              0.380000011920929,
+              -0.760000012665987
+            ],
+            [
+              -0.419999988079071,
+              -0.800000012665987,
+              -0.21999998807907106,
+              -0.760000012665987
+            ],
+            [
+              0.18000001192092907,
+              -0.760000012665987,
+              0.42000001192092906,
+              -0.720000012665987
+            ],
+            [
+              -0.45999998807907105,
+              -0.760000012665987,
+              -0.17999998807907103,
+              -0.680000012665987
+            ],
+            [
+              0.14000001192092904,
+              -0.720000012665987,
+              0.42000001192092906,
+              -0.680000012665987
+            ],
+            [
+              -0.49999998807907103,
+              -0.680000012665987,
+              -0.139999988079071,
+              -0.560000012665987
+            ],
+            [
+              -0.45999998807907105,
+              -0.560000012665987,
+              -0.139999988079071,
+              -0.440000012665987
+            ],
+            [
+              0.14000001192092904,
+              -0.680000012665987,
+              0.4600000119209291,
+              -0.400000012665987
+            ],
+            [
+              -0.45999998807907105,
+              -0.440000012665987,
+              -0.09999998807907107,
+              -0.400000012665987
+            ],
+            [
+              -0.419999988079071,
+              -0.400000012665987,
+              -0.019999988079070996,
+              -0.360000012665987
+            ],
+            [
+              -0.419999988079071,
+              -0.360000012665987,
+              0.02000001192092893,
+              -0.320000012665987
+            ],
+            [
+              -0.419999988079071,
+              -0.320000012665987,
+              0.060000011920928964,
+              -0.24000001266598703
+            ],
+            [
+              0.18000001192092907,
+              -0.400000012665987,
+              0.4600000119209291,
+              -0.200000012665987
+            ],
+            [
+              -0.419999988079071,
+              -0.24000001266598703,
+              0.100000011920929,
+              -0.200000012665987
+            ],
+            [
+              -0.419999988079071,
+              -0.200000012665987,
+              0.060000011920928964,
+              -0.12000001266598703
+            ],
+            [
+              0.22000001192092888,
+              -0.200000012665987,
+              0.42000001192092906,
+              -0.12000001266598703
+            ],
+            [
+              0.30000001192092896,
+              -0.12000001266598703,
+              0.340000011920929,
+              -0.080000012665987
+            ],
+            [
+              -0.379999988079071,
+              -0.12000001266598703,
+              0.02000001192092893,
+              -1.2665987036974968e-08
+            ],
+            [
+              -0.33999998807907106,
+              -1.2665987036974968e-08,
+              0.02000001192092893,
+              0.039999987334013
+            ],
+            [
+              -0.33999998807907106,
+              0.039999987334013,
+              -0.019999988079070996,
+              0.07999998733401303
+            ],
+            [
+              -0.259999988079071,
+              0.07999998733401303,
+              -0.019999988079070996,
+              0.11999998733401296
+            ],
+            [
+              -0.139999988079071,
+              0.11999998733401296,
+              -0.09999998807907107,
+              0.159999987334013
+            ]
+          ]
+        },
+        "perturbations": [
+          "table_appearance",
+          "visual_distractors",
+          "rgb_lighting"
+        ],
+        "distractor_physics": "visual_only_no_collisions",
+        "capture_contract": "shared five RGB + joint/ee_pose/ee_delta + uint16-mm depth Parquet",
+        "placement_policy": "head_complete_perimeter_adaptive_count_4cm_v2",
+        "head_view_validation": {
+          "status": "passed",
+          "method": "complete_projected_AABBs",
+          "image_margin": 0.02,
+          "task_bounds_world_m": [
+            [
+              [
+                -0.3473228998833262,
+                -0.1272858455909679,
+                0.7647050474283024
+              ],
+              [
+                -0.01900773515199322,
+                0.10985280528890604,
+                0.7813019285886654
+              ]
+            ]
+          ],
+          "distractors": [
+            {
+              "id": "xylophone",
+              "normalized_image_bounds": [
+                0.5560125515346187,
+                0.1747830761406976,
+                0.7837842339843482,
+                0.47888643026182853
+              ]
+            },
+            {
+              "id": "pumpkin",
+              "normalized_image_bounds": [
+                0.15669232985580678,
+                0.17536635261596262,
+                0.27684312918228293,
+                0.3200030625059908
+              ]
+            },
+            {
+              "id": "mango",
+              "normalized_image_bounds": [
+                0.834081537410421,
+                0.38632540875512617,
+                0.947149674639193,
+                0.536021977519136
+              ]
+            },
+            {
+              "id": "starfruit",
+              "normalized_image_bounds": [
+                0.2852048956253812,
+                0.1017947774948389,
+                0.38278442465326856,
+                0.23301467799923548
+              ]
+            },
+            {
+              "id": "button_green",
+              "normalized_image_bounds": [
+                0.6706374002093736,
+                0.4876828934985764,
+                0.7931549983990247,
+                0.626752173442336
+              ]
+            },
+            {
+              "id": "potato",
+              "normalized_image_bounds": [
+                0.4202543843691129,
+                0.1956550923159679,
+                0.47988366523141956,
+                0.3210669977919289
+              ]
+            },
+            {
+              "id": "onion",
+              "normalized_image_bounds": [
+                0.8378078860614049,
+                0.21004250663497642,
+                0.9762972686513296,
+                0.3595095050637851
+              ]
+            },
+            {
+              "id": "peach",
+              "normalized_image_bounds": [
+                0.7178235551930257,
+                0.07895606665055416,
+                0.8005589609787527,
+                0.18661448498618527
+              ]
+            },
+            {
+              "id": "pear",
+              "normalized_image_bounds": [
+                0.547625828271664,
+                0.02617882392540849,
+                0.6259477124765916,
+                0.16900696603602477
+              ]
+            },
+            {
+              "id": "strawberry",
+              "normalized_image_bounds": [
+                0.06479426641429625,
+                0.4030155028675636,
+                0.14412350834891796,
+                0.48709867666907664
+              ]
+            }
+          ]
+        },
+        "human_clutter_reference": [
+          {
+            "asset_id": "green_long_pepper",
+            "center_px": [
+              215,
+              210
+            ],
+            "xy_m": [
+              -0.32589782038269827,
+              0.10525939992191626
+            ],
+            "depth_component": {
+              "asset_id": "green_long_pepper",
+              "center_px": [
+                210.35359361135758,
+                221.2315882874889
+              ],
+              "anchor_px": [
+                215,
+                210
+              ],
+              "area_px": 4508,
+              "table_xy_m": [
+                -0.43724799561884015,
+                0.15288492982345017
+              ],
+              "pixel_distance": 12.154738491143075
+            }
+          },
+          {
+            "asset_id": "strawberry",
+            "center_px": [
+              160,
+              345
+            ],
+            "xy_m": [
+              -0.36928781706118696,
+              0.016037531639240116
+            ],
+            "depth_component": {
+              "asset_id": "strawberry",
+              "center_px": [
+                153.15052264808364,
+                338.856968641115
+              ],
+              "anchor_px": [
+                160,
+                345
+              ],
+              "area_px": 5740,
+              "table_xy_m": [
+                -0.4718856699561949,
+                0.0236011014296156
+              ],
+              "pixel_distance": 9.200661621354195
+            }
+          },
+          {
+            "asset_id": "pumpkin",
+            "center_px": [
+              420,
+              210
+            ],
+            "xy_m": [
+              -0.1684757079868376,
+              0.11178121105596851
+            ],
+            "depth_component": {
+              "asset_id": "pumpkin",
+              "center_px": [
+                417.8905596382137,
+                212.6335782928208
+              ],
+              "anchor_px": [
+                420,
+                210
+              ],
+              "area_px": 8845,
+              "table_xy_m": [
+                -0.22667645220669114,
+                0.16175946159198326
+              ],
+              "pixel_distance": 3.374236693587172
+            }
+          },
+          {
+            "asset_id": "starfruit",
+            "center_px": [
+              150,
+              545
+            ],
+            "xy_m": [
+              -0.3723104787713252,
+              -0.1465908949931882
+            ],
+            "depth_component": {
+              "asset_id": "starfruit",
+              "center_px": [
+                149.1656057193223,
+                553.2576633042797
+              ],
+              "anchor_px": [
+                150,
+                545
+              ],
+              "area_px": 10211,
+              "table_xy_m": [
+                -0.4373670841726423,
+                -0.18371601554860217
+              ],
+              "pixel_distance": 8.299711866232208
+            }
+          },
+          {
+            "asset_id": "button_green",
+            "center_px": [
+              650,
+              205
+            ],
+            "xy_m": [
+              0.0081152733073291,
+              0.11886368559063996
+            ],
+            "depth_component": {
+              "asset_id": "button_green",
+              "center_px": [
+                650.6987460341442,
+                203.29641939870072
+              ],
+              "anchor_px": [
+                650,
+                205
+              ],
+              "area_px": 6619,
+              "table_xy_m": [
+                0.010190748858714061,
+                0.17138329187634313
+              ],
+              "pixel_distance": 1.8413128157256204
+            }
+          },
+          {
+            "asset_id": "xylophone",
+            "center_px": [
+              1035,
+              420
+            ],
+            "xy_m": [
+              0.30345587610769065,
+              -0.04416406374520733
+            ],
+            "depth_component": {
+              "asset_id": "xylophone",
+              "center_px": [
+                1040.0601369904348,
+                418.22355994085876
+              ],
+              "anchor_px": [
+                1035,
+                420
+              ],
+              "area_px": 33141,
+              "table_xy_m": [
+                0.37262815194920296,
+                -0.0594510361741261
+              ],
+              "pixel_distance": 5.362902725734275
+            }
+          },
+          {
+            "asset_id": "potato",
+            "center_px": [
+              830,
+              110
+            ],
+            "xy_m": [
+              0.148415510592146,
+              0.18425202140797783
+            ],
+            "depth_component": {
+              "asset_id": "potato",
+              "center_px": [
+                835.6631397637796,
+                117.09190452755905
+              ],
+              "anchor_px": [
+                830,
+                110
+              ],
+              "area_px": 8128,
+              "table_xy_m": [
+                0.2052770604933368,
+                0.2744189555896015
+              ],
+              "pixel_distance": 9.075586031332286
+            }
+          },
+          {
+            "asset_id": "button_yellow",
+            "center_px": [
+              1050,
+              120
+            ],
+            "xy_m": [
+              0.310995517174279,
+              0.1820461563946999
+            ]
+          },
+          {
+            "asset_id": "mandarin",
+            "center_px": [
+              1045,
+              215
+            ],
+            "xy_m": [
+              0.30720288891605607,
+              0.10998621948846453
+            ]
+          },
+          {
+            "asset_id": "mango",
+            "center_px": [
+              1140,
+              245
+            ],
+            "xy_m": [
+              0.3792628258222915,
+              0.08723044993912704
+            ]
+          },
+          {
+            "asset_id": "peach",
+            "center_px": [
+              1245,
+              230
+            ],
+            "xy_m": [
+              0.45890801924497265,
+              0.09860833471379578
+            ]
+          }
+        ],
+        "human_preview_id": "98ae397b2f9e1d5710a6",
+        "clutter_retry": 0,
+        "plan_sha256": "142c1bbaafc657a2494eb3aea5dad3308aced1866f76e8277a89eb5ea17551e0",
+        "applied_table": {
+          "policy": "distinct_table_styles_v1",
+          "seed": 28005,
+          "style": "sage_white_woven",
+          "kind": "solid",
+          "base_color_rgb": [
+            0.5294117647058824,
+            0.5882352941176471,
+            0.4196078431372549
+          ],
+          "texture_seed": 1457720045,
+          "grain_direction": 1,
+          "roughness": 0.82,
+          "texture_file": null,
+          "physics_modified": false,
+          "pattern_scale_version": "dense_28x22_v2",
+          "palette_version": "sage_green_only_mild_v2",
+          "pattern_palette_rgb": [
+            [
+              135,
+              150,
+              107
+            ],
+            [
+              232.05,
+              229.5,
+              237.15
+            ],
+            [
+              173.4,
+              183.6,
+              153.0
+            ]
+          ],
+          "native_plain_color_from_human_style": "sage_white_woven",
+          "table_path": "/World/envs/env_0/Table/material_0122/material_0122_0_306",
+          "mapped_meshes": 0,
+          "verified_geometry_count": 1
+        },
+        "overrides_file": "hard_scene_overrides.usda",
+        "overrides_sha256": "cd121b62f542623e78980dd98e25580dc5686ba71840e05150034fd940d85c24"
+      },
+      "seed": 18000,
+      "source_duration_s": 15.7,
+      "_strategy_overrides": {
+        "grasp_roll_pitch": [
+          0,
+          -67
+        ],
+        "edge_station": 0.067,
+        "pinch_preopen_m": 0.013,
+        "grasp_backoff_mm": 14.5,
+        "open_insertion_mm": 4,
+        "adaptive_wrist": true,
+        "lookahead_open_wrist": true,
+        "open_angle": 100.0
+      },
+      "controller_recovery": {
+        "source": "/data1/byj/ljx/Franka_all_tasks_code_backup_20261215T184512+0800/sources/ljx-f/fs_mirror/official/ICL018_open_close_laptop/code",
+        "source_sha256": {
+          "laptop_expert.py": "c44086ba9ad1f70c0363c59e108b8dc322abba50a18f6fcdad74c2890b6ef268",
+          "laptop_task.py": "c4a31e86a4d9087a2f3130a365b7a8313c684541b21634c6852e3a50da6c3d6d",
+          "scene_probe_options.py": "205b43ded006d602e6e15c40f2913512748ddb330f56bccfbcd01e2012c7f7b5"
+        },
+        "strategy_options_source": "/nas/ouziyi/datasets/sim_franka/ICL018_open_close_laptop/hard/session_005/strategy_override.json",
+        "strategy_options_sha256": "bd1cb3416c4d6809f13518b3b3141728645fb6a491f0d6485c882a1c966d3b3c",
+        "integrated_sha256": {
+          "laptop_expert.py": "c44086ba9ad1f70c0363c59e108b8dc322abba50a18f6fcdad74c2890b6ef268",
+          "laptop_task.py": "5e9dc768f66b59a6b09a12d573f27e46c6d7841fb57a11174243885d57f13c14",
+          "scene_probe_options.py": "7ded71dfad1a9125e2617bfaf8cd573f16323da60a3de8ab25575e5949e54cb7"
+        },
+        "adaptations": [
+          "Runtime repository comes from the collector context",
+          "Clean pre-pinch opening remains 18mm per finger",
+          "Hard005 uses its archived grasp options"
+        ]
+      }
+    }
+  ],
+  "source": "/nas/ouziyi/datasets/sim_franka/ICL018_open_close_laptop/hard/session_005"
+}

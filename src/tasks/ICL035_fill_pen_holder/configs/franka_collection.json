@@ -1,0 +1,55 @@
+{
+  "source": "AutoDL archive package035.zip",
+  "entry": "native/run_franka.py",
+  "verified_splits": [],
+  "source_selection": "local_fallback",
+  "source_variants": [
+    {
+      "scope": "clean",
+      "artifact": "L20 ljx ICL035 recovered task strategy and original X5 clean episode_000",
+      "directory": "native",
+      "entry": "native/run_franka.py",
+      "selection": "integrated_frozen_sample"
+    },
+    {
+      "scope": "task",
+      "artifact": "AutoDL archive package035.zip",
+      "directory": "native",
+      "entry": "native/run_franka.py",
+      "selection": "local_fallback",
+      "note": "The inspected NAS evidence has hashes that match some local files. No complete matching NAS worker was recovered; this is a local fallback.",
+      "nas_hash_evidence": "sim_franka/ICL035_fill_pen_holder/revisions/source_table_20261124/clean/episode000/controller_source_hashes.json",
+      "matched_source_files": [
+        "icl061_clutter.py",
+        "icl061_control.py",
+        "icl061_demo_posealign_v1.py",
+        "icl061_equation_support.py",
+        "icl061_exclusion.py",
+        "icl061_gpu.py",
+        "icl061_grasp.py",
+        "icl061_head_clutter.py",
+        "icl061_motion.py",
+        "icl061_planning.py",
+        "icl061_posealign_v1.py",
+        "icl061_reporting.py"
+      ]
+    },
+    {
+      "scope": "hard",
+      "directory": "native",
+      "entry": "native/run_franka.py",
+      "artifact": "/nas/ouziyi/datasets/sim_franka/ICL035_fill_pen_holder/hard/episode000/source_correspondence.json",
+      "controller_source": "Already accepted Clean collector with original Hard000 scene"
+    }
+  ],
+  "sample_cases": {
+    "clean": {
+      "id": 0,
+      "plan": "configs/clean_sample.json"
+    },
+    "hard": {
+      "id": 0,
+      "plan": "configs/hard_sample.json"
+    }
+  }
+}

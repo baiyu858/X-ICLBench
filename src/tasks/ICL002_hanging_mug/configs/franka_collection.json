@@ -1,0 +1,36 @@
+{
+  "source": "sim_franka/ICL002_hanging_mug/hard/episode000/source_code.tar.gz",
+  "entry": "native/collect_episode.py",
+  "verified_splits": [],
+  "source_selection": "nas_delivery",
+  "source_variants": [
+    {
+      "scope": "hard",
+      "artifact": "sim_franka/ICL002_hanging_mug/hard/episode000/source_code.tar.gz",
+      "source_file_count": 52,
+      "imported_content_sha256": "54496d4482bc04cf568fa38d0b9e5c93dc7d69508bd3067633f842c6af4953d3",
+      "artifact_sha256": "3445465c15336d84c4386d863e3a37dc232c66e13f80b63c1daab6dbe4203da5",
+      "directory": "native",
+      "entry": "variants/local_clean/run_icl002.py",
+      "selection": "integrated_frozen_sample"
+    },
+    {
+      "scope": "clean",
+      "artifact": "L20 Franka_all_tasks_code_backup_20261215T184512+0800/sources/migration_task_references/ICL002_hanging_mug",
+      "directory": "variants/local_clean",
+      "selection": "l20_delivered_controller",
+      "entry": "variants/local_clean/run_icl002.py",
+      "historical_runner_sha256": "548b3da6aaeb27f35466ebb5d76130caf3eb9fa9747e484afc704314e88cf974"
+    }
+  ],
+  "sample_cases": {
+    "clean": {
+      "id": 0,
+      "plan": "configs/clean_sample.json"
+    },
+    "hard": {
+      "id": 0,
+      "plan": "configs/hard_sample.json"
+    }
+  }
+}

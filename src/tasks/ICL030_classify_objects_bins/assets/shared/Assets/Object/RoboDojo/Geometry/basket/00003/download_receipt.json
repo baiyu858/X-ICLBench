@@ -1,0 +1,15 @@
+{
+  "path": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Geometry/basket/00003/object.usdz",
+  "output": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL030_classify_objects_bins/assets/shared/Assets/Object/RoboDojo/Geometry/basket/00003/object.usdz",
+  "bytes_read": 4485471,
+  "expected_size": 4485471,
+  "sha256": "90720dd68441a1ec4c43c2833e7bca2b4000753d3bd28885a2e958c1e83ef9fa",
+  "resumed_bytes": 0,
+  "transferred_bytes": 4485471,
+  "payload_elapsed_s": 1.445641852915287,
+  "payload_bytes_per_s": 3102753.971154461,
+  "payload_KiB_per_s": 3030.0331749555285,
+  "read_requests": 16,
+  "read_chunk_size": 131072,
+  "peak_read_slots": 16
+}

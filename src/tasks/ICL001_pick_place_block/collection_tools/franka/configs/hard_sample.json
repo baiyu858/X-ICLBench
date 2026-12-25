@@ -1,0 +1,21 @@
+{
+  "task": "ICL001_pick_place_block",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "rows": [
+    {
+      "source_case": "hard/episode000",
+      "split": "hard",
+      "source_episode": "hard/episode_000",
+      "arm": "right",
+      "seed": 267,
+      "case_id": 0,
+      "assets": {},
+      "asset_sha256": {},
+      "layout": "hard_episode000/layout.json",
+      "layout_sha256": "073d7cc28568b17b307abdd40d5c9a49294e50ddfda42c059e1522d219d4b40b",
+      "source_layout_sha256": "5b427bb9898802a6f7ad1df9bcba68695bd1950a2d25b1eb01d53fb7b21477f3",
+      "max_video_duration_s": 14.8,
+      "x5_duration_s": 10.8
+    }
+  ]
+}

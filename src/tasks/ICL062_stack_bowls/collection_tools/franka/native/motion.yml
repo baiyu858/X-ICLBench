@@ -1,0 +1,24 @@
+time_scale: 1.5
+pregrasp_height: 0.10
+lift_height: 0.15
+rim_radius_m: 0.071
+rim_height_m: 0.010  # 12 mm lower than pilot_003, requested by user
+nest_release_pitch_m: 0.024
+planner_self_collision_buffer_m:
+  panda_link1: 0.035
+rim_normal_tilt_deg: 0.0
+contact_profile:
+  pad_static_friction: 1.6
+  pad_dynamic_friction: 1.4
+  finger_stiffness_n_m: 23000.0
+  finger_damping_n_s_m: 316.0
+
+# Faster task motion; physical timestep, sensors and acceptance thresholds unchanged.
+minimum_tracking_settle_frames: 12
+grasp_hold_frames: 20
+release_hold_frames: 8
+stack_settle_frames: 8
+park_settle_frames: 12
+initial_hold_frames: 10
+final_settle_frames: 15
+save_phase_previews: false

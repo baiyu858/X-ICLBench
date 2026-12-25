@@ -1,0 +1,61 @@
+version: 1
+physics_dt_s: 0.004
+fps: 30
+resolution:
+- 640
+- 480
+sampling: nearest_physics_tick
+schema: franka_shared_synchronized_v2
+format: project_shared_lerobot_modalities
+lighting:
+  lights:
+    room_rect:
+      type: RectLight
+      intensity: 15000.0
+    background:
+      prim_path: /World/background
+      intensity: 1000.0
+  colors:
+    red:
+    - 1.0
+    - 0.45
+    - 0.45
+    green:
+    - 0.45
+    - 1.0
+    - 0.45
+    blue:
+    - 0.45
+    - 0.45
+    - 1.0
+    white:
+    - 1.0
+    - 1.0
+    - 1.0
+  source_geometry: preserve_and_validate_source_room
+  exposure: source_scene_not_overridden
+json_adapter: t32_public_json_franka_v1
+collection:
+  episodes_per_split:
+    clean: 75
+    hard: 75
+  lighting_counts:
+    clean:
+      white: 38
+      red: 13
+      green: 12
+      blue: 12
+    hard:
+      white: 37
+      red: 12
+      green: 13
+      blue: 13
+  odd_count_rounding: 'complementary_between_splits; 150 total: white75/red25/green25/blue25'
+  table_style_distribution: balanced_integer_counts; per-style totals differ by at
+    most1
+  light_table_joint_distribution: balance white versus colored within each style;
+    balance RGB within each style to within1; enforce split marginal totals
+  clean_semantics: no added hard clutter; lighting variations apply to clean too;
+    use task clean table style unless explicitly configured otherwise
+  activation: regenerate frozen plan and validate appearance/physics; do not mutate
+    historical snapshots or silently change a running plan

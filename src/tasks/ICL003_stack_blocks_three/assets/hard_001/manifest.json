@@ -1,0 +1,301 @@
+{
+  "bindings": {
+    "reference_scene": {
+      "original": "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/ICL003_stack_blocks_three/layout/human_hard/library_v4/scenes/session_001.usda",
+      "original_sha256": "b4c4472a01e59a67593b28053df7f082ba06841ed7c4ef3c11ea9afbbac0a4ab",
+      "path": "b4c4472a01e59a67/session_001.usda",
+      "sha256": "fe6b6f3812c8b896e06c57d234d8f3f503970d6e23b461b79ba98502eaae8e57"
+    },
+    "block_0": {
+      "original": "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Object/RoboDojo/Rigid/block/92024/object.usd",
+      "original_sha256": "8ac336b7653e967166ceb2ee037b32d2c2f2fc831ca4c09e63d9e7092d161d68",
+      "path": "8ac336b7653e9671/object.usd",
+      "sha256": "be52420a75007b606963ff0c834127ea3b47251f304df275d947f17beb377f9c"
+    },
+    "block_1": {
+      "original": "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Object/RoboDojo/Rigid/block/92025/object.usd",
+      "original_sha256": "ecba218688eb94a0f37eea91084d59eac4ed41f777cca4a32908b522fd1af5dd",
+      "path": "ecba218688eb94a0/object.usd",
+      "sha256": "8515b65ca6eaca362b9999c6a0ffc0ae01dcde00581cd3d9a05d456f149bf955"
+    },
+    "block_2": {
+      "original": "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Object/RoboDojo/Rigid/block/92026/object.usd",
+      "original_sha256": "c63d0ee84fb26bcbb1593b4bdfb45bbd83e29886d5671f1705c6f29d99278ac0",
+      "path": "c63d0ee84fb26bcb/object.usd",
+      "sha256": "123462ead87e8e0489a4255048ca9b8eb9cc32be0df10213cca13e7a3dfeb61f"
+    },
+    "mug": {
+      "original": "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Object/RoboDojo/Geometry/reference_clutter/92020/object.usd",
+      "original_sha256": "aea990a9800b37ee28630b51661ebae03b639f67f1650f239d405615359a769d",
+      "path": "aea990a9800b37ee/object.usd",
+      "sha256": "17e53ea3b63af04796a956182f695bbb5d37e61cbe039f3b34e2f539b7e84605"
+    },
+    "ballpoint_pen": {
+      "original": "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Object/RoboDojo/Geometry/reference_clutter/92021/object.usd",
+      "original_sha256": "e837242c852b2354118a4875a2e8073290e0a4b7485a10d6da616f372e701bea",
+      "path": "e837242c852b2354/object.usd",
+      "sha256": "5788d6b423f826f14c9f92e35ce36b5f0962ffc423e55d893c838c95f5c98d84"
+    },
+    "notebook": {
+      "original": "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Object/RoboDojo/Geometry/reference_clutter/92022/object.usd",
+      "original_sha256": "14b8380786fb399c2eafe4d16d4a02f43ce9bb4c696cfa63e306e01783b3ca8e",
+      "path": "14b8380786fb399c/object.usd",
+      "sha256": "f977c26950ed23892301aea1ddf5246c02ef6362e67b564fbe7777e8ba7a7289"
+    },
+    "phone": {
+      "original": "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Object/RoboDojo/Geometry/reference_clutter/92023/object.usd",
+      "original_sha256": "e1e2b8bf62a5e116f410aa6e389b2e90c025319a7cfbe4b4020e54c134d93bfd",
+      "path": "e1e2b8bf62a5e116/object.usd",
+      "sha256": "7cac8ec9ca4d83ca06bf2fc6da8719bdf49761be69d3acd8a652e5012dcefcc2"
+    }
+  },
+  "files": [
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/ballpoint_pen/source.usdz",
+      "original_sha256": "41e4041e99bf385d7279935e02761e0d4ecc61f526377b38d990da3fe6eaced5",
+      "path": "41e4041e99bf385d/source.usdz",
+      "sha256": "41e4041e99bf385d7279935e02761e0d4ecc61f526377b38d990da3fe6eaced5",
+      "references": {}
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/ballpoint_pen/object.usda",
+      "original_sha256": "1082247bf8d54d2a469c48464da6009c69b77474ab8abbcc888f435ba9425e70",
+      "path": "1082247bf8d54d2a/object.usda",
+      "sha256": "28a1fa11cdb9c2471cd66094b58bb024445af89ca2d996e0ba4d182dc01ab299",
+      "references": {
+        "source.usdz": "../41e4041e99bf385d/source.usdz"
+      }
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/building_block_blue/source.usdz",
+      "original_sha256": "a8be549eb71d4d889e4b6b4020001d2ac2a332a7b33c3e264916040eafd80b8a",
+      "path": "a8be549eb71d4d88/source.usdz",
+      "sha256": "a8be549eb71d4d889e4b6b4020001d2ac2a332a7b33c3e264916040eafd80b8a",
+      "references": {}
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/building_block_blue/object.usda",
+      "original_sha256": "b26a08dd7b3c6d246385f007e7e66bf9d565c4f11cdaca55f66db942aa490349",
+      "path": "b26a08dd7b3c6d24/object.usda",
+      "sha256": "a6b5424fa613f9cffbe5e141d87f42c0f30ff3dfdbd6c506dbb5a0ae2fa2c95b",
+      "references": {
+        "source.usdz": "../a8be549eb71d4d88/source.usdz"
+      }
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/building_block_green/source.usdz",
+      "original_sha256": "a8be549eb71d4d889e4b6b4020001d2ac2a332a7b33c3e264916040eafd80b8a",
+      "path": "a8be549eb71d4d88/source.usdz",
+      "sha256": "a8be549eb71d4d889e4b6b4020001d2ac2a332a7b33c3e264916040eafd80b8a",
+      "references": {}
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/building_block_green/object.usda",
+      "original_sha256": "b26a08dd7b3c6d246385f007e7e66bf9d565c4f11cdaca55f66db942aa490349",
+      "path": "b26a08dd7b3c6d24/object.usda",
+      "sha256": "a6b5424fa613f9cffbe5e141d87f42c0f30ff3dfdbd6c506dbb5a0ae2fa2c95b",
+      "references": {
+        "source.usdz": "../a8be549eb71d4d88/source.usdz"
+      }
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/building_block_red/source.usdz",
+      "original_sha256": "a8be549eb71d4d889e4b6b4020001d2ac2a332a7b33c3e264916040eafd80b8a",
+      "path": "a8be549eb71d4d88/source.usdz",
+      "sha256": "a8be549eb71d4d889e4b6b4020001d2ac2a332a7b33c3e264916040eafd80b8a",
+      "references": {}
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/building_block_red/object.usda",
+      "original_sha256": "b26a08dd7b3c6d246385f007e7e66bf9d565c4f11cdaca55f66db942aa490349",
+      "path": "b26a08dd7b3c6d24/object.usda",
+      "sha256": "a6b5424fa613f9cffbe5e141d87f42c0f30ff3dfdbd6c506dbb5a0ae2fa2c95b",
+      "references": {
+        "source.usdz": "../a8be549eb71d4d88/source.usdz"
+      }
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/notebook/metallicRoughnessTexture_000.png",
+      "original_sha256": "c1db6fdb8a72e3f82f6a4c39277ef245a9e4d0fc4cbecd5b50814d611f5e0136",
+      "path": "c1db6fdb8a72e3f8/metallicRoughnessTexture_000.png",
+      "sha256": "c1db6fdb8a72e3f82f6a4c39277ef245a9e4d0fc4cbecd5b50814d611f5e0136",
+      "references": {}
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/notebook/normalTexture_000.png",
+      "original_sha256": "0e3acea43fb0342b271883141088fc3a3df55b64d8bc419990775be9589ce957",
+      "path": "0e3acea43fb0342b/normalTexture_000.png",
+      "sha256": "0e3acea43fb0342b271883141088fc3a3df55b64d8bc419990775be9589ce957",
+      "references": {}
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/notebook/texture_000.png",
+      "original_sha256": "c22b21971d11dbd4c261d8e36794863c042d2fdc6ab7bb4ba0934a7ef961c369",
+      "path": "c22b21971d11dbd4/texture_000.png",
+      "sha256": "c22b21971d11dbd4c261d8e36794863c042d2fdc6ab7bb4ba0934a7ef961c369",
+      "references": {}
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/notebook/object.usdc",
+      "original_sha256": "751ab3f4c2c050b33a0642f2c41eabd265570938b139b667d7f2b226c97daec7",
+      "path": "751ab3f4c2c050b3/object.usdc",
+      "sha256": "118b9897c71cef6235839107c41e27cc6dcedfa960e793908d3a6fdf8b1b49c6",
+      "references": {
+        "metallicRoughnessTexture_000.png": "../c1db6fdb8a72e3f8/metallicRoughnessTexture_000.png",
+        "normalTexture_000.png": "../0e3acea43fb0342b/normalTexture_000.png",
+        "texture_000.png": "../c22b21971d11dbd4/texture_000.png"
+      }
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/phone/object.usdc",
+      "original_sha256": "0c9862885e4a7df9b1b927a3b95dfec7926e752881dca22b0a9ec782cd098249",
+      "path": "0c9862885e4a7df9/object.usdc",
+      "sha256": "5df4a0db0a1f77e5ada6afa331fcf2bbd6a97827c179bbfb3b281da955d575a1",
+      "references": {}
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/tablecloths/red_white_diamond.png",
+      "original_sha256": "aa1d85102b28c8931344ec830c6339c79b43c425483f82f9c15a2480f1d33e49",
+      "path": "aa1d85102b28c893/red_white_diamond.png",
+      "sha256": "aa1d85102b28c8931344ec830c6339c79b43c425483f82f9c15a2480f1d33e49",
+      "references": {}
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/ICL003_stack_blocks_three/layout/human_hard/library_v4/library/models/mug_00009/source.usdz",
+      "original_sha256": "259705cfcd723f2186b8ff16d1b88179836de18d736122fa4b8109b671bfb8a3",
+      "path": "259705cfcd723f21/source.usdz",
+      "sha256": "259705cfcd723f2186b8ff16d1b88179836de18d736122fa4b8109b671bfb8a3",
+      "references": {}
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/ICL003_stack_blocks_three/layout/human_hard/library_v4/library/models/mug_00009/object.usda",
+      "original_sha256": "4be1a3a242cd1d67e14b3373afd1434db4e06716a55e5b73609f5232fd4d0ff9",
+      "path": "4be1a3a242cd1d67/object.usda",
+      "sha256": "66a6e59bce8d4c35b86037d7e3d3b987fb587ba9db5ebb473b4cc238ee5465f4",
+      "references": {
+        "source.usdz": "../259705cfcd723f21/source.usdz"
+      }
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/ICL003_stack_blocks_three/layout/human_hard/library_v4/scenes/session_001.usda",
+      "original_sha256": "b4c4472a01e59a67593b28053df7f082ba06841ed7c4ef3c11ea9afbbac0a4ab",
+      "path": "b4c4472a01e59a67/session_001.usda",
+      "sha256": "fe6b6f3812c8b896e06c57d234d8f3f503970d6e23b461b79ba98502eaae8e57",
+      "references": {
+        "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/ballpoint_pen/object.usda": "../1082247bf8d54d2a/object.usda",
+        "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/building_block_blue/object.usda": "../b26a08dd7b3c6d24/object.usda",
+        "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/building_block_green/object.usda": "../b26a08dd7b3c6d24/object.usda",
+        "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/building_block_red/object.usda": "../b26a08dd7b3c6d24/object.usda",
+        "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/notebook/object.usdc": "../751ab3f4c2c050b3/object.usdc",
+        "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/phone/object.usdc": "../0c9862885e4a7df9/object.usdc",
+        "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/tablecloths/red_white_diamond.png": "../aa1d85102b28c893/red_white_diamond.png",
+        "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/ICL003_stack_blocks_three/layout/human_hard/library_v4/library/models/mug_00009/object.usda": "../4be1a3a242cd1d67/object.usda"
+      }
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Object/RoboDojo/Rigid/block/92024/object.usd",
+      "original_sha256": "8ac336b7653e967166ceb2ee037b32d2c2f2fc831ca4c09e63d9e7092d161d68",
+      "path": "8ac336b7653e9671/object.usd",
+      "sha256": "be52420a75007b606963ff0c834127ea3b47251f304df275d947f17beb377f9c",
+      "references": {
+        "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/ICL003_stack_blocks_three/layout/human_hard/library_v4/scenes/session_001.usda": "../b4c4472a01e59a67/session_001.usda"
+      }
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Object/RoboDojo/Rigid/block/92025/object.usd",
+      "original_sha256": "ecba218688eb94a0f37eea91084d59eac4ed41f777cca4a32908b522fd1af5dd",
+      "path": "ecba218688eb94a0/object.usd",
+      "sha256": "8515b65ca6eaca362b9999c6a0ffc0ae01dcde00581cd3d9a05d456f149bf955",
+      "references": {
+        "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/ICL003_stack_blocks_three/layout/human_hard/library_v4/scenes/session_001.usda": "../b4c4472a01e59a67/session_001.usda"
+      }
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Object/RoboDojo/Rigid/block/92026/object.usd",
+      "original_sha256": "c63d0ee84fb26bcbb1593b4bdfb45bbd83e29886d5671f1705c6f29d99278ac0",
+      "path": "c63d0ee84fb26bcb/object.usd",
+      "sha256": "123462ead87e8e0489a4255048ca9b8eb9cc32be0df10213cca13e7a3dfeb61f",
+      "references": {
+        "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/ICL003_stack_blocks_three/layout/human_hard/library_v4/scenes/session_001.usda": "../b4c4472a01e59a67/session_001.usda"
+      }
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Object/RoboDojo/Geometry/reference_clutter/92020/object.usd",
+      "original_sha256": "aea990a9800b37ee28630b51661ebae03b639f67f1650f239d405615359a769d",
+      "path": "aea990a9800b37ee/object.usd",
+      "sha256": "17e53ea3b63af04796a956182f695bbb5d37e61cbe039f3b34e2f539b7e84605",
+      "references": {
+        "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/ICL003_stack_blocks_three/layout/human_hard/library_v4/scenes/session_001.usda": "../b4c4472a01e59a67/session_001.usda"
+      }
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Object/RoboDojo/Geometry/reference_clutter/92021/object.usd",
+      "original_sha256": "e837242c852b2354118a4875a2e8073290e0a4b7485a10d6da616f372e701bea",
+      "path": "e837242c852b2354/object.usd",
+      "sha256": "5788d6b423f826f14c9f92e35ce36b5f0962ffc423e55d893c838c95f5c98d84",
+      "references": {
+        "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/ICL003_stack_blocks_three/layout/human_hard/library_v4/scenes/session_001.usda": "../b4c4472a01e59a67/session_001.usda"
+      }
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Object/RoboDojo/Geometry/reference_clutter/92022/object.usd",
+      "original_sha256": "14b8380786fb399c2eafe4d16d4a02f43ce9bb4c696cfa63e306e01783b3ca8e",
+      "path": "14b8380786fb399c/object.usd",
+      "sha256": "f977c26950ed23892301aea1ddf5246c02ef6362e67b564fbe7777e8ba7a7289",
+      "references": {
+        "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/ICL003_stack_blocks_three/layout/human_hard/library_v4/scenes/session_001.usda": "../b4c4472a01e59a67/session_001.usda"
+      }
+    },
+    {
+      "original": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/runtime/Assets/Object/RoboDojo/Geometry/reference_clutter/92023/object.usd",
+      "original_sha256": "e1e2b8bf62a5e116f410aa6e389b2e90c025319a7cfbe4b4020e54c134d93bfd",
+      "path": "e1e2b8bf62a5e116/object.usd",
+      "sha256": "7cac8ec9ca4d83ca06bf2fc6da8719bdf49761be69d3acd8a652e5012dcefcc2",
+      "references": {
+        "/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/ICL003_stack_blocks_three/layout/human_hard/library_v4/scenes/session_001.usda": "../b4c4472a01e59a67/session_001.usda"
+      }
+    }
+  ],
+  "material_fallback_repairs": [
+    {
+      "source": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/phone/object.usdc",
+      "original_sha256": "0c9862885e4a7df9b1b927a3b95dfec7926e752881dca22b0a9ec782cd098249",
+      "missing_texture": "texture_000.png",
+      "consumers": [
+        {
+          "input": "/Asset/Looks/Material_0/Surface.inputs:diffuseColor",
+          "authored_default": "(0.7, 0.7, 0.7)"
+        }
+      ],
+      "repair": "Use the material authored fallback values and remove the disconnected texture shader"
+    },
+    {
+      "source": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/phone/object.usdc",
+      "original_sha256": "0c9862885e4a7df9b1b927a3b95dfec7926e752881dca22b0a9ec782cd098249",
+      "missing_texture": "metallicRoughnessTexture_000.png",
+      "consumers": [
+        {
+          "input": "/Asset/Looks/Material_0/Surface.inputs:metallic",
+          "authored_default": "0.0"
+        },
+        {
+          "input": "/Asset/Looks/Material_0/Surface.inputs:roughness",
+          "authored_default": "0.6000000238418579"
+        }
+      ],
+      "repair": "Use the material authored fallback values and remove the disconnected texture shader"
+    },
+    {
+      "source": "/data1/byj/ljx/icl003_table_replay_20261221/assets/recovery/autodl-fs/data/ouziyi/ICL003_stack_blocks_three/assets/source_import_20261117/source_tree/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/material_preserved_v2b_20261107/models/phone/object.usdc",
+      "original_sha256": "0c9862885e4a7df9b1b927a3b95dfec7926e752881dca22b0a9ec782cd098249",
+      "missing_texture": "normalTexture_000.png",
+      "consumers": [
+        {
+          "input": "/Asset/Looks/Material_0/Surface.inputs:normal",
+          "authored_default": "None"
+        }
+      ],
+      "repair": "Use the material authored fallback values and remove the disconnected texture shader"
+    }
+  ]
+}

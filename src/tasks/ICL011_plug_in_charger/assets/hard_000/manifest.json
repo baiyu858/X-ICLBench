@@ -1,0 +1,138 @@
+{
+  "source_project": "/data1/byj/ljx/icl011_table_replay_20261222",
+  "files": [
+    {
+      "source": "/data1/byj/ljx/icl011_table_replay_20261222/assets/localized/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/square_block_1/object.usdc",
+      "original_sha256": "23321ea35d839520234adf5c8c3d12d8e1e455435b9db49cd71b17ad56c0e9bd",
+      "path": "assets/hard_000/33686a40709d5ee5/object.usdc",
+      "sha256": "7b618bc1384de7f7465994dc814b1982641567d013c7801271a39b5ffa14e339"
+    },
+    {
+      "source": "/data1/byj/ljx/icl011_table_replay_20261222/assets/localized/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/button_red/object.usdc",
+      "original_sha256": "18915bbecbabeb97a5bf128d1f84a2f9755b9877da8f478c21f209a6f5343a9e",
+      "path": "assets/hard_000/f7d5d98adab6d930/object.usdc",
+      "sha256": "d5168f050e121894216c72243f5224cf3ade27767551927f9579997b6c964961"
+    },
+    {
+      "source": "/data1/byj/ljx/icl011_table_replay_20261222/assets/localized/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/plate_blue/object.usdc",
+      "original_sha256": "7d0e7978dbd052d8ec60fc150d6e89797da275f3bb638e2f10bc0ae0e62d92b9",
+      "path": "assets/hard_000/6a2d97d22b8b8081/object.usdc",
+      "sha256": "40aa39acf4ff722e837496d5ec1da91bc4a296636fd05ee5418ab533d5eed50a"
+    },
+    {
+      "source": "/data1/byj/ljx/icl011_table_replay_20261222/assets/localized/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/mug_rack/texture_000.png",
+      "original_sha256": "7f7e2916133b088dce1223ce49bbceb5539cee386284d48446eb068fa50aaf6e",
+      "path": "assets/hard_000/8e52f0f3a1b323ce/texture_000.png",
+      "sha256": "7f7e2916133b088dce1223ce49bbceb5539cee386284d48446eb068fa50aaf6e"
+    },
+    {
+      "source": "/data1/byj/ljx/icl011_table_replay_20261222/assets/localized/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/mug_rack/object.usdc",
+      "original_sha256": "b4310953c3df705ed748788a9c6838fef1aaabc836da041b11d99422881f1060",
+      "path": "assets/hard_000/b559ee7451012677/object.usdc",
+      "sha256": "f131368a5c67ad4fb0147c15fa34d86b5f6e904588d7a86e59a73bbaa72e1b96"
+    },
+    {
+      "source": "/data1/byj/ljx/icl011_table_replay_20261222/assets/localized/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/onion/object.usdc",
+      "original_sha256": "c3b63c1ca02d805847a2909232fb3fa819cd2eace52c370bf0a284fbc92984dd",
+      "path": "assets/hard_000/ad45c4cf67c1e856/object.usdc",
+      "sha256": "be333703ed7b7d1efad7e5d01370b253a2721c16d4bc11ee895749088db73d10"
+    },
+    {
+      "source": "/data1/byj/ljx/icl011_table_replay_20261222/assets/localized/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/screw/object.usdc",
+      "original_sha256": "5ddaff431e53f375222b66bd0d86ba38596748ec0a742a004ae8d08a196e2a1d",
+      "path": "assets/hard_000/ffd71f1305078bbd/object.usdc",
+      "sha256": "342f012da7c0b743be6af3ddb51b5ae64d96aebdab9bf84c0418d3a227ba03a6"
+    },
+    {
+      "source": "/data1/byj/ljx/icl011_table_replay_20261222/assets/localized_repairs/faithful_candidates/headphones/8715ecc48205c25f_76d86b31b0a32647f1d24b4322d0c0b0.jpg",
+      "original_sha256": "8715ecc48205c25f1c1380c5c7441bc56760c007ca145df4262b7fc489d5c2fa",
+      "path": "assets/hard_000/5b760615e40e9b91/8715ecc48205c25f_76d86b31b0a32647f1d24b4322d0c0b0.jpg",
+      "sha256": "8715ecc48205c25f1c1380c5c7441bc56760c007ca145df4262b7fc489d5c2fa"
+    },
+    {
+      "source": "/data1/byj/ljx/icl011_table_replay_20261222/assets/localized_repairs/faithful_candidates/headphones/fcdefbcbb6459277_Leather002_2K_Normal.jpg",
+      "original_sha256": "fcdefbcbb64592777cb07faedc21d4255c0d68667845af4211fde50bced3e7df",
+      "path": "assets/hard_000/fde6e53056a10b60/fcdefbcbb6459277_Leather002_2K_Normal.jpg",
+      "sha256": "fcdefbcbb64592777cb07faedc21d4255c0d68667845af4211fde50bced3e7df"
+    },
+    {
+      "source": "/data1/byj/ljx/icl011_table_replay_20261222/assets/localized_repairs/faithful_candidates/headphones/c40df20f77f0aa41_Leather002_2K_Color.jpg",
+      "original_sha256": "c40df20f77f0aa41c184222bc0ee75410c65a383b46a88a1232f6602cb0dfba0",
+      "path": "assets/hard_000/5744cc0b9f846df7/c40df20f77f0aa41_Leather002_2K_Color.jpg",
+      "sha256": "c40df20f77f0aa41c184222bc0ee75410c65a383b46a88a1232f6602cb0dfba0"
+    },
+    {
+      "source": "/data1/byj/ljx/icl011_table_replay_20261222/assets/localized_repairs/faithful_candidates/headphones/1d819e8263f4fe55_Fabric031_2K_Normal.jpg",
+      "original_sha256": "1d819e8263f4fe556fa7c5c9422bcfbf64359651b4a942034264af7d6d43d90b",
+      "path": "assets/hard_000/1376d10f62f7f8b5/1d819e8263f4fe55_Fabric031_2K_Normal.jpg",
+      "sha256": "1d819e8263f4fe556fa7c5c9422bcfbf64359651b4a942034264af7d6d43d90b"
+    },
+    {
+      "source": "/data1/byj/ljx/icl011_table_replay_20261222/assets/localized_repairs/faithful_candidates/headphones/f6a74bf06ac5df87_Fabric031_2K_Color.jpg",
+      "original_sha256": "f6a74bf06ac5df874be4737968f17284a78b9b642ece341c1de99e2f12b1822a",
+      "path": "assets/hard_000/f715111333275484/f6a74bf06ac5df87_Fabric031_2K_Color.jpg",
+      "sha256": "f6a74bf06ac5df874be4737968f17284a78b9b642ece341c1de99e2f12b1822a"
+    },
+    {
+      "source": "/data1/byj/ljx/icl011_table_replay_20261222/assets/localized_repairs/shaders/core/mdl/gltf/pbr.mdl",
+      "original_sha256": "2c7c14d7bbf7cacea990f90e8ecc92700d8a7fe9805e44970096796e2be88b78",
+      "path": "assets/hard_000/70c5489aa8243d11/pbr.mdl",
+      "sha256": "2c7c14d7bbf7cacea990f90e8ecc92700d8a7fe9805e44970096796e2be88b78"
+    },
+    {
+      "source": "/data1/byj/ljx/icl011_table_replay_20261222/assets/localized_repairs/faithful_candidates/headphones/source.usdc",
+      "original_sha256": "733a120ddb738e73142456233ce08a4a2e61e3dd667758a132b4340ded804f02",
+      "path": "assets/hard_000/a81ff24ac6ed8289/source.usdc",
+      "sha256": "b28d02f29bf14c1c4510511daf07afd264a8eb8b340a929e47980ece165575d3"
+    },
+    {
+      "source": "/data1/byj/ljx/icl011_table_replay_20261222/assets/localized_repairs/faithful_candidates/headphones/object.usdc",
+      "original_sha256": "3422f843e374cacfdf3a1395aa08f7d74e7585502b7f20213c76bcb2027e2757",
+      "path": "assets/hard_000/0a4bf7e6e445e522/object.usdc",
+      "sha256": "30669290e80f5afb5f94971a4caae4d5d6f0617c91e0617d950cdb249b9267e9"
+    },
+    {
+      "source": "/data1/byj/ljx/icl011_table_replay_20261222/assets/localized_repairs/models/headphones/variants/pose_00/object.usdc",
+      "original_sha256": "a02bc2efb5b58b08d3d6a63d84aec8c33ab1f3fd13b364fef38e675b391100f4",
+      "path": "assets/hard_000/d4166d4f4bea9a34/object.usdc",
+      "sha256": "64a4785b866393100f9092fa20e88738ff5f37575a7698123f58a240703512ce"
+    },
+    {
+      "source": "/data1/byj/ljx/icl011_table_replay_20261222/assets/localized_repairs/faithful_candidates/eraser/2bb19d55697a05c8_scan.jpg",
+      "original_sha256": "2bb19d55697a05c8a34e01b328bc2331b4b55525c6f94428ccbd899236b0f950",
+      "path": "assets/hard_000/41677655455d8929/2bb19d55697a05c8_scan.jpg",
+      "sha256": "2bb19d55697a05c8a34e01b328bc2331b4b55525c6f94428ccbd899236b0f950"
+    },
+    {
+      "source": "/data1/byj/ljx/icl011_table_replay_20261222/assets/localized_repairs/faithful_candidates/eraser/source.usdc",
+      "original_sha256": "c6cc8314f115d4895cd0d956fd663aa03b7b6abf4a30386dc03cd4008a54df2f",
+      "path": "assets/hard_000/1da38f7c1b399574/source.usdc",
+      "sha256": "d1ed89a3826970a29ef549de71b9ed58a71c1a5c06d95a2d88666565986364bb"
+    },
+    {
+      "source": "/data1/byj/ljx/icl011_table_replay_20261222/assets/localized_repairs/faithful_candidates/eraser/object.usdc",
+      "original_sha256": "766e0f7a690c943442dc6a638828bdff0b460114ad0b3506987556b368d04f6b",
+      "path": "assets/hard_000/e15ab2706d410147/object.usdc",
+      "sha256": "6b065297b454992847f08ec7da4f88fe6816344911aa48c2b92bd32a9028dbf0"
+    },
+    {
+      "source": "/data1/byj/ljx/icl011_table_replay_20261222/assets/localized_repairs/models/eraser/variants/pose_00/object.usdc",
+      "original_sha256": "60140bbc28002fbe3a55cd95d24c7cdaf0cbcd526b84d03196558b0428eb2b1b",
+      "path": "assets/hard_000/294328728c6bef86/object.usdc",
+      "sha256": "31a8093c64ad6df7ce87821884693e5ef7d2252e91701fb53cdffbff192ba01d"
+    },
+    {
+      "source": "/data1/byj/franka_dependencies/RoboDojo/Assets/Background/brown_photostudio_02_4k.hdr",
+      "original_sha256": "368251c254a47dc7aaf532a515c0bd9ad3708ce5a3c5bb520b1628bcb9a37bc0",
+      "path": "assets/hard_000/c6a1d89bbb097ca5/brown_photostudio_02_4k.hdr",
+      "sha256": "368251c254a47dc7aaf532a515c0bd9ad3708ce5a3c5bb520b1628bcb9a37bc0"
+    },
+    {
+      "source": "/data1/byj/ljx/icl011_table_replay_20261222/inputs/hard/episode000/hard_scene_overrides.usda",
+      "original_sha256": "1e08b388913dde9554c6c9fa88f4ad8fc6df6119c74c51d5c0d71ba4c237c7f0",
+      "path": "assets/hard_000/7f7398bf14a42846/hard_scene_overrides.usda",
+      "sha256": "5443617f24e2704a1bc56dba8d64d79a45a86d0ffe81777c1d252db6ce211f7b"
+    }
+  ],
+  "source_hard_layer_sha256": "1e08b388913dde9554c6c9fa88f4ad8fc6df6119c74c51d5c0d71ba4c237c7f0"
+}

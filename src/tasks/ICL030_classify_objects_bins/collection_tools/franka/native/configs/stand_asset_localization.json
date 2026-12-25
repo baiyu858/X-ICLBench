@@ -1,0 +1,30 @@
+{
+  "time": 1795014197.94461,
+  "source": "/autodl-fs/data/kangning/franka_config/robot_assets/camera_stand/object.usd",
+  "source_sha256": "6c4b9ec4cd325f6e47d862b87e7dddbe9adc5e9a5aa0f04224c47d0f16a600a8",
+  "localized": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/ljx_successful_SylNEk/ICL014_fasten_screws/working/assets/shared/localized_hardware/camera_stand.usdc",
+  "localized_sha256": "5c76c2c352ce567c2cf3d9914160ef4b839e14b21480414aaccab9229d377801",
+  "bytes": 8090351,
+  "all_nonasset_attribute_sha256": "0d3b93a1e52e59a0dc79dfc4f82a6436d3e880516ff773c816dbfebc549abb61",
+  "geometry_transforms_material_parameters_unchanged": true,
+  "changes": [
+    {
+      "prim": "/root/base_br/rsd455/RSD455/Looks/Aluminum_Anodized/Shader",
+      "attribute": "info:mdl:sourceAsset",
+      "source": "https://omniverse-content-production.s3.us-west-2.amazonaws.com/Materials/2023_1/Base/Metals/Aluminum_Anodized.mdl",
+      "resolved": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/ljx_successful_SylNEk/ICL014_fasten_screws/working/assets/shared/http/omniverse-content-production.s3.us-west-2.amazonaws.com/Materials/2023_1/Base/Metals/Aluminum_Anodized.mdl"
+    },
+    {
+      "prim": "/root/base_br/rsd455/RSD455/Looks/Aluminum_Cast/Shader",
+      "attribute": "info:mdl:sourceAsset",
+      "source": "https://omniverse-content-production.s3.us-west-2.amazonaws.com/Materials/2023_1/Base/Metals/Aluminum_Cast.mdl",
+      "resolved": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/ljx_successful_SylNEk/ICL014_fasten_screws/working/assets/shared/http/omniverse-content-production.s3.us-west-2.amazonaws.com/Materials/2023_1/Base/Metals/Aluminum_Cast.mdl"
+    },
+    {
+      "prim": "/root/base_br/rsd455/RSD455/Looks/Plastic_ABS/Shader",
+      "attribute": "info:mdl:sourceAsset",
+      "source": "https://omniverse-content-production.s3.us-west-2.amazonaws.com/Materials/2023_1/Base/Plastics/Plastic_ABS.mdl",
+      "resolved": "/data0/kangning/workspace/franka_task_validation_20261217_r0qphb1f/ljx_successful_SylNEk/ICL014_fasten_screws/working/assets/shared/http/omniverse-content-production.s3.us-west-2.amazonaws.com/Materials/2023_1/Base/Plastics/Plastic_ABS.mdl"
+    }
+  ]
+}

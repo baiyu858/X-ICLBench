@@ -1,0 +1,71 @@
+{
+  "complete": true,
+  "resolved": [
+    {
+      "source": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/xylophone/object.usda",
+      "destination": "${XICLBENCH_TASK_ROOT}/assets/hard_000/3303119f24217844/object.usda",
+      "sha256": "84eb9a5616ee65d6bfcb1a186a1abfd6f7ff1023a14482539767ffd420f00165",
+      "original_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96"
+    },
+    {
+      "source": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/toaster/object.usda",
+      "destination": "${XICLBENCH_TASK_ROOT}/assets/hard_000/105e452251a96291/object.usda",
+      "sha256": "a8445bf18c3d2f66d3fcad5ebbd46ca9546a8439365c352a27dfd53d088752c3",
+      "original_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96"
+    },
+    {
+      "source": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/notebook/object.usda",
+      "destination": "${XICLBENCH_TASK_ROOT}/assets/hard_000/eeb643167bcb1d7a/object.usda",
+      "sha256": "d1decec7fa4230ac6f90081c2743a916f3f886d7c04a4297f1a6eaf3e440f36b",
+      "original_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96"
+    },
+    {
+      "source": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/tissue_box/object.usda",
+      "destination": "${XICLBENCH_TASK_ROOT}/assets/hard_000/5977b4faaca1a102/object.usda",
+      "sha256": "e800b88f8a7f84f436de40c07e8c2ff3b7737333a766baa45c007a817750724a",
+      "original_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96"
+    },
+    {
+      "source": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/plate_pale_green/object.usda",
+      "destination": "${XICLBENCH_TASK_ROOT}/assets/hard_000/99fa8385d9d6b518/object.usda",
+      "sha256": "c10ee404a122edec5e6b41f1afe2c10fd9704a1da730c9bd3cc2ce27fd956260",
+      "original_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96"
+    },
+    {
+      "source": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/phone/object.usda",
+      "destination": "${XICLBENCH_TASK_ROOT}/assets/hard_000/9eca14b5b1593921/object.usda",
+      "sha256": "1bcfd4c51d60c92c286582fd86610c8ecbfb31eba227fb9780c2950e546fa1ae",
+      "original_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96"
+    },
+    {
+      "source": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/pink_cup/object.usda",
+      "destination": "${XICLBENCH_TASK_ROOT}/assets/hard_000/a3f63ca750a0bd01/object.usda",
+      "sha256": "6bdaca90bf129f8497f63029b6eec625c38eb05a634c2f4d059f9fc4e7c060b7",
+      "original_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96"
+    },
+    {
+      "source": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/coaster/object.usda",
+      "destination": "${XICLBENCH_TASK_ROOT}/assets/hard_000/6d7870ecdea1b2c6/object.usda",
+      "sha256": "9a70a6a7cba209d4cf0fd0b4f40d24760e78a2cf9bdbb5f2c990df914a9fb57b",
+      "original_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96"
+    },
+    {
+      "source": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/socket/object.usda",
+      "destination": "${XICLBENCH_TASK_ROOT}/assets/hard_000/60b412ccb9225fc1/object.usda",
+      "sha256": "41a72d9f5b0b51f71c5ab4189bfce185773c2f51c4528f1c7c0cdfbcdee12527",
+      "original_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96"
+    },
+    {
+      "source": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/plug/object.usda",
+      "destination": "${XICLBENCH_TASK_ROOT}/assets/hard_000/864a0ea05bda87d6/object.usda",
+      "sha256": "01e7407daa18d3236133b04dcfb8ab65e4dcb19d04979779ddf651fbf07f6d18",
+      "original_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96"
+    },
+    {
+      "source": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/button_blue/object.usda",
+      "destination": "${XICLBENCH_TASK_ROOT}/assets/hard_000/2894b10831d00378/object.usda",
+      "sha256": "fdee815a4bce4d8dc38a6f905e5eaa77f49361a5609b894421b6af73c717db47",
+      "original_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96"
+    }
+  ]
+}

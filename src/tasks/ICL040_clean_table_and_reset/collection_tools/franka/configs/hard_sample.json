@@ -1,0 +1,891 @@
+{
+  "task": "ICL040_clean_table_and_reset",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "rows": [
+    {
+      "case_id": 0,
+      "source_episode": "public_franka_hard/episode000",
+      "scene": {
+        "task": "ICL040_clean_table_and_reset",
+        "seed": 4000,
+        "instruction": "Group the two colored call buttons at upper left, the four wooden blocks at middle left, the green pepper and yellow ribbed produce at lower right, and stack the pale blue and green dishes at upper right. Grasp the flexible blue cloth, wipe the cleared center for three complete back-and-forth cycles, return the cloth, and return both arms home.",
+        "objects": [
+          {
+            "name": "produce_green",
+            "category": "produce",
+            "arm": "right",
+            "initial": [
+              0.45318419568422635,
+              0.17456566463460674,
+              0.8
+            ],
+            "goal_xy": [
+              0.4,
+              -0.16
+            ],
+            "usd": "assets/robodojo/Object/RoboDojo/Rigid/pepper/00001/object.usdz",
+            "scale": [
+              1.45,
+              1.45,
+              1.45
+            ],
+            "mass_kg": 0.08,
+            "grasp_height_fraction": 0.67
+          },
+          {
+            "name": "plate_bottom",
+            "category": "plates",
+            "arm": "right",
+            "initial": [
+              0.20552623459788588,
+              0.2275947449298139,
+              0.8
+            ],
+            "goal_xy": [
+              0.35,
+              0.23
+            ],
+            "usd": "assets/robodojo/Object/RoboDojo/Rigid/plate/00002/object.usdz",
+            "scale": [
+              1.54,
+              1.54,
+              1.54
+            ],
+            "mass_kg": 0.08,
+            "color_rgb": [
+              0.65,
+              0.82,
+              0.61
+            ],
+            "lift_height_m": 0.11
+          },
+          {
+            "name": "plate_top",
+            "category": "plates",
+            "arm": "right",
+            "initial": [
+              0.3756731292645302,
+              0.0027357824574343785,
+              0.8
+            ],
+            "goal_xy": [
+              0.35,
+              0.23
+            ],
+            "usd": "assets/robodojo/Object/RoboDojo/Rigid/plate/00002/object.usdz",
+            "scale": [
+              1.54,
+              1.54,
+              1.54
+            ],
+            "mass_kg": 0.08,
+            "color_rgb": [
+              0.49,
+              0.73,
+              0.85
+            ],
+            "lift_height_m": 0.11
+          },
+          {
+            "name": "produce_yellow",
+            "category": "produce",
+            "arm": "right",
+            "initial": [
+              0.10025430918422831,
+              0.0506710528207441,
+              0.8
+            ],
+            "goal_xy": [
+              0.47,
+              -0.03
+            ],
+            "usd": "assets/human_reference/yellow_ribbed_produce.usda",
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "mass_kg": 0.08,
+            "grasp_height_fraction": 0.67,
+            "grasp_position_tolerance_m": 0.006,
+            "grasp_bounds_mode": "mesh"
+          },
+          {
+            "name": "round_blue",
+            "category": "round",
+            "arm": "left",
+            "initial": [
+              -0.3579266184263226,
+              0.19362223176552076,
+              0.8
+            ],
+            "goal_xy": [
+              -0.39,
+              0.23
+            ],
+            "usd": "assets/human_reference/call_button_blue.usda",
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "mass_kg": 0.08,
+            "grasp_xy_mode": "center",
+            "grasp_height_fraction": 0.64
+          },
+          {
+            "name": "round_green",
+            "category": "round",
+            "arm": "left",
+            "initial": [
+              -0.14818040614681346,
+              0.22655000902101494,
+              0.8
+            ],
+            "goal_xy": [
+              -0.22,
+              0.23
+            ],
+            "usd": "assets/human_reference/call_button_green.usda",
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "mass_kg": 0.08,
+            "grasp_xy_mode": "center",
+            "grasp_height_fraction": 0.64
+          },
+          {
+            "name": "block_red_1",
+            "category": "blocks",
+            "arm": "left",
+            "initial": [
+              -0.36733269922252726,
+              0.027056319838791757,
+              0.8
+            ],
+            "goal_xy": [
+              -0.4,
+              0.0
+            ],
+            "usd": "assets/human_reference/red_cube.usda",
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "mass_kg": 0.08
+          },
+          {
+            "name": "block_red_2",
+            "category": "blocks",
+            "arm": "left",
+            "initial": [
+              -0.14744373315541634,
+              -0.00742304657696961,
+              0.8
+            ],
+            "goal_xy": [
+              -0.28,
+              0.0
+            ],
+            "usd": "assets/human_reference/red_cube.usda",
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "mass_kg": 0.08
+          },
+          {
+            "name": "block_green",
+            "category": "blocks",
+            "arm": "left",
+            "initial": [
+              -0.3573733652352463,
+              -0.19416538183494714,
+              0.8
+            ],
+            "goal_xy": [
+              -0.4,
+              -0.12
+            ],
+            "usd": "assets/human_reference/green_oblong.usda",
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "mass_kg": 0.08
+          },
+          {
+            "name": "block_blue",
+            "category": "blocks",
+            "arm": "left",
+            "initial": [
+              -0.15813435777661378,
+              -0.239614708034832,
+              0.8
+            ],
+            "goal_xy": [
+              -0.28,
+              -0.12
+            ],
+            "usd": "assets/human_reference/blue_arch.usda",
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "mass_kg": 0.08
+          },
+          {
+            "name": "sponge",
+            "category": "cloth",
+            "initial": [
+              0.18,
+              -0.12,
+              0.8
+            ],
+            "goal_xy": [
+              0.18,
+              -0.12
+            ],
+            "arm": "right",
+            "usd": "assets/sponge_blue.usda",
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "mass_kg": 0.05
+          }
+        ],
+        "target_regions": {},
+        "table": {
+          "width_m": 1.7,
+          "depth_m": 1.4,
+          "thickness_m": 0.05,
+          "center_m": [
+            0.0,
+            -0.1,
+            0.74
+          ],
+          "surface_z_m": 0.765
+        },
+        "wipe": {
+          "bounds_xy": [
+            -0.08,
+            -0.17,
+            0.1,
+            0.18
+          ],
+          "tool_width_m": 0.18,
+          "lane_spacing_m": 0.09,
+          "minimum_coverage": 0.95,
+          "contact_tolerance_m": 0.003,
+          "tool_extent_xy_m": [
+            0.18,
+            0.1
+          ],
+          "passes": 6,
+          "pressed_contact": {
+            "tcp_height_above_table_m": 0.014,
+            "minimum_tcp_height_m": 0.012,
+            "contact_band_m": 0.004,
+            "minimum_contact_fraction": 0.2,
+            "settle_at_turn_s": 0.35,
+            "slack_adjustment_m": 0.0,
+            "contact_measurement": "projected_lower_surface",
+            "contact_grid_cell_m": 0.005
+          },
+          "round_trips": 3,
+          "collapse_duplicate_waypoints": true
+        },
+        "hard_randomization": {
+          "table_style": "blue",
+          "lighting": {
+            "name": "t20_photostudio",
+            "type": "dome",
+            "intensity": 1000.0,
+            "texture": "Background/brown_photostudio_02_4k.hdr",
+            "color_rgb": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          "frozen_scene": {
+            "policy_version": "shared_hard_scene_v5_icl053_room_lighting",
+            "seed": 4000,
+            "split": "hard",
+            "status": "planned",
+            "config": {
+              "table_styles": [
+                "blue"
+              ],
+              "light_intensity_scale": [
+                1.0,
+                1.0
+              ],
+              "light_exposure_ev": [
+                0.0,
+                0.0
+              ],
+              "light_rotation_jitter_deg": 0.0,
+              "distractor_count": [
+                5,
+                5
+              ],
+              "distractor_scale": [
+                0.8,
+                1.2
+              ],
+              "distractor_tags": [],
+              "distractor_asset_ids": [
+                "mango",
+                "potato",
+                "mandarin",
+                "pear",
+                "peach",
+                "green_pepper",
+                "coaster",
+                "onion",
+                "tape_roll",
+                "starfruit"
+              ],
+              "clutter_split": "",
+              "clutter_pool_sha256": "",
+              "clearance_m": 0.04,
+              "max_placement_attempts": 300,
+              "catalog_path": "/data0/kangning/shared_runtime/distractors_material_v2/curated_catalog.json"
+            },
+            "table": {
+              "policy": "distinct_table_styles_v1",
+              "seed": 4000,
+              "style": "blue",
+              "kind": "solid",
+              "base_color_rgb": [
+                0.37254901960784315,
+                0.7529411764705882,
+                0.8941176470588236
+              ],
+              "texture_seed": 1139710798,
+              "grain_direction": 0,
+              "roughness": 0.78,
+              "texture_file": null,
+              "physics_modified": false
+            },
+            "lighting": [
+              {
+                "prim_path": "/World/SharedHardICL053Light",
+                "type": "dome",
+                "policy_version": "icl053_dome1000_preserve_room_v3",
+                "intensity": 1000.0,
+                "exposure_ev": 0.0,
+                "texture": "Background/brown_photostudio_02_4k.hdr",
+                "color_name": "green",
+                "color_rgb": [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              }
+            ],
+            "lighting_profile": "icl053_dome1000_preserve_room_v3",
+            "lighting_generalization": {
+              "episode_index": 0,
+              "enabled": true,
+              "color_name": "green",
+              "color_rgb": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "batch_seed": 4000,
+              "policy_version": "hard75_rgb_half_v1",
+              "schedule_sha256": "73ce9252c0ca5c37027d576a0ee2b0d6ba89efa0f6543b27886114322dbcc951"
+            },
+            "distractors": [
+              {
+                "asset": {
+                  "id": "peach",
+                  "label_zh": "\u6843\u5b50",
+                  "kind": "usd",
+                  "path": "models/peach/object.usdc",
+                  "size_m": [
+                    0.065,
+                    0.065,
+                    0.060000000859682406
+                  ],
+                  "pivot": "bottom_center",
+                  "up_axis": "Z",
+                  "meters_per_unit": 1,
+                  "sha256": "bf42920aa8d47f2efd2a2ec069ef9a98c3d238ed70b93a731db993d9686c3c2f",
+                  "dependencies": {
+                    "models/peach/texture_000.png": "329959a8a54589be867efa6ad912f7338ccbf729f43dba8eff4f3c5cc0888c31"
+                  },
+                  "tags": [
+                    "train",
+                    "curated",
+                    "peach"
+                  ],
+                  "provenance": {
+                    "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/peach/object.usda",
+                    "source_sha256": "be0dfe58e090c856e9218d939683837e7b6ca4c30b216fe957b8fb0bfbe25505",
+                    "import_method": "visual_mesh_default_pose",
+                    "color_override": null,
+                    "source_note": "Existing repository procedural semantic mesh",
+                    "recipe_sha256": "29b742a0524e45c8fb1157115a6b7cbf9f05436610dddfe2907c7a9286f191d1"
+                  },
+                  "resolved_path": "${XICLBENCH_TASK_ROOT}/assets/hard_context/models/peach/object.usdc",
+                  "catalog_directory": "${XICLBENCH_TASK_ROOT}/assets/hard_context"
+                },
+                "scale": 1.0011883941332407,
+                "size_m": [
+                  0.06507724561866064,
+                  0.06507724561866064,
+                  0.06007130450869849
+                ],
+                "position_xyz_m": [
+                  -0.6561485097849197,
+                  0.24091512392731473,
+                  0.765
+                ],
+                "yaw_deg": 79.0451098261371,
+                "footprint_radius_m": 0.04601656167789748,
+                "prim_path": "/World/SharedHardDistractors/item_000"
+              },
+              {
+                "asset": {
+                  "id": "potato",
+                  "label_zh": "\u571f\u8c46",
+                  "kind": "usd",
+                  "path": "models/potato/object.usdc",
+                  "size_m": [
+                    0.09,
+                    0.0627857540386565,
+                    0.05807867187476964
+                  ],
+                  "pivot": "bottom_center",
+                  "up_axis": "Z",
+                  "meters_per_unit": 1,
+                  "sha256": "e7010faec9be91bc3d2f849cf1d466c8bc9168d089beb277acdb348ae0b84cf5",
+                  "dependencies": {
+                    "models/potato/texture_000.png": "9b74d94f9fddb1f2860e7987828ed98fbbf8f14f87c7664fd9571819230860e9"
+                  },
+                  "tags": [
+                    "train",
+                    "curated",
+                    "potato"
+                  ],
+                  "provenance": {
+                    "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/069_vagetable/visual/base0.glb",
+                    "source_sha256": "9c89039d7b5e060a76a6a029797c4b97a4f2518ecd3324d3a6c838218e07ab35",
+                    "import_method": "visual_mesh_default_pose",
+                    "color_override": null,
+                    "source_note": "existing repository asset",
+                    "recipe_sha256": "4e3151e862ea62a1310d0d0fc634952dfbc49139ce7d9cdd616afb245330e3fb"
+                  },
+                  "resolved_path": "${XICLBENCH_TASK_ROOT}/assets/hard_context/models/potato/object.usdc",
+                  "catalog_directory": "${XICLBENCH_TASK_ROOT}/assets/hard_context"
+                },
+                "scale": 0.8162856876106627,
+                "size_m": [
+                  0.07346571188495964,
+                  0.05125111240759866,
+                  0.04740878860681039
+                ],
+                "position_xyz_m": [
+                  0.29192934671752324,
+                  0.4680297296530179,
+                  0.765
+                ],
+                "yaw_deg": 156.51601073542935,
+                "footprint_radius_m": 0.0447880769451542,
+                "prim_path": "/World/SharedHardDistractors/item_001"
+              },
+              {
+                "asset": {
+                  "id": "pear",
+                  "label_zh": "\u68a8",
+                  "kind": "usd",
+                  "path": "models/pear/object.usdc",
+                  "size_m": [
+                    0.05878912569896689,
+                    0.05817403483131475,
+                    0.09000000000000001
+                  ],
+                  "pivot": "bottom_center",
+                  "up_axis": "Z",
+                  "meters_per_unit": 1,
+                  "sha256": "38e396360ddc90d96b07a047826006667e7742b704510fa63f4ccf9f11d59f09",
+                  "dependencies": {
+                    "models/pear/texture_000.png": "a7ae7328cd4e67bd5eb0c8eff9f3bd80b7bbfeb98bee140add2eb9424643f5ae"
+                  },
+                  "tags": [
+                    "train",
+                    "curated",
+                    "pear"
+                  ],
+                  "provenance": {
+                    "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/ego2sim_fruit_pear/00000/object.usd",
+                    "source_sha256": "2fedd73e195c6e0e2aaf2018403138b3b3481f4f9d7de3514b252f3b057fa156",
+                    "import_method": "visual_mesh_default_pose",
+                    "color_override": null,
+                    "source_note": "existing repository asset",
+                    "recipe_sha256": "70209a30d075e15c2dbc495bdea18e83ce5e4d31b0503d01638aef12344ac20b"
+                  },
+                  "resolved_path": "${XICLBENCH_TASK_ROOT}/assets/hard_context/models/pear/object.usdc",
+                  "catalog_directory": "${XICLBENCH_TASK_ROOT}/assets/hard_context"
+                },
+                "scale": 0.9504639193762833,
+                "size_m": [
+                  0.05587694282854505,
+                  0.05529232115170384,
+                  0.08554175274386551
+                ],
+                "position_xyz_m": [
+                  0.688365982458401,
+                  -0.5836109455340476,
+                  0.765
+                ],
+                "yaw_deg": 70.49422219918029,
+                "footprint_radius_m": 0.03930481369440532,
+                "prim_path": "/World/SharedHardDistractors/item_002"
+              },
+              {
+                "asset": {
+                  "id": "starfruit",
+                  "label_zh": "\u6768\u6843",
+                  "kind": "usd",
+                  "path": "models/starfruit/object.usdc",
+                  "size_m": [
+                    0.09,
+                    0.054999997516473234,
+                    0.049999998758236616
+                  ],
+                  "pivot": "bottom_center",
+                  "up_axis": "Z",
+                  "meters_per_unit": 1,
+                  "sha256": "8663374445c9e30da4f4f65bac8b5c9d6bd0a105ac14fa057a575fc1576949e8",
+                  "dependencies": {},
+                  "tags": [
+                    "train",
+                    "curated",
+                    "starfruit"
+                  ],
+                  "provenance": {
+                    "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/yellow_ridged_fruit/object.usda",
+                    "source_sha256": "ece5baf8898f299416158eb39aa6c93bf66da0e744d6cdd03bc992114688614b",
+                    "import_method": "visual_mesh_default_pose",
+                    "color_override": null,
+                    "source_note": "Existing repository procedural semantic mesh",
+                    "recipe_sha256": "b2bd52df78a8cd823c73f66fa4fca73e4cdaef56bbd76bdedb922a88c3b0142c"
+                  },
+                  "resolved_path": "${XICLBENCH_TASK_ROOT}/assets/hard_context/models/starfruit/object.usdc",
+                  "catalog_directory": "${XICLBENCH_TASK_ROOT}/assets/hard_context"
+                },
+                "scale": 0.8603936737543931,
+                "size_m": [
+                  0.07743543063789537,
+                  0.0473216499196809,
+                  0.0430196826193143
+                ],
+                "position_xyz_m": [
+                  0.7103627078245034,
+                  0.006080768463886388,
+                  0.765
+                ],
+                "yaw_deg": -38.07767879474059,
+                "footprint_radius_m": 0.045375060521163885,
+                "prim_path": "/World/SharedHardDistractors/item_003"
+              },
+              {
+                "asset": {
+                  "id": "green_pepper",
+                  "label_zh": "\u9752\u6912",
+                  "kind": "usd",
+                  "path": "models/green_pepper/object.usdc",
+                  "size_m": [
+                    0.075,
+                    0.075,
+                    0.075
+                  ],
+                  "pivot": "bottom_center",
+                  "up_axis": "Z",
+                  "meters_per_unit": 1,
+                  "sha256": "419060bbe0ae9e733dd74d0543aa81b33f3d14ae79379a716ef32a3d5707cf34",
+                  "dependencies": {
+                    "models/green_pepper/texture_000.png": "a2c5867d6284d6fe8719b22b11350c69351359b5bfa70f9db7df3e236b4b6bd9"
+                  },
+                  "tags": [
+                    "train",
+                    "curated",
+                    "green_pepper"
+                  ],
+                  "provenance": {
+                    "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/green_bell_pepper/object.usda",
+                    "source_sha256": "1973b00c271b49895a03b6df38c8e0ea77a3c5219874664890f9ad8a8f60bf4f",
+                    "import_method": "visual_mesh_default_pose",
+                    "color_override": null,
+                    "source_note": "Existing repository procedural semantic mesh",
+                    "recipe_sha256": "8c304ae769a06be434f39ade0168f9143ae360c30df8d2f1ad8758cc58643ca4"
+                  },
+                  "resolved_path": "${XICLBENCH_TASK_ROOT}/assets/hard_context/models/green_pepper/object.usdc",
+                  "catalog_directory": "${XICLBENCH_TASK_ROOT}/assets/hard_context"
+                },
+                "scale": 1.0332726258541378,
+                "size_m": [
+                  0.07749544693906034,
+                  0.07749544693906034,
+                  0.07749544693906034
+                ],
+                "position_xyz_m": [
+                  0.7320281045954534,
+                  0.17423321375980705,
+                  0.765
+                ],
+                "yaw_deg": 94.62273711585101,
+                "footprint_radius_m": 0.05479755604169184,
+                "prim_path": "/World/SharedHardDistractors/item_004"
+              }
+            ],
+            "catalog": {
+              "path": "/data0/kangning/shared_runtime/distractors_material_v2/curated_catalog.json",
+              "sha256": "fc3e1f49e7a621fadd5f22c274c441a989155583fea89e08d860b3dbb9d8e795",
+              "schema_version": 1
+            },
+            "placement": {
+              "table_bounds_xy": [
+                -0.85,
+                -0.8,
+                0.85,
+                0.6
+              ],
+              "tabletop_z": 0.765,
+              "protected_regions": [
+                [
+                  -0.57,
+                  -0.65,
+                  0.57,
+                  0.38
+                ]
+              ]
+            },
+            "perturbations": [
+              "table_appearance",
+              "visual_distractors",
+              "rgb_lighting"
+            ],
+            "distractor_physics": "visual_only_no_collisions",
+            "capture_contract": "shared five RGB + joint/ee_pose/ee_delta + uint16-mm depth Parquet",
+            "plan_sha256": "534c0ecac551c7818756ff82565d17dd1f308c4acfda507ad93ae9d084f9fb0e"
+          },
+          "source": "Public Hard sampler applied to the accepted Franka task scene"
+        },
+        "reference": "/nas/ouziyi/datasets/ICL040_clean_table_and_reset_clean/clean/clean/session_028/head/chunk_000.mp4",
+        "size_revision": "human_reference_full_10_rigid_plus_folded_cloth",
+        "size_policy": {
+          "note": "Native proxy dishes about 20 cm diameter; other proxies about human-object scale; dimensions require pilot review"
+        },
+        "motion": {
+          "travel_gain": 4.4,
+          "travel_joint_step_rad": 0.18,
+          "travel_position_step_m": 0.075,
+          "precision_distance_m": 0.06,
+          "precision_gain": 2.8,
+          "precision_joint_step_rad": 0.1,
+          "precision_position_step_m": 0.04,
+          "home_interpolation_s": 1.25,
+          "skip_home_between_same_arm_objects": true,
+          "backend": "curobo",
+          "curobo_time_scale": 1.0,
+          "single_target_near_offset_m": 0.04,
+          "self_collision_buffer_overrides_m": {
+            "panda_link1": 0.035
+          },
+          "approach_height_m": 0.11,
+          "transfer_clearance_m": 0.16,
+          "retreat_height_m": 0.1,
+          "placement_settle_s": 0.034,
+          "contact_slow_distance_m": 0.025,
+          "gripper_ramp_s": 0.16,
+          "pregrasp_settle_s": 0.034,
+          "lift_height_m": 0.1,
+          "speed_revision": "clean_under60_candidate_v1",
+          "wipe_gain_scale": 1.0,
+          "carried_bowl_time_scale": 1.1,
+          "bowl_contact_gain_scale": 1.0,
+          "bowl_contact_joint_step_rad": 0.055,
+          "keep_arm_between_consecutive_objects": true,
+          "bowl_transfer_settle_s": 0.1,
+          "cloth_grasp_height_bias_m": 0.006,
+          "parallel_sorting": true,
+          "linear_wipe_tracking": true,
+          "wipe_reference_speed_m_s": 0.3,
+          "wipe_position_step_m": 0.012,
+          "wipe_joint_step_rad": 0.04,
+          "wipe_tracking_gain": 1.0,
+          "wipe_velocity_feedforward": true,
+          "wipe_max_joint_velocity_rad_s": 0.8,
+          "wipe_max_joint_acceleration_rad_s2": 3.0,
+          "target_video_seconds": 60.0,
+          "object_lift_height_m": 0.085,
+          "transfer_above_destination_m": 0.08,
+          "object_retreat_height_m": 0.1,
+          "skip_clearance_below_m": 0.005,
+          "gripper_minimum_settle_s": 0.067,
+          "delicate_pregrasp_settle_s": 0.067,
+          "delicate_placement_settle_s": 0.12,
+          "recorded_initial_hold_s": 0.1,
+          "skip_verified_open_gripper": true,
+          "overlap_open_with_approach": true,
+          "skip_right_home_before_cloth": true,
+          "final_stability_window_s": 1.0,
+          "final_settling_max_s": 6.0,
+          "cloth_retreat_position_tolerance_m": 0.02
+        },
+        "layout_revision": "clean75_reference_linked_fast_v1",
+        "source_scene": "scene_025_parallel_folded_wipe.json",
+        "wipe_tool_name": "sponge",
+        "preview_only": false,
+        "visual_revision": "human_reference_assets_cpu_candidate_v1",
+        "ordered_goal_clearance_m": 0.039,
+        "preflight_all_approaches": true,
+        "deformable_wipe_tool": {
+          "name": "sponge",
+          "layers": 4,
+          "grid_x": 41,
+          "grid_y": 81,
+          "grasp_mode": "contact_gated_attachment",
+          "release_mode": "remove_attachment",
+          "return_xy_bias_m": [
+            0.0,
+            0.0
+          ],
+          "release_lower_extra_m": 0.0,
+          "explicit_particle_anchors": true,
+          "kinematic_grasp_frame": true,
+          "local_particle_patch": true,
+          "return_center_feedback": true,
+          "balanced_grasp_layers": true,
+          "particle_damping": 0.2
+        },
+        "diagnostic_note": "Revalidate the previously rejected first layout with constant cloth damping and continuous final stability measurements; complete motion retained.",
+        "classification_groups": {
+          "plates": [
+            "plate_bottom",
+            "plate_top"
+          ],
+          "call_buttons": [
+            "round_blue",
+            "round_green"
+          ],
+          "blocks": [
+            "block_red_1",
+            "block_red_2",
+            "block_green",
+            "block_blue"
+          ],
+          "produce": [
+            "produce_green",
+            "produce_yellow"
+          ]
+        },
+        "initial_visibility_audit": true,
+        "initial_settle": {
+          "minimum_seconds": 1.0,
+          "maximum_seconds": 6.0,
+          "stable_window_seconds": 0.4
+        },
+        "stack_goal": {
+          "bottom": "plate_bottom",
+          "top": "plate_top",
+          "measured_plate_height_m": 0.054978000000000006,
+          "same_xy_tolerance_m": 0.025,
+          "minimum_center_gap_m": 0.0162,
+          "maximum_center_gap_m": 0.09,
+          "maximum_tilt_rad": 0.13962634015954636,
+          "calibration": "plate_shell_calibration.json; sampled maximum vertical shell thickness 0.01615458 m"
+        },
+        "plate_command_x_offset_m": {
+          "plate_bottom": -0.055,
+          "plate_top": -0.055
+        },
+        "human_reference": {
+          "session": "session_028",
+          "dataset": "/nas/ouziyi/datasets/ICL040_clean_table_and_reset_clean/clean/clean",
+          "video": "/nas/ouziyi/datasets/ICL040_clean_table_and_reset_clean/clean/clean/session_028/head/chunk_000.mp4",
+          "meta_sha256": "4f590f8d74a29879dca005c8021a544a7c25d0898dc6c84673b6e4f7a22f41cb",
+          "object_models": "../../human_reference/model_mapping.json",
+          "observed_human_table_color": "yellow",
+          "table_color_status": "Public clean beige only",
+          "layout_source": "reference-linked constrained Franka layout; not calibrated human 3D replay",
+          "layout_delta_blend": 1.0
+        },
+        "split": "hard",
+        "goal_order_note": "Pepper clears the dish goal first; dishes clear the yellow-produce goal next.",
+        "episode_id": 0,
+        "target_region_visuals": {},
+        "distractors": []
+      },
+      "assets": {
+        "produce_green": "assets/robodojo/Object/RoboDojo/Rigid/pepper/00001/object.usdz",
+        "plate_bottom": "assets/robodojo/Object/RoboDojo/Rigid/plate/00002/object.usdz",
+        "plate_top": "assets/robodojo/Object/RoboDojo/Rigid/plate/00002/object.usdz",
+        "produce_yellow": "assets/human_reference/yellow_ribbed_produce.usda",
+        "round_blue": "assets/human_reference/call_button_blue.usda",
+        "round_green": "assets/human_reference/call_button_green.usda",
+        "block_red_1": "assets/human_reference/red_cube.usda",
+        "block_red_2": "assets/human_reference/red_cube.usda",
+        "block_green": "assets/human_reference/green_oblong.usda",
+        "block_blue": "assets/human_reference/blue_arch.usda",
+        "sponge": "assets/sponge_blue.usda",
+        "context_peach_object.usdc": "assets/hard_context/models/peach/object.usdc",
+        "context_peach_texture_000.png": "assets/hard_context/models/peach/texture_000.png",
+        "context_peach_provenance.json": "assets/hard_context/models/peach/provenance.json",
+        "context_potato_object.usdc": "assets/hard_context/models/potato/object.usdc",
+        "context_potato_texture_000.png": "assets/hard_context/models/potato/texture_000.png",
+        "context_potato_provenance.json": "assets/hard_context/models/potato/provenance.json",
+        "context_pear_object.usdc": "assets/hard_context/models/pear/object.usdc",
+        "context_pear_texture_000.png": "assets/hard_context/models/pear/texture_000.png",
+        "context_pear_provenance.json": "assets/hard_context/models/pear/provenance.json",
+        "context_starfruit_object.usdc": "assets/hard_context/models/starfruit/object.usdc",
+        "context_starfruit_provenance.json": "assets/hard_context/models/starfruit/provenance.json",
+        "context_green_pepper_object.usdc": "assets/hard_context/models/green_pepper/object.usdc",
+        "context_green_pepper_texture_000.png": "assets/hard_context/models/green_pepper/texture_000.png",
+        "context_green_pepper_provenance.json": "assets/hard_context/models/green_pepper/provenance.json"
+      },
+      "asset_sha256": {
+        "produce_green": "56bf99e71201c9e56f013dd63452b990a58aacef27dac43bb66c722dfd6dfe8d",
+        "plate_bottom": "c63472e16a20fb12e856d89c4f92e33546677285124838766c6555f8abfbf473",
+        "plate_top": "c63472e16a20fb12e856d89c4f92e33546677285124838766c6555f8abfbf473",
+        "produce_yellow": "b415301982256a7fa509e0fd0a0ef749dae97aebfa9248212460946311e642fa",
+        "round_blue": "9421b646482d81b6f9cef152a2ced80380de4212aab4f370742bc18c2bad0d6b",
+        "round_green": "9bdbcdae804bb57a93b8819c09bfcc1049f11141f6be1932f40eb576be009e3a",
+        "block_red_1": "6e256dad29e462072db8b7dd6bed96a1f66b26c8127572a7d1e4366a63875bcf",
+        "block_red_2": "6e256dad29e462072db8b7dd6bed96a1f66b26c8127572a7d1e4366a63875bcf",
+        "block_green": "538edf0e6c3b0d9553ac0714f9055651b37cc3ba74173f8119afbdb158555fec",
+        "block_blue": "a22646d8eecd640dc2b703a8ccb0797ab000f3dbb58ab53130b0520e8c19d8bc",
+        "sponge": "88540822e0f25177f7eb80940466232fddcc48dc532176e4ab09e39049a7c066",
+        "context_peach_object.usdc": "bf42920aa8d47f2efd2a2ec069ef9a98c3d238ed70b93a731db993d9686c3c2f",
+        "context_peach_texture_000.png": "329959a8a54589be867efa6ad912f7338ccbf729f43dba8eff4f3c5cc0888c31",
+        "context_peach_provenance.json": "bb32de63e2c263a04d55540695f9aec091d12d894431041cd2eeffc97f2995c1",
+        "context_potato_object.usdc": "e7010faec9be91bc3d2f849cf1d466c8bc9168d089beb277acdb348ae0b84cf5",
+        "context_potato_texture_000.png": "9b74d94f9fddb1f2860e7987828ed98fbbf8f14f87c7664fd9571819230860e9",
+        "context_potato_provenance.json": "19ff357e842b83732ec8d0bb848ded3ea4290de37dc2f64331b185c0da114091",
+        "context_pear_object.usdc": "38e396360ddc90d96b07a047826006667e7742b704510fa63f4ccf9f11d59f09",
+        "context_pear_texture_000.png": "a7ae7328cd4e67bd5eb0c8eff9f3bd80b7bbfeb98bee140add2eb9424643f5ae",
+        "context_pear_provenance.json": "57d0faed3f987acd3d13baca7eb4ea256f24f87d2e33d40dbd7e06500ff06a05",
+        "context_starfruit_object.usdc": "8663374445c9e30da4f4f65bac8b5c9d6bd0a105ac14fa057a575fc1576949e8",
+        "context_starfruit_provenance.json": "210743bc3dd890f439352919711d3fe529190864ab367f98422336ec1f85fea3",
+        "context_green_pepper_object.usdc": "419060bbe0ae9e733dd74d0543aa81b33f3d14ae79379a716ef32a3d5707cf34",
+        "context_green_pepper_texture_000.png": "a2c5867d6284d6fe8719b22b11350c69351359b5bfa70f9db7df3e236b4b6bd9",
+        "context_green_pepper_provenance.json": "8e1635954d2042e987d1a224baf46448b6ef20e2577541989fad52a806b910a6"
+      },
+      "split": "hard"
+    }
+  ]
+}

@@ -1,0 +1,456 @@
+{
+  "task": "ICL053_put_object_cabinet",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "rows": [
+    {
+      "case_id": 0,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_001",
+      "assets": {}
+    },
+    {
+      "case_id": 1,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_002",
+      "assets": {}
+    },
+    {
+      "case_id": 2,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_003",
+      "assets": {}
+    },
+    {
+      "case_id": 3,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_004",
+      "assets": {}
+    },
+    {
+      "case_id": 4,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_005",
+      "assets": {}
+    },
+    {
+      "case_id": 5,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_006",
+      "assets": {}
+    },
+    {
+      "case_id": 6,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_007",
+      "assets": {}
+    },
+    {
+      "case_id": 7,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_008",
+      "assets": {}
+    },
+    {
+      "case_id": 8,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_009",
+      "assets": {}
+    },
+    {
+      "case_id": 9,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_010",
+      "assets": {}
+    },
+    {
+      "case_id": 10,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_011",
+      "assets": {}
+    },
+    {
+      "case_id": 11,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_012",
+      "assets": {}
+    },
+    {
+      "case_id": 12,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_013",
+      "assets": {}
+    },
+    {
+      "case_id": 13,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_014",
+      "assets": {}
+    },
+    {
+      "case_id": 14,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_015",
+      "assets": {}
+    },
+    {
+      "case_id": 15,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_016",
+      "assets": {}
+    },
+    {
+      "case_id": 16,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_017",
+      "assets": {}
+    },
+    {
+      "case_id": 17,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_018",
+      "assets": {}
+    },
+    {
+      "case_id": 18,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_019",
+      "assets": {}
+    },
+    {
+      "case_id": 19,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_020",
+      "assets": {}
+    },
+    {
+      "case_id": 20,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_021",
+      "assets": {}
+    },
+    {
+      "case_id": 21,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_022",
+      "assets": {}
+    },
+    {
+      "case_id": 22,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_023",
+      "assets": {}
+    },
+    {
+      "case_id": 23,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_024",
+      "assets": {}
+    },
+    {
+      "case_id": 24,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_025",
+      "assets": {}
+    },
+    {
+      "case_id": 25,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_026",
+      "assets": {}
+    },
+    {
+      "case_id": 26,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_027",
+      "assets": {}
+    },
+    {
+      "case_id": 27,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_028",
+      "assets": {}
+    },
+    {
+      "case_id": 28,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_029",
+      "assets": {}
+    },
+    {
+      "case_id": 29,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_030",
+      "assets": {}
+    },
+    {
+      "case_id": 30,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_031",
+      "assets": {}
+    },
+    {
+      "case_id": 31,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_032",
+      "assets": {}
+    },
+    {
+      "case_id": 32,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_033",
+      "assets": {}
+    },
+    {
+      "case_id": 33,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_034",
+      "assets": {}
+    },
+    {
+      "case_id": 34,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_035",
+      "assets": {}
+    },
+    {
+      "case_id": 35,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_036",
+      "assets": {}
+    },
+    {
+      "case_id": 36,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_037",
+      "assets": {}
+    },
+    {
+      "case_id": 37,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_038",
+      "assets": {}
+    },
+    {
+      "case_id": 38,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_039",
+      "assets": {}
+    },
+    {
+      "case_id": 39,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_040",
+      "assets": {}
+    },
+    {
+      "case_id": 40,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_041",
+      "assets": {}
+    },
+    {
+      "case_id": 41,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_042",
+      "assets": {}
+    },
+    {
+      "case_id": 42,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_043",
+      "assets": {}
+    },
+    {
+      "case_id": 43,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_044",
+      "assets": {}
+    },
+    {
+      "case_id": 44,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_045",
+      "assets": {}
+    },
+    {
+      "case_id": 45,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_046",
+      "assets": {}
+    },
+    {
+      "case_id": 46,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_047",
+      "assets": {}
+    },
+    {
+      "case_id": 47,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_048",
+      "assets": {}
+    },
+    {
+      "case_id": 48,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_049",
+      "assets": {}
+    },
+    {
+      "case_id": 49,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_050",
+      "assets": {}
+    },
+    {
+      "case_id": 50,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_051",
+      "assets": {}
+    },
+    {
+      "case_id": 51,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_052",
+      "assets": {}
+    },
+    {
+      "case_id": 52,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_053",
+      "assets": {}
+    },
+    {
+      "case_id": 53,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_054",
+      "assets": {}
+    },
+    {
+      "case_id": 54,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_055",
+      "assets": {}
+    },
+    {
+      "case_id": 55,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_056",
+      "assets": {}
+    },
+    {
+      "case_id": 56,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_057",
+      "assets": {}
+    },
+    {
+      "case_id": 57,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_058",
+      "assets": {}
+    },
+    {
+      "case_id": 58,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_059",
+      "assets": {}
+    },
+    {
+      "case_id": 59,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_060",
+      "assets": {}
+    },
+    {
+      "case_id": 60,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_061",
+      "assets": {}
+    },
+    {
+      "case_id": 61,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_062",
+      "assets": {}
+    },
+    {
+      "case_id": 62,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_063",
+      "assets": {}
+    },
+    {
+      "case_id": 63,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_064",
+      "assets": {}
+    },
+    {
+      "case_id": 64,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_065",
+      "assets": {}
+    },
+    {
+      "case_id": 65,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_066",
+      "assets": {}
+    },
+    {
+      "case_id": 66,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_067",
+      "assets": {}
+    },
+    {
+      "case_id": 67,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_068",
+      "assets": {}
+    },
+    {
+      "case_id": 68,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_069",
+      "assets": {}
+    },
+    {
+      "case_id": 69,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_070",
+      "assets": {}
+    },
+    {
+      "case_id": 70,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_071",
+      "assets": {}
+    },
+    {
+      "case_id": 71,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_072",
+      "assets": {}
+    },
+    {
+      "case_id": 72,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_073",
+      "assets": {}
+    },
+    {
+      "case_id": 73,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_074",
+      "assets": {}
+    },
+    {
+      "case_id": 74,
+      "split": "clean",
+      "source_episode": "clean/ICL053_episode_075",
+      "assets": {}
+    }
+  ]
+}

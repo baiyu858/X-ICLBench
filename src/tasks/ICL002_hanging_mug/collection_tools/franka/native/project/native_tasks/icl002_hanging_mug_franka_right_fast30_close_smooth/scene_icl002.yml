@@ -1,0 +1,483 @@
+version: 1
+robots:
+  type: dual_franka
+  arms:
+    left:
+      base_pos:
+      - 0.3
+      - -0.45
+      - 0.765
+      base_quat_wxyz:
+      - 0.7071067811865476
+      - 0
+      - 0
+      - 0.7071067811865476
+    right:
+      base_pos:
+      - -0.3
+      - -0.45
+      - 0.765
+      base_quat_wxyz:
+      - 0.7071067811865476
+      - 0
+      - 0
+      - 0.7071067811865476
+  tcp_offset_m: 0.0968
+  gripper_open_m: 0.04
+  gripper_close_m: -0.01
+  rest_joints:
+  - 0.0
+  - -0.785
+  - 0.0
+  - -2.356
+  - 0.0
+  - 1.571
+  - 0.785
+cameras:
+  fps: 25
+  head:
+    active: 0
+    presets:
+    - name: icl010_dual_franka_pilot
+      pos:
+      - 0
+      - -0.65
+      - 1.65
+      quat_wxyz:
+      - 0.9762960071
+      - 0.2164396139
+      - 0.0
+      - 0.0
+      resolution:
+      - 640
+      - 480
+      focal_length_mm: 16.0
+      horizontal_aperture_mm: 20.955
+      vertical_aperture_mm: 15.71625
+      clipping_range_m:
+      - 0.03
+      - 10.0
+      look_at:
+      - 0
+      - 0.02
+      - 0.8
+  wrist:
+    mount_link: panda_hand
+    pos:
+    - 0.07
+    - 0.0
+    - 0.03
+    resolution:
+    - 640
+    - 480
+    focal_length_mm: 13.0
+    horizontal_aperture_mm: 20.955
+    vertical_aperture_mm: 15.71625
+    clipping_range_m:
+    - 0.0001
+    - 10.0
+    quat_wxyz:
+    - 0.061628
+    - 0.704416
+    - 0.704416
+    - 0.061628
+table:
+  size:
+  - 1.4
+  - 0.8
+  - 0.05
+  center:
+  - 0
+  - 0.12
+  - 0.74
+environment:
+  room:
+    usd: Room/Simple_Room_nolight/simple_room_nolight.usd
+    default_pos:
+    - 0.0
+    - 0.0
+    - 0.0
+    default_ori:
+    - 1.0
+    - 0.0
+    - 0.0
+    - 0.0
+    scale:
+    - 0.5
+    - 0.5
+    - 0.5
+  ground:
+    env_spacing: 7.0
+    geometry: cube
+    thickness: 0.1
+    axis: Z
+    default_pos:
+    - 0.0
+    - 0.0
+    - 0.0
+    materials:
+      type: mdl
+      default: material_0564
+      random: false
+    physics_material:
+      static_friction: 1.0
+      dynamic_friction: 1.0
+      restitution: 0.0
+      friction_combine_mode: multiply
+      restitution_combine_mode: multiply
+      compliant_contact_stiffness: 0.0
+      compliant_contact_damping: 0.0
+lights:
+  active: 0
+  presets:
+  - name: t20_photostudio
+    type: dome
+    intensity: 1000.0
+    texture: Background/brown_photostudio_02_4k.hdr
+appearance:
+  defaults:
+    table_style: clean
+    table_seed: 0
+    cabinet_color: original
+  table_styles:
+  - name: clean
+    kind: clean
+    rgb:
+    - 0.352332
+    - 0.250585
+    - 0.149786
+  - name: ivory
+    kind: solid
+    rgb:
+    - 0.84
+    - 0.8
+    - 0.7
+  - name: walnut
+    kind: wood
+    rgb:
+    - 0.36
+    - 0.21
+    - 0.12
+  - name: slate_blue
+    kind: solid
+    rgb:
+    - 0.27
+    - 0.4
+    - 0.53
+  - name: maple
+    kind: wood
+    rgb:
+    - 0.83
+    - 0.67
+    - 0.43
+  - name: charcoal
+    kind: solid
+    rgb:
+    - 0.15
+    - 0.18
+    - 0.22
+  - name: mahogany
+    kind: wood
+    rgb:
+    - 0.52
+    - 0.23
+    - 0.14
+  - name: muted_teal
+    kind: solid
+    rgb:
+    - 0.22
+    - 0.47
+    - 0.46
+  - name: weathered_oak
+    kind: wood
+    rgb:
+    - 0.58
+    - 0.57
+    - 0.5
+  - name: clay
+    kind: solid
+    rgb:
+    - 0.65
+    - 0.43
+    - 0.32
+  - name: ebony
+    kind: wood
+    rgb:
+    - 0.22
+    - 0.15
+    - 0.1
+  - name: sand
+    kind: solid
+    rgb:
+    - 0.69
+    - 0.63
+    - 0.49
+  - name: golden_oak
+    kind: wood
+    rgb:
+    - 0.66
+    - 0.43
+    - 0.19
+  - name: red_white_check
+    kind: pattern
+    rgb:
+    - 0.87
+    - 0.5
+    - 0.5
+  - name: yellow_white_diamond
+    kind: pattern
+    rgb:
+    - 0.95
+    - 0.83
+    - 0.5
+  - name: red_white_diamond
+    kind: pattern
+    rgb:
+    - 0.84
+    - 0.22
+    - 0.25
+  - name: sage_white_woven
+    kind: pattern
+    rgb:
+    - 0.58
+    - 0.64
+    - 0.46
+  - name: yellow_white_woven
+    kind: pattern
+    rgb:
+    - 0.87
+    - 0.69
+    - 0.2
+  - name: beige
+    kind: solid
+    rgb:
+    - 0.9607843137254902
+    - 0.8117647058823529
+    - 0.4392156862745098
+  - name: purple
+    kind: solid
+    rgb:
+    - 0.611764705882353
+    - 0.47843137254901963
+    - 0.7607843137254902
+  - name: blue
+    kind: solid
+    rgb:
+    - 0.37254901960784315
+    - 0.7529411764705882
+    - 0.8941176470588236
+t04_motion:
+  post_open_retreat_m: 0.12
+  waypoint_step_m: 0.02
+  corridor_tolerance_m: 0.01
+  gripper_front_clearance_m: 0.02
+t04_layout_sampling:
+  right_block_x_m:
+  - 0.22
+  - 0.35
+  block_y_m:
+  - -0.3
+  - -0.17
+  center_band_m: 0.03
+  min_center_dx_m: 0.25
+  swept_x_clearance_m: 0.05
+objects:
+  mug0:
+    usd: /data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T02_hanging_mug/assets/t02_usd_bundle/assets/mug/00002/object.usdz
+    pos:
+    - 0.0721174795120703
+    - -0.173360136435419
+    - 0.7993
+    quat:
+    - 0.4406959018911868
+    - 0.0
+    - 0.0
+    - 0.8976564610452673
+    physics:
+      mass: 0.25
+      friction: 0.25
+      size:
+      - 0.10209891541261336
+      - 0.07649432756967196
+      - 0.069
+      type: rigid
+    category_idx: 2
+    visual:
+      color:
+      - 0.92
+      - 0.92
+      - 0.92
+  cup_holder:
+    usd: /data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T02_hanging_mug/assets/t02_usd_bundle/assets/cup_holder/00000/object.usdz
+    pos:
+    - -0.06710202268691046
+    - 0.04589601857607774
+    - 0.9394
+    quat:
+    - -0.20600088290652674
+    - 0.0
+    - 0.0
+    - 0.9785518055993415
+    physics:
+      size:
+      - 0.18089972714695587
+      - 0.1808998165831644
+      - 0.349
+      mass: 0.0
+      friction: 0.0
+      type: geometry
+    category_idx: 0
+    visual: {}
+task:
+  instruction: Pick up the mug and hang its handle on the highest designated hook.
+grasp:
+  pad_static_friction: 1.5
+  pad_dynamic_friction: 1.2
+  candidates:
+  - forward_m: 0.105
+    tcp_height_m: 0.0312
+  - forward_m: 0.11
+    tcp_height_m: 0.0302
+  - forward_m: 0.1
+    tcp_height_m: 0.0292
+  tcp_reference_m: 0.0968
+  lateral_offset_m_by_asset:
+    left: 0.005
+    right: -0.005
+motion:
+  backend: curobo
+  time_scale: 4.0
+  source: /data0/ouziyi/workspace/franka_validation_kn/custom_env/skills_lib.py
+  planner_collision_scope: native self/table only; inter-arm and carried-shoe collision
+    planning unvalidated
+  self_collision_buffer_overrides_m:
+    panda_link1: 0.035
+  place_tracking_tolerance_m: 0.003
+  rim_release_clearance_m: 0.008
+  placement_strategy: 'Low forefoot grasp: keep entire open-gripper collision model
+    above rim and release shoe into box under gravity'
+target_visual:
+  kind: filled
+  left_rgb:
+  - 0.95
+  - 0.025
+  - 0.38
+  right_rgb:
+  - 0.43
+  - 0.92
+  - 0.035
+  border: black_white_double
+  toe_marker: black_white_triangle
+workspace_policy:
+  table_front_y_m: -0.28
+  target_y_m: -0.02
+  full_lift_tcp_above_table_m: 0.17
+  carry_tcp_above_table_m: 0.18
+  retreat_tcp_above_table_m: 0.2
+  reason: Task locations adapted to common RoboTwin-style external bases; camera values
+    stay unchanged
+  source_y_m: -0.18
+layout_surface_z_m: 0.765
+camera_preview_candidates:
+- name: head_focal_19.0
+  pos:
+  - 0.0
+  - -0.5
+  - 1.6
+  look_at:
+  - 0.0
+  - 0.04
+  - 0.765
+  focal_length_mm: 19.0
+  arm_joint_radians:
+    left:
+    - -1.625291642393368
+    - -1.4508256475244008
+    - 0.12939793123648471
+    - -2.7138354047857627
+    - 0.12928436936677867
+    - 1.270513489100559
+    - 0.7407597944903386
+    right:
+    - 1.6252791510932851
+    - -1.4508241333589178
+    - -0.12939356774275157
+    - -2.713835749381367
+    - -0.12927969214038518
+    - 1.2705150450351985
+    - 0.8300260004149244
+  tcp_targets_world_m:
+    left:
+    - -0.17221900323800635
+    - -0.41225706518697613
+    - 1.1999999999348203
+    right:
+    - 0.17221900332798792
+    - -0.4122570652408634
+    - 1.1999999999880306
+  elbow_targets_world_m:
+    left:
+    - -0.6029062883229334
+    - -0.4228152761751923
+    - 1.2170420987926538
+    right:
+    - 0.602906461777919
+    - -0.42281942643694803
+    - 1.217042605121018
+  validation:
+    left:
+      position_error_m: 2.226597886325875e-05
+      orientation_error_rad: 0.00011692857708605932
+      self_table_audit: true
+    right:
+      position_error_m: 2.2266068845133e-05
+      orientation_error_rad: 0.00011692856548416143
+      self_table_audit: true
+  target_rotation_world:
+    left:
+    - - 0.9989957473489567
+      - 0.0446453463377693
+      - 0.0037801890270487562
+    - - 0.04466451534104948
+      - -0.9989887776080159
+      - -0.005148133894076273
+    - - 0.0035465261945644287
+      - 0.005311804177755925
+      - -0.9999796032361504
+    right:
+    - - -0.9989957473489567
+      - 0.0446453463377693
+      - -0.0037801890270487562
+    - - 0.04466451534104948
+      - 0.9989887776080159
+      - -0.005148133894076273
+    - - 0.0035465261945644287
+      - -0.005311804177755925
+      - -0.9999796032361504
+  initial_interarm_sphere_gap_m: 0.2555323169456808
+  elbow_mirror_error_m: 4.184629934085523e-06
+  previous_tcp_target_pixels:
+    left:
+    - 40
+    - 445
+    right:
+    - 600
+    - 445
+preview_box_fit: false
+source_layout: /data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T02_hanging_mug/assets/official_layouts/arx_x5/0/hang_mugs_24.json
+selection:
+  source_mug_label: mug2
+  target_hook_index: 5
+  grasp_supported_categories:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 6
+  - 7
+  - 8
+  - 9
+  task_scope: one selected mug on highest hook; not the upstream three-mug reward
+layout_adaptation: Mirror mug and rack across world X=0 for right-arm workspace; bases/cameras/table/stand
+  unchanged

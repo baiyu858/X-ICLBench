@@ -1,0 +1,1372 @@
+{
+  "task": "ICL035_fill_pen_holder",
+  "native_task": "fill_pen_holder",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "rows": [
+    {
+      "split": "hard",
+      "source_episode": "/nas/ouziyi/datasets/sim/ICL035_fill_pen_holder/hard/episode000",
+      "source_name": "episode000",
+      "episode_id": 0,
+      "layout": {
+        "Room": {
+          "default": "Simple_Room_nolight",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "default_rot": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Table": {
+          "default": "material_0122",
+          "scale": [
+            1.4,
+            1.1,
+            0.05
+          ],
+          "default_pos": [
+            0.0,
+            -0.05,
+            0.74
+          ],
+          "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Ground": {
+          "geometry": "cube",
+          "thickness": 0.1,
+          "axis": "Z",
+          "default_pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "materials": {
+            "type": "mdl",
+            "default": "material_0564",
+            "random": false
+          },
+          "physics_material": {
+            "static_friction": 1.0,
+            "dynamic_friction": 1.0,
+            "restitution": 0.0,
+            "friction_combine_mode": "multiply",
+            "restitution_combine_mode": "multiply",
+            "compliant_contact_stiffness": 0.0,
+            "compliant_contact_damping": 0.0
+          }
+        },
+        "Background": {
+          "intensity": 1000,
+          "category_name": "brown_photostudio_02_4k.hdr",
+          "default": "brown_photostudio_02_4k.hdr"
+        },
+        "Rigid": {
+          "pen": [
+            {
+              "category": "pen",
+              "category_idx": 1,
+              "group": null,
+              "xlim": [
+                -0.06498242902788987,
+                -0.06498242902788987
+              ],
+              "ylim": [
+                -0.2094495600755273,
+                -0.2094495600755273
+              ],
+              "zlim": null,
+              "qpos": [
+                0.25443411413042877,
+                0.25443411413042877,
+                0.6597448609626786,
+                0.6597448609626786
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.005,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "target0",
+              "default_pos": [
+                -0.06498242902788987,
+                -0.2094495600755273,
+                0.7722654903978109
+              ],
+              "default_ori": [
+                0.25443411413042877,
+                0.25443411413042877,
+                0.6597448609626786,
+                0.6597448609626786
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "rigid",
+                "mass": 0.008,
+                "friction": 0.3
+              },
+              "visual": {
+                "color": [
+                  0.08,
+                  0.08,
+                  0.1
+                ]
+              }
+            }
+          ],
+          "cup": [
+            {
+              "category": "cup",
+              "category_idx": 1,
+              "group": null,
+              "xlim": [
+                0.15759498171126615,
+                0.15759498171126615
+              ],
+              "ylim": [
+                -0.1555125857407486,
+                -0.1555125857407486
+              ],
+              "zlim": null,
+              "qpos": [
+                0.42625625487694896,
+                0.0,
+                0.0,
+                -0.9046024569822246
+              ],
+              "rotate_deg": 0,
+              "rotate_rand": false,
+              "relative_plane": "Table",
+              "place_tag": null,
+              "margin": 0.005,
+              "check_mode": "bbox",
+              "need_check_stable": true,
+              "label": "pen_holder",
+              "default_pos": [
+                0.15759498171126615,
+                -0.1555125857407486,
+                0.8203660956944028
+              ],
+              "default_ori": [
+                0.42625625487694896,
+                0.0,
+                0.0,
+                -0.9046024569822246
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.527777777777778
+              ],
+              "physics": {
+                "type": "rigid",
+                "mass": 0.2,
+                "friction": 0.3
+              },
+              "visual": {
+                "color": [
+                  0.72,
+                  0.4,
+                  0.49
+                ]
+              }
+            }
+          ]
+        },
+        "ProhibitedArea": [],
+        "Geometry": {
+          "camera_stand": [
+            {
+              "category": "camera_stand",
+              "category_idx": 0,
+              "label": "camera_stand",
+              "default_pos": [
+                0.0,
+                -0.47,
+                0.765
+              ],
+              "default_ori": [
+                0.707,
+                -0.707,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "physics": {
+                "type": "geometry"
+              },
+              "relative_plane": "Ground"
+            }
+          ]
+        }
+      },
+      "scene_metadata": {
+        "source_task": "put_pen_in_cup",
+        "source_layout": "/autodl-fs/data/ouziyi/T15_fill_pen_holder/workspace/robodojo/task_packages/T15_fill_pen_holder/layout/ep_000.json",
+        "seed": 123,
+        "target_count": 1,
+        "target_labels": [
+          "target0"
+        ],
+        "holder_label": "pen_holder",
+        "geometry": {
+          "pens": {
+            "target0": {
+              "usd_sha256": "41e4041e99bf385d7279935e02761e0d4ecc61f526377b38d990da3fe6eaced5",
+              "metadata_sha256": "ba06cdc6765b77f685b781c498afbd6f169683da933bdbde4ac37d67a380d1da",
+              "low_m": [
+                -0.006904459558427334,
+                -0.006765490397810936,
+                -0.07239515334367752
+              ],
+              "high_m": [
+                0.006895540282130241,
+                0.006034508813172579,
+                0.07260485738515854
+              ],
+              "tip_local_m": [
+                -4.459638148546219e-06,
+                -0.0003654907923191786,
+                -0.07239515334367752
+              ],
+              "axis_local": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "length_m": 0.14500001072883606,
+              "radius_m": 0.006899999920278788,
+              "closed_grip_m": 0.004899999605491758,
+              "check_local_m": [
+                0.0,
+                0.002,
+                -0.069
+              ]
+            }
+          },
+          "holder": {
+            "usd_sha256": "ccee68b7e35e05728db3c4d9b95920b6b7ebe7f22159c9dcbfce63098accf52b",
+            "metadata_sha256": "d7dd85a2bc84ee0d9705776bd83c10c6aca53cd58b5b4e5474397d4bec940a37",
+            "low_m": [
+              -0.03599967062473297,
+              -0.03599109500646591,
+              -0.05486609569440286
+            ],
+            "high_m": [
+              0.0360003225505352,
+              0.03600889816880226,
+              0.05513389957033926
+            ]
+          }
+        },
+        "assets": {
+          "target0": {
+            "usd": "/root/autodl-fs/ouziyi/Assets/Object/RoboDojo/Rigid/pen/00001/object.usdz",
+            "metadata": "/root/autodl-fs/ouziyi/Assets/Object/RoboDojo/Rigid/pen/00001/metadata.json",
+            "description": "/root/autodl-fs/ouziyi/Assets/Object/RoboDojo/Rigid/pen/00001/description.json"
+          },
+          "pen_holder": {
+            "usd": "/root/autodl-fs/ouziyi/Assets/Object/RoboDojo/Rigid/cup/00001/object.usdz",
+            "metadata": "/root/autodl-fs/ouziyi/Assets/Object/RoboDojo/Rigid/cup/00001/metadata.json",
+            "description": "/root/autodl-fs/ouziyi/Assets/Object/RoboDojo/Rigid/cup/00001/description.json"
+          }
+        },
+        "holder_collision_geometry": {
+          "category": "cup",
+          "model_index": 1,
+          "usd_sha256": "ccee68b7e35e05728db3c4d9b95920b6b7ebe7f22159c9dcbfce63098accf52b",
+          "metadata_sha256": "d7dd85a2bc84ee0d9705776bd83c10c6aca53cd58b5b4e5474397d4bec940a37",
+          "low_m": [
+            -0.03599967062473297,
+            -0.03599109500646591,
+            -0.03591235354542732
+          ],
+          "high_m": [
+            0.0360003225505352,
+            0.03600889816880226,
+            0.03608764335513115
+          ],
+          "center_xy_m": [
+            3.259629011154175e-07,
+            8.901581168174744e-06
+          ],
+          "rim_z_m": 0.03608764335513115,
+          "floor_z_m": -0.02256377972662449,
+          "physics_validated": false,
+          "cavity_collision_validated": false,
+          "geometry_note": "Original A cup visual mesh. Interior floor/collision shell needs separate physical validation; do not use hexagonal holder_parts.",
+          "inner_ring_xy_m": [
+            [
+              0.0337116767160468,
+              8.901581168174744e-06
+            ],
+            [
+              0.03306392256409676,
+              0.006585659855198014
+            ],
+            [
+              0.031145552937041365,
+              0.01290967699704542
+            ],
+            [
+              0.028030289703814274,
+              0.018737924574498865
+            ],
+            [
+              0.023837850683408657,
+              0.023846426301675713
+            ],
+            [
+              0.01872934895623181,
+              0.028038865322081333
+            ],
+            [
+              0.012901101378778363,
+              0.031154128555308424
+            ],
+            [
+              0.006577084236930958,
+              0.03307249818236382
+            ],
+            [
+              3.259629011174817e-07,
+              0.03372025233431386
+            ],
+            [
+              -0.006576432311128722,
+              0.03307249818236382
+            ],
+            [
+              -0.012900449452976128,
+              0.031154128555308424
+            ],
+            [
+              -0.018728697030429568,
+              0.02803886532208134
+            ],
+            [
+              -0.023837198757606422,
+              0.023846426301675716
+            ],
+            [
+              -0.028029637778012047,
+              0.018737924574498865
+            ],
+            [
+              -0.031144901011239134,
+              0.012909676997045424
+            ],
+            [
+              -0.03306327063829453,
+              0.006585659855198026
+            ],
+            [
+              -0.03371102479024457,
+              8.901581168178872e-06
+            ],
+            [
+              -0.03306327063829453,
+              -0.006567856692861669
+            ],
+            [
+              -0.031144901011239137,
+              -0.012891873834709067
+            ],
+            [
+              -0.02802963777801205,
+              -0.01872012141216251
+            ],
+            [
+              -0.02383719875760643,
+              -0.023828623139339363
+            ],
+            [
+              -0.018728697030429575,
+              -0.028021062159744984
+            ],
+            [
+              -0.01290044945297615,
+              -0.031136325392972067
+            ],
+            [
+              -0.006576432311128738,
+              -0.03305469502002747
+            ],
+            [
+              3.259629011092248e-07,
+              -0.03370244917197751
+            ],
+            [
+              0.006577084236930957,
+              -0.03305469502002747
+            ],
+            [
+              0.012901101378778368,
+              -0.03113632539297207
+            ],
+            [
+              0.018729348956231795,
+              -0.02802106215974499
+            ],
+            [
+              0.02383785068340865,
+              -0.02382862313933937
+            ],
+            [
+              0.028030289703814274,
+              -0.018720121412162515
+            ],
+            [
+              0.031145552937041358,
+              -0.012891873834709092
+            ],
+            [
+              0.03306392256409676,
+              -0.006567856692861681
+            ]
+          ],
+          "outer_ring_xy_m": [
+            [
+              0.036079819224769674,
+              8.901581168174744e-06
+            ],
+            [
+              0.035386561878549334,
+              0.007047661539804841
+            ],
+            [
+              0.03333343133092036,
+              0.013815925900613164
+            ],
+            [
+              0.02999932823741926,
+              0.020053594059893657
+            ],
+            [
+              0.025512380310142725,
+              0.025520955928409778
+            ],
+            [
+              0.0200450184416266,
+              0.03000790385568632
+            ],
+            [
+              0.013807350282346106,
+              0.03334200694918742
+            ],
+            [
+              0.007039085921537785,
+              0.035395137496816394
+            ],
+            [
+              3.259629011176267e-07,
+              0.036088394843036734
+            ],
+            [
+              -0.007038433995735549,
+              0.035395137496816394
+            ],
+            [
+              -0.013806698356543872,
+              0.03334200694918742
+            ],
+            [
+              -0.02004436651582436,
+              0.030007903855686326
+            ],
+            [
+              -0.025511728384340487,
+              0.025520955928409784
+            ],
+            [
+              -0.029998676311617033,
+              0.020053594059893657
+            ],
+            [
+              -0.033332779405118126,
+              0.013815925900613167
+            ],
+            [
+              -0.035385909952747104,
+              0.007047661539804854
+            ],
+            [
+              -0.03607916729896744,
+              8.901581168179162e-06
+            ],
+            [
+              -0.035385909952747104,
+              -0.007029858377468496
+            ],
+            [
+              -0.03333277940511813,
+              -0.01379812273827681
+            ],
+            [
+              -0.029998676311617036,
+              -0.0200357908975573
+            ],
+            [
+              -0.025511728384340498,
+              -0.025503152766073428
+            ],
+            [
+              -0.020044366515824367,
+              -0.02999010069334997
+            ],
+            [
+              -0.013806698356543894,
+              -0.03332420378685106
+            ],
+            [
+              -0.007038433995735566,
+              -0.03537733433448004
+            ],
+            [
+              3.2596290110878977e-07,
+              -0.036070591680700384
+            ],
+            [
+              0.007039085921537784,
+              -0.035377334334480044
+            ],
+            [
+              0.013807350282346113,
+              -0.03332420378685107
+            ],
+            [
+              0.020045018441626584,
+              -0.029990100693349977
+            ],
+            [
+              0.025512380310142715,
+              -0.02550315276607344
+            ],
+            [
+              0.02999932823741926,
+              -0.020035790897557307
+            ],
+            [
+              0.03333343133092035,
+              -0.013798122738276837
+            ],
+            [
+              0.03538656187854933,
+              -0.007029858377468509
+            ]
+          ],
+          "cavity_geometry_source": "inner/outer rim and inner floor derived from original cup visual mesh; requires live physics verification",
+          "collision_proxy": "32 continuous walls and floor, conservative cylindrical approximation; no visual mesh change"
+        },
+        "holder_asset": "cup/00001",
+        "source_layout_sha256": "9e155b81c0f602103d9e38c925aec7883e4e16562219de00dd595e2827a3c8c0"
+      },
+      "source_success": true,
+      "source_files_sha256": {
+        "result.json": "2289877b2b2e6dd6abe6f4ec65335340cf1bd10a33a804f35c7287dd024f89ef",
+        "source_layout.json": "9e155b81c0f602103d9e38c925aec7883e4e16562219de00dd595e2827a3c8c0",
+        "runtime_layout.json": "2944d9eca54e5a1d7d2eed50237a11638fbc3c626edc605c89f21aae93d8fa50",
+        "scene_metadata.json": "79f0e4e06a134ecc8c87bcff28a11e2603e5092ad56301993bd3073eac84da0b",
+        "hard_scene.json": "3ec817a0e32ec26c4e6ef817a4639ff9e0264763f0c40d78959dd7192a352b27",
+        "official_scene.json": "f3e7080e76fa22c8dfed17c3d56c3de2ee1a52e0796fa09c74b8c348b928b665"
+      },
+      "source_result": {
+        "holder_collision_override": {
+          "policy": "dynamic compound polygon walls and floor shell from source rim; side lattice windows conservatively closed",
+          "original_colliders_disabled": [
+            "/World/envs/env_0/rigid/cup/cup_1_5/collision/model"
+          ],
+          "convex_parts": 33,
+          "floor_z_m": -0.02256377972662449,
+          "rim_z_m": 0.03608764335513115,
+          "contact_offset_m": 0.0002,
+          "rigid_body_preserved": true,
+          "visual_asset_modified": false
+        },
+        "success_contract": {
+          "success": true,
+          "target_count": 1,
+          "failure_reasons": [],
+          "metrics": {
+            "target0": {
+              "minimum_depth_m": 0.09032744496744019,
+              "position_span_m": 0.0,
+              "maximum_wall_penetration_m": 0.0005437872942094524
+            }
+          },
+          "stable_window_s": 0.5,
+          "version": "t15_spatial_single_pen_cup_A_v1",
+          "physical_per_pen_checks": {
+            "target0": {
+              "tip_down": true
+            }
+          },
+          "grippers_open": true,
+          "robots_at_origin": true
+        },
+        "success_contract_version": "t15_spatial_single_pen_cup_A_v1"
+      },
+      "hard_scene": {
+        "policy_version": "shared_hard_scene_v5_icl053_room_lighting",
+        "seed": 123,
+        "split": "hard",
+        "status": "applied",
+        "config": {
+          "table_styles": [
+            "red_white_diamond",
+            "sage_white_woven",
+            "yellow_white_woven",
+            "beige",
+            "purple",
+            "blue"
+          ],
+          "light_intensity_scale": [
+            1.0,
+            1.0
+          ],
+          "light_exposure_ev": [
+            0.0,
+            0.0
+          ],
+          "light_rotation_jitter_deg": 0.0,
+          "distractor_count": [
+            1,
+            15
+          ],
+          "distractor_scale": [
+            0.8,
+            1.2
+          ],
+          "distractor_tags": [],
+          "distractor_asset_ids": [
+            "building_block_green",
+            "button_red",
+            "eraser",
+            "green_pepper",
+            "mandarin",
+            "mango",
+            "onion",
+            "padlock",
+            "pear",
+            "potato",
+            "pumpkin",
+            "square_block_3",
+            "square_block_4",
+            "square_block_5",
+            "tape_roll"
+          ],
+          "clutter_split": "train",
+          "clutter_pool_sha256": "33ee9b15dde7afec441e288a81f0f2534c9b6e9f3762ec69c33528a1353a54c0",
+          "clearance_m": 0.04,
+          "max_placement_attempts": 2000,
+          "catalog_path": "/autodl-fs/data/ouziyi/T15_fill_pen_holder/workspace/robodojo/shared_runtime/assets/distractors/curated_catalog.json"
+        },
+        "table": {
+          "policy": "distinct_table_styles_v1",
+          "seed": 123,
+          "style": "yellow_white_woven",
+          "kind": "pattern",
+          "base_color_rgb": [
+            0.87,
+            0.69,
+            0.2
+          ],
+          "texture_seed": 475606562,
+          "grain_direction": 1,
+          "roughness": 0.82,
+          "texture_file": "table_texture.png",
+          "physics_modified": false,
+          "pattern_scale_version": "dense_28x22_v2"
+        },
+        "lighting": [
+          {
+            "prim_path": "/World/SharedHardICL053Light",
+            "type": "dome",
+            "policy_version": "icl053_dome1000_preserve_room_v3",
+            "color_name": "native",
+            "color_rgb": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "actual_intensity": 1000.0,
+            "actual_exposure_ev": 0.0,
+            "actual_color_rgb": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "actual_enable_color_temperature": false,
+            "texture": "/autodl-fs/data/ouziyi/Assets/Background/brown_photostudio_02_4k.hdr",
+            "texture_sha256": "368251c254a47dc7aaf532a515c0bd9ad3708ce5a3c5bb520b1628bcb9a37bc0",
+            "disabled_native_lights": [
+              {
+                "prim_path": "/World/background",
+                "base_intensity": 1000.0,
+                "base_active": true
+              }
+            ],
+            "preserved_native_lights": [
+              {
+                "prim_path": "/World/envs/env_0/Rooms/Simple_Room_nolight/Simple_Room_nolight_0_1/simple_room/RectLight",
+                "type": "RectLight",
+                "intensity": 15000.0,
+                "exposure_ev": 1.0,
+                "color_rgb": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              }
+            ]
+          }
+        ],
+        "lighting_profile": "icl053_dome1000_preserve_room_v3",
+        "lighting_generalization": {
+          "episode_index": 0,
+          "enabled": false,
+          "color_name": "native",
+          "color_rgb": null,
+          "batch_seed": 42,
+          "policy_version": "hard75_rgb_half_v1",
+          "schedule_sha256": "850a326ac83ff7c87f25a0864c478863249b146bc776be19f511693dfe55984c"
+        },
+        "distractors": [
+          {
+            "asset": {
+              "id": "button_red",
+              "label_zh": "\u7ea2\u8272\u6309\u94ae",
+              "kind": "usd",
+              "path": "models/button_red/object.usdc",
+              "size_m": [
+                0.08,
+                0.08,
+                0.025
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "18915bbecbabeb97a5bf128d1f84a2f9755b9877da8f478c21f209a6f5343a9e",
+              "dependencies": {},
+              "tags": [
+                "train",
+                "curated",
+                "button_red"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/button_green/object.usda",
+                "source_sha256": "a7ed3e6d9044fc3423a691e31526e9ac4d6e74d502d74a2a9d0e56c87e184b3a",
+                "import_method": "visual_mesh_default_pose",
+                "color_override": [
+                  0.85,
+                  0.03,
+                  0.03
+                ],
+                "source_note": "Existing layered button mesh; requested color variant",
+                "recipe_sha256": "d31556d1c12af551dceac34c96428912685590563d8424cdaf032b250ff1fe8f"
+              },
+              "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/models/button_red/object.usdc",
+              "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors"
+            },
+            "scale": 1.1909966099409761,
+            "size_m": [
+              0.09527972879527809,
+              0.09527972879527809,
+              0.029774915248524405
+            ],
+            "position_xyz_m": [
+              0.1178171447511609,
+              0.3057994290586044,
+              0.7650000099092722
+            ],
+            "yaw_deg": 2.8619288538091894,
+            "footprint_radius_m": 0.06737294234075629,
+            "prim_path": "/World/SharedHardDistractors/item_000",
+            "actual_bounds_world_m": [
+              [
+                0.0678580727781167,
+                0.25584035708556013,
+                0.7650000099092722
+              ],
+              [
+                0.16777621672420506,
+                0.35575850103164847,
+                0.7947749265249806
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "mango",
+              "label_zh": "\u8292\u679c",
+              "kind": "usd",
+              "path": "models/mango/object.usdc",
+              "size_m": [
+                0.1,
+                0.06499999664723878,
+                0.05499999888241293
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "52f2dd14ef1bc00c8f125d9957263b9145da52993a19d43a2387589202250039",
+              "dependencies": {
+                "models/mango/texture_000.png": "bd3f421fec41858f1476bccfbc94f91592ba48877f5b48363876eb0837dea442"
+              },
+              "tags": [
+                "train",
+                "curated",
+                "mango"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/mango_red_yellow/object.usda",
+                "source_sha256": "4eedc2210e12ce05377ed2cdda651fb200f4fbd074f487bb742856689e89679b",
+                "import_method": "visual_mesh_default_pose",
+                "color_override": null,
+                "source_note": "Existing repository procedural semantic mesh",
+                "recipe_sha256": "d151f9dec831ed32addc56b9ba00c13653fcdb571920d3ab37add44759c9f0a0"
+              },
+              "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/models/mango/object.usdc",
+              "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors"
+            },
+            "scale": 1.0914308710903682,
+            "size_m": [
+              0.10914308710903682,
+              0.07094300296156683,
+              0.06002869669020122
+            ],
+            "position_xyz_m": [
+              0.4580556163264844,
+              0.38524405638738624,
+              0.7650000099092722
+            ],
+            "yaw_deg": 149.8023080279724,
+            "footprint_radius_m": 0.0650867174101131,
+            "prim_path": "/World/SharedHardDistractors/item_001",
+            "actual_bounds_world_m": [
+              [
+                0.39304805987929975,
+                0.3271375347601258,
+                0.7650000099092715
+              ],
+              [
+                0.5230631727736683,
+                0.4433505780146459,
+                0.8250287092204591
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "pumpkin",
+              "label_zh": "\u5357\u74dc",
+              "kind": "usd",
+              "path": "models/pumpkin/object.usdc",
+              "size_m": [
+                0.09,
+                0.09,
+                0.0692307728017577
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "a4d7c41092ce87321b18c1cb6a2a0eb355718ef49d5453887ab814dde2fa75c2",
+              "dependencies": {},
+              "tags": [
+                "train",
+                "curated",
+                "pumpkin"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/orange_lobed_fruit/object.usda",
+                "source_sha256": "15f4f8ce3570daca5f6c721370c472ad05b366d51464b6ddb5c468913c4bc145",
+                "import_method": "visual_mesh_default_pose",
+                "color_override": null,
+                "source_note": "Existing repository procedural semantic mesh",
+                "recipe_sha256": "b6846e2bb7263a869fd40924bdd50193054ef7cd79e74d6f1e4b6bd8366647d8"
+              },
+              "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/models/pumpkin/object.usdc",
+              "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors"
+            },
+            "scale": 0.9364447343065077,
+            "size_m": [
+              0.08428002608758568,
+              0.08428002608758568,
+              0.06483079264217619
+            ],
+            "position_xyz_m": [
+              -0.3718064451491634,
+              0.2899326799039905,
+              0.7650000099092722
+            ],
+            "yaw_deg": 144.75251668186365,
+            "footprint_radius_m": 0.059594977965110964,
+            "prim_path": "/World/SharedHardDistractors/item_002",
+            "actual_bounds_world_m": [
+              [
+                -0.4305401971402324,
+                0.23119892791292146,
+                0.765000009909272
+              ],
+              [
+                -0.31307269315809416,
+                0.34866643189505964,
+                0.8298308040553442
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "onion",
+              "label_zh": "\u6d0b\u8471",
+              "kind": "usd",
+              "path": "models/onion/object.usdc",
+              "size_m": [
+                0.06818181956725673,
+                0.06818181956725673,
+                0.075
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "c3b63c1ca02d805847a2909232fb3fa819cd2eace52c370bf0a284fbc92984dd",
+              "dependencies": {},
+              "tags": [
+                "train",
+                "curated",
+                "onion"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/purple_onion_like/object.usda",
+                "source_sha256": "071916f0738a1122fc180bf9055ffbf61d40bd2931846acf6eb61d05c14528d0",
+                "import_method": "visual_mesh_default_pose",
+                "color_override": null,
+                "source_note": "Existing repository procedural semantic mesh",
+                "recipe_sha256": "e60a523a42bab45d0a1f03094db4e7f51140170d29159a1cff2f72db508a6bfe"
+              },
+              "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/models/onion/object.usdc",
+              "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors"
+            },
+            "scale": 1.1659004938301563,
+            "size_m": [
+              0.07949321710370323,
+              0.07949321710370323,
+              0.08744253703726172
+            ],
+            "position_xyz_m": [
+              -0.15411883517074343,
+              0.3662705729363357,
+              0.7650000099092722
+            ],
+            "yaw_deg": -25.322410316552805,
+            "footprint_radius_m": 0.056210192872363,
+            "prim_path": "/World/SharedHardDistractors/item_003",
+            "actual_bounds_world_m": [
+              [
+                -0.2070464827626114,
+                0.3133429253444676,
+                0.7650000099092722
+              ],
+              [
+                -0.10119118757887546,
+                0.41919822052820355,
+                0.8524425485458984
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "potato",
+              "label_zh": "\u571f\u8c46",
+              "kind": "usd",
+              "path": "models/potato/object.usdc",
+              "size_m": [
+                0.09,
+                0.0627857540386565,
+                0.05807867187476964
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "e7010faec9be91bc3d2f849cf1d466c8bc9168d089beb277acdb348ae0b84cf5",
+              "dependencies": {
+                "models/potato/texture_000.png": "9b74d94f9fddb1f2860e7987828ed98fbbf8f14f87c7664fd9571819230860e9"
+              },
+              "tags": [
+                "train",
+                "curated",
+                "potato"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/069_vagetable/visual/base0.glb",
+                "source_sha256": "9c89039d7b5e060a76a6a029797c4b97a4f2518ecd3324d3a6c838218e07ab35",
+                "import_method": "visual_mesh_default_pose",
+                "color_override": null,
+                "source_note": "existing repository asset",
+                "recipe_sha256": "4e3151e862ea62a1310d0d0fc634952dfbc49139ce7d9cdd616afb245330e3fb"
+              },
+              "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/models/potato/object.usdc",
+              "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors"
+            },
+            "scale": 1.02242996432722,
+            "size_m": [
+              0.09201869678944981,
+              0.06419403626200118,
+              0.05938137441309304
+            ],
+            "position_xyz_m": [
+              0.34710710125838284,
+              0.1961561251872298,
+              0.7650000099092722
+            ],
+            "yaw_deg": 172.06279036111067,
+            "footprint_radius_m": 0.05609882986844695,
+            "prim_path": "/World/SharedHardDistractors/item_004",
+            "actual_bounds_world_m": [
+              [
+                0.29710631576419555,
+                0.1580132689116336,
+                0.7650000099092729
+              ],
+              [
+                0.39710788675257014,
+                0.2342989814628259,
+                0.8243813839700802
+              ]
+            ]
+          },
+          {
+            "asset": {
+              "id": "mandarin",
+              "label_zh": "\u6a58\u5b50",
+              "kind": "usd",
+              "path": "models/mandarin/object.usdc",
+              "size_m": [
+                0.065,
+                0.065,
+                0.05500000171936482
+              ],
+              "pivot": "bottom_center",
+              "up_axis": "Z",
+              "meters_per_unit": 1,
+              "sha256": "213934665a0efacdc8bbe13649620ee8d593e4df3bf9659100cb3d6e469e922d",
+              "dependencies": {},
+              "tags": [
+                "train",
+                "curated",
+                "mandarin"
+              ],
+              "provenance": {
+                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/mandarin/object.usda",
+                "source_sha256": "57fb98cfb67f1735d73e55d23d37077e40cd1d0cfa5c6e6c62471323a509e1c4",
+                "import_method": "visual_mesh_default_pose",
+                "color_override": null,
+                "source_note": "Existing repository procedural semantic mesh",
+                "recipe_sha256": "6a02c641a216e5bece674d8fb8060032a4fe4fe98fa663dba400d60203f52f54"
+              },
+              "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/models/mandarin/object.usdc",
+              "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors"
+            },
+            "scale": 1.1192867722620785,
+            "size_m": [
+              0.0727536401970351,
+              0.0727536401970351,
+              0.06156077439887662
+            ],
+            "position_xyz_m": [
+              -0.16392266605804162,
+              0.20674094898921413,
+              0.7650000099092722
+            ],
+            "yaw_deg": 5.000530528711948,
+            "footprint_radius_m": 0.05144459233932971,
+            "prim_path": "/World/SharedHardDistractors/item_005",
+            "actual_bounds_world_m": [
+              [
+                -0.20333181512004656,
+                0.16733179992720926,
+                0.7650000099092729
+              ],
+              [
+                -0.12451351699603667,
+                0.24615009805121912,
+                0.826560786402762
+              ]
+            ]
+          }
+        ],
+        "catalog": {
+          "path": "/autodl-fs/data/ouziyi/T15_fill_pen_holder/workspace/robodojo/shared_runtime/assets/distractors/curated_catalog.json",
+          "sha256": "2df47d1ad459f4e9b5fc725b72b09e935f19e1fd26a5013e662ff809d8437f55",
+          "schema_version": 1,
+          "snapshot_file": "distractor_catalog.json"
+        },
+        "placement": {
+          "table_bounds_xy": [
+            -0.699999988079071,
+            -0.600000012665987,
+            0.699999988079071,
+            0.5000000111758709
+          ],
+          "tabletop_z": 0.7650000099092722,
+          "protected_regions": [
+            [
+              -0.34,
+              -0.600000012665987,
+              0.34,
+              0.08
+            ],
+            [
+              -0.18369671797689968,
+              -0.33316816101488395,
+              0.05856977700631515,
+              -0.08134395719295859
+            ],
+            [
+              0.051548516703427846,
+              -0.26157962717227096,
+              0.263707216641967,
+              -0.04945309154587971
+            ],
+            [
+              -0.21369671797689965,
+              -0.3631681610148839,
+              0.293707216641967,
+              -0.019453091545879708
+            ]
+          ]
+        },
+        "perturbations": [
+          "table_appearance",
+          "visual_distractors"
+        ],
+        "distractor_physics": "visual_only_no_collisions",
+        "capture_contract": "shared five RGB + joint/ee_pose/ee_delta + uint16-mm depth Parquet",
+        "placement_policy": "t15_visible_richness_perimeter_4cm_v1",
+        "head_view_validation": {
+          "status": "passed",
+          "method": "complete_projected_AABBs",
+          "image_margin": 0.02,
+          "task_bounds_world_m": [
+            [
+              [
+                -0.11369671797689966,
+                -0.26316816101488394,
+                0.7655000034438293
+              ],
+              [
+                -0.011430222993684853,
+                -0.1513439571929586,
+                0.7783000027250586
+              ]
+            ],
+            [
+              [
+                0.12154851670342785,
+                -0.19157962717227095,
+                0.765499988405574
+              ],
+              [
+                0.193707216641967,
+                -0.11945309154587971,
+                0.8754999846239904
+              ]
+            ]
+          ],
+          "distractors": [
+            {
+              "id": "button_red",
+              "normalized_image_bounds": [
+                0.5532080042919455,
+                0.14925509026156686,
+                0.641620460249107,
+                0.25623460603796877
+              ]
+            },
+            {
+              "id": "mango",
+              "normalized_image_bounds": [
+                0.7969049457833608,
+                0.054660752413549896,
+                0.9401994497600703,
+                0.1954668940197028
+              ]
+            },
+            {
+              "id": "pumpkin",
+              "normalized_image_bounds": [
+                0.11880189942374203,
+                0.12652085056350848,
+                0.2537595210549254,
+                0.27816134021078026
+              ]
+            },
+            {
+              "id": "onion",
+              "normalized_image_bounds": [
+                0.3196563419833973,
+                0.049103156648452606,
+                0.42278131860668233,
+                0.20692533839693722
+              ]
+            },
+            {
+              "id": "potato",
+              "normalized_image_bounds": [
+                0.7459269043343615,
+                0.2320454368737589,
+                0.8625232591571234,
+                0.3463088015727226
+              ]
+            },
+            {
+              "id": "mandarin",
+              "normalized_image_bounds": [
+                0.31481124262044624,
+                0.21935742251832718,
+                0.3974917123568299,
+                0.3373698370994972
+              ]
+            }
+          ]
+        },
+        "visual_richness": {
+          "status": "passed",
+          "method": "projected_AABB_union_v1",
+          "union_area": 0.08945553424985399,
+          "horizontal_span": 0.8213975591324532,
+          "vertical_span": 0.2972056447972165,
+          "leftmost_center": 0.18628070960554977,
+          "rightmost_center": 0.868552198593725,
+          "thresholds": {
+            "min_union_area": 0.08,
+            "min_horizontal_span": 0.65,
+            "min_vertical_span": 0.22,
+            "left_center_max": 0.4,
+            "right_center_min": 0.6
+          },
+          "object_count": 6,
+          "actual_image_bounds": [
+            [
+              0.5532080038877639,
+              0.14925508877167226,
+              0.6416204608988938,
+              0.2562346064785454
+            ],
+            [
+              0.7969049432291713,
+              0.05466074782661129,
+              0.9401994539582786,
+              0.19546689649422966
+            ],
+            [
+              0.11880189482582548,
+              0.12652084617089732,
+              0.25375952438527405,
+              0.2781613435641035
+            ],
+            [
+              0.3196563422072931,
+              0.04910315562526407,
+              0.4227813181730104,
+              0.20692533794146456
+            ],
+            [
+              0.7459269037789924,
+              0.2320454382591935,
+              0.8625232595609138,
+              0.3463088004224806
+            ],
+            [
+              0.31481124342425015,
+              0.21935742199688785,
+              0.3974917112970867,
+              0.3373698359361385
+            ]
+          ]
+        },
+        "plan_sha256": "8cb27536f6aa72ac14e80c130b7a5afe4aab0fee195badb0529f9070182a3914",
+        "applied_table": {
+          "policy": "distinct_table_styles_v1",
+          "seed": 123,
+          "style": "yellow_white_woven",
+          "kind": "pattern",
+          "base_color_rgb": [
+            0.87,
+            0.69,
+            0.2
+          ],
+          "texture_seed": 475606562,
+          "grain_direction": 1,
+          "roughness": 0.82,
+          "texture_file": "table_texture.png",
+          "physics_modified": false,
+          "pattern_scale_version": "dense_28x22_v2",
+          "table_path": "/World/envs/env_0/Table/material_0122/material_0122_0_2",
+          "mapped_meshes": 1,
+          "verified_geometry_count": 1,
+          "texture_sha256": "c3b23d1faf4fff07a7a195ef9405092c16807ff02ea4794dc31aa180667b2b1a"
+        },
+        "overrides_file": "hard_scene_overrides.usda",
+        "overrides_sha256": "621765a171f670b18bf5d19e877524ce5173025286bf48fafc0b0c4cf2ca3082"
+      },
+      "case_id": 0,
+      "assets": {
+        "target0": "assets/t15_usd_bundle/assets/pen/source/object.usdz",
+        "pen_holder": "assets/t15_usd_bundle/assets/cup/source/object.usdz"
+      },
+      "asset_sha256": {
+        "target0": "41e4041e99bf385d7279935e02761e0d4ecc61f526377b38d990da3fe6eaced5",
+        "pen_holder": "ccee68b7e35e05728db3c4d9b95920b6b7ebe7f22159c9dcbfce63098accf52b"
+      },
+      "delivered_case_id": 97,
+      "_strategy_overrides": {
+        "required_arm": "right",
+        "pen_upright_yaw_degrees": [
+          90,
+          -90,
+          180,
+          45,
+          -45,
+          135,
+          -135,
+          0
+        ]
+      }
+    }
+  ],
+  "source": "/nas/ouziyi/datasets/sim_franka/ICL035_fill_pen_holder/hard/episode000/source_correspondence.json",
+  "source_sha256": "a9c5d7282bf8d8f3774d13eae45142b3c0aad8997377d8105671f55dd1d66c35",
+  "duration_limit_s": 54.0
+}

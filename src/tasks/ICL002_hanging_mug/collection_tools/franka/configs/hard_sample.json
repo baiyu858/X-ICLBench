@@ -1,0 +1,50 @@
+{
+  "task": "ICL002_hanging_mug",
+  "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "rows": [
+    {
+      "case_id": 0,
+      "split": "hard",
+      "seed": 0,
+      "side": "left",
+      "source_episode": "hard/episode000",
+      "duration_limit_s": 30,
+      "scene": "hard_episode000/scene.yml",
+      "scene_sha256": "a9fe75a0a097343746b72ecf99dd824b55a32a98829c2e9df84160821c741475",
+      "assets": {
+        "mug0": "assets/hard_000/mug_thin_collision.usda",
+        "cup_holder": "assets/t02_usd_bundle/assets/cup_holder/00000/object.usdz",
+        "context_mango_red_yellow": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/mango_red_yellow/object.usda",
+        "context_green_long_pepper": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/green_long_pepper/object.usda",
+        "context_carrot": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/carrot/object.usda",
+        "context_yellow_ridged_fruit": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/yellow_ridged_fruit/object.usda",
+        "context_peach": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/peach/object.usda",
+        "context_mandarin": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/mandarin/object.usda",
+        "context_button_green": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/button_green/object.usda",
+        "context_button_yellow": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/button_yellow/object.usda",
+        "context_cube_pink": "${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/cube_pink/object.usda",
+        "scaled_geometry": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/configs/hard_episode000/scaled_geometry.json",
+        "source_mug_geometry": "assets/t02_usd_bundle/assets/mug/00007/object.usdz"
+      },
+      "asset_sha256": {
+        "mug0": "788fdea3a0989f1077c89679aafeeca1b0414f7bc4a602ba02da83fb5b5ffb40",
+        "cup_holder": "8a5aab5c880d741c34030104e3f52ebf0fd68e4680d286f973b5cb6654f1e77c",
+        "context_mango_red_yellow": "4eedc2210e12ce05377ed2cdda651fb200f4fbd074f487bb742856689e89679b",
+        "context_green_long_pepper": "0dd9f2bdd998abbe42df6ee3a9b3fd672e4fd2655f1361be7d50ca433809a2f9",
+        "context_carrot": "3a35e8cea9c2dcfcc9c1c2000d5ddd8e7bf929131c68cdfa0246c4ab21a638b9",
+        "context_yellow_ridged_fruit": "ece5baf8898f299416158eb39aa6c93bf66da0e744d6cdd03bc992114688614b",
+        "context_peach": "be0dfe58e090c856e9218d939683837e7b6ca4c30b216fe957b8fb0bfbe25505",
+        "context_mandarin": "57fb98cfb67f1735d73e55d23d37077e40cd1d0cfa5c6e6c62471323a509e1c4",
+        "context_button_green": "a7ed3e6d9044fc3423a691e31526e9ac4d6e74d502d74a2a9d0e56c87e184b3a",
+        "context_button_yellow": "9189b45c57ccb64fdcdc51e735388b0bdf7b8e9b6e3f835469601bb9d5f50c21",
+        "context_cube_pink": "0026cf39192ea6609039e64bb70a4b88b8492159d055ed3920fb9c9522ebd05e",
+        "scaled_geometry": "967bbae7010f873a35f77b41f85c6756901de7b278c82e82eafb885aba8cff19",
+        "source_mug_geometry": "294f55ff25f16cbc0a506dfff0341a1edc813be5f3e20c37a4ea621aeefc0073"
+      },
+      "table_style": "red_white_diamond",
+      "source_collector_case": "/nas/ouziyi/datasets/sim_franka/ICL002_hanging_mug/hard_old/episode000",
+      "source_context_case": "/nas/ouziyi/datasets/sim_franka/ICL002_hanging_mug/hard/episode_00",
+      "source_primary_wrapper_sha256": "9e2da64ab8bf3555009137a01dd8e57505c68b71dbe3df1fbf7b4486d2b5f73b"
+    }
+  ]
+}

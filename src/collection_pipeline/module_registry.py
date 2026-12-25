@@ -14,7 +14,12 @@ def module_paths(task=None):
     common = root / 'src/core/common'
     result = {p.stem: p for p in common.glob('*.py') if p.stem != '__init__'}
     if task_root:
-        manifest = json.loads((task_root / 'configs/modules.json').read_text())
+        configs = task_root / 'configs'
+        manifest_path = configs / 'modules.json'
+        if (not manifest_path.exists() and not (configs / 'collection.json').exists()
+                and (configs / 'franka_collection.json').is_file()):
+            return result
+        manifest = json.loads(manifest_path.read_text())
         for name, relative in manifest['modules'].items():
             path = (root / relative).resolve()
             if not path.is_relative_to(root) or not path.is_file() or path.stem != name:

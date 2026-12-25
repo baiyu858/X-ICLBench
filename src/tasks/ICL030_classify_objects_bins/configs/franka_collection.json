@@ -1,0 +1,30 @@
+{
+  "source": "sim_franka/ICL030_classify_objects_bins/task_reproduction.tar.gz",
+  "entry": "native/run_franka.py",
+  "verified_splits": [],
+  "source_selection": "ljx_successful_delivery",
+  "source_variants": [
+    {
+      "scope": "clean",
+      "artifact": "L20 ljx successful ICL030_classify_objects_bins delivery",
+      "directory": "native",
+      "entry": "native/run_franka.py"
+    },
+    {
+      "scope": "hard",
+      "artifact": "L20 ljx successful ICL030_classify_objects_bins delivery",
+      "directory": "native",
+      "entry": "native/run_franka.py"
+    }
+  ],
+  "sample_cases": {
+    "clean": {
+      "id": 0,
+      "plan": "native/configs/clean_sample.json"
+    },
+    "hard": {
+      "id": 0,
+      "plan": "native/configs/hard_sample.json"
+    }
+  }
+}

@@ -1,0 +1,1281 @@
+version: 1
+robots:
+  usd_path: /autodl-fs/data/kangning/.runtime_cache/franka_wrist_visual/a90bd91f8468669f78c1b44bb481c1d31223b2b8854c210b9988c6be5e9efae9/franka_with_wrist_camera.usda
+  arm_joint_names:
+  - panda_joint1
+  - panda_joint2
+  - panda_joint3
+  - panda_joint4
+  - panda_joint5
+  - panda_joint6
+  - panda_joint7
+  finger_joint_names:
+  - panda_finger_joint1
+  - panda_finger_joint2
+  tcp_parent_link: panda_hand
+  tcp_offset_m: 0.1034
+  fingertip_offset_m: 0.1034
+  gripper_open_m: 0.04
+  gripper_close_m: 0.0
+  initial_joint_pos:
+  - -0.4627126619983589
+  - -1.2125111094681724
+  - 0.25518614217230157
+  - -2.672792741127844
+  - 0.23447820369642616
+  - 1.4704977267393218
+  - 1.9630860629943623
+  single_arm: left
+  arms:
+    left:
+      base_pos:
+      - -0.35
+      - -0.45
+      - 0.765
+      base_quat_wxyz:
+      - 0.7071067811865476
+      - 0.0
+      - 0.0
+      - 0.7071067811865476
+      initial_joint_pos:
+      - -1.625291642393368
+      - -1.4508256475244008
+      - 0.12939793123648471
+      - -2.7138354047857627
+      - 0.12928436936677867
+      - 1.270513489100559
+      - 0.7407597944903386
+    right:
+      base_pos:
+      - 0.35
+      - -0.45
+      - 0.765
+      base_quat_wxyz:
+      - 0.7071067811865476
+      - 0.0
+      - 0.0
+      - 0.7071067811865476
+      initial_joint_pos:
+      - 1.6252791510932851
+      - -1.4508241333589178
+      - -0.12939356774275157
+      - -2.713835749381367
+      - -0.12927969214038518
+      - 1.2705150450351985
+      - 0.8300260004149244
+  type: dual_franka
+  rest_joints:
+  - -0.4627126619983589
+  - -1.2125111094681724
+  - 0.25518614217230157
+  - -2.672792741127844
+  - 0.23447820369642616
+  - 1.4704977267393218
+  - 1.9630860629943623
+cameras:
+  fps: 30
+  wrist:
+    mount_link: panda_hand
+    pos:
+    - 0.045000000000000005
+    - -4.329869796038111e-18
+    - 0.042
+    quat_wxyz:
+    - -9.813077866773596e-17
+    - 0.7071067811865477
+    - 0.7071067811865475
+    - 3.925231146709437e-17
+    resolution:
+    - 640
+    - 480
+    focal_length_mm: 13.0
+    horizontal_aperture_mm: 20.955
+    vertical_aperture_mm: 15.71625
+    clipping_range_m:
+    - 0.0001
+    - 10.0
+    visual:
+      enabled: true
+      usd_path: /autodl-fs/data/kangning/franka_config/assets/d435_robotwin/robotwin_d435_with_mount.usdc
+      model: "RealSense D435 \u2014 RoboTwin Franka mount"
+      mount_anchor_m:
+      - 0.0
+      - 0.0
+      - 0.0
+      bracket_width_m: 0.018
+      bracket_thickness_m: 0.006
+      bracket_enabled: false
+  front:
+    cam_left_front:
+      pos:
+      - -0.9140826900810081
+      - 0.7661507563968648
+      - 1.2744558081116855
+      look_at:
+      - 0.0
+      - -0.2
+      - 1.03
+      up:
+      - 0.0
+      - 0.0
+      - 1.0
+      resolution:
+      - 640
+      - 480
+      focal_length_mm: 16.0
+      horizontal_aperture_mm: 20.955
+      vertical_aperture_mm: 15.71625
+      clipping_range_m:
+      - 0.03
+      - 10.0
+      quat_wxyz:
+      - 0.28418601301296553
+      - 0.236713827772542
+      - -0.5946278662237321
+      - -0.7138785432125533
+    cam_right_front:
+      pos:
+      - 0.9140826900810081
+      - 0.7661507563968648
+      - 1.2744558081116855
+      look_at:
+      - 0.0
+      - -0.2
+      - 1.03
+      up:
+      - 0.0
+      - 0.0
+      - 1.0
+      resolution:
+      - 640
+      - 480
+      focal_length_mm: 16.0
+      horizontal_aperture_mm: 20.955
+      vertical_aperture_mm: 15.71625
+      clipping_range_m:
+      - 0.03
+      - 10.0
+      quat_wxyz:
+      - 0.28418601301296553
+      - 0.236713827772542
+      - 0.5946278662237321
+      - 0.7138785432125533
+  head:
+    active: 0
+    presets:
+    - pos:
+      - 0.0
+      - -0.5
+      - 1.7
+      look_at:
+      - 0.0
+      - 0.04
+      - 0.765
+      up:
+      - 0.0
+      - 0.0
+      - 1.0
+      resolution:
+      - 640
+      - 480
+      focal_length_mm: 19.0
+      horizontal_aperture_mm: 20.955
+      vertical_aperture_mm: 15.71625
+      clipping_range_m:
+      - 0.05
+      - 10.0
+      quat_wxyz:
+      - 0.9659074002458332
+      - 0.2588878022432417
+      - -0.0
+      - -0.0
+      name: common_franka_head
+table:
+  size:
+  - 1.4
+  - 1.1
+  - 0.05
+  center:
+  - 0.0
+  - -0.05
+  - 0.74
+environment:
+  room:
+    usd: Room/Simple_Room_nolight/simple_room_nolight.usd
+    default_pos:
+    - 0.0
+    - 0.0
+    - 0.0
+    default_ori:
+    - 1.0
+    - 0.0
+    - 0.0
+    - 0.0
+    scale:
+    - 0.5
+    - 0.5
+    - 0.5
+  ground:
+    geometry: cube
+    thickness: 0.1
+    axis: Z
+    default_pos:
+    - 0.0
+    - 0.0
+    - 0.0
+    materials:
+      type: mdl
+      default: material_0564
+      random: false
+    physics_material:
+      static_friction: 1.0
+      dynamic_friction: 1.0
+      restitution: 0.0
+      friction_combine_mode: multiply
+      restitution_combine_mode: multiply
+      compliant_contact_stiffness: 0.0
+      compliant_contact_damping: 0.0
+    env_spacing: 7.0
+lights:
+  active: 0
+  presets:
+  - name: t20_photostudio
+    type: dome
+    intensity: 1000
+    texture: Background/brown_photostudio_02_4k.hdr
+appearance:
+  defaults:
+    table_style: clean
+    table_seed: 0
+    cabinet_color: original
+  table_styles:
+  - name: clean
+    kind: clean
+    rgb:
+    - 0.352332
+    - 0.250585
+    - 0.149786
+  - name: ivory
+    kind: solid
+    rgb:
+    - 0.84
+    - 0.8
+    - 0.7
+  - name: walnut
+    kind: wood
+    rgb:
+    - 0.36
+    - 0.21
+    - 0.12
+  - name: slate_blue
+    kind: solid
+    rgb:
+    - 0.27
+    - 0.4
+    - 0.53
+  - name: maple
+    kind: wood
+    rgb:
+    - 0.83
+    - 0.67
+    - 0.43
+  - name: charcoal
+    kind: solid
+    rgb:
+    - 0.15
+    - 0.18
+    - 0.22
+  - name: mahogany
+    kind: wood
+    rgb:
+    - 0.52
+    - 0.23
+    - 0.14
+  - name: muted_teal
+    kind: solid
+    rgb:
+    - 0.22
+    - 0.47
+    - 0.46
+  - name: weathered_oak
+    kind: wood
+    rgb:
+    - 0.58
+    - 0.57
+    - 0.5
+  - name: clay
+    kind: solid
+    rgb:
+    - 0.65
+    - 0.43
+    - 0.32
+  - name: ebony
+    kind: wood
+    rgb:
+    - 0.22
+    - 0.15
+    - 0.1
+  - name: sand
+    kind: solid
+    rgb:
+    - 0.69
+    - 0.63
+    - 0.49
+  - name: golden_oak
+    kind: wood
+    rgb:
+    - 0.66
+    - 0.43
+    - 0.19
+  - name: red_white_check
+    kind: pattern
+    rgb:
+    - 0.87
+    - 0.5
+    - 0.5
+  - name: yellow_white_diamond
+    kind: pattern
+    rgb:
+    - 0.95
+    - 0.83
+    - 0.5
+  - name: red_white_diamond
+    kind: pattern
+    rgb:
+    - 0.84
+    - 0.22
+    - 0.25
+  - name: sage_white_woven
+    kind: pattern
+    rgb:
+    - 0.58
+    - 0.64
+    - 0.46
+  - name: yellow_white_woven
+    kind: pattern
+    rgb:
+    - 0.87
+    - 0.69
+    - 0.2
+  - name: beige
+    kind: solid
+    rgb:
+    - 0.9607843137254902
+    - 0.8117647058823529
+    - 0.4392156862745098
+  - name: purple
+    kind: solid
+    rgb:
+    - 0.611764705882353
+    - 0.47843137254901963
+    - 0.7607843137254902
+  - name: blue
+    kind: solid
+    rgb:
+    - 0.37254901960784315
+    - 0.7529411764705882
+    - 0.8941176470588236
+t04_motion:
+  post_open_retreat_m: 0.12
+  waypoint_step_m: 0.02
+  corridor_tolerance_m: 0.01
+  gripper_front_clearance_m: 0.02
+t04_layout_sampling:
+  right_block_x_m:
+  - 0.22
+  - 0.35
+  block_y_m:
+  - -0.3
+  - -0.17
+  center_band_m: 0.03
+  min_center_dx_m: 0.25
+  swept_x_clearance_m: 0.05
+objects:
+  mug0:
+    usd: assets/hard_000/mug_thin_collision.usda
+    pos: &id001
+    - -0.2379790965608112
+    - -0.03251508184136934
+    - 0.8061480009555817
+    quat: &id002
+    - 0.6240695790884637
+    - 0.0
+    - 0.0
+    - 0.7813687736634654
+    scale: &id003
+    - 1.0
+    - 1.0
+    - 1.2
+    physics:
+      mass: 0.25
+      friction: 0.45
+      size:
+      - 0.11571735226926558
+      - 0.07267921459714066
+      - 0.069
+      type: rigid
+    visual: {}
+    category_idx: 7
+    expected_source_sha256: 788fdea3a0989f1077c89679aafeeca1b0414f7bc4a602ba02da83fb5b5ffb40
+    original_expected_source_sha256: 9e2da64ab8bf3555009137a01dd8e57505c68b71dbe3df1fbf7b4486d2b5f73b
+  cup_holder:
+    usd: assets/t02_usd_bundle/assets/cup_holder/00000/object.usdz
+    pos: &id004
+    - 0.12582713405911675
+    - 0.014237590280095202
+    - 0.921718304481182
+    quat: &id005
+    - 0.5204833935044977
+    - 0.0
+    - 0.0
+    - -0.8538717919489097
+    scale: &id006
+    - 0.8983928972563527
+    - 0.8983928972563527
+    - 0.8983928972563527
+    physics:
+      size:
+      - 0.18089972714695587
+      - 0.1808998165831644
+      - 0.349
+      mass: 0.0
+      friction: 0.0
+      type: geometry
+    visual: {}
+    category_idx: 0
+    expected_source_sha256: 8a5aab5c880d741c34030104e3f52ebf0fd68e4680d286f973b5cb6654f1e77c
+    original_expected_source_sha256: 8a5aab5c880d741c34030104e3f52ebf0fd68e4680d286f973b5cb6654f1e77c
+task:
+  instruction: Pick up the mug and hang its handle on the highest designated hook.
+grasp:
+  pad_static_friction: 1.5
+  pad_dynamic_friction: 1.2
+  candidates:
+  - forward_m: 0.105
+    tcp_height_m: 0.024599999999999997
+  - forward_m: 0.11
+    tcp_height_m: 0.023599999999999996
+  - forward_m: 0.1
+    tcp_height_m: 0.022599999999999995
+  tcp_reference_m: 0.1034
+  lateral_offset_m_by_asset:
+    left: 0.005
+    right: -0.005
+motion:
+  backend: curobo
+  time_scale: 4.0
+  source: /data0/ouziyi/workspace/franka_validation_kn/custom_env/skills_lib.py
+  planner_collision_scope: native self/table only; inter-arm and carried-shoe collision
+    planning unvalidated
+  self_collision_buffer_overrides_m:
+    panda_link1: 0.035
+  place_tracking_tolerance_m: 0.003
+  rim_release_clearance_m: 0.008
+  placement_strategy: 'Low forefoot grasp: keep entire open-gripper collision model
+    above rim and release shoe into box under gravity'
+  speed_profile: cautious
+target_visual:
+  kind: filled
+  left_rgb:
+  - 0.95
+  - 0.025
+  - 0.38
+  right_rgb:
+  - 0.43
+  - 0.92
+  - 0.035
+  border: black_white_double
+  toe_marker: black_white_triangle
+workspace_policy:
+  table_front_y_m: -0.6000000000000001
+  target_y_m: -0.02
+  full_lift_tcp_above_table_m: 0.17
+  carry_tcp_above_table_m: 0.18
+  retreat_tcp_above_table_m: 0.2
+  reason: Table geometry and object layout preserved from paired X5 source
+  source_y_m: -0.18
+  table_top_z_m: 0.765
+  table_source: /root/autodl-tmp/ljx-f/fs_mirror/official/ICL002_hanging_mug/source/x5/hard/episode000/source_layout.json
+layout_surface_z_m: 0.765
+camera_preview_candidates:
+- name: head_focal_19.0
+  pos:
+  - 0.0
+  - -0.5
+  - 1.6
+  look_at:
+  - 0.0
+  - 0.04
+  - 0.765
+  focal_length_mm: 19.0
+  arm_joint_radians:
+    left:
+    - -1.625291642393368
+    - -1.4508256475244008
+    - 0.12939793123648471
+    - -2.7138354047857627
+    - 0.12928436936677867
+    - 1.270513489100559
+    - 0.7407597944903386
+    right:
+    - 1.6252791510932851
+    - -1.4508241333589178
+    - -0.12939356774275157
+    - -2.713835749381367
+    - -0.12927969214038518
+    - 1.2705150450351985
+    - 0.8300260004149244
+  tcp_targets_world_m:
+    left:
+    - -0.17221900323800635
+    - -0.41225706518697613
+    - 1.1999999999348203
+    right:
+    - 0.17221900332798792
+    - -0.4122570652408634
+    - 1.1999999999880306
+  elbow_targets_world_m:
+    left:
+    - -0.6029062883229334
+    - -0.4228152761751923
+    - 1.2170420987926538
+    right:
+    - 0.602906461777919
+    - -0.42281942643694803
+    - 1.217042605121018
+  validation:
+    left:
+      position_error_m: 2.226597886325875e-05
+      orientation_error_rad: 0.00011692857708605932
+      self_table_audit: true
+    right:
+      position_error_m: 2.2266068845133e-05
+      orientation_error_rad: 0.00011692856548416143
+      self_table_audit: true
+  target_rotation_world:
+    left:
+    - - 0.9989957473489567
+      - 0.0446453463377693
+      - 0.0037801890270487562
+    - - 0.04466451534104948
+      - -0.9989887776080159
+      - -0.005148133894076273
+    - - 0.0035465261945644287
+      - 0.005311804177755925
+      - -0.9999796032361504
+    right:
+    - - -0.9989957473489567
+      - 0.0446453463377693
+      - -0.0037801890270487562
+    - - 0.04466451534104948
+      - 0.9989887776080159
+      - -0.005148133894076273
+    - - 0.0035465261945644287
+      - -0.005311804177755925
+      - -0.9999796032361504
+  initial_interarm_sphere_gap_m: 0.2555323169456808
+  elbow_mirror_error_m: 4.184629934085523e-06
+  previous_tcp_target_pixels:
+    left:
+    - 40
+    - 445
+    right:
+    - 600
+    - 445
+preview_box_fit: false
+source_layout: ${XICLBENCH_TASK_ROOT}/collection_tools/franka/configs/hard_episode000/source_layout.json
+selection:
+  source_mug_label: mug0
+  target_hook_index: 4
+  task_scope: one mug on any highest-tier hook
+  highest_tier_hook_indices:
+  - 4
+  - 5
+layout_adaptation: false
+table_appearance_source: &id007
+  policy: distinct_table_styles_v1
+  seed: 0
+  style: red_white_diamond
+  kind: pattern
+  base_color_rgb:
+  - 0.84
+  - 0.22
+  - 0.25
+  texture_seed: 1073166752
+  grain_direction: 0
+  roughness: 0.82
+  texture_file: table_texture.png
+  physics_modified: false
+  pattern_scale_version: dense_28x22_v2
+  table_path: /World/envs/env_0/Table/material_0122/material_0122_0_5
+  mapped_meshes: 1
+table_texture_source: ${XICLBENCH_SHARED_ASSETS}/tablecloths/red_white_diamond.png
+lighting_generalization:
+  episode_index: 0
+  partition: train
+  partition_index: 0
+  enabled: true
+  color_name: yellow
+  color_rgb:
+  - 1.0
+  - 1.0
+  - 0.0
+  batch_seed: 0
+  policy_version: partitioned_hard_rgb_half_v1
+  schedule_sha256: 626491e5eea27be5b632e963bf409adf906e5c90722a53af686b8fd1aa1e0b41
+  seed: 0
+  prim_path: /World/SharedHardColorLight
+  application: added_directional_fill
+  native_lights_modified: false
+  intensity: 546.7095413655012
+  angle_deg: 15.0
+  rotation_xyz_deg:
+  - 20.853276074730445
+  - -10.974078910950702
+  - 28.225875612296363
+  enable_color_temperature: false
+hard_clutter:
+- instance_id: mango_red_yellow
+  asset_id: mango_red_yellow
+  role: distractor
+  asset_path: ${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/mango_red_yellow/object.usda
+  position_m:
+  - -0.35894774077202607
+  - 0.12877223698553467
+  - 0.766
+  quaternion_wxyz:
+  - 0.6276705200385007
+  - 0.0
+  - 0.0
+  - 0.7784791058690003
+  scale_xyz:
+  - 1.0
+  - 1.0
+  - 1.0
+  pixel_bbox_xyxy:
+  - 225
+  - 177
+  - 323
+  - 328
+  observed_points: 1258
+  observed_surface_triangles: 2358
+  observed_world_bounds_m:
+  - - -0.40858922728960523
+    - 0.04868365465982455
+    - 0.7690477058116829
+  - - -0.30978085603517
+    - 0.21076102203572789
+    - 0.8196699772503013
+  visual_representation: complete_mesh
+  collision_representation: per_component_convex_hulls
+  hidden_surfaces_observed: false
+  source_orientation_baked_into_mesh: false
+  position_uncertainty_m: 0.02
+  yaw_ambiguity_deg: 180
+  support_projected_sample_count: 0
+  support_projection_reason: depth/table-fit noise below support is projected to table+1mm
+  depth_coverage_fraction: 0.7474747474747475
+  reference_asset_path: /data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T02_hanging_mug/layout/hard/assets/session_000/mango_red_yellow.usda
+  semantic_category: mango_red_yellow
+  label_zh: mango_red_yellow
+  representation: complete_semantic_substitute
+  reference_measurement:
+    observed_points: 1258
+    observed_world_bounds_m:
+    - - -0.40858922728960523
+      - 0.04868365465982455
+      - 0.7690477058116829
+    - - -0.30978085603517
+      - 0.21076102203572789
+      - 0.8196699772503013
+    visual_representation: textured_single_view_RGBD_surface
+  complete_geometry_available: true
+  source_model:
+    selection: official:Rigid/ego2sim_fruit_mango/00000
+    path: /nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/ego2sim_fruit_mango/00000/object.usd
+    sha256: 5f90740dcba15b8cf0f4979282e2c8e757beafb48f8d867aa5597d9891d2f94b
+    kind: existing_complete_mesh
+    semantic_substitute: true
+    exact_real_reconstruction: false
+    semantic_category: mango_red_yellow
+    label_zh: mango_red_yellow
+    user_confirmed_category: false
+  random_addition: false
+- instance_id: green_long_pepper
+  asset_id: green_long_pepper
+  role: distractor
+  asset_path: ${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/green_long_pepper/object.usda
+  position_m:
+  - -0.3975037914461769
+  - -0.14779838753939525
+  - 0.766
+  quaternion_wxyz:
+  - 0.6731114547834656
+  - 0.0
+  - 0.0
+  - 0.7395410532480848
+  scale_xyz:
+  - 1.0
+  - 1.0
+  - 1.0
+  pixel_bbox_xyxy:
+  - 155
+  - 452
+  - 225
+  - 621
+  observed_points: 784
+  observed_surface_triangles: 1423
+  observed_world_bounds_m:
+  - - -0.4258644107747946
+    - -0.21573960962582434
+    - 0.7690305135435725
+  - - -0.37519294112573837
+    - -0.07354230125909847
+    - 0.7949930874645734
+  visual_representation: complete_mesh
+  collision_representation: per_component_convex_hulls
+  hidden_surfaces_observed: false
+  source_orientation_baked_into_mesh: false
+  position_uncertainty_m: 0.02
+  yaw_ambiguity_deg: 180
+  support_projected_sample_count: 0
+  support_projection_reason: depth/table-fit noise below support is projected to table+1mm
+  depth_coverage_fraction: 0.5730994152046783
+  reference_asset_path: /data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T02_hanging_mug/layout/hard/assets/session_000/green_long_pepper.usda
+  semantic_category: long_green_chili
+  label_zh: "\u957F\u9752\u6912"
+  representation: complete_semantic_substitute
+  reference_measurement:
+    observed_points: 784
+    observed_world_bounds_m:
+    - - -0.4258644107747946
+      - -0.21573960962582434
+      - 0.7690305135435725
+    - - -0.37519294112573837
+      - -0.07354230125909847
+      - 0.7949930874645734
+    visual_representation: textured_single_view_RGBD_surface
+  complete_geometry_available: true
+  source_model:
+    selection: primitive:long_green_chili
+    path: null
+    sha256: null
+    kind: complete_procedural_geometry
+    semantic_substitute: true
+    exact_real_reconstruction: false
+    semantic_category: long_green_chili
+    label_zh: "\u957F\u9752\u6912"
+    user_confirmed_category: true
+  random_addition: false
+- instance_id: carrot
+  asset_id: carrot
+  role: distractor
+  asset_path: ${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/carrot/object.usda
+  position_m:
+  - -0.06819330732765128
+  - 0.09042266195285295
+  - 0.766
+  quaternion_wxyz:
+  - 0.8586197320644479
+  - 0.0
+  - 0.0
+  - 0.5126130662688727
+  scale_xyz:
+  - 1.0
+  - 1.0
+  - 1.0
+  pixel_bbox_xyxy:
+  - 513
+  - 171
+  - 659
+  - 383
+  observed_points: 665
+  observed_surface_triangles: 1112
+  observed_world_bounds_m:
+  - - -0.1270509076558659
+    - 0.0031560546967613345
+    - 0.7692652091487657
+  - - 0.0026300272003745365
+    - 0.22459108022101398
+    - 0.7975537549670372
+  visual_representation: complete_mesh
+  collision_representation: per_component_convex_hulls
+  hidden_surfaces_observed: false
+  source_orientation_baked_into_mesh: false
+  position_uncertainty_m: 0.02
+  yaw_ambiguity_deg: 180
+  support_projected_sample_count: 0
+  support_projection_reason: depth/table-fit noise below support is projected to table+1mm
+  depth_coverage_fraction: 0.19114688128772636
+  reference_asset_path: /data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T02_hanging_mug/layout/hard/assets/session_000/carrot.usda
+  semantic_category: carrot
+  label_zh: carrot
+  representation: complete_semantic_substitute
+  reference_measurement:
+    observed_points: 665
+    observed_world_bounds_m:
+    - - -0.1270509076558659
+      - 0.0031560546967613345
+      - 0.7692652091487657
+    - - 0.0026300272003745365
+      - 0.22459108022101398
+      - 0.7975537549670372
+    visual_representation: textured_single_view_RGBD_surface
+  complete_geometry_available: true
+  source_model:
+    selection: raw:069_vagetable/visual/base6.glb
+    path: /data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/069_vagetable/visual/base6.glb
+    sha256: b1ee3ee8cceed44d1ae2e73be19b8b6127619c11fa636d68a94de33683ac32df
+    kind: existing_complete_mesh
+    semantic_substitute: true
+    exact_real_reconstruction: false
+    semantic_category: carrot
+    label_zh: carrot
+    user_confirmed_category: false
+  random_addition: false
+- instance_id: yellow_ridged_fruit
+  asset_id: yellow_ridged_fruit
+  role: distractor
+  asset_path: ${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/yellow_ridged_fruit/object.usda
+  position_m:
+  - 0.441483995262817
+  - 0.1879215858296667
+  - 0.766
+  quaternion_wxyz:
+  - 0.8839822060727033
+  - 0.0
+  - 0.0
+  - 0.4675205443045651
+  scale_xyz:
+  - 1.0
+  - 1.0
+  - 1.0
+  pixel_bbox_xyxy:
+  - 1043
+  - 156
+  - 1145
+  - 263
+  observed_points: 871
+  observed_surface_triangles: 1621
+  observed_world_bounds_m:
+  - - 0.3947751196641399
+    - 0.13226041194660576
+    - 0.7690396902146303
+  - - 0.5048721221588137
+    - 0.25189394366968915
+    - 0.8265502414542362
+  visual_representation: complete_mesh
+  collision_representation: per_component_convex_hulls
+  hidden_surfaces_observed: false
+  source_orientation_baked_into_mesh: false
+  position_uncertainty_m: 0.02
+  yaw_ambiguity_deg: 180
+  support_projected_sample_count: 0
+  support_projection_reason: depth/table-fit noise below support is projected to table+1mm
+  depth_coverage_fraction: 0.7116013071895425
+  reference_asset_path: /data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T02_hanging_mug/layout/hard/assets/session_000/yellow_ridged_fruit.usda
+  semantic_category: starfruit
+  label_zh: "\u6768\u6843"
+  representation: complete_semantic_substitute
+  reference_measurement:
+    observed_points: 871
+    observed_world_bounds_m:
+    - - 0.3947751196641399
+      - 0.13226041194660576
+      - 0.7690396902146303
+    - - 0.5048721221588137
+      - 0.25189394366968915
+      - 0.8265502414542362
+    visual_representation: textured_single_view_RGBD_surface
+  complete_geometry_available: true
+  source_model:
+    selection: primitive:five_ridged_starfruit
+    path: null
+    sha256: null
+    kind: complete_procedural_geometry
+    semantic_substitute: true
+    exact_real_reconstruction: false
+    semantic_category: starfruit
+    label_zh: "\u6768\u6843"
+    user_confirmed_category: true
+  random_addition: false
+- instance_id: peach
+  asset_id: peach
+  role: distractor
+  asset_path: ${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/peach/object.usda
+  position_m:
+  - 0.44464998665696104
+  - -0.031183221750617662
+  - 0.766
+  quaternion_wxyz:
+  - 0.1130796379086055
+  - 0.0
+  - 0.0
+  - 0.9935859275827424
+  scale_xyz:
+  - 1.0
+  - 1.0
+  - 1.0
+  pixel_bbox_xyxy:
+  - 1092
+  - 352
+  - 1233
+  - 491
+  observed_points: 1376
+  observed_surface_triangles: 2567
+  observed_world_bounds_m:
+  - - 0.41387862075007553
+    - -0.09708808203673039
+    - 0.7690012051395116
+  - - 0.5452673501470239
+    - 0.0327294403427294
+    - 0.8416325865006159
+  visual_representation: complete_mesh
+  collision_representation: per_component_convex_hulls
+  hidden_surfaces_observed: false
+  source_orientation_baked_into_mesh: false
+  position_uncertainty_m: 0.02
+  yaw_ambiguity_deg: 180
+  support_projected_sample_count: 0
+  support_projection_reason: depth/table-fit noise below support is projected to table+1mm
+  depth_coverage_fraction: 0.6229062924400182
+  reference_asset_path: /data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T02_hanging_mug/layout/hard/assets/session_000/peach.usda
+  semantic_category: peach
+  label_zh: peach
+  representation: complete_semantic_substitute
+  reference_measurement:
+    observed_points: 1376
+    observed_world_bounds_m:
+    - - 0.41387862075007553
+      - -0.09708808203673039
+      - 0.7690012051395116
+    - - 0.5452673501470239
+      - 0.0327294403427294
+      - 0.8416325865006159
+    visual_representation: textured_single_view_RGBD_surface
+  complete_geometry_available: true
+  source_model:
+    selection: official:Rigid/ego2sim_fruit_peach/00000
+    path: /nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/ego2sim_fruit_peach/00000/object.usd
+    sha256: 1e6837a2f4de26bd0e0ddaf3d3146e2a069dcb5fd2626fae35ed78bf866b6c47
+    kind: existing_complete_mesh
+    semantic_substitute: true
+    exact_real_reconstruction: false
+    semantic_category: peach
+    label_zh: peach
+    user_confirmed_category: false
+  random_addition: false
+- instance_id: mandarin
+  asset_id: mandarin
+  role: distractor
+  asset_path: ${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/mandarin/object.usda
+  position_m:
+  - 0.2982611747526298
+  - -0.17994281335746684
+  - 0.766
+  quaternion_wxyz:
+  - 0.12124085231706168
+  - 0.0
+  - 0.0
+  - -0.9926231186756796
+  scale_xyz:
+  - 1.0
+  - 1.0
+  - 1.0
+  pixel_bbox_xyxy:
+  - 929
+  - 525
+  - 1058
+  - 633
+  observed_points: 1128
+  observed_surface_triangles: 2117
+  observed_world_bounds_m:
+  - - 0.24807237385913722
+    - -0.22283293430831794
+    - 0.7690233034947784
+  - - 0.3538972446752814
+    - -0.13562979961372626
+    - 0.8205783550885385
+  visual_representation: complete_mesh
+  collision_representation: per_component_convex_hulls
+  hidden_surfaces_observed: false
+  source_orientation_baked_into_mesh: false
+  position_uncertainty_m: 0.02
+  yaw_ambiguity_deg: 180
+  support_projected_sample_count: 0
+  support_projection_reason: depth/table-fit noise below support is projected to table+1mm
+  depth_coverage_fraction: 0.7286821705426356
+  reference_asset_path: /data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T02_hanging_mug/layout/hard/assets/session_000/mandarin.usda
+  semantic_category: mandarin
+  label_zh: mandarin
+  representation: complete_semantic_substitute
+  reference_measurement:
+    observed_points: 1128
+    observed_world_bounds_m:
+    - - 0.24807237385913722
+      - -0.22283293430831794
+      - 0.7690233034947784
+    - - 0.3538972446752814
+      - -0.13562979961372626
+      - 0.8205783550885385
+    visual_representation: textured_single_view_RGBD_surface
+  complete_geometry_available: true
+  source_model:
+    selection: official:Rigid/ego2sim_fruit_mandarin/00000
+    path: /nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/ego2sim_fruit_mandarin/00000/object.usd
+    sha256: 90e63eaaf40be2a8edb0d953122674514d4967a81fb8b030bc5b75f18ed512a7
+    kind: existing_complete_mesh
+    semantic_substitute: true
+    exact_real_reconstruction: false
+    semantic_category: mandarin
+    label_zh: mandarin
+    user_confirmed_category: false
+  random_addition: false
+- instance_id: button_green
+  asset_id: button_green
+  role: distractor
+  asset_path: ${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/button_green/object.usda
+  position_m:
+  - 0.3405743912595923
+  - 0.054763352872403956
+  - 0.766
+  quaternion_wxyz:
+  - 0.9233531500194794
+  - 0.0
+  - 0.0
+  - 0.3839517682588594
+  scale_xyz:
+  - 1.0
+  - 1.0
+  - 1.0
+  pixel_bbox_xyxy:
+  - 954
+  - 277
+  - 1063
+  - 386
+  observed_points: 926
+  observed_surface_triangles: 1731
+  observed_world_bounds_m:
+  - - 0.2883510318626632
+    - 0.001565052022991953
+    - 0.7680116397334206
+  - - 0.39462303108088626
+    - 0.11114869751199241
+    - 0.7982924187646513
+  visual_representation: complete_mesh
+  collision_representation: per_component_convex_hulls
+  hidden_surfaces_observed: false
+  source_orientation_baked_into_mesh: false
+  position_uncertainty_m: 0.02
+  yaw_ambiguity_deg: 180
+  support_projected_sample_count: 0
+  support_projection_reason: depth/table-fit noise below support is projected to table+1mm
+  depth_coverage_fraction: 0.6764061358655953
+  reference_asset_path: /data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T02_hanging_mug/layout/hard/assets/session_000/button_green.usda
+  semantic_category: button_green
+  label_zh: button_green
+  representation: complete_semantic_substitute
+  reference_measurement:
+    observed_points: 926
+    observed_world_bounds_m:
+    - - 0.2883510318626632
+      - 0.001565052022991953
+      - 0.7680116397334206
+    - - 0.39462303108088626
+      - 0.11114869751199241
+      - 0.7982924187646513
+    visual_representation: textured_single_view_RGBD_surface
+  complete_geometry_available: true
+  source_model:
+    selection: primitive:layered_button
+    path: null
+    sha256: null
+    kind: complete_procedural_geometry
+    semantic_substitute: true
+    exact_real_reconstruction: false
+    semantic_category: button_green
+    label_zh: button_green
+    user_confirmed_category: false
+  random_addition: false
+- instance_id: button_yellow
+  asset_id: button_yellow
+  role: distractor
+  asset_path: ${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/button_yellow/object.usda
+  position_m:
+  - -0.04036675226232721
+  - -0.137812587801525
+  - 0.766
+  quaternion_wxyz:
+  - 0.2545329514641743
+  - 0.0
+  - 0.0
+  - 0.9670641016080249
+  scale_xyz:
+  - 1.0
+  - 1.0
+  - 1.0
+  pixel_bbox_xyxy:
+  - 550
+  - 471
+  - 665
+  - 581
+  observed_points: 950
+  observed_surface_triangles: 1779
+  observed_world_bounds_m:
+  - - -0.08750934840077515
+    - -0.18149921131811242
+    - 0.7681010705862713
+  - - 0.008561409503486397
+    - -0.08809564883288867
+    - 0.8062260348867604
+  visual_representation: complete_mesh
+  collision_representation: per_component_convex_hulls
+  hidden_surfaces_observed: false
+  source_orientation_baked_into_mesh: false
+  position_uncertainty_m: 0.02
+  yaw_ambiguity_deg: 180
+  support_projected_sample_count: 0
+  support_projection_reason: depth/table-fit noise below support is projected to table+1mm
+  depth_coverage_fraction: 0.6583506583506583
+  reference_asset_path: /data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T02_hanging_mug/layout/hard/assets/session_000/button_yellow.usda
+  semantic_category: button_yellow
+  label_zh: button_yellow
+  representation: complete_semantic_substitute
+  reference_measurement:
+    observed_points: 950
+    observed_world_bounds_m:
+    - - -0.08750934840077515
+      - -0.18149921131811242
+      - 0.7681010705862713
+    - - 0.008561409503486397
+      - -0.08809564883288867
+      - 0.8062260348867604
+    visual_representation: textured_single_view_RGBD_surface
+  complete_geometry_available: true
+  source_model:
+    selection: primitive:layered_button
+    path: null
+    sha256: null
+    kind: complete_procedural_geometry
+    semantic_substitute: true
+    exact_real_reconstruction: false
+    semantic_category: button_yellow
+    label_zh: button_yellow
+    user_confirmed_category: false
+  random_addition: false
+- instance_id: cube_pink
+  asset_id: cube_pink
+  role: distractor
+  asset_path: ${XICLBENCH_SHARED_ASSETS}/distractors/complete_t02/cube_pink/object.usda
+  position_m:
+  - 0.2487269519238552
+  - 0.29870568571490536
+  - 0.766
+  quaternion_wxyz:
+  - 0.8093971780004515
+  - 0.0
+  - 0.0
+  - 0.5872616182289674
+  scale_xyz:
+  - 1.0
+  - 1.0
+  - 1.0
+  pixel_bbox_xyxy:
+  - 819
+  - 32
+  - 963
+  - 199
+  observed_points: 1877
+  observed_surface_triangles: 3533
+  observed_world_bounds_m:
+  - - 0.17357147542037799
+    - 0.2006106160973931
+    - 0.7690300618857145
+  - - 0.3288808816800325
+    - 0.4005683209247587
+    - 0.8512648487091065
+  visual_representation: complete_mesh
+  collision_representation: per_component_convex_hulls
+  hidden_surfaces_observed: false
+  source_orientation_baked_into_mesh: false
+  position_uncertainty_m: 0.02
+  yaw_ambiguity_deg: 180
+  support_projected_sample_count: 0
+  support_projection_reason: depth/table-fit noise below support is projected to table+1mm
+  depth_coverage_fraction: 0.6986607142857143
+  invalid_depth_samples_removed: 1
+  reference_asset_path: /data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T02_hanging_mug/layout/hard/assets/session_000/cube_pink.usda
+  semantic_category: cube_pink
+  label_zh: cube_pink
+  representation: complete_semantic_substitute
+  reference_measurement:
+    observed_points: 1877
+    observed_world_bounds_m:
+    - - 0.17357147542037799
+      - 0.2006106160973931
+      - 0.7690300618857145
+    - - 0.3288808816800325
+      - 0.4005683209247587
+      - 0.8512648487091065
+    visual_representation: textured_single_view_RGBD_surface
+  complete_geometry_available: true
+  source_model:
+    selection: primitive:box
+    path: null
+    sha256: null
+    kind: complete_procedural_geometry
+    semantic_substitute: true
+    exact_real_reconstruction: false
+    semantic_category: cube_pink
+    label_zh: cube_pink
+    user_confirmed_category: false
+  random_addition: false
+scaled_geometry: ${XICLBENCH_TASK_ROOT}/collection_tools/franka/configs/hard_episode000/scaled_geometry.json
+collection_plan:
+  side: left
+  common_sha256: 91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc
+  source_episode: hard/episode000
+x5_pairing:
+  source_episode: hard/episode000
+  layout_adapted: false
+  original_objects:
+    mug0:
+      category_idx: 7
+      pos: *id001
+      quat: *id002
+      scale: *id003
+    cup_holder:
+      category_idx: 0
+      pos: *id004
+      quat: *id005
+      scale: *id006
+  source_layout_sha256: 1cfffc16903593d27ffcba27eb3e4d933e30ab5626fc78f57c320a253d6529a7
+  source_metadata_sha256: 020c99bd061c1cb8b9c4b73600fbbad2c72e2877835f261d00be0fdf9c600d5f
+camera_stand:
+  usd: /autodl-fs/data/kangning/franka_config/robot_assets/camera_stand/object.usd
+  source: RoboDojo env_cfg/scene/default.yml Geometry.camera_stand
+  anchor_pos_m:
+  - 0.0
+  - -0.65
+  - 0.715
+  quat_wxyz:
+  - 0.7071067811865476
+  - -0.7071067811865476
+  - 0.0
+  - 0.0
+  native_height_m: 0.6131525722528174
+  top_clearance_above_optical_center_m: 0.055
+  mounting_style: level_table_native_flat_base
+  support_surface_z_m: 0.765
+physics_dt_s: 0.004
+franka_config_source:
+  path: /autodl-fs/data/kangning/franka_config/franka.yml
+  sha256: 91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc
+table_appearance: *id007
+future_hard_table_styles:
+- red_white_diamond
+- sage_white_woven
+- yellow_white_woven
+- beige
+- purple
+- blue

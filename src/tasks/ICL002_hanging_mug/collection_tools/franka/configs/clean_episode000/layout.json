@@ -1,0 +1,114 @@
+{
+  "task": "ICL002_hanging_mug",
+  "split": "clean",
+  "episode_id": 0,
+  "side": "right",
+  "seed": 4176921142,
+  "source_episode": "episode_000",
+  "common_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
+  "scene_sha256": "3f5ea15de31e40301d33cc18a37fe63e2ec1e27d1bcdc016aef664a838374b4c",
+  "objects": {
+    "mug0": {
+      "category_idx": 4,
+      "source_asset_sha256": "c3958e636da2af31932b1d8616ea3e7c9a2fcdc4acbfab007326dd9e72b1f050",
+      "pos": [
+        0.1699791388749508,
+        -0.07846086535792277,
+        0.8031
+      ],
+      "quat": [
+        0.16100782377867037,
+        0.0,
+        0.0,
+        0.9869531299317393
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "cup_holder": {
+      "category_idx": 0,
+      "source_asset_sha256": "8a5aab5c880d741c34030104e3f52ebf0fd68e4680d286f973b5cb6654f1e77c",
+      "pos": [
+        -0.007672871175812113,
+        0.04603450449786502,
+        0.9394
+      ],
+      "quat": [
+        0.9772446624866991,
+        0.0,
+        0.0,
+        0.21211522727342716
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "x5_pairing": {
+    "source_episode": "episode_000",
+    "source_layout": "/nas/ouziyi/datasets/sim/ICL002_hanging_mug/clean/episode_000/source_layout.json",
+    "source_layout_sha256": "be2bb4ee242bc32d0ee3aa57e11c83dba2a613c0b8d49ee5095b227dd511509c",
+    "source_metadata_sha256": "30245021338b77bc5c28770c5119381a5823b1c384edc0ae5458355fb3c851e6",
+    "original_objects": {
+      "mug0": {
+        "category_idx": 4,
+        "source_asset_sha256": "c3958e636da2af31932b1d8616ea3e7c9a2fcdc4acbfab007326dd9e72b1f050",
+        "pos": [
+          0.1699791388749508,
+          -0.07846086535792277,
+          0.8031
+        ],
+        "quat": [
+          0.16100782377867037,
+          0.0,
+          0.0,
+          0.9869531299317393
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "cup_holder": {
+        "category_idx": 0,
+        "source_asset_sha256": "8a5aab5c880d741c34030104e3f52ebf0fd68e4680d286f973b5cb6654f1e77c",
+        "pos": [
+          -0.007672871175812113,
+          0.04603450449786502,
+          0.9394
+        ],
+        "quat": [
+          0.9772446624866991,
+          0.0,
+          0.0,
+          0.21211522727342716
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "layout_adapted": false,
+    "adaptation_history": [],
+    "pose_source": "source_layout.default_pos/default_ori"
+  },
+  "arm_selection": {
+    "method": "nearest_base_xy",
+    "selected": "right",
+    "distances_m": {
+      "left": 0.6390771733020347,
+      "right": 0.4128545010179589
+    }
+  },
+  "layout_adapted": false,
+  "version": "icl002_formal_clean75_v1",
+  "collection_profile_sha256": "6f2d7c2d935f35a33f56035b7dde5cc09638f009cf561388ad13c49f7c73ff35"
+}

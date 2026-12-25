@@ -1,0 +1,37 @@
+{
+  "source": "sim_franka/ICL060_put_bottles_into_dustbin/hard/episode001/collector_executed.py",
+  "entry": "native/run_icl060_franka.py",
+  "verified_splits": [],
+  "source_selection": "nas_delivery",
+  "source_variants": [
+    {
+      "scope": "hard",
+      "artifact": "sim_franka/ICL060_put_bottles_into_dustbin/hard/episode001/collector_executed.py",
+      "source_file_count": 1,
+      "imported_content_sha256": "7ada9e51a1411bb169096afda0e7a4cff98eb5ca14e88f1cdd0a83c8c593412c",
+      "artifact_sha256": "3ca456d8097d2a2e49689a0481b072d1833856a8141504de63d8c6cbce10b797",
+      "directory": "native",
+      "entry": "native/run_icl060_franka.py",
+      "controller_source": "Shared native bottle policy and recovered Hard001 dynamic scene"
+    },
+    {
+      "scope": "clean",
+      "artifact": "AutoDL archive icl060_franka_clean75_20261116/deploy.zip",
+      "directory": "native",
+      "selection": "local_fallback",
+      "entry": "native/run_icl060_franka.py",
+      "motion_source_sha256": "323ae5f18a94c465dad13ea241bc9e107f675038d243838a2ba7df246d59811b",
+      "motion_source": "L20 Franka_all_tasks_code_backup_20261215T184512+0800/sources/ljx-f/fs_mirror/official/ICL060_put_bottles_into_dustbin/code/run_icl060_franka.py"
+    }
+  ],
+  "sample_cases": {
+    "clean": {
+      "id": 0,
+      "plan": "plan.json"
+    },
+    "hard": {
+      "id": 1,
+      "plan": "configs/hard_sample.json"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "asset_root_environment": "ROBODOJO_ASSET_ROOT",
+  "scope": "five shared block variants",
+  "source_evidence": "Franka archival task asset set",
+  "matches_delivered_asset_hashes": true,
+  "model_sha256": {
+    "Object/RoboDojo/Rigid/block/00005/object.usdz": "81b22f7917231d48714e1e15eb283857e60d2b97a48286b187dcbf616dde65a1",
+    "Object/RoboDojo/Rigid/block/00006/object.usdz": "4ef81752cbaaf830dfd0e0d547f2e1f088c41adbee5833c28bf774f159675d00",
+    "Object/RoboDojo/Rigid/block/00007/object.usdz": "91c02c87a9b47ff031514b6da6b541896faff493c78ab49d1101d410cb09248d",
+    "Object/RoboDojo/Rigid/block/00008/object.usdz": "ba6f0da261446f22140b9faeb92fd5e30fa1557f4c6cc7b0421315ead4b71751",
+    "Object/RoboDojo/Rigid/block/00009/object.usdz": "edce904abea5428dbcc91972d3a26ac9bf6482511d962c9485d9c96ed7d1f46e"
+  }
+}
